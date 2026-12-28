@@ -151,7 +151,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Technical Definition:** A vertical dimension measured above or below a defined horizontal reference level. In architectural documentation, H commonly identifies the vertical extent of an object, component or space between specified upper and lower reference points; the measurement endpoints depend on the element and drawing convention.
 - **Context Note:** H may also mean High in notes or descriptive labels. Confirm the dimension endpoints, datum and whether the value refers to overall height, clear height, storey height, headroom or another defined vertical dimension. Building-height calculations are governed by the applicable jurisdiction and must not be inferred from a generic H notation.
 - **Verification Status:** VERIFIED
-- **Source Record:** ARC-SRC-038; ARC-SRC-039; ARC-SRC-308; ARC-SRC-309
+- **Source Record:** ARC-SRC-038; ARC-SRC-308; ARC-SRC-309
 
 
 ### ARC-ABBR-087 — HB
