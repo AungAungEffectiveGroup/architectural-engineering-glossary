@@ -67,10 +67,10 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Full Form:** Telephone
 - **Myanmar Technical Meaning:** တယ်လီဖုန်းဆက်သွယ်ရေး
 - **Discipline / Context:** Architecture; room layouts, communications and low-voltage coordination drawings.
-- **Technical Definition:** A designation referring to telephone equipment, outlets, services or associated communications provisions.
-- **Context Note:** Modern projects may use integrated data/voice outlets. Confirm the actual communications requirement from the relevant services documents.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-013; ARC-SRC-014.
+- **Technical Definition:** A designation referring to telephone communications equipment, outlets, connections or associated service provisions within a building. A telephone outlet is commonly provided as part of the structured telecommunications cabling system and may share the same outlet and cabling infrastructure as data and other ICT services.
+- **Context Note:** TEL may identify a telephone outlet, telephone equipment location or service provision; it does not necessarily indicate a dedicated analogue telephone network. Modern projects commonly use structured cabling and IP-based voice services that share infrastructure with data. Confirm the outlet type, cabling category, connector, pathway, service provider and active equipment requirements from the ICT/telecommunications design.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-013; ARC-SRC-014; ARC-SRC-169; ARC-SRC-170.
 
 ### ARC-ABBR-207 — TEMP
 - **Full Form:** Temporary
@@ -481,6 +481,9 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 
 | ARC-SRC-167 | National Aeronautics and Space Administration (NASA), *NASA Systems Engineering Handbook, NASA/SP-2016-6105 Rev. 2*, Appendix C.3, “General Goodness Checklist”. [Official NASA handbook PDF](https://soma.larc.nasa.gov/stp/tdmo/pdf_files/NASA_Systems_Engineering_Handbook_SP-2016-6105_Rev_2.pdf) | Government systems-engineering handbook | TBD — To Be Determined (ARC-ABBR-205). | States that TBD values should be minimised, recommends tracking unresolved values and their rationale, responsible person and closure date, and distinguishes a TBD from a TBR value that has a best estimate but still requires resolution; directly supports the definition and context note.
 | ARC-SRC-168 | National Defense Industrial Association (NDIA), Integrated Program Management Division, *A Guide to Managing Programs Using Predictive Measures*, Revision 4, September 2025, Section 6.3, “To-Be-Determined (TBD)/To-Be-Resolved (TBR) Burn Down”. [Official NDIA guide PDF](https://www.ndia.org/-/media/sites/ndia/divisions/ipmd/2025/ndia_ipmd_predictivemeasuresguide_rev_4_september252025.pdf) | Program and project management technical guidance | TBD — To Be Determined (ARC-ABBR-205). | Defines TBD as a requirement value not yet known and distinguishes TBR as a value identified but requiring further confirmation; recommends tracking unresolved items through project milestones, supporting the entry's distinction and management requirements. |
+
+| ARC-SRC-169 | Building Industry Consulting Service International (BICSI), *ANSI/BICSI 007-2017 — Information Communication Technology Design and Implementation Practices for Intelligent Buildings and Premises*, Section 5.6, “Outlets and Connectors”, and Glossary, “Telecommunications Outlet”. [Official BICSI sample PDF](https://aux.bicsi.org/om/BICSI-007-2017.pdf) | ICT infrastructure design standard | TEL — Telephone (ARC-ABBR-206). | Defines telecommunications outlets as assemblies of faceplates/housings and one or more connectors used to connect communication and data equipment, including telephones; explains that voice/data services may share the same cabling infrastructure; directly supports the definition and context note.
+| ARC-SRC-170 | Telecommunications Industry Association (TIA), *ANSI/TIA-568.2-E — Balanced Twisted-Pair Telecommunications Cabling and Components Standard*, Scope and Work Area Outlet Requirements. [Official TIA standard page](https://tiaonline.org/standard/ansi-tia-568-2-e/) | Telecommunications cabling standard | TEL — Telephone (ARC-ABBR-206). | Establishes performance requirements for balanced twisted-pair cabling and components used in commercial building telecommunications cabling systems, supporting the use of structured cabling for voice and data services. |
 
 ### Verification Status Summary
 
