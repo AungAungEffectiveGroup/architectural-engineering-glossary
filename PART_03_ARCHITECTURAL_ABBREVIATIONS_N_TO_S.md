@@ -101,6 +101,16 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Verification Status:** PARTIALLY VERIFIED
 - **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-010.
 
+### ARC-ABBR-237 — OH
+
+- **Full Form:** Overhead Door
+- **Myanmar Technical Meaning:** အပေါ်ဘက်သို့ ရွှေ့တင်ဖွင့်လှစ်သည့် တံခါး
+- **Discipline / Context:** Architecture; garage, loading bay and service-area door schedules.
+- **Technical Definition:** A door assembly designed to open by moving upwards or into an overhead position, using the operating arrangement specified for the door.
+- **Context Note:** Confirm whether the specified door is sectional, rolling, coiling or another overhead-operated type.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-026.
+
 ### ARC-ABBR-154 — OPNG
 - **Full Form:** Opening
 - **Myanmar Technical Meaning:** တံခါး၊ ပြတင်းပေါက် သို့မဟုတ် ဝန်ဆောင်မှုလိုင်းများ ဖြတ်သန်းရန် ချန်ထားသော အပေါက်
@@ -450,6 +460,16 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Verification Status:** PARTIALLY VERIFIED
 - **Source Record:** ARC-SRC-008; ARC-SRC-009.
 
+### ARC-ABBR-238 — SD
+
+- **Full Form:** Single Swing Door
+- **Myanmar Technical Meaning:** တစ်ဖက်တည်းသို့ လှည့်ဖွင့်သည့် တံခါး
+- **Discipline / Context:** Architecture; door schedules, floor plans and door hardware coordination.
+- **Technical Definition:** A door assembly with a leaf hinged to a frame and designed to swing in one direction of operation rather than in both directions.
+- **Context Note:** Confirm the handing, swing direction and door schedule. SD also has other established meanings, including Smoke Detector and Storm Drain.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-026.
+
 ### ARC-ABBR-191 — SECT
 - **Full Form:** Section
 - **Myanmar Technical Meaning:** အဆောက်အအုံ သို့မဟုတ် အစိတ်အပိုင်းကို ဖြတ်တောက်ကြည့်ရှုထားသော ပုံ
@@ -578,6 +598,12 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 | ARC-SRC-022 | British Plastics Federation, *Polyvinyl Chloride (PVC)*. [Reference](https://www.bpf.co.uk/plastipedia/polymers/PVC) | UK plastics industry technical reference | PVC terminology and building-product applications. | Used to validate the general description of PVC. |
 | ARC-SRC-023 | World Stainless, *What Is Stainless Steel?* [Reference](https://worldstainless.org/about-stainless/properties/stainless-steel-standards/) | International stainless-steel industry technical reference | Stainless steel composition and chromium threshold. | Used to validate the defining chromium content of stainless steel. |
 | ARC-SRC-024 | World Steel Association, *What Is Steel?* [Reference](https://worldsteel.org/about-steel/what-is-steel/) | International steel industry technical reference | Steel composition and carbon content. | Used to validate the general definition of steel. |
+
+### Additional Technical Reference Source
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-026 | NORR Architects & Engineers Limited, *65 Dundas East — Architectural Drawing Abbreviations*, City of Toronto project drawing set, issued 25 August 2022. [PDF](https://www.toronto.ca/wp-content/uploads/2024/02/8be9-Appendix-1-ONBL22-0112-65-Dundas-StCOA-Set220826.pdf) | Municipal project architectural drawing set | OH = Overhead Door; SD = Single Swing Door. | Confirms the recorded meanings in this specific architectural drawing schedule; project-specific usage applies. |
 
 ### Verification Status Summary
 
