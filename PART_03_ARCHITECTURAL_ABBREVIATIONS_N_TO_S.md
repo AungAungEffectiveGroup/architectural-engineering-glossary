@@ -146,10 +146,10 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Full Form:** Plate
 - **Myanmar Technical Meaning:** ပြားပုံစံ သတ္တုပစ္စည်း / Plate
 - **Discipline / Context:** Architecture; metalwork, structural details and component schedules.
-- **Technical Definition:** A flat, relatively thin material component, commonly metal, used as a plate, connection element or part of an assembly.
-- **Context Note:** PL can also mean Property Line in site drawings. These are separate meanings; confirm the drawing context and do not merge them.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-036.
+- **Technical Definition:** A flat, relatively thin component or product, commonly made from metal, with its principal dimensions specified by thickness, width and length. In structural and architectural metalwork, a plate may be used as a base plate, connection plate, splice plate, bearing plate, stiffener or part of a fabricated assembly.
+- **Context Note:** PL can also mean Property Line in site drawings; these are separate meanings and must be distinguished by discipline and drawing context. For a metal plate, specify the material grade, thickness, plan dimensions, tolerances, finish, coating and connection details. Do not infer a plate's material or structural capacity from the abbreviation alone.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-036; ARC-SRC-088; ARC-SRC-089.
 
 ### ARC-ABBR-158 — PL
 - **Full Form:** Property Line
@@ -647,6 +647,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 | ARC-SRC-085 | *The Professional Practice of Architectural Working Drawings*, 3rd ed., Chapter “Floor Plan”, section “Windows and Doors”. [Technical textbook PDF](https://www.uceb.eu/DATA/CivBook/13.%20The%20Professional%20Practice%20of%20Architectural%20Working%20Drawings.pdf) | Architectural working-drawing textbook | OPNG — Opening (ARC-ABBR-154). | Distinguishes rough openings established in masonry before door/window installation from finished opening dimensions after the opening is prepared; supports the need to identify the opening's construction stage and dimension basis.
 | ARC-SRC-086 | Centor, *Doors Glossary*, entries “Rough Opening” and “Clear Opening”. [Manufacturer technical glossary](https://eclipsearchitectural.centor.com/sites/default/files/files/2018-09/Centor%20Doors%20Glossary%2025SEP18.pdf) | Door-system manufacturer technical glossary | OPNG — Opening (ARC-ABBR-154). | Defines rough opening as the wall opening into which the door frame is installed, including installation tolerances, and clear opening as the unobstructed opening within the frame; supports the distinction between opening types. |
 | ARC-SRC-087 | Oxford University Press, *Oxford Advanced Learner’s Dictionary*, entry “Opposite” (adjective). [Oxford dictionary](https://www.oxfordlearnersdictionaries.com/us/definition/english/opposite_1) | Authoritative English-language dictionary | OPP — Opposite (ARC-ABBR-155). | Defines opposite as being on the other side of an area, usually facing the referenced person or thing, and also as being in the reverse direction; supports the general meaning while leaving the exact drawing relationship to context. |
+| ARC-SRC-088 | American Institute of Steel Construction (AISC), *Engineering FAQs — Mill Production and Tolerances*, Question 1.4.3, “Difference between a plate and a bar”. [Official AISC FAQ](https://www.aisc.org/aisc/solutions-center/engineering-faqs/1-mill-production-and-tolerances/) | Structural steel industry technical guidance | PL — Plate (ARC-ABBR-157). | Explains the historical physical distinction between structural plate and bar stock and notes the current widespread use of “plate” for flat steel products; supports the material-product context and the need to identify dimensions and product form.
+| ARC-SRC-089 | ASTM International, *ASTM A6/A6M-24 — Standard Specification for General Requirements for Rolled Structural Steel Bars, Plates, Shapes, and Sheet Piling*, Clause 3.1.1, “Plates”. [Standard reference](https://ecommerce.sist.si/catalog/standards/astm/771fa980-a28a-4c6e-9fa3-383e655e0b17/astm-a6-a6m-24) | Consensus structural steel product standard | PL — Plate (ARC-ABBR-157). | Defines structural plates as flat, hot-rolled steel ordered by thickness or mass and typically by width and length, with product classification depending on dimensional criteria; directly supports the technical definition and specification context. |
 
 ### Verification Status Summary
 
