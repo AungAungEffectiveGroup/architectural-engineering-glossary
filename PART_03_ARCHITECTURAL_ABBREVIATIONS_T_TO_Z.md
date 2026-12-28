@@ -252,10 +252,10 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Full Form:** With
 - **Myanmar Technical Meaning:** နှင့်အတူ / ပါဝင်လျက်
 - **Discipline / Context:** Architecture; drawing notes, specifications and schedules.
-- **Technical Definition:** A notation indicating that an item or condition is provided or described together with another stated item.
-- **Context Note:** Read the complete note to identify what is included. W/ is not a substitute for a precise scope description in contract documents.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014; ARC-SRC-027.
+- **Technical Definition:** A conventional drawing and written-document abbreviation for “with”, indicating that the stated item, material, component or condition is accompanied by or includes the item that follows the notation.
+- **Context Note:** Read the complete note to identify exactly what is included and the relationship between the stated items. In specifications, schedules and contract documents, replace or clarify the abbreviation where its use could create ambiguity about scope, supply, installation or responsibility.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014; ARC-SRC-027; ARC-SRC-205.
 
 ### ARC-ABBR-224 — W/O
 - **Full Form:** Without
@@ -533,6 +533,8 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 
 | ARC-SRC-203 | City of Los Angeles, Department of City Planning, *Los Angeles Zoning Code — Glossary*, entry “Building Width”, pursuant to Section 2C.5.1. [Official City zoning glossary](https://zoning.lacity.gov/glossary/b/building-width) | Municipal planning and zoning code reference | W — Width (ARC-ABBR-242). | Defines building width as the horizontal dimension of a building or collection of abutting buildings on a lot; supports the use of width as a plan dimension while demonstrating that the exact definition is jurisdiction-specific.
 | ARC-SRC-204 | International Organization for Standardization (ISO), *ISO 129-1:2018 — Technical Product Documentation: Presentation of Dimensions and Tolerances, Part 1: General Principles*, Clauses 3.1.2 and 3.2.4. [Official ISO standard page](https://www.iso.org/standard/64007.html) | International technical drawing and dimensioning standard | W — Width (ARC-ABBR-242). | Defines dimension lines as indicating the size or extent of a feature and defines a linear dimension as the linear size of a feature or distance between features; supports the interpretation of W as a drawing dimension whose precise endpoints are established by the drawing. |
+
+| ARC-SRC-205 | Construction Specifications Institute (CSI) / National Institute of Building Sciences (NIBS), *United States National CAD Standard, Version 3.1*, Uniform Drawing System, “Terms and Abbreviations”, entry W/. [NCS reference PDF](https://www.slcl.ca/arch123/US%20National%20CAD%20Standards.pdf) | National construction-documentation standard | W/ — With (ARC-ABBR-223). | Lists W/ as the abbreviation for “with” in its construction-documentation terms and abbreviations reference; directly validates the expansion in architectural drawings and related documentation. |
 
 ### Verification Status Summary
 
