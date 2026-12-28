@@ -170,11 +170,11 @@
 ### ARC-ABBR-054 — EP
 - **Full Form:** Electrical Panel
 - **Myanmar Technical Meaning:** လျှပ်စစ်ဖြန့်ဖြူးထိန်းချုပ်ရေး Panel
-- **Discipline / Context:** Architecture; Electrical Engineering; equipment locations and coordination drawings.
-- **Technical Definition:** An enclosure or assembly containing electrical devices used for distributing, switching, controlling or protecting electrical circuits.
-- **Context Note:** Panel function, voltage, rating, circuit arrangement and location must be confirmed from electrical schedules and single-line diagrams.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001.
+- **Discipline / Context:** Architecture; Electrical Engineering; equipment locations, electrical layouts and coordination drawings.
+- **Technical Definition:** A general designation for an electrical enclosure or assembly that houses switching, control, measurement, distribution or protective devices associated with electrical circuits. Where the panel is specifically a panelboard, it typically includes busbars and overcurrent protective devices, with or without switches, arranged within a cabinet or enclosure.
+- **Context Note:** EP is a generic drawing designation and does not by itself identify whether the equipment is a panelboard, distribution board, switchboard, motor-control panel or another type of assembly. Confirm the panel designation, function, voltage, current rating, fault rating, circuit arrangement, enclosure type, access and location from the electrical schedules, single-line diagrams and specifications.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-157; ARC-SRC-158; ARC-SRC-159.
 
 ### ARC-ABBR-055 — EQ
 - **Full Form:** Equal
@@ -424,6 +424,9 @@
 | ARC-SRC-154 | National Electrical Contractors Association (NECA), *NECA 100 — Standard for Symbols for Electrical Construction Drawings*, Section 13.0, “Abbreviations”. [Standard reference](https://studylib.net/doc/26032251/neca100) | Electrical construction drawing standard | ELEC — Electrical (ARC-ABBR-052). | Lists ELEC as “Electric(al)” in the abbreviations for electrical construction drawings; corroborates the discipline and drawing-label usage. |
 | ARC-SRC-155 | Singapore, *Building Control Act 1989*, Section 2, Interpretation, definition of “lift”. [Singapore Statutes Online](https://sso.agc.gov.sg/Act/BCA1989?WholeDoc=1) | Singapore primary legislation | ELEV — Elevator (ARC-ABBR-053). | Defines a lift as a machine-powered installation designed to raise or lower people, or people and things, using a car, cage or platform whose movement is substantially vertical and restricted by guides; supports the technical definition. |
 | ARC-SRC-156 | International Organization for Standardization (ISO), *ISO 8100-1:2026 — Lifts for the Transport of Persons and Goods: Safety Rules for the Construction and Installation of Passenger and Goods Passenger Lifts*. [Official ISO publication](https://www.iso.org/standard/80553.html) | International lift safety standard | ELEV — Elevator (ARC-ABBR-053). | Specifies requirements for permanently installed lifts serving specific building levels, with an enclosed car moving along guide rails; supports the building-level vertical-transportation context and installation-system scope. |
+| ARC-SRC-157 | International Electrotechnical Commission (IEC), *IEC 61439-1:2020 — Low-Voltage Switchgear and Controlgear Assemblies: Part 1, General Rules*, Clauses 3.1.1–3.1.2. [Official IEC publication](https://webstore.iec.ch/en/publication/32338) | International electrotechnical assembly standard | EP — Electrical Panel (ARC-ABBR-054). | Defines a low-voltage switchgear and controlgear assembly as a combination of switching devices with associated control, measuring, signalling, protective and regulating equipment, internal interconnections and structural parts; supports the general electrical-assembly definition. |
+| ARC-SRC-158 | National Fire Protection Association (NFPA), *NFPA 70: National Electrical Code*, 2023 edition, Article 100, definition “Panelboard”. [Code text reference](https://www.accindia.org/document_management/NFPA-70-2023.pdf) | US electrical installation code | EP — Electrical Panel (ARC-ABBR-054). | Defines a panelboard as one or more panel units including buses and automatic overcurrent devices, with or without switches, installed in a cabinet, enclosure or cutout box; supports the panelboard-specific description. |
+| ARC-SRC-159 | Underwriters Laboratories (UL), *UL 67 — Panelboards*, 14th ed., 31 July 2026, Scope. [Official UL standard page](https://www.shopulstandards.com/ProductDetail.aspx?ShowFreeviewModal=1&productId=UL67) | Product safety standard | EP — Electrical Panel (ARC-ABBR-054). | States that panelboards are intended primarily for control and protection of electrical circuits; corroborates the function and product-specific requirements of panelboards. |
 
 ### Verification Status Summary
 
