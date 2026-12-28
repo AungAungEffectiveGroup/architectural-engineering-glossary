@@ -339,10 +339,10 @@
 - **Full Form:** Face of Grid
 - **Myanmar Technical Meaning:** Grid မျက်နှာပြင် / Grid မျက်နှာဘက်
 - **Discipline / Context:** Architecture; construction drawings; setting-out and dimensioning.
-- **Technical Definition:** A positional reference identifying the specified face or alignment of a grid-related element for dimensioning or coordination.
+- **Technical Definition:** A drawing reference identifying the face or alignment associated with a designated grid line or grid-related building element, used as the point to which a dimension or setting-out reference is taken. It distinguishes a face-based reference from a centre-line reference; the exact physical face represented must be identified by the drawing geometry, detail and project convention.
 - **Context Note:** FOG may also mean Face of Glazing in other drawing schedules. These meanings must remain separate and be interpreted from the relevant drawing legend and context.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-003.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-003; ARC-SRC-201; ARC-SRC-202.
 
 ### ARC-ABBR-072 — FOS
 - **Full Form:** Face Of Stud
@@ -470,6 +470,8 @@
 | ARC-SRC-198 | US Navy, Naval Education and Training Professional Development and Technology Center, *NAVEDTRA 14069A — Builder 3 & 2*, Chapter 11, “Dimensioning a Floor Plan”, Section 3.2.1.2. [Official US Navy training manual](https://media.defense.gov/2014/Jun/20/2002655924/-1/-1/1/140620-N-ZZ182-6565.pdf) | US Navy construction-industry training manual | FOS — Face Of Stud (ARC-ABBR-072). | Explains that exterior wall dimensions in wood-frame construction are taken to the outside face of studs and shows dimensioning to stud lines; supports the setting-out reference. |
 | ARC-SRC-199 | Construction Specifications Institute (CSI) / National Institute of Building Sciences (NIBS), *United States National CAD Standard, Version 3.1*, Uniform Drawing System, Section 04.23, “Face of Stud, Concrete or Masonry Unit Dimensioning”. [Standard reference](https://www.slcl.ca/arch123/US%20National%20CAD%20Standards.pdf) | National construction-documentation standard | FOS — Face Of Stud (ARC-ABBR-072). | Describes face-of-stud dimensioning as a recognised method for locating structural and non-structural walls and partitions, with dimensions taken to the exterior face of the wall framing; supports the technical definition. |
 | ARC-SRC-200 | American Institute of Architects (AIA), *The Lost Art of Dimensioning*, Best Practices, December 2025, Section 4, “Dimension to Face of...What?”. [AIA professional guidance](https://www.aia.org/sites/default/files/2025-12/AIA_BestPractices_Thelostartofdimensioning.pdf) | Professional architectural practice guidance | FOS — Face Of Stud (ARC-ABBR-072). | Explains that some architectural firms dimension gypsum-board partitions to the face of the stud, while distinguishing this reference from the face of gypsum board or applied finish; supports the context note. |
+| ARC-SRC-201 | Placer Union High School District, *Architectural Drawing Abbreviations*, construction drawing abbreviation schedule. [Public project drawing PDF](https://www.pusdk12.org/documents/Maintenance%20and%20Operations/Construction/02-120769_DWG_A.pdf) | Public-school district architectural construction drawing schedule | FOG — Face Of Grid (ARC-ABBR-246). | The abbreviation schedule explicitly defines FOG as “Face of Grid”; supports the expansion in architectural drawing documentation.
+| ARC-SRC-202 | Placer Union High School District, *Cedarwood School HVAC Construction Documents*, Architectural Drawing Symbols, “Grid line, face of structure”. [Public project drawing PDF](https://www.pusdk12.org/documents/Construction/231208_Cedarwood-ESSER-III-HVAC_100-Construction-Documents.pdf) | Architectural drawing-symbol and dimensioning reference | FOG — Face Of Grid (ARC-ABBR-246). | Identifies a grid-line symbol as “face of structure”, providing drawing-convention context for using a face-based grid reference rather than a centre-of-structure grid reference. |
 
 ### Verification Status Summary
 
