@@ -106,10 +106,10 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Full Form:** Overhead Door
 - **Myanmar Technical Meaning:** အပေါ်ဘက်သို့ ရွှေ့တင်ဖွင့်လှစ်သည့် တံခါး
 - **Discipline / Context:** Architecture; garage, loading bay and service-area door schedules.
-- **Technical Definition:** A door assembly designed to open by moving upwards or into an overhead position, using the operating arrangement specified for the door.
-- **Context Note:** Confirm whether the specified door is sectional, rolling, coiling or another overhead-operated type.
+- **Technical Definition:** A door assembly designed to open by moving its leaf or curtain upward, typically into or along an overhead position to clear the opening. Common configurations include sectional doors with hinged horizontal panels travelling on tracks, one-piece rigid or tilt-up doors, and rolling-curtain doors that coil around a shaft.
+- **Context Note:** OH is a general drawing designation and does not identify the door construction or operating mechanism. Confirm whether the specified system is sectional, one-piece rigid/tilt-up or rolling, and verify opening dimensions, headroom, track arrangement, counterbalance, operator, wind-load performance, safety devices and structural support from the door schedule, specification and manufacturer’s submittal.
 - **Verification Status:** VERIFIED
-- **Source Record:** ARC-SRC-026.
+- **Source Record:** ARC-SRC-026; ARC-SRC-083; ARC-SRC-084.
 
 ### ARC-ABBR-154 — OPNG
 - **Full Form:** Opening
