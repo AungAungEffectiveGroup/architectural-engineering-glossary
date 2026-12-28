@@ -245,8 +245,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Full Form:** Pounds per Square Foot
 - **Myanmar Technical Meaning:** တစ်စတုရန်းပေလျှင် ပေါင် (ဧရိယာတစ်ယူနစ်အပေါ်ရှိ ဝန်အား သို့မဟုတ် ဖိအားကို ဖော်ပြသော ယူနစ်)
 - **Discipline / Context:** Architecture; Structural Engineering coordination; loading notes and material data.
-- **Technical Definition:** An imperial unit expressing force or weight per unit area, commonly used for distributed loads or surface loading.
-- **Context Note:** Confirm whether the value represents a load, pressure or product rating. Do not confuse PSF with PSI (pounds per square inch).
+- **Technical Definition:** A customary unit of pressure or area load equal to one pound-force per square foot (1 lbf/ft²). It expresses force distributed over an area and is commonly used in building design to state uniformly distributed floor, roof, wind or other surface loads.
+- **Context Note:** In engineering calculations, “pound” in PSF represents pound-force (lbf), not pound-mass (lbm). The unit is a force-per-area quantity, not a mass-per-area quantity. Confirm whether the value represents pressure, a uniformly distributed structural load or another area-based action, and use the governing load combinations and conversion factors. 1 lbf/ft² = 47.8803 Pa (approximately 0.04788 kPa). Do not confuse PSF with PSI (pounds per square inch).
 - **Verification Status:** VERIFIED
 - **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-036; ARC-SRC-109; ARC-SRC-110.
 
