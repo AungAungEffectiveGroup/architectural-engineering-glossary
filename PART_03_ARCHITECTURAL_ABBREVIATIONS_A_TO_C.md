@@ -360,11 +360,11 @@ The entries below are compiled from actual architectural/construction drawing sc
 
 - **Full Form:** Continuous
 - **Myanmar Technical Meaning:** အဆက်မပြတ် ဆက်လက်တည်ရှိသော
-- **Discipline / Context:** Architecture; structural and construction drawings; material and finish notes.
-- **Technical Definition:** Indicates that an element, material, finish or condition continues without an intended break across the stated extent.
-- **Context Note:** The actual extent of continuity must be read from the drawing, detail and specification.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001; ARC-SRC-002.
+- **Discipline / Context:** Architecture; Structural Engineering; construction drawings, reinforcement callouts, material and finish notes.
+- **Technical Definition:** Indicates that a member, element, material or specified condition extends or remains uninterrupted over the stated length or extent. In structural concrete detailing, a continuous beam or slab extends as a unit over multiple supports; in reinforcement callouts, CONT commonly indicates that the specified reinforcement continues along the stated run, with any required laps or splices detailed separately.
+- **Context Note:** The extent and structural meaning of continuity depend on the item described and the drawing detail. CONT may also be used as “Continue” or, in note and drawing-sheet references, “Continued”; distinguish these uses from the adjective “Continuous” by context. Do not assume that a continuous element is necessarily a single unspliced piece.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-002; ARC-SRC-116; ARC-SRC-117; ARC-SRC-118.
 
 ### ARC-ABBR-033 — CPT
 
@@ -479,6 +479,9 @@ The following records support the entries in this batch. These are project-docum
 | ARC-SRC-113 | Singapore Civil Defence Force (SCDF), *Fire Code 2023*, Clause 2.2.9, “Measurement of Width”. [Official code reference](https://www.scdf.gov.sg/fire-safety-services-listing/fire-code-2023/table-of-content/chapter-2-means-of-escape/clause-2.2-determinations-of-exit-requirements) | Singapore fire-safety code | CLR — Clear / Clearance (ARC-ABBR-028). | Specifies that regulated clear widths for exit staircases are measured between defined finished surfaces or inner sides of balustrades, with allowances for projections; supports the need to identify the exact measurement boundaries. |
 | ARC-SRC-114 | American Concrete Institute (ACI), *ACI CT-25: ACI Concrete Terminology*, 2025, entry “column”. [Official ACI PDF](https://www.concrete.org/portals/0/files/pdf/ACI_Concrete_Terminology.pdf) | ACI structural concrete terminology publication | COL — Column (ARC-ABBR-030). | Defines a column as a member with a height-to-least-lateral-dimension ratio exceeding 3, used primarily to support axial compressive load; supports the structural function of a column in concrete construction. |
 | ARC-SRC-115 | American Institute of Steel Construction (AISC), *ANSI/AISC 360-16: Specification for Structural Steel Buildings*, Glossary, entry “Column”. [Official AISC PDF](https://www.aisc.org/globalassets/aisc/publications/standards/a360-16-spec-and-commentary_march-2021_linked.pdf) | Structural steel design specification and glossary | COL — Column (ARC-ABBR-030). | Defines a column as a nominally vertical structural member whose primary function is resisting axial compressive force; corroborates the general structural definition beyond reinforced concrete. |
+| ARC-SRC-116 | American Concrete Institute (ACI), *ACI CT-25: ACI Concrete Terminology*, 2025, entries “continuous beam” and “continuous slab or beam”. [Official ACI PDF](https://www.concrete.org/portals/0/files/pdf/ACI_Concrete_Terminology.pdf) | ACI technical terminology publication | CONT — Continuous (ARC-ABBR-032). | Defines a continuous slab or beam as one that extends as a unit over three or more supports in a given direction; supports the structural meaning of continuity in members. |
+| ARC-SRC-117 | Concrete Reinforcing Steel Institute (CRSI), *Reinforced Concrete Terminology*, entries “Continuous Beam” and “Continuously Reinforced Concrete Pavement”. [Technical glossary](https://www.crsi.org/reinforcing-basics/reinforced-concrete-terminology/) | Reinforced-concrete industry technical glossary | CONT — Continuous (ARC-ABBR-032). | Defines a continuous beam as one extending over three or more supports and describes continuously reinforced pavement as having uninterrupted longitudinal reinforcement; supports continuity in structural members and reinforcement. |
+| ARC-SRC-118 | Red Rocks Community College, *Structural Drawing Notes*, abbreviation schedule. [Project drawing PDF](https://www.rrcc.edu/sites/default/files/RRCCAddendum03.pdf) | Structural construction drawing notes | CONT — Continuous / Continue (ARC-ABBR-032). | The drawing abbreviation schedule lists CONT as “Continue or Continuous”, corroborating the need to distinguish the two meanings by drawing context. |
 
 ### Verification Status Summary
 
