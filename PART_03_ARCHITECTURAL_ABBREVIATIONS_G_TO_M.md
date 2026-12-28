@@ -332,11 +332,11 @@ The entries below are compiled from architectural drawing schedules and recognis
 ### ARC-ABBR-106 — INV
 - **Full Form:** Invert
 - **Myanmar Technical Meaning:** ပိုက် သို့မဟုတ် ရေမြောင်း၏ အတွင်းအောက်ခြေ အမြင့်အဆင့်
-- **Discipline / Context:** Architecture; civil/site and drainage coordination drawings.
-- **Technical Definition:** The elevation of the lowest internal surface at the bottom of a pipe, channel or other drainage conveyance.
-- **Context Note:** Invert level is a vertical elevation referenced to the project datum; it is not the pipe centreline or external underside level.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-033; ARC-SRC-034; ARC-SRC-035.
+- **Discipline / Context:** Architecture; Civil Engineering; site drainage, stormwater, sewerage and hydraulic coordination drawings.
+- **Technical Definition:** The inside bottom or lowest internal surface of a pipe, culvert, channel or other hydraulic conveyance at a specified cross-section. In an invert-level notation, INV identifies the vertical elevation of that inside bottom relative to the project datum.
+- **Context Note:** The invert elevation is not the pipe centreline, crown (inside top), outside underside or external bedding level. It is a local elevation at the specified point, commonly used to establish pipe gradient, flow direction, connection levels and drainage continuity. Confirm the inlet or outlet location, datum, units and whether the invert refers to the pipe, structure or open channel.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-033; ARC-SRC-034; ARC-SRC-035; ARC-SRC-272; ARC-SRC-273; ARC-SRC-274.
 
 ---
 
@@ -975,6 +975,14 @@ The entries below are compiled from architectural drawing schedules and recognis
 |---|---|---|---|---|
 | ARC-SRC-270 | City of Elk Grove, California, *Architectural Drawing Standards and Abbreviations*, Section “Architectural Drawing Title Abbreviations”, 2023. [Official municipal drawing standard](https://elkgrove.gov/sites/default/files/city-files/archive/city-government/city-council/resolutions/2023/archive-10-25-23-8-1-2023-253.pdf) | Municipal architectural drawing standard | INT — Interior (ARC-ABBR-105). | Defines I = Interior for architectural drawing titles and distinguishes it from E = Exterior; supports the interior/exterior drawing designation context. |
 | ARC-SRC-271 | Council for Interior Design Qualification (CIDQ), *What Is Interior Design?*, Professional Practice Overview. [Official professional resource](https://www.cidq.org/about-cidq/) | Interior-design professional practice reference | INT — Interior (ARC-ABBR-105). | Describes interior design as the professional practice concerned with the analysis, planning and design of interior environments; supports the broader interior-space and interior-work context. |
+
+### Additional Technical Reference Sources
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-272 | Federal Highway Administration (FHWA), *Urban Drainage Design Manual (HEC-22)*, 4th ed., Glossary, “Invert”. [Official FHWA glossary](https://highways.dot.gov/media/211721) | US federal highway drainage design manual | INV — Invert (ARC-ABBR-106). | Defines invert as the inside bottom elevation of a culvert, storm drain or other hydraulic structure; directly supports the technical definition. |
+| ARC-SRC-273 | US Army Corps of Engineers (USACE), Hydrologic Engineering Center, *HEC-RAS User's Manual*, “Pipe Network Geometry”, “Invert Elevation”. [Official HEC technical documentation](https://www.hec.usace.army.mil/confluence/rasdocs/rasum/latest/pipe-networks/pipe-network-geometry) | Government hydraulic modelling technical documentation | INV — Invert (ARC-ABBR-106). | Defines invert elevation as the elevation of the bottom of a pipe or hydraulic structure at a node, including manholes and culvert ends; supports the local elevation and datum context. |
+| ARC-SRC-274 | North Carolina Department of Transportation (NCDOT), *Culvert Identification Field Guide*, Section “Commonly Used Terms”, “Invert”. [Official NCDOT technical guide](https://connect.ncdot.gov/resources/hydro/DrainageStudiesGuidelines/Culvert_Identification_Field_Guide.pdf) | Government culvert inspection and drainage guidance | INV — Invert (ARC-ABBR-106). | Defines invert as the bottom floor of the structure and explains the inlet/outlet invert relationship used to provide the required flow direction; supports the hydraulic and drainage context. |
 
 ### Verification Status Summary
 
