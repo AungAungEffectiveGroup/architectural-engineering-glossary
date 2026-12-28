@@ -43,8 +43,8 @@
 - **Discipline / Context:** Architecture; plumbing coordination; sanitary fixture schedules.
 - **Technical Definition:** A plumbing fixture that provides drinking water for direct use, commonly through a bubbler or dispensing outlet.
 - **Context Note:** Confirm fixture type, accessibility, water supply and drainage requirements from the plumbing and architectural schedules.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-060
 
 ### ARC-ABBR-041 — DIA
 - **Full Form:** Diameter
@@ -70,8 +70,8 @@
 - **Discipline / Context:** Structural Engineering; architectural/structural coordination drawings.
 - **Technical Definition:** A permanent load arising from the self-weight of structural members and other permanently attached or fixed building components.
 - **Context Note:** The applicable loading standard and design basis determine which components are classified as dead load.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001; ARC-SRC-032.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-057
 
 ### ARC-ABBR-044 — DN
 - **Full Form:** Down
@@ -137,8 +137,8 @@
 - **Discipline / Context:** Architecture; structural and building envelope details.
 - **Technical Definition:** A designed separation between building elements that accommodates anticipated movement, such as thermal expansion and contraction, and helps prevent damaging restraint or cracking.
 - **Context Note:** Do not treat EJ as interchangeable with a control joint. Joint width, sealant, cover and movement capacity are design-specific.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-058
 
 ### ARC-ABBR-051 — EL
 - **Full Form:** Elevation
@@ -359,8 +359,8 @@
 - **Discipline / Context:** Architecture; fire safety; wall, floor, door and compartmentation schedules.
 - **Technical Definition:** A stated period or classification indicating the fire-resistance performance required or achieved by a building element when tested or assessed under an applicable standard.
 - **Context Note:** The test standard, classification system, assembly construction and jurisdiction must be identified. A rating is not meaningful without its applicable criteria.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001; ARC-SRC-032.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-032; ARC-SRC-057
 
 ### ARC-ABBR-074 — FT
 - **Full Form:** Foot / Feet
@@ -368,8 +368,8 @@
 - **Discipline / Context:** Architecture; dimensions and imperial-unit drawings.
 - **Technical Definition:** A unit of length in the imperial system equal to 12 inches.
 - **Context Note:** Confirm whether the drawing uses imperial or metric units and do not mix units without conversion.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-059
 
 ---
 
@@ -386,6 +386,15 @@
 | ARC-SRC-032 | City of North Vancouver / Inspired Architecture Inc., *East 1st Residential Townhouses — Drawing List Abbreviation*, Drawing A0002, Project 20236, issued for Development Permit, 27 July 2022. [Architectural Drawings](https://www.cnv.org/-/media/City-of-North-Vancouver/Documents/Major-Development/452-East-1st-Street/DPA2022-00024-452-E-1st-St-Architectural-Drawings-Revised-September-9th%2C2022.PDF) | Municipal development-permit architectural drawing set | DD, DL, DP, EXIST, F, FC, FFE, FF&E, FHC, F/O, FOG = Face of Glazing and FRR. | Independent architectural drawing-schedule evidence for the recorded abbreviations and full forms; used as project-specific notation evidence. |
 | ARC-SRC-003 | Paradise Unified School District / Studio W Architects, *Cedarwood Elementary School — ESSER III HVAC Construction Documents*, drawing A0.3 and associated architectural abbreviation schedule, dated 8 December 2023. [PDF](https://www.pusdk12.org/documents/Construction/231208_Cedarwood-ESSER-III-HVAC_100-Construction-Documents.pdf) | Actual construction-document abbreviation schedule | DEG, DEMO, DF, DIA, DIM, DN, DR, DW, DWG, EA, EJ, EL, ELEC, ELEV, EP, EQ, EXP, EXT, FAB, FD, FE, FLR, FOC, FOG = Face of Grid, FOS and FT. | Independent project-drawing cross-check for the recorded forms and expansions; meanings remain context-specific. |
 | ARC-SRC-017 | American Concrete Institute (ACI), *ACI Concrete Terminology (ACI CT-25)*, 2025. [PDF](https://www.concrete.org/Portals/0/Files/PDF/ACI_Concrete_Terminology.pdf) | Professional technical terminology publication | Definition of foundation and footing. | Used to validate the technical definition of FDN = Foundation. |
+
+### Additional Technical Reference Sources
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-057 | International Code Council (ICC), *2015 Michigan Building Code*, Chapter 2 — Definitions. [Reference](https://codes.iccsafe.org/content/MIBC2015P1/chapter-2-definitions) | Model building code / code definitions | Dead load and fire-resistance rating. | Defines dead load as the weight of incorporated construction materials and fixed service equipment; defines fire-resistance rating as the period an element or assembly maintains required fire performance. |
+| ARC-SRC-058 | American Concrete Institute (ACI), *ACI Concrete Terminology (ACI CT-25)*, 2025. [PDF](https://www.concrete.org/Portals/0/Files/PDF/ACI_Concrete_Terminology.pdf) | Professional technical terminology publication | Expansion joint definition in concrete structures and pavements. | Defines expansion joints as separations that accommodate dimensional movement between adjacent sections. |
+| ARC-SRC-059 | National Institute of Standards and Technology (NIST), *U.S. Survey Foot: Revised Unit Conversion Factors*. [Reference](https://www.nist.gov/pml/us-surveyfoot/revised-unit-conversion-factors) | National metrology reference | International foot definition and conversion. | Confirms the international foot is exactly 0.3048 metres; 1 foot = 12 inches. |
+| ARC-SRC-060 | New York City, *2022 Plumbing Code*, Chapter 2 — Definitions. [Reference](https://www.nyc.gov/assets/buildings/apps/pdf_viewer/viewer.html?file=2022PC_Chapter2_DefinitionsWBwm.pdf&section=conscode_2022) | Municipal plumbing code | Drinking fountain definition as a plumbing fixture. | Defines a drinking fountain as a fixture connected to potable water and sanitary drainage, providing a flowing stream for direct drinking. |
 
 ### Verification Status Summary
 
