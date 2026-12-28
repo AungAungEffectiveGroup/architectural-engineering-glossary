@@ -492,10 +492,10 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Full Form:** Similar
 - **Myanmar Technical Meaning:** ဆင်တူသော / အလားတူ
 - **Discipline / Context:** Architecture; construction details, plans and drawing notes.
-- **Technical Definition:** A notation indicating that the referenced condition or detail is similar to another illustrated condition, subject to any stated differences.
-- **Context Note:** Similar does not mean identical in every dimension or condition. Check the referenced detail and project-specific differences.
+- **Technical Definition:** A notation indicating that the referenced element, arrangement or condition resembles another identified item or detail in relevant characteristics but is not necessarily exactly the same. In architectural drawings, SIM commonly directs the reader to use a referenced detail or condition as a design analogue, subject to the specific differences shown or noted.
+- **Context Note:** Similar does not mean identical. Do not copy dimensions, materials, fixing, performance, fire/acoustic ratings or site conditions automatically from the referenced detail. Check each occurrence for differences and obtain clarification where the drawing does not define the required variation.
 - **Verification Status:** VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-036.
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-036; ARC-SRC-148.
 
 ### ARC-ABBR-194 — SPEC
 - **Full Form:** Specification
