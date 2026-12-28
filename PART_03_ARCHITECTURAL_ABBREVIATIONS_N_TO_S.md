@@ -546,10 +546,10 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Full Form:** Storage
 - **Myanmar Technical Meaning:** ပစ္စည်းများကို သိမ်းဆည်းထားရန် သတ်မှတ်ထားသော အခန်း သို့မဟုတ် နေရာ
 - **Discipline / Context:** Architecture; room names, floor plans and room schedules.
-- **Technical Definition:** A designated room or area intended for the storage of materials, equipment or other items.
-- **Context Note:** Storage requirements may affect ventilation, fire protection, access and loading depending on the stored contents.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-032.
+- **Technical Definition:** A designated room, space or building area intended for keeping materials, equipment, goods or other items for a period of time. Depending on the use and contents, storage may be accessory to another occupancy or may form a principal storage occupancy.
+- **Context Note:** Storage requirements depend on the nature, quantity, packaging and arrangement of the stored contents, as well as storage height, shelving/racking, access and building use. These factors may affect occupancy classification, fire protection/sprinkler design, ventilation, hazardous-material controls, floor loading, access and egress. STOR is a room-use label, not a fire-hazard classification; confirm the applicable code and fire strategy.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-032; ARC-SRC-155; ARC-SRC-156.
 
 ### ARC-ABBR-200 — STRUCT
 - **Full Form:** Structural / Structure
@@ -728,6 +728,9 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 
 | ARC-SRC-153 | International Organization for Standardization (ISO) / International Electrotechnical Commission (IEC), *ISO/IEC Guide 2:2004 — Standardization and Related Activities: General Vocabulary*, Clause 3.2, “Standard”. [Official ISO standard page](https://www.iso.org/standard/39976.html) | International standardization terminology guide | STD — Standard (ARC-ABBR-197). | Defines a standard as a document established by consensus and approved by a recognised body, providing rules, guidelines or characteristics for common and repeated use; the standard was reviewed and confirmed by ISO in 2024 and remains current.
 | ARC-SRC-154 | National Institute of Standards and Technology (NIST), *Computer Security Resource Center Glossary*, entry “Standard”. [Official NIST glossary](https://csrc.nist.gov/glossary/term/standard) | National metrology and technical terminology reference | STD — Standard (ARC-ABBR-197). | Describes a standard as a document providing requirements, specifications, guidelines or characteristics that can be used consistently to ensure materials, products, processes and services are fit for purpose; corroborates the technical-document meaning. |
+
+| ARC-SRC-155 | International Code Council (ICC), *2024 International Building Code*, Chapter 3, Section 311, “Storage Group S”. [Official ICC code text](https://codes.iccsafe.org/content/IBC2024V2.0/chapter-3-occupancy-classification-and-use) | Model building code | STOR — Storage (ARC-ABBR-199). | Classifies building or portions thereof used for storage into Storage Group S, including moderate-hazard S-1 and low-hazard S-2, and addresses accessory storage spaces; supports the storage-use context and code-specific classification.
+| ARC-SRC-156 | National Fire Protection Association (NFPA), *Occupancy Classifications Used in the NFPA 13 Occupancy Hazard Design Approach for Fire Sprinkler Systems*, 14 January 2025. [Official NFPA technical article](https://www.nfpa.org/news-blogs-and-articles/blogs/2025/01/14/occupancy-classifications-in-nfpa-13-occupancy-hazard-design-approach) | Fire-protection industry technical guidance | STOR — Storage (ARC-ABBR-199). | Explains that storage and occupancy hazard classifications depend on the quantity and combustibility of contents, storage height and other conditions, and that the classification drives sprinkler design criteria; supports the context note. |
 
 ### Verification Status Summary
 
