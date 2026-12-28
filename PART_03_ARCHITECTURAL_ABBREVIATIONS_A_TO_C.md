@@ -380,11 +380,11 @@ The entries below are compiled from actual architectural/construction drawing sc
 
 - **Full Form:** Ceramic Tile
 - **Myanmar Technical Meaning:** ကြွေပြား
-- **Discipline / Context:** Architecture; interior and exterior finish schedules.
-- **Technical Definition:** A tile manufactured from ceramic materials and used as a finish for floors, walls or other surfaces.
-- **Context Note:** Tile type, water absorption, slip resistance, size, finish, location suitability and installation system must be confirmed from the specification.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001; ARC-SRC-002.
+- **Discipline / Context:** Architecture; interior and exterior floor, wall and surface-finish schedules.
+- **Technical Definition:** A relatively thin slab made from clay and/or other inorganic raw materials, generally used as a floor or wall covering. Ceramic tiles are commonly formed by extrusion or pressing, then dried and fired at temperatures sufficient to develop the required properties. They may have a glazed or unglazed surface.
+- **Context Note:** Ceramic tile is a product family, not a complete performance specification. Confirm the tile group and water absorption, dimensions, thickness, surface finish, abrasion and slip-resistance characteristics, intended exposure, substrate, adhesive or bedding system, grout and installation standard. Porcelain tile is a defined subset of ceramic tile with a specified low water-absorption limit; do not use the terms interchangeably without checking the applicable standard.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-002; ARC-SRC-121; ARC-SRC-122.
 
 ### ARC-ABBR-035 — CW
 
@@ -484,6 +484,8 @@ The following records support the entries in this batch. These are project-docum
 | ARC-SRC-118 | Red Rocks Community College, *Structural Drawing Notes*, abbreviation schedule. [Project drawing PDF](https://www.rrcc.edu/sites/default/files/RRCCAddendum03.pdf) | Structural construction drawing notes | CONT — Continuous / Continue (ARC-ABBR-032). | The drawing abbreviation schedule lists CONT as “Continue or Continuous”, corroborating the need to distinguish the two meanings by drawing context. |
 | ARC-SRC-119 | Canadian Carpet Institute (CCI), *Carpet Facts*, “What is Carpet?”. [Industry technical guidance](https://canadiancarpet.org/purchasing_carpet/carpet_facts.php) | Carpet industry technical guidance | CPT — Carpet (ARC-ABBR-033). | Describes carpet as a textile soft floor covering produced by orienting fibres into a substrate; identifies cut-pile and loop-pile surfaces and backing systems, supporting the material and construction definition. |
 | ARC-SRC-120 | US National Institutes of Health (NIH), Office of Research Facilities, *Carpet Fundamentals*, Technical Bulletin, Issue 60, January 2017. [Government technical bulletin](https://orf.od.nih.gov/TechnicalResources/Documents/Technical%20Bulletins/17TB/Carpet%20Fundamentals%20January%202017%20-%20Technical%20Bulletin_508.pdf) | Government facilities technical bulletin | CPT — Carpet (ARC-ABBR-033). | Describes commercial carpet types as broadloom and carpet tiles and explains their construction, backing, cushioning and installation differences; supports the product-format and specification context. |
+| ARC-SRC-121 | International Organization for Standardization (ISO), *ISO 13006:2018 — Ceramic tiles: Definitions, classification, characteristics and marking*, Clause 3.1. [ISO standard page](https://committee.iso.org/standard/63406.html) | International Standard | CT — Ceramic Tile (ARC-ABBR-034). | Defines ceramic tile as a thin slab made from clays and/or other inorganic raw materials, generally used for floor and wall coverings, formed, dried and fired; distinguishes glazed and unglazed tiles. |
+| ARC-SRC-122 | American National Standards Institute (ANSI) / Tile Council of North America (TCNA), *ANSI A137.1:2022 — American National Standard Specifications for Ceramic Tile*. [Standard listing](https://webstore.ansi.org/standards/tca/ansia1372022) | American National Standard | CT — Ceramic Tile (ARC-ABBR-034). | Establishes ceramic-tile types, sizes, physical properties and grading procedures, including mosaic, quarry, pressed-floor, glazed-wall, porcelain and specialty tiles; supports the need to specify tile type and performance separately. |
 
 ### Verification Status Summary
 
