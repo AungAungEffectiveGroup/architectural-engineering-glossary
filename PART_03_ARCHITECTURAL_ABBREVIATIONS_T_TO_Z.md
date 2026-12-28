@@ -233,10 +233,10 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Full Form:** West
 - **Myanmar Technical Meaning:** အနောက်ဘက် / အနောက်အရပ်
 - **Discipline / Context:** Architecture; site plans, floor plans and orientation symbols.
-- **Technical Definition:** A directional designation identifying the west direction used to orient a drawing or site.
-- **Context Note:** W may also mean Width, Water or another term in other contexts. Interpret from the drawing and abbreviation schedule.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014.
+- **Technical Definition:** One of the four cardinal compass directions, opposite east and conventionally represented by the letter W. In a plan or site-orientation symbol, W identifies the westward direction; when expressed as a compass bearing measured clockwise from north, due west corresponds to 270°.
+- **Context Note:** Confirm the north reference and orientation convention shown on the drawing. True north, grid north and magnetic north are not necessarily coincident, so a north arrow or survey control information governs the plan orientation. W may also mean Width, Water or another term in other contexts; interpret from the drawing, dimensioning and abbreviation schedule.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014; ARC-SRC-201; ARC-SRC-202.
 
 ### ARC-ABBR-242 — W
 
@@ -527,6 +527,9 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 
 | ARC-SRC-199 | Wallcoverings Association (WA), *Commercial Products — Vinyl Wallcoverings*, entries “Vinyl Coated Paper”, “Paper Backed Vinyl” and “Fabric Backed Vinyl”. [Official industry guidance](https://www.wallcoverings.org/page/CommProducts) | Wallcoverings industry technical guidance | VWC — Vinyl Wall Covering (ARC-ABBR-221). | Describes vinyl wallcoverings as vinyl or PVC decorative coatings/films applied to paper or fabric backings and distinguishes coated-paper, paper-backed and fabric-backed constructions; directly supports the technical definition.
 | ARC-SRC-200 | ASTM International, *ASTM F793/F793M-20 — Standard Classification of Wall Coverings by Use Characteristics*, Sections 1, 4 and 5. [Standard reference](https://www.astm.org/f0793_f0793m-20.html) | Consensus wallcovering performance classification standard | VWC — Vinyl Wall Covering (ARC-ABBR-221). | Classifies wallcoverings by serviceability and use characteristics, including abrasion, stain resistance, scrubbability, tear strength, washability and flammability, with specific categories for vinyl-coated wallcoverings; supports the performance context. |
+
+| ARC-SRC-201 | U.S. Geological Survey (USGS), *Finding Your Way with Map and Compass*, Fact Sheet 035-01, “From Here to There: Determining Direction”. [Official USGS publication](https://pubs.usgs.gov/fs/2001/0035/report.pdf) | National mapping and geospatial authority reference | W — West (ARC-ABBR-222). | Identifies north, east, south and west as the four cardinal compass points and explains the 360-degree bearing convention, with west at 270°; directly supports the definition.
+| ARC-SRC-202 | National Wildfire Coordinating Group (NWCG), *Standards for Airspace Coordination*, PMS 520, May 2024, “Compass Headings”. [Official NWCG publication](https://www.nifc.gov/sites/default/files/NWCG%20Standards%20for%20Airspace%20Coordination%20PMS%20520_May%202024.pdf) | Government interagency compass and orientation guidance | W — West (ARC-ABBR-222). | Describes the four cardinal points and the clockwise 360-degree compass system, identifying west as 270°; also distinguishes magnetic north from true north, supporting the orientation context note. |
 
 ### Verification Status Summary
 
