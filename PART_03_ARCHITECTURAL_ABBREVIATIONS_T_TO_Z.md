@@ -95,10 +95,10 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Full Form:** Thickness / Thick
 - **Myanmar Technical Meaning:** အထူ / အထူရှိသော
 - **Discipline / Context:** Architecture; material, wall, floor, roof and component dimensions.
-- **Technical Definition:** A dimension or description indicating the distance between the opposing faces of a material or component.
-- **Context Note:** State the unit and identify whether the dimension is nominal, actual or finished thickness.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-027.
+- **Technical Definition:** The perpendicular distance between two opposing faces or surfaces of a material, component or construction element. For a sheet, board, panel or plate, thickness is the dimension measured through the material between its two major faces.
+- **Context Note:** State the unit and identify whether the dimension is nominal, specified, actual or finished thickness. The measured thickness may be subject to product tolerances and may change through coatings, finishes, laminations or applied layers; confirm whether these are included in the stated dimension.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-027; ARC-SRC-175; ARC-SRC-176.
 
 ### ARC-ABBR-209 — THRU
 - **Full Form:** Through
@@ -490,6 +490,9 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 
 | ARC-SRC-173 | National Institute of Standards and Technology (NIST), *Guide for the Use of the International System of Units (SI), SP 330*, Section 2, “The Kelvin” and “Celsius Temperature”. [Official NIST reference](https://www.nist.gov/pml/special-publication-330/sp-330-section-2) | National metrology institute reference | TEMP — Temperature (ARC-ABBR-241). | Defines the kelvin as the SI unit of thermodynamic temperature and the degree Celsius as the unit of Celsius temperature, and explains the relation between absolute temperature and temperature intervals; directly supports the unit and scale context.
 | ARC-SRC-174 | Bureau International des Poids et Mesures (BIPM), *The International System of Units (SI Brochure), 9th Edition, Version 4.01*, Chapter 2.3.1, “The kelvin”. [Official BIPM SI Brochure PDF](https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf/2d2b50bf-f2b4-9661-f402-5f9d66e4b507?version=7.0) | International metrology authority reference | TEMP — Temperature (ARC-ABBR-241). | Defines thermodynamic temperature and the kelvin and explains the relationship between kelvin and Celsius temperature scales, supporting the distinction between a temperature value and a temperature interval. |
+
+| ARC-SRC-175 | International Organization for Standardization (ISO), *ISO 129-1:2018 — Technical Product Documentation: Presentation of Dimensions and Tolerances, Part 1: General Principles*, Clause 3.2.2, “Dimensional Value”, and Clause 3.2.4, “Linear Dimension”. [Official ISO Online Browsing Platform](https://www.iso.org/obp/ui?_escaped_fragment_=iso%3Astd%3Aiso%3A129%3A-1%3Aed-2%3Av1%3Aen) | International technical drawing and dimensioning standard | THK — Thickness (ARC-ABBR-208). | Defines a dimension as the distance between two features or the size of a feature, and a linear dimension as the linear size of a feature or distance between features; supports the geometric basis for thickness as a linear dimension.
+| ARC-SRC-176 | ASTM International, *ASTM C1396/C1396M-24 — Standard Specification for Gypsum Board*, Section 5.2, “Dimensions and Tolerances of Gypsum Wallboard”. [Official ASTM standard page](https://store.astm.org/c1396_c1396m-24.html) | Consensus gypsum-board product standard | THK — Thickness (ARC-ABBR-208). | Specifies nominal thickness ranges and dimensional tolerances for gypsum board and distinguishes nominal thickness from permitted actual variation; supports the context note on product thickness and tolerances. |
 
 ### Verification Status Summary
 
