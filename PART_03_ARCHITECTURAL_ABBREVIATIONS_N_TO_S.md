@@ -361,10 +361,10 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Full Form:** Required
 - **Myanmar Technical Meaning:** လိုအပ်သော / မဖြစ်မနေ ဆောင်ရွက်ရမည့်
 - **Discipline / Context:** Architecture; specifications, drawing notes and schedules.
-- **Technical Definition:** A notation indicating that a stated item, condition or action is mandatory within the specified context.
-- **Context Note:** Identify the requirement source, responsible party and applicable specification or contract clause where relevant.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-036.
+- **Technical Definition:** A notation indicating that a stated item, condition, dimension, component or action is needed or formally demanded within the specified context. In a specification or contractual note, REQD generally identifies something that must be provided or carried out in accordance with the stated requirement.
+- **Context Note:** Identify the requirement source, responsible party and applicable specification, code or contract clause where relevant. REQD alone does not state the technical criterion, acceptance value, extent of work or responsible party; those details must be clear from the surrounding note and contract documents.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-036; ARC-SRC-125; ARC-SRC-126.
 
 ### ARC-ABBR-181 — REV
 - **Full Form:** Revision
@@ -685,6 +685,9 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 
 | ARC-SRC-123 | American Concrete Institute (ACI), *ACI 318-19 — Building Code Requirements for Structural Concrete*, Chapter 2, Definitions, entry “Reinforcement”. [Code text reference](https://www.ocf.berkeley.edu/~chiep/wp-content/uploads/2024/01/CE-123-ACI-318-19.pdf) | Structural concrete design code | REINF — Reinforcement (ARC-ABBR-179). | Defines reinforcement as steel element(s) embedded in concrete and includes prestressed reinforcement in external tendons; directly supports the technical definition. |
 | ARC-SRC-124 | ASTM International, *ASTM A615/A615M-24 — Standard Specification for Deformed and Plain Carbon-Steel Bars for Concrete Reinforcement*, Scope. [Official ASTM standard page](https://store.astm.org/a0615_a0615m-24.html) | Consensus reinforcing-steel product standard | REINF — Reinforcement (ARC-ABBR-179). | Specifies deformed and plain carbon-steel bars for concrete reinforcement, including dimensional, yield-strength, tensile, elongation and deformation requirements; supports the reinforcing-bar example and the need to specify material grade and properties. |
+
+| ARC-SRC-125 | Oxford University Press, *Oxford Advanced Learner’s Dictionary*, entry “Require”. [Oxford dictionary](https://www.oxfordlearnersdictionaries.com/definition/english/require) | Authoritative English-language dictionary | REQD — Required (ARC-ABBR-180). | Defines require as needing something or making something necessary according to a law, rule or standard; supports the general meaning of “required” in specification and project documentation. |
+| ARC-SRC-126 | International Organization for Standardization (ISO) / International Electrotechnical Commission (IEC), *ISO/IEC Directives, Part 2: Principles and Rules for the Structure and Drafting of ISO and IEC Documents*, Clause 7.2.2.1, “Requirements”. [Official ISO directives](https://www.iso.org/sites/directives/current/part2/index.xhtml) | International standards drafting rules | REQD — Required (ARC-ABBR-180). | Specifies that the verbal form “shall” is used to express a requirement in standards, supporting the context note that mandatory obligations should be interpreted from the governing specification, code or contract rather than from the abbreviation alone. |
 
 ### Verification Status Summary
 
