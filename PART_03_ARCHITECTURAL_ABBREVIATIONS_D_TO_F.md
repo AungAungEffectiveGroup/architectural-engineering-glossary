@@ -237,11 +237,11 @@
 ### ARC-ABBR-061 — FC
 - **Full Form:** Flash Cove
 - **Myanmar Technical Meaning:** ကြမ်းခင်းအနားမှ နံရံဘက်သို့ ကွေးတက်ဆက်သွယ်ထားသော ကြမ်းခင်းအနားသတ် Finish
-- **Discipline / Context:** Architecture; resilient flooring and interior finish details.
-- **Technical Definition:** A coved flooring edge detail in which the floor finish turns upward at the wall to form a continuous, easier-to-clean junction.
-- **Context Note:** Confirm the cove former, height, finish material and installation detail from the flooring specification.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001; ARC-SRC-032.
+- **Discipline / Context:** Architecture; resilient sheet flooring; interior finish details and hygienic-area design.
+- **Technical Definition:** A flooring installation detail in which resilient sheet flooring is continued from the floor, around a cove former at the floor-to-wall junction, and vertically up the wall to form an integral coved wall base. A capping strip or cap profile is commonly used to finish the upper edge.
+- **Context Note:** Flash cove is a flooring installation detail, not simply a separate rubber or vinyl cove skirting. Confirm the flooring material, cove height, former radius, cap profile, adhesive, corner treatment, seam welding and wall-substrate compatibility from the approved product and installation details. The selected assembly must suit the room's cleaning, moisture and hygiene requirements.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-032; ARC-SRC-175; ARC-SRC-176; ARC-SRC-177.
 
 ### ARC-ABBR-062 — FD
 - **Full Form:** Floor Drain
@@ -442,6 +442,9 @@
 | ARC-SRC-172 | ASTM International, *ASTM D123-23 — Standard Terminology Relating to Textiles*, entry “Fabric”. [Official ASTM standard page](https://store.astm.org/d0123-23.html) | Consensus textile terminology standard | FAB — Fabric (ARC-ABBR-060). | Defines fabric in textiles as a planar structure consisting of yarns or fibres; supports the general material definition. |
 | ARC-SRC-173 | Association for Contract Textiles (ACT), *Performance Guidelines*, Introduction and Guidelines by Fabric Construction and Application. [Industry technical guidance](https://contracttextiles.org/performance-guidelines/) | Contract textile industry performance guidance | FAB — Fabric (ARC-ABBR-060). | Distinguishes woven, knitted and coated fabrics and relates performance guidelines to construction type, intended application and indoor/outdoor use; supports the construction and specification context. |
 | ARC-SRC-174 | National Fire Protection Association (NFPA), *NFPA 701:2023 — Standard Methods of Fire Tests for Flame Propagation of Textiles and Films*. [Official standard page](https://www.nfpa.org/product/nfpa-701-standard/p0701code) | Consensus fire-test standard | FAB — Fabric (ARC-ABBR-060). | Establishes test methods for flame propagation of textiles and films, including curtains, draperies and other hanging textiles; supports the fire-performance specification note. |
+| ARC-SRC-175 | Altro, *General Sheet Vinyl Installation Procedures*, Section 7.6, “Flash Coving”. [Manufacturer technical guide](https://www.altro.com/getmedia/e7baddae-a09e-4866-9414-ebd6a0e637cd/Chapter-7-General-sheet-vinyl-installation-procedures.pdf) | Resilient flooring manufacturer installation guidance | FC — Flash Cove (ARC-ABBR-061). | Describes flash coving using a cove stick and cap strip, with sheet flooring continued up the wall and secured into the cap; supports the construction and installation detail. |
+| ARC-SRC-176 | Forbo Flooring Systems, *Flash Coving Vinyl Products*, Version 2.10, June 2025. [Manufacturer technical guide](https://forbo.blob.core.windows.net/forbodocuments/3403ba89-9b2f-4ea4-a602-fc52dbbe23e2/IG%20Flash%20Coving%20Vinyl%20Products%20v2.10.pdf) | Resilient flooring manufacturer installation guidance | FC — Flash Cove (ARC-ABBR-061). | Defines flash coving as the extension of vinyl sheet flooring up the wall, typically using a cove stick to support the curve and a cove cap to finish the upper edge; supports the integral wall-base description. |
+| ARC-SRC-177 | TOLI North America, *Commercial Sheet Flooring Installation Guide*, July 2025, “Flash Cove Installation”. [Manufacturer technical guide](https://toli-na.com/wp-content/uploads/2025/03/TOLI-Sheet-Flooring-Installation-Guide-0725.pdf) | Resilient flooring manufacturer installation guidance | FC — Flash Cove (ARC-ABBR-061). | Describes resilient sheet flooring extended up the wall to form an integral wall base, supported by cove stick and cove cap, with heat-welded corner seams; corroborates the technical definition and installation context. |
 
 ### Verification Status Summary
 
