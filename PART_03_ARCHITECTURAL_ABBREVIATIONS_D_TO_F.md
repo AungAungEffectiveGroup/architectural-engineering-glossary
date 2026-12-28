@@ -16,8 +16,8 @@
 - **Discipline / Context:** Architecture; door schedules and architectural drawings.
 - **Technical Definition:** A door assembly designed to swing in either of two opposing directions, subject to its hardware and frame arrangement.
 - **Context Note:** Confirm the actual swing arrangement and hardware from the door schedule and detail.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-032.
 
 ### ARC-ABBR-038 — DEG
 - **Full Form:** Degree / Degrees
@@ -70,8 +70,8 @@
 - **Discipline / Context:** Structural Engineering; architectural/structural coordination drawings.
 - **Technical Definition:** A permanent load arising from the self-weight of structural members and other permanently attached or fixed building components.
 - **Context Note:** The applicable loading standard and design basis determine which components are classified as dead load.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-032.
 
 ### ARC-ABBR-044 — DN
 - **Full Form:** Down
@@ -88,8 +88,8 @@
 - **Discipline / Context:** Architecture; component, opening and construction dimensions.
 - **Technical Definition:** A dimension describing the distance from a specified front or reference face to a rear or opposite face.
 - **Context Note:** DP can have other meanings in building services and other disciplines. Confirm the intended meaning from the drawing context.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-032.
 
 ### ARC-ABBR-046 — DR
 - **Full Form:** Door
@@ -191,8 +191,8 @@
 - **Discipline / Context:** Architecture; renovation, alteration and existing-condition drawings.
 - **Technical Definition:** Identifies a building element, component, condition or service that is already present at the project site before the proposed work.
 - **Context Note:** Existing conditions should be verified on site where required; drawings may not fully represent concealed or altered conditions.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-032.
 
 ### ARC-ABBR-057 — EXP
 - **Full Form:** Exposed
@@ -222,8 +222,8 @@
 - **Discipline / Context:** Architecture; door, window and opening schedules.
 - **Technical Definition:** The supporting perimeter assembly into which a door, window or other infill component is installed.
 - **Context Note:** The frame material, profile, anchorage, finish and fire/acoustic performance must be specified separately.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-032.
 
 ### ARC-ABBR-060 — FAB
 - **Full Form:** Fabric
@@ -240,8 +240,8 @@
 - **Discipline / Context:** Architecture; resilient flooring and interior finish details.
 - **Technical Definition:** A coved flooring edge detail in which the floor finish turns upward at the wall to form a continuous, easier-to-clean junction.
 - **Context Note:** Confirm the cove former, height, finish material and installation detail from the flooring specification.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-032.
 
 ### ARC-ABBR-062 — FD
 - **Full Form:** Floor Drain
@@ -276,8 +276,8 @@
 - **Discipline / Context:** Architecture; level plans, sections and setting-out drawings.
 - **Technical Definition:** The specified elevation of the completed floor surface relative to the project's stated vertical datum.
 - **Context Note:** Do not confuse FFE with the structural slab level. The floor build-up and finish thickness may create a difference between them.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-032.
 
 ### ARC-ABBR-066 — FF&E
 - **Full Form:** Furniture, Fixtures and Equipment
@@ -285,8 +285,8 @@
 - **Discipline / Context:** Architecture; interior design; procurement and fit-out schedules.
 - **Technical Definition:** A collective project category covering furniture, fixtures and equipment provided for the completed building or space, as defined by the project scope.
 - **Context Note:** The boundary between FF&E, built-in joinery, building services equipment and contractor-supplied items must be defined in the project documents.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-032.
 
 ### ARC-ABBR-067 — FHC
 - **Full Form:** Fire Hose Cabinet
@@ -294,8 +294,8 @@
 - **Discipline / Context:** Architecture; fire protection; life-safety plans.
 - **Technical Definition:** A cabinet provided to house fire hose equipment and associated fittings for use by building occupants or authorised responders, depending on the installed system.
 - **Context Note:** Cabinet contents, hose arrangement, location, access and signage are governed by the applicable fire protection design and regulations.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-032.
 
 ### ARC-ABBR-068 — FLR
 - **Full Form:** Floor
@@ -312,8 +312,8 @@
 - **Discipline / Context:** Architecture; Structural Engineering; dimensioning and setting-out.
 - **Technical Definition:** A positional reference identifying the face of the named building element from which a dimension, alignment or location is measured.
 - **Context Note:** The element following F/O must be identified, such as face of wall or face of finish. Do not assume the reference is the structural face if the drawing indicates a finished face.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-032.
 
 ### ARC-ABBR-070 — FOC
 - **Full Form:** Face of Concrete
@@ -330,8 +330,8 @@
 - **Discipline / Context:** Architecture; façade and glazing details; setting-out.
 - **Technical Definition:** A positional reference identifying the specified face of a glazing element for dimensioning, alignment or coordination.
 - **Context Note:** The relevant glass face, datum and assembly position must be confirmed from the façade or glazing detail.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-032.
 
 
 ### ARC-ABBR-246 — FOG
@@ -359,8 +359,8 @@
 - **Discipline / Context:** Architecture; fire safety; wall, floor, door and compartmentation schedules.
 - **Technical Definition:** A stated period or classification indicating the fire-resistance performance required or achieved by a building element when tested or assessed under an applicable standard.
 - **Context Note:** The test standard, classification system, assembly construction and jurisdiction must be identified. A rating is not meaningful without its applicable criteria.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-032.
 
 ### ARC-ABBR-074 — FT
 - **Full Form:** Foot / Feet
@@ -383,6 +383,7 @@
 
 | Source ID | Reference | Source Type | Relevant Use | Verification Note |
 |---|---|---|---|---|
+| ARC-SRC-032 | City of North Vancouver / Inspired Architecture Inc., *East 1st Residential Townhouses — Drawing List Abbreviation*, Drawing A0002, Project 20236, issued for Development Permit, 27 July 2022. [Architectural Drawings](https://www.cnv.org/-/media/City-of-North-Vancouver/Documents/Major-Development/452-East-1st-Street/DPA2022-00024-452-E-1st-St-Architectural-Drawings-Revised-September-9th%2C2022.PDF) | Municipal development-permit architectural drawing set | DD, DL, DP, EXIST, F, FC, FFE, FF&E, FHC, F/O, FOG = Face of Glazing and FRR. | Independent architectural drawing-schedule evidence for the recorded abbreviations and full forms; used as project-specific notation evidence. |
 | ARC-SRC-003 | Paradise Unified School District / Studio W Architects, *Cedarwood Elementary School — ESSER III HVAC Construction Documents*, drawing A0.3 and associated architectural abbreviation schedule, dated 8 December 2023. [PDF](https://www.pusdk12.org/documents/Construction/231208_Cedarwood-ESSER-III-HVAC_100-Construction-Documents.pdf) | Actual construction-document abbreviation schedule | DEG, DEMO, DF, DIA, DIM, DN, DR, DW, DWG, EA, EJ, EL, ELEC, ELEV, EP, EQ, EXP, EXT, FAB, FD, FE, FLR, FOC, FOG = Face of Grid, FOS and FT. | Independent project-drawing cross-check for the recorded forms and expansions; meanings remain context-specific. |
 | ARC-SRC-017 | American Concrete Institute (ACI), *ACI Concrete Terminology (ACI CT-25)*, 2025. [PDF](https://www.concrete.org/Portals/0/Files/PDF/ACI_Concrete_Terminology.pdf) | Professional technical terminology publication | Definition of foundation and footing. | Used to validate the technical definition of FDN = Foundation. |
 
