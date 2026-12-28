@@ -496,8 +496,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; Structural Engineering coordination; floor loading and structural notes.
 - **Technical Definition:** A load arising from occupancy, furniture, movable equipment or other use-related actions, generally excluding the self-weight of permanent construction.
 - **Context Note:** The applicable code defines load categories, values and combinations. Do not infer design loads from the abbreviation alone.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-032; ARC-SRC-027.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-057
 
 ### ARC-ABBR-121 — LLH
 - **Full Form:** Long Leg Horizontal
@@ -780,6 +780,12 @@ The entries below are compiled from architectural drawing schedules and recognis
 | Source ID | Reference | Source Type | Relevant Use | Verification Note |
 |---|---|---|---|---|
 | ARC-SRC-064 | National Institute of Standards and Technology (NIST), *Handbook 44 — Specifications, Tolerances, and Other Technical Requirements for Weighing and Measuring Devices*, Appendix C, 2026. [PDF](https://nvlpubs.nist.gov/nistpubs/hb/2026/NIST.HB.44-2026.pdf) | National metrology reference | Hour, inch and foot units and exact conversions. | Lists 1 hour = 60 minutes, 1 inch = 25.4 mm, and 1 foot = 12 inches = 0.3048 m. |
+
+### Additional Technical Reference Source
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-057 | International Code Council (ICC), *2015 Michigan Building Code*, Chapter 2 — Definitions. [Reference](https://codes.iccsafe.org/content/MIBC2015P1/chapter-2-definitions) | Model building code / code definitions | Live load definition and distinction from dead load. | Defines live load as a load produced by building use and occupancy, excluding construction and environmental loads such as wind, snow, rain, earthquake and dead load. |
 
 ### Verification Status Summary
 
