@@ -58,10 +58,10 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Full Form:** To Be Determined
 - **Myanmar Technical Meaning:** ဆုံးဖြတ်သတ်မှတ်ရန် ကျန်ရှိနေသေးသော
 - **Discipline / Context:** Architecture; design development, schedules and project documentation.
-- **Technical Definition:** A notation indicating that a value, selection or requirement has not yet been finalised.
-- **Context Note:** TBD identifies an outstanding decision, not an approved final requirement. Confirm the responsible party and required resolution date.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-014; ARC-SRC-029.
+- **Technical Definition:** A placeholder used when a value, selection, design parameter or requirement has not yet been determined or defined and further work or a decision is required before it can be finalised.
+- **Context Note:** TBD identifies unresolved information, not an approved final requirement or an acceptable permanent omission. Record the item, rationale, responsible party, action required and target closure date/milestone, and track it to resolution. Distinguish TBD (no value or decision yet determined) from TBR (a proposed value exists but remains to be resolved) and TBC (a value or condition awaits confirmation). Critical TBDs must be closed before the relevant design, procurement or construction decision is baselined.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-014; ARC-SRC-029; ARC-SRC-167; ARC-SRC-168.
 
 ### ARC-ABBR-206 — TEL
 - **Full Form:** Telephone
@@ -478,6 +478,9 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 | ARC-SRC-164 | University of the Free State, Department of Architecture, *CONS Draughting Manual*, Chapter 7, Sections 7.6.2–7.6.3, “Levels on Sections and Elevations” and “Vertical Dimensions”. [University drafting guide](https://www.ufs.ac.za/docs/librariesprovider20/architecture-documents/cons-draughting-manual-26-07-2017.pdf) | University architectural drafting manual | T — Top (ARC-ABBR-239). | Explains that horizontal structural planes such as the top surface of a concrete slab are identified by levels on drawings and that structural/top-of levels are distinct from finished floor levels; supports the positional meaning and datum qualification.
 | ARC-SRC-165 | International Code Council (ICC), *2024 International Plumbing Code*, Chapter 2, Definitions, entries “Toilet”, “Toilet Facility” and “Water Closet”. [Official ICC code text](https://codes.iccsafe.org/content/IPC2024V2.0/chapter-2-definitions) | Model plumbing code | T — Toilet (ARC-ABBR-240). | Defines a toilet as a water closet and a toilet facility as a room or space containing at least one water closet and one lavatory; directly supports the distinction between the fixture and room/facility meanings.
 | ARC-SRC-166 | Georgia Department of Community Affairs, *2024 International Plumbing Code with Georgia Amendments*, Rule 110-11-1-.26, amendments defining “Toilet” and “Water Closet”. [Official state code amendment](https://www.law.cornell.edu/regulations/georgia/Ga-Comp-R-Regs-R-110-11-1-.26) | State plumbing code amendment | T — Toilet (ARC-ABBR-240). | Defines “toilet” as a water closet and defines the water closet as a plumbing fixture receiving liquid and solid body waste and conveying it to a drainage system; corroborates the fixture meaning and supports the context note. |
+
+| ARC-SRC-167 | National Aeronautics and Space Administration (NASA), *NASA Systems Engineering Handbook, NASA/SP-2016-6105 Rev. 2*, Appendix C.3, “General Goodness Checklist”. [Official NASA handbook PDF](https://soma.larc.nasa.gov/stp/tdmo/pdf_files/NASA_Systems_Engineering_Handbook_SP-2016-6105_Rev_2.pdf) | Government systems-engineering handbook | TBD — To Be Determined (ARC-ABBR-205). | States that TBD values should be minimised, recommends tracking unresolved values and their rationale, responsible person and closure date, and distinguishes a TBD from a TBR value that has a best estimate but still requires resolution; directly supports the definition and context note.
+| ARC-SRC-168 | National Defense Industrial Association (NDIA), Integrated Program Management Division, *A Guide to Managing Programs Using Predictive Measures*, Revision 4, September 2025, Section 6.3, “To-Be-Determined (TBD)/To-Be-Resolved (TBR) Burn Down”. [Official NDIA guide PDF](https://www.ndia.org/-/media/sites/ndia/divisions/ipmd/2025/ndia_ipmd_predictivemeasuresguide_rev_4_september252025.pdf) | Program and project management technical guidance | TBD — To Be Determined (ARC-ABBR-205). | Defines TBD as a requirement value not yet known and distinguishes TBR as a value identified but requiring further confirmation; recommends tracking unresolved items through project milestones, supporting the entry's distinction and management requirements. |
 
 ### Verification Status Summary
 
