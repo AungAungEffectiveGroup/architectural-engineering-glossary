@@ -426,11 +426,11 @@ The entries below are compiled from architectural drawing schedules and recognis
 ### ARC-ABBR-113 — KO
 - **Full Form:** Knockout
 - **Myanmar Technical Meaning:** နောက်ပိုင်းတွင် ဖောက်ထုတ်နိုင်ရန် ကြိုတင်သတ်မှတ်ထားသော ဖယ်ရှားနိုင်သည့် အပိုင်း
-- **Discipline / Context:** Architecture; concrete, masonry, metalwork and service-opening details.
-- **Technical Definition:** A preformed or designated portion of a component intended to be removed or opened to provide a hole, penetration or access point.
-- **Context Note:** The location, size and permitted removal must be checked against the structural, fire-stopping and services requirements. Do not remove material without approval where structural performance may be affected.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-033; ARC-SRC-034; ARC-SRC-035.
+- **Discipline / Context:** Architecture; concrete masonry, electrical enclosures, metalwork, precast components and service-opening details.
+- **Technical Definition:** A deliberately weakened, pre-scored, partially formed or removable section of a component that is intended to be broken out or removed to create a predetermined opening, penetration, channel or access point. Examples include removable sections in electrical enclosures for conduit entry and knock-out webs in masonry bond-beam units to form a continuous channel for reinforcement and grout.
+- **Context Note:** A knockout is designed for a particular location and purpose; it is not permission to cut or remove any part of a component. Confirm the intended size, location, removal method and permitted use from the manufacturer's instructions and approved drawings. Check structural capacity, reinforcement, fire stopping, weatherproofing, electrical enclosure integrity and service clearances before removal. Do not remove or enlarge a knockout where this could affect the structural or certified performance of the assembly without approval.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-033; ARC-SRC-034; ARC-SRC-035; ARC-SRC-292; ARC-SRC-293; ARC-SRC-294.
 
 ---
 
@@ -1030,6 +1030,14 @@ The entries below are compiled from architectural drawing schedules and recognis
 | ARC-SRC-289 | New York City Department of Buildings, *2022 Building Code*, Chapter 12, Section 1202.1, Definitions, “Kitchen” and “Kitchenette”. [Official code text](https://codes.iccsafe.org/content/get-pdf/7664/CHAPTER12.html) | Municipal building code | KIT — Kitchen (ARC-ABBR-112). | Defines a kitchen as a room intended, arranged, designed or used for cooking or warming food and separately defines a kitchenette as a smaller space; supports the room function and context note, subject to the local code's own area thresholds. |
 | ARC-SRC-290 | California Department of General Services, Division of the State Architect, *2022 California Building Code*, Chapter 2, Section 202, “Kitchen or Kitchenette”. [Code definition reference](https://www.corada.com/documents/2022CBCPG/chapter-2-definitions) | State building-code accessibility definition | KIT — Kitchen (ARC-ABBR-112). | Defines a kitchen or kitchenette as a room, space or area with equipment for the preparation and cooking of food; supports the general functional definition without imposing a universal minimum area. |
 | ARC-SRC-291 | Singapore Civil Defence Force (SCDF), *Fire Code 2023*, Clause 7.1.13, “Exhaust System for Kitchen”. [Official SCDF code](https://www.scdf.gov.sg/fire-safety-services-listing/fire-code-2023/table-of-content/chapter-7-mechanical-ventilation-smoke-control-systems/clause-7.1-air-conditioning-and-mechanical-ventilation-systems) | Singapore fire-safety and mechanical-ventilation code | KIT — Kitchen (ARC-ABBR-112). | Establishes dedicated mechanical exhaust requirements for commercial kitchen cooking areas and specifies exhaust hood, duct routing, fire separation and discharge provisions; supports the building-services coordination context. |
+
+### Additional Technical Reference Sources
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-292 | Concrete Masonry & Hardscapes Association (CMHA), *Glossary of Concrete Masonry Terms*, entry “Bond Beam Block”. [Industry technical glossary](https://www.cmha.org/resource/tek-01-04/) | Concrete masonry industry technical reference | KO — Knockout (ARC-ABBR-113). | Defines a bond-beam block as a hollow unit with depressed or knock-out webs that are removed before placement to accommodate horizontal reinforcement and grout; supports the masonry use of knockout sections. |
+| ARC-SRC-293 | Underwriters Laboratories (UL), *UL 50E — Enclosures for Electrical Equipment, Environmental Considerations*, Clause 27, “Connections for Wiring Systems”. [Official UL standard page](https://www.shopulstandards.com/ProductDetail.aspx?productId=UL50E) | Electrical enclosure safety standard | KO — Knockout (ARC-ABBR-113). | Specifies removable knockout closures in electrical enclosures for unused wiring-system openings and requires them to remain secure during ordinary handling while being readily removable; supports the preformed/removable-section definition. |
+| ARC-SRC-294 | UL Solutions, *Grounding and Bonding with Concentric and Eccentric Knockouts*, Electrical Safety Fact Sheet. [Official UL guidance](https://www.ul.com/thecodeauthority/knowledge/grounding-bonding-concentric-eccentric-knockout) | Electrical product safety and installation guidance | KO — Knockout (ARC-ABBR-113). | Explains the use of concentric and eccentric knockouts in electrical enclosures and the grounding/bonding implications when their integrity is compromised during installation; supports the performance and approval context. |
 
 ### Verification Status Summary
 
