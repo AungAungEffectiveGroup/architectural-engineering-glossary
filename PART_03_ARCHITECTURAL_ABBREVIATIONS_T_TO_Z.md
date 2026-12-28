@@ -391,10 +391,10 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Full Form:** Zinc
 - **Myanmar Technical Meaning:** ဇင့် (သတ္တုဒြပ်စင်)
 - **Discipline / Context:** Architecture; metal finish and material schedules.
-- **Technical Definition:** A metallic chemical element used in building products and coatings, including galvanizing and selected roofing or façade materials.
-- **Context Note:** ZN is included only where the drawing or material schedule explicitly defines it as Zinc. Do not assume it is a universal abbreviation.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-014; ARC-SRC-029.
+- **Technical Definition:** Zinc is a metallic chemical element with the chemical symbol Zn and atomic number 30. In architectural material documentation, the designation may identify zinc metal or a zinc-containing product/coating; zinc is commonly used to protect iron and steel against corrosion by galvanizing and is also used in alloys and selected building products.
+- **Context Note:** ZN is a project/drawing notation, not the correct case-sensitive chemical symbol (Zn). Confirm whether the schedule refers to solid zinc, a zinc alloy, zinc sheet/cladding or a zinc coating on another metal. Where galvanizing is intended, specify the applicable coating process, product category, coating standard and required thickness/grade; do not infer these requirements from ZN alone.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-014; ARC-SRC-029; ARC-SRC-215; ARC-SRC-216.
 
 ---
 
@@ -548,6 +548,9 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 | ARC-SRC-212 | American Institute of Architects (AIA), *Definitions for Building Performance — Water Control Layers*, “Waterproofing”. [Official AIA technical definitions](https://www.aia.org/resource-center/definitions-building-performance) | Professional architectural institute technical definition | WP — Waterproofing (ARC-ABBR-230). | Cites ASTM D1079's definition of waterproofing as treatment of a surface to prevent passage of water under hydrostatic pressure, and explains its typical use below grade or on horizontal surfaces; supports the technical definition and distinction from general water-resistive wall layers.
 | ARC-SRC-213 | ASTM International, *ASTM D7832/D7832M-24 — Standard Guide for Performance Attributes of Waterproofing Membranes Applied to Below-Grade Walls / Vertical Surfaces*, Clause 4.1. [Official ASTM standard page](https://store.astm.org/d7832_d7832m-24.html) | Consensus waterproofing membrane performance guide | WP — Waterproofing (ARC-ABBR-230). | States that a waterproofing membrane should maintain watertight integrity in continuously or intermittently moist environments and may be subject to hydrostatic pressure; supports the required performance context.
 | ARC-SRC-214 | Concrete Masonry & Hardscapes Association (CMHA), *TEK 19-03B — Preventing Water Penetration in Below-Grade Concrete Masonry Walls*, “Waterproofing and Dampproofing”. [Official CMHA technical guidance](https://www.cmha.org/resource/tek-19-03b/) | Masonry and building-envelope technical guidance | WP — Waterproofing (ARC-ABBR-230). | Distinguishes waterproofing for conditions where hydrostatic pressure may exist from dampproofing where it does not, and describes continuous barriers, drainage and detailing requirements; supports the context note. |
+
+| ARC-SRC-215 | Royal Society of Chemistry (RSC), *Periodic Table: Zinc*, Element 30, “Properties and Uses”. [Official RSC periodic table entry](https://periodic-table.rsc.org/element/30/zinc) | Professional chemical society reference | ZN — Zinc (ARC-ABBR-236). | Identifies zinc as a metallic element with atomic number 30 and chemical symbol Zn, and describes its use in galvanizing other metals to prevent corrosion; directly supports the material definition and building-use context.
+| ARC-SRC-216 | ASTM International, *ASTM A123/A123M-24 — Standard Specification for Zinc (Hot-Dip Galvanized) Coatings on Iron and Steel Products*, Scope. [Official ASTM standard page](https://store.astm.org/a0123_a0123m-24.html) | Consensus metallic-coating standard | ZN — Zinc (ARC-ABBR-236). | Specifies hot-dip zinc coatings on iron and steel products, including fabricated structural steel; supports the context note that a zinc designation may refer to a protective coating and that coating requirements must be specified by the applicable standard. |
 
 ### Verification Status Summary
 
