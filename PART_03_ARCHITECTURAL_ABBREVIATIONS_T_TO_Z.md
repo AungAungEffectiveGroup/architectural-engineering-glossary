@@ -334,10 +334,10 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Full Form:** Weight
 - **Myanmar Technical Meaning:** အလေးချိန်
 - **Discipline / Context:** Architecture; material, equipment and component schedules.
-- **Technical Definition:** The force exerted on an object due to gravity, or, in common product schedules, the stated mass/weight value of an item.
+- **Technical Definition:** In science and engineering, the gravitational force acting on a body, equal to its mass multiplied by the local acceleration due to gravity. In commercial schedules, “weight” is sometimes used informally to mean mass; the intended quantity and unit must therefore be stated clearly.
 - **Context Note:** Confirm the unit and whether the value represents mass or force. WT may have other meanings in particular technical schedules.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014; ARC-SRC-027.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014; ARC-SRC-027; ARC-SRC-056
 
 ### ARC-ABBR-232 — WWF
 - **Full Form:** Welded Wire Fabric
@@ -460,6 +460,12 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 |---|---|---|---|---|
 | ARC-SRC-054 | American Institute of Steel Construction (AISC), *Wide Flange Measuring Activity*. [PDF](https://www.aisc.org/contentassets/e09689484f6d48c58fa4538f13b1412e/wideflangemeasuringworksheet_2024.pdf) | Professional structural steel reference | Wide-flange section components and geometry. | Identifies the top and bottom flanges, web and flange-to-web geometry of a wide-flange section. |
 | ARC-SRC-055 | National Institute of Standards and Technology (NIST), *Handbook 44 — Appendix C: General Tables of Units of Measurement*, 2024. [PDF](https://www.nist.gov/system/files/documents/2024/01/14/NIST%20HB%2044%202024%20Appendix%20C%20General%20Tables%20of%20Units%20of%20Measurement.pdf) | National metrology reference | Yard as a unit of length and exact metric conversion. | Lists 1 yard = 3 feet = 0.9144 metres. |
+
+### Additional Technical Reference Source
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-056 | National Institute of Standards and Technology (NIST), *SI Units — Mass* and *Guide for the Use of the International System of Units (SI)*, Section 8.3 — Weight. [Mass reference](https://www.nist.gov/pml/owm/si-units-mass) · [SI Guide](https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-8) | National metrology references | Distinction between mass and weight; weight as gravitational force and SI unit. | Confirms weight is a force measured in newtons in science and technology, while everyday/commercial use may use the term as a synonym for mass. |
 
 ### Verification Status Summary
 
