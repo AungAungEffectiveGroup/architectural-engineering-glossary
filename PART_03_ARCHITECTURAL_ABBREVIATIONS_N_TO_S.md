@@ -218,10 +218,10 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Full Form:** Porcelain
 - **Myanmar Technical Meaning:** အပူချိန်မြင့်မြင့်ဖြင့် ဖုတ်လုပ်ထားသော သိပ်သည်းပြီး ရေစုပ်ယူမှုနည်းသော ကြွေထည်ပစ္စည်း
 - **Discipline / Context:** Architecture; floor, wall and finish schedules.
-- **Technical Definition:** A ceramic material fired at high temperature to produce a dense, hard body; the term is commonly used for porcelain tiles and related products.
-- **Context Note:** Confirm the applicable product classification, water absorption, slip resistance, dimensions and finish from the manufacturer data.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-009; ARC-SRC-039.
+- **Technical Definition:** A fully vitrified ceramic tile manufactured from clay and/or other inorganic raw materials, shaped by pressing or extrusion and fired to develop the required properties. Under ISO 13006, porcelain tile has a water-absorption coefficient not exceeding 0.5 % by mass and belongs to Groups AIa or BIa.
+- **Context Note:** The term porcelain has a defined water-absorption classification; it does not by itself establish slip resistance, abrasion resistance, chemical resistance, frost resistance, breaking strength or suitability for a particular floor/wall application. Confirm the applicable product standard, test results, surface finish, intended use, installation method and maintenance requirements from the specification and manufacturer data.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-009; ARC-SRC-039; ARC-SRC-104; ARC-SRC-105.
 
 ### ARC-ABBR-166 — PR
 - **Full Form:** Pair
@@ -663,6 +663,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 | ARC-SRC-101 | ASTM International, *Environmental Product Declaration — Wall Panel Products*, Product Description and System Description. [ASTM publication PDF](https://www.astm.org/v3/assets/blt5eb0a2cb04534832/blt0aebe4fce55a76bf/69a6f7248b8817fe24f290c8/EPD_Cladding_wall_panel_products_v1.1_230226.pdf) | Building-products technical documentation | PNL — Panel (ARC-ABBR-163). | Describes wall panel products as cladding solutions for steel-frame, reinforced-concrete and mass-timber construction, and explains their connection to the base building structure and façade functions; supports the use of PNL as a generic panel designation requiring system-specific details. |
 | ARC-SRC-102 | European Commission, *Commission Decision 2014/312/EU*, Annex, Definitions, entry “Paint”. [Official EUR-Lex decision](https://eur-lex.europa.eu/eli/dec/2014/312/oj) | European Union coating-product terminology and environmental criteria | PNT — Paint (ARC-ABBR-164). | Defines paint as a pigmented coating material supplied in liquid, paste or powder form that forms an opaque film with protective, decorative or specific technical properties and dries to a solid adherent coating; directly supports the technical definition.
 | ARC-SRC-103 | ASTM International, *ASTM D16-24 — Standard Terminology for Paint, Related Coatings, Materials, and Applications*. [Official ASTM standard page](https://store.astm.org/standards/d16) | Consensus coating-industry terminology standard | PNT — Paint (ARC-ABBR-164). | Establishes the technical terminology framework for paint and related coatings, materials and applications; supports the need to distinguish paint from other coating types and to use defined coating-system terminology in specifications. |
+| ARC-SRC-104 | International Organization for Standardization (ISO), *ISO 13006:2018 — Ceramic Tiles: Definitions, Classification, Characteristics and Marking*, Clause 3.2, “Porcelain tile”, and Clause 4, Classification. [International Standard text](https://cdn.standards.iteh.ai/samples/63406/15e46e89b1ca44098a24ce182c51bcc0/ISO-13006-2018.pdf) | International ceramic tile product standard | PORC — Porcelain (ARC-ABBR-165). | Defines porcelain tile as fully vitrified tile with water absorption not exceeding 0.5 % by mass and classifies it in groups AIa and BIa; directly supports the technical definition.
+| ARC-SRC-105 | Tile Council of North America (TCNA), *2026 Tile Industry Technical Guide*, “Porcelain Tile Certification Agency” and ANSI A137.1 / ASTM C373 criteria. [TCNA technical guide](https://whytile.com/wp-content/uploads/2026/01/2026_TCNA_TI_web.pdf) | North American ceramic tile industry technical guidance | PORC — Porcelain (ARC-ABBR-165). | Confirms that porcelain tile is classified by water absorption of 0.5 % or less, tested in accordance with ASTM C373, and explains the importance of certification and accurate product labelling; supports the context note. |
 
 ### Verification Status Summary
 
