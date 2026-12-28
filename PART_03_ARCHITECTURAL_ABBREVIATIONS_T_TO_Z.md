@@ -22,8 +22,8 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Discipline / Context:** Architecture; stair plans, sections and stair schedules.
 - **Technical Definition:** The approximately horizontal part of a stair on which a user places their foot when ascending or descending.
 - **Context Note:** T may have other meanings in other drawing contexts. Confirm from the stair detail and schedule.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-027.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-027; ARC-SRC-050
 
 ### ARC-ABBR-239 — T
 
@@ -51,8 +51,8 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Discipline / Context:** Architecture; timber flooring, wall/ceiling lining and panel details.
 - **Technical Definition:** A joint in which a projecting tongue along one component fits into a corresponding groove in an adjacent component.
 - **Context Note:** The joint profile, material, fixing and movement allowance depend on the specified product and installation system.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014; ARC-SRC-027.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014; ARC-SRC-027; ARC-SRC-050
 
 ### ARC-ABBR-205 — TBD
 - **Full Form:** To Be Determined
@@ -184,10 +184,10 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Full Form:** Vinyl Composition Tile
 - **Myanmar Technical Meaning:** Vinyl အခြေခံပစ္စည်းဖြင့် ပြုလုပ်ထားသော ကြမ်းခင်းပြား
 - **Discipline / Context:** Architecture; floor finish schedules and interior specifications.
-- **Technical Definition:** A resilient flooring tile manufactured primarily from vinyl-based materials and other constituents, installed as a modular floor finish.
+- **Technical Definition:** A resilient floor covering composed of a poly(vinyl chloride) (PVC) binder, filler and pigments, manufactured as semi-flexible or vinyl-composition floor tiles.
 - **Context Note:** Product composition, dimensions, adhesive, maintenance and performance depend on the specified product. Do not assume all vinyl flooring products are VCT.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014; ARC-SRC-027.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014; ARC-SRC-027; ARC-SRC-051
 
 ### ARC-ABBR-218 — VERT
 - **Full Form:** Vertical
@@ -345,8 +345,8 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Discipline / Context:** Architecture; concrete slab, pavement and reinforcement details.
 - **Technical Definition:** A prefabricated reinforcement product made from intersecting steel wires welded together at their crossings to form a grid or mesh.
 - **Context Note:** Wire size, spacing, grade, sheet/roll dimensions and placement must follow the structural drawings and applicable standards.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014; ARC-SRC-027.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014; ARC-SRC-027; ARC-SRC-053
 
 ---
 
@@ -358,8 +358,8 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Discipline / Context:** Architecture; roof, wall, floor and below-grade thermal insulation details.
 - **Technical Definition:** A rigid closed-cell thermoplastic foam insulation manufactured by an extrusion process and used to reduce heat transfer in building assemblies.
 - **Context Note:** Thermal conductivity, compressive strength, water absorption, fire performance and suitability depend on the specified product and installation conditions.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-012; ARC-SRC-014; ARC-SRC-027.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-012; ARC-SRC-014; ARC-SRC-027; ARC-SRC-052
 
 ### ARC-ABBR-234 — XFMR
 - **Full Form:** Transformer
@@ -444,6 +444,15 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 | ARC-SRC-047 | Pima Community College, *PCC West Lab Building F Renovation — 100% Construction Documents*, 8 January 2020. [PDF](https://pima.edu/administration/contracts-purchasing/docs/21-10039-constuction-documents.pdf) | Public institutional construction drawing set | TEMP = Temperature. | Directly lists TEMP as Temperature in its architectural abbreviation schedule; the physical definition remains subject to a metrology/physics reference check. |
 | ARC-SRC-048 | Madison County, *Building #4 IT Room Renovations — Permit Drawings*, 8 May 2024. [PDF](https://www.madisoncounty.ny.gov/DocumentCenter/View/23369/RFB-24-34-Attachment-1b---8288_Madison-COB-Fiber-Rm_PERMIT-DWGS_REV-1?bidId=) | Public project drawing set | T = Tread; TEMP = Temperature; W = Width. | Directly lists these meanings in its architectural abbreviation schedule; the technical definitions remain subject to a dimensional/architectural terminology cross-check. |
 | ARC-SRC-049 | JonesGillamRenz Architects, *Landmark 601 Historic Rehabilitation — Building A Permit Set*, 2026. [PDF](https://jgrarchitects.pexldesign.com/wp-content/uploads/2025/11/Landmark-601_ARCH-Building-A-Permit-Set-2-17-2026.pdf) | Architectural permit drawing set | W.C. = Wall Covering. | Directly lists W.C. as Wall Covering in the architectural abbreviation schedule; the material/system definition remains subject to a product or finish-standard cross-check. |
+
+### Additional Technical Reference Sources
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-050 | UK Government, *Glossary of Wood and Woodworking Terms*. [PDF](https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/968/Glossary_of_wood_and_woodworking_terms.pdf) | Government technical glossary | Tread and tongued-and-grooved timber terminology. | Defines a tread as the horizontal part of a step and describes boards with tongue and groove profiles. |
+| ARC-SRC-051 | International Organization for Standardization (ISO), *ISO 10595:2010 — Resilient floor coverings — Semi-flexible/vinyl composition (VCT) poly(vinyl chloride) floor tiles — Specification*. [Reference](https://www.iso.org/obp/ui?_escaped_fragment_=iso%3Astd%3Aiso%3A10595%3Aed-1%3Av1%3Aen) | International Standard | VCT material composition and definition. | Defines vinyl composition tile as a resilient floor covering composed of PVC binder, filler and pigments. |
+| ARC-SRC-052 | International Organization for Standardization (ISO), *ISO 4898:2018 — Rigid cellular plastics — Thermal insulation products for buildings — Specifications*. [Reference](https://www.iso.org/obp/ui?_escaped_fragment_=iso%3Astd%3Aiso%3A4898%3Aed-6%3Av1%3Aen) | International Standard | XPS material definition and closed-cell structure. | Defines XPS as closed-cell rigid cellular plastic insulation expanded and extruded from polystyrene or copolymers. |
+| ARC-SRC-053 | California Department of Transportation (Caltrans), *Bridge Construction Records and Procedures*, Volume 2, Chapter 2 — Welded Wire Reinforcement. [PDF](https://dot.ca.gov/-/media/dot-media/programs/engineering/documents/structureconstruction/bcrp-vol2/sc-bcrp-vol2-a11y.pdf) | State transportation technical manual | Welded wire reinforcement manufacturing and intersection welding. | Confirms the welded-wire grid construction and ASTM A1064 requirements; the acronym WWF is retained as the drawing-schedule form used in this glossary. |
 
 ### Verification Status Summary
 
