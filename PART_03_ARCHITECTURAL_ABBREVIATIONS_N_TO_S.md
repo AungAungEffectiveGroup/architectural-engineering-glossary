@@ -191,10 +191,10 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Full Form:** Plywood
 - **Myanmar Technical Meaning:** သစ်သားလွှာပါးများကို အလွှာတစ်လွှာနှင့်တစ်လွှာ အမျှင်ဦးတည်ချက် ဖြတ်လျက် ကော်ဖြင့် ဖိကပ်ထားသော ပြား
 - **Discipline / Context:** Architecture; joinery, cabinetry, partitions and timber construction.
-- **Technical Definition:** An engineered wood panel made by bonding an odd or specified number of veneer layers with adjacent grain directions generally at right angles.
-- **Context Note:** Grade, thickness, bond classification, moisture resistance and intended use must be specified.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-036.
+- **Technical Definition:** An engineered wood panel made by bonding sheets of wood veneer (plies) under pressure with an adhesive. In conventional plywood construction, adjacent veneer layers are generally arranged with their grain directions at right angles to one another; the lay-up, number of plies, veneer species and adhesive system determine the panel's properties.
+- **Context Note:** Grade, thickness, panel construction, bond classification, exposure category, moisture conditions, span rating, face/back veneer quality and intended use must be specified. Do not assume that all plywood is suitable for exterior exposure or structural use; verify the applicable product standard and manufacturer marking.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-036; ARC-SRC-098; ARC-SRC-099.
 
 ### ARC-ABBR-163 — PNL
 - **Full Form:** Panel
@@ -657,6 +657,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 | ARC-SRC-095 | ASTM International, *ASTM C926-26a — Standard Specification for Application of Portland Cement-Based Plaster*, Scope. [Official ASTM standard page](https://store.astm.org/standards/c926) | Consensus standard for cement-based plastering | PLAS — Plaster (ARC-ABBR-160). | Specifies application requirements for full-thickness Portland cement-based plaster for exterior (stucco) and interior work, including mix proportions, thickness, substrate preparation and curing; supports the broader plaster definition and distinction between plaster types. |
 | ARC-SRC-096 | International Code Council (ICC), *2024 International Plumbing Code*, Chapter 2, Definitions, entry “Plumbing System”. [Official ICC code portal](https://codes.iccsafe.org/content/IPC2024V2.0) | Model plumbing code | PLBG — Plumbing (ARC-ABBR-161). | Defines a plumbing system to include water-distribution pipes, plumbing fixtures and traps, water-using equipment, soil/waste/vent pipes, building drains and related connections, devices and appurtenances; directly supports the discipline's core technical scope.
 | ARC-SRC-097 | International Code Council (ICC), *2024 International Plumbing Code*, Overview and Table of Contents. [Official ICC code portal](https://codes.iccsafe.org/content/IPC2024V2.0) | Model plumbing code | PLBG — Plumbing (ARC-ABBR-161). | Identifies the code's regulated subjects as plumbing fixtures, water heaters, water supply and distribution, sanitary drainage, special wastes, venting, storm drainage and other systems; supports the scope qualification and the need to check jurisdictional adoption. |
+| ARC-SRC-098 | APA — The Engineered Wood Association, *Plywood*, product and technical guidance. [Official APA plywood reference](https://www.apawood.org/engineered-wood-products/plywood-osb/plywood/) | Engineered-wood industry technical guidance | PLYWD — Plywood (ARC-ABBR-162). | Describes plywood as thin layers of cross-laminated wood veneer bonded under heat and pressure, and explains the effects of veneer grade, panel construction, bond classification and intended use; directly supports the technical definition and context note.
+| ARC-SRC-099 | International Organization for Standardization (ISO), *ISO 12465:2007 — Plywood: Specifications*, Clauses 4.1–5, veneer quality, adhesive bonding and panel lay-up. [Official ISO standard page](https://www.iso.org/standard/40333.html) | International plywood product standard | PLYWD — Plywood (ARC-ABBR-162). | Establishes requirements for veneer quality, glue bond, panel lay-up, dimensions, tolerances and conditions of use; the standard specifies adjacent ply grain orientation at 90° to at least one adjacent ply, supporting the construction description and product-specification context. |
 
 ### Verification Status Summary
 
