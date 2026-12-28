@@ -243,10 +243,10 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Full Form:** Width
 - **Myanmar Technical Meaning:** အကျယ်
 - **Discipline / Context:** Architecture; dimensions, opening schedules and component details.
-- **Technical Definition:** The measured extent of an element or space across its shorter or transverse direction, as defined by the drawing dimension.
-- **Context Note:** W may also mean West on site plans and orientation symbols. Confirm whether it is a dimension or a direction.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-026; ARC-SRC-048
+- **Technical Definition:** A linear dimension representing the extent of a building, space, opening, component or other feature in the direction designated as its width. In building and site plans, width is commonly a horizontal plan dimension; the exact measurement endpoints and orientation depend on the feature being dimensioned and the project drawing convention.
+- **Context Note:** Width is not universally the shorter dimension or necessarily perpendicular to a feature's length; its orientation and endpoints must be established from the specific object, view, dimension lines and project convention. For a building, the governing code or planning definition may specify how width is measured. W may also mean West on site plans and orientation symbols; confirm whether it is a dimension or a direction.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-026; ARC-SRC-048; ARC-SRC-203; ARC-SRC-204
 
 ### ARC-ABBR-223 — W/
 - **Full Form:** With
@@ -530,6 +530,9 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 
 | ARC-SRC-201 | U.S. Geological Survey (USGS), *Finding Your Way with Map and Compass*, Fact Sheet 035-01, “From Here to There: Determining Direction”. [Official USGS publication](https://pubs.usgs.gov/fs/2001/0035/report.pdf) | National mapping and geospatial authority reference | W — West (ARC-ABBR-222). | Identifies north, east, south and west as the four cardinal compass points and explains the 360-degree bearing convention, with west at 270°; directly supports the definition.
 | ARC-SRC-202 | National Wildfire Coordinating Group (NWCG), *Standards for Airspace Coordination*, PMS 520, May 2024, “Compass Headings”. [Official NWCG publication](https://www.nifc.gov/sites/default/files/NWCG%20Standards%20for%20Airspace%20Coordination%20PMS%20520_May%202024.pdf) | Government interagency compass and orientation guidance | W — West (ARC-ABBR-222). | Describes the four cardinal points and the clockwise 360-degree compass system, identifying west as 270°; also distinguishes magnetic north from true north, supporting the orientation context note. |
+
+| ARC-SRC-203 | City of Los Angeles, Department of City Planning, *Los Angeles Zoning Code — Glossary*, entry “Building Width”, pursuant to Section 2C.5.1. [Official City zoning glossary](https://zoning.lacity.gov/glossary/b/building-width) | Municipal planning and zoning code reference | W — Width (ARC-ABBR-242). | Defines building width as the horizontal dimension of a building or collection of abutting buildings on a lot; supports the use of width as a plan dimension while demonstrating that the exact definition is jurisdiction-specific.
+| ARC-SRC-204 | International Organization for Standardization (ISO), *ISO 129-1:2018 — Technical Product Documentation: Presentation of Dimensions and Tolerances, Part 1: General Principles*, Clauses 3.1.2 and 3.2.4. [Official ISO standard page](https://www.iso.org/standard/64007.html) | International technical drawing and dimensioning standard | W — Width (ARC-ABBR-242). | Defines dimension lines as indicating the size or extent of a feature and defines a linear dimension as the linear size of a feature or distance between features; supports the interpretation of W as a drawing dimension whose precise endpoints are established by the drawing. |
 
 ### Verification Status Summary
 
