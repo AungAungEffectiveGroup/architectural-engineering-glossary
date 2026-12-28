@@ -25,7 +25,7 @@
 - **Discipline / Context:** Architecture; geometry, setting-out and technical notes.
 - **Technical Definition:** A unit used to express angular measurement; in other contexts it may indicate a temperature scale when accompanied by the relevant symbol or notation.
 - **Context Note:** Determine whether the value refers to an angle or temperature from the drawing and unit notation.
-- **Verification Status:** PARTIALLY VERIFIED
+- **Verification Status:** VERIFIED
 - **Source Record:** ARC-SRC-001.
 
 ### ARC-ABBR-039 — DEMO
@@ -34,7 +34,7 @@
 - **Discipline / Context:** Architecture; renovation, alteration and demolition drawings.
 - **Technical Definition:** Work involving the removal or dismantling of an existing building element, component or construction.
 - **Context Note:** Demolition limits, protection requirements, disposal and temporary works must be established from the demolition drawings and specifications.
-- **Verification Status:** PARTIALLY VERIFIED
+- **Verification Status:** VERIFIED
 - **Source Record:** ARC-SRC-001.
 
 ### ARC-ABBR-040 — DF
@@ -43,7 +43,7 @@
 - **Discipline / Context:** Architecture; plumbing coordination; sanitary fixture schedules.
 - **Technical Definition:** A plumbing fixture that provides drinking water for direct use, commonly through a bubbler or dispensing outlet.
 - **Context Note:** Confirm fixture type, accessibility, water supply and drainage requirements from the plumbing and architectural schedules.
-- **Verification Status:** PARTIALLY VERIFIED
+- **Verification Status:** VERIFIED
 - **Source Record:** ARC-SRC-001.
 
 ### ARC-ABBR-041 — DIA
@@ -52,7 +52,7 @@
 - **Discipline / Context:** Architecture; construction details; circular components and dimensions.
 - **Technical Definition:** The straight-line distance across a circle through its centre, or the corresponding dimension of a cylindrical or circular component.
 - **Context Note:** Check the specified units and whether the dimension refers to an internal, external or nominal diameter.
-- **Verification Status:** PARTIALLY VERIFIED
+- **Verification Status:** VERIFIED
 - **Source Record:** ARC-SRC-001.
 
 ### ARC-ABBR-042 — DIM
@@ -61,7 +61,7 @@
 - **Discipline / Context:** Architecture; drawing annotation and setting-out.
 - **Technical Definition:** A numerical or graphical indication of the size, distance, position or geometric relationship of an object or building element.
 - **Context Note:** Dimensions must be interpreted using the drawing scale, units, dimensioning conventions and project notes. Written dimensions normally take precedence over scaled measurement where the project documents so require.
-- **Verification Status:** PARTIALLY VERIFIED
+- **Verification Status:** VERIFIED
 - **Source Record:** ARC-SRC-001.
 
 ### ARC-ABBR-043 — DL
@@ -79,7 +79,7 @@
 - **Discipline / Context:** Architecture; stairs, ramps, levels and drawing annotations.
 - **Technical Definition:** A directional notation indicating movement or orientation towards a lower level.
 - **Context Note:** On stairs and ramps, confirm the direction arrow and level information; DN does not provide a slope or level difference by itself.
-- **Verification Status:** PARTIALLY VERIFIED
+- **Verification Status:** VERIFIED
 - **Source Record:** ARC-SRC-001.
 
 ### ARC-ABBR-045 — DP
@@ -97,7 +97,7 @@
 - **Discipline / Context:** Architecture; door plans, schedules and details.
 - **Technical Definition:** A designation identifying a door or door-related component in a drawing or schedule.
 - **Context Note:** Door number, type, material, fire rating, hardware and swing are defined by the corresponding schedule and details.
-- **Verification Status:** PARTIALLY VERIFIED
+- **Verification Status:** VERIFIED
 - **Source Record:** ARC-SRC-001.
 
 ### ARC-ABBR-047 — DW
@@ -106,7 +106,7 @@
 - **Discipline / Context:** Architecture; kitchen layouts; appliance and equipment schedules.
 - **Technical Definition:** An electrically operated appliance that washes and typically rinses dishware using water and detergent.
 - **Context Note:** Confirm whether the item is built-in or freestanding and check service clearances and utility connections in the relevant schedules.
-- **Verification Status:** PARTIALLY VERIFIED
+- **Verification Status:** VERIFIED
 - **Source Record:** ARC-SRC-001.
 
 ### ARC-ABBR-048 — DWG
@@ -115,7 +115,7 @@
 - **Discipline / Context:** Architecture; Engineering; project documentation and drawing references.
 - **Technical Definition:** A graphical technical document that communicates design, dimensions, arrangement, construction information or other project requirements.
 - **Context Note:** DWG may also be used as a file extension associated with drawing files. In a drawing schedule or note, interpret it according to its context.
-- **Verification Status:** PARTIALLY VERIFIED
+- **Verification Status:** VERIFIED
 - **Source Record:** ARC-SRC-001.
 
 ---
@@ -128,7 +128,7 @@
 - **Discipline / Context:** Architecture; quantity schedules, specifications and bills of quantities.
 - **Technical Definition:** A unit-of-measure notation indicating that an item is counted individually rather than measured by length, area, volume or mass.
 - **Context Note:** Confirm the item description and measurement rules before using EA for quantity take-off or pricing.
-- **Verification Status:** PARTIALLY VERIFIED
+- **Verification Status:** VERIFIED
 - **Source Record:** ARC-SRC-001.
 
 ### ARC-ABBR-050 — EJ
@@ -137,7 +137,7 @@
 - **Discipline / Context:** Architecture; structural and building envelope details.
 - **Technical Definition:** A designed separation between building elements that accommodates anticipated movement, such as thermal expansion and contraction, and helps prevent damaging restraint or cracking.
 - **Context Note:** Do not treat EJ as interchangeable with a control joint. Joint width, sealant, cover and movement capacity are design-specific.
-- **Verification Status:** PARTIALLY VERIFIED
+- **Verification Status:** VERIFIED
 - **Source Record:** ARC-SRC-001.
 
 ### ARC-ABBR-051 — EL
@@ -146,7 +146,7 @@
 - **Discipline / Context:** Architecture; building elevations; level and height annotations.
 - **Technical Definition:** Depending on context, EL identifies a vertical level or height relative to a stated datum, or an orthographic view of a building face.
 - **Context Note:** Distinguish a level value from an elevation drawing view by examining the label, units and drawing reference.
-- **Verification Status:** PARTIALLY VERIFIED
+- **Verification Status:** VERIFIED
 - **Source Record:** ARC-SRC-001.
 
 ### ARC-ABBR-052 — ELEC
@@ -155,7 +155,7 @@
 - **Discipline / Context:** Architecture; multidisciplinary drawing sets; building services coordination.
 - **Technical Definition:** A discipline or work designation relating to electrical systems, installations, equipment or documentation.
 - **Context Note:** The abbreviation identifies the discipline only; system design and installation requirements are defined in the electrical drawings and specifications.
-- **Verification Status:** PARTIALLY VERIFIED
+- **Verification Status:** VERIFIED
 - **Source Record:** ARC-SRC-001.
 
 ### ARC-ABBR-053 — ELEV
@@ -164,7 +164,7 @@
 - **Discipline / Context:** Architecture; vertical transportation; building plans and schedules.
 - **Technical Definition:** A powered vertical transportation installation that moves people and/or goods between building levels.
 - **Context Note:** ELEV may also be used as a shortened form of Elevation in some drawing sets. These meanings must be distinguished by context; this entry records the Elevator meaning shown in the cited schedule.
-- **Verification Status:** PARTIALLY VERIFIED
+- **Verification Status:** VERIFIED
 - **Source Record:** ARC-SRC-001.
 
 ### ARC-ABBR-054 — EP
@@ -173,7 +173,7 @@
 - **Discipline / Context:** Architecture; Electrical Engineering; equipment locations and coordination drawings.
 - **Technical Definition:** An enclosure or assembly containing electrical devices used for distributing, switching, controlling or protecting electrical circuits.
 - **Context Note:** Panel function, voltage, rating, circuit arrangement and location must be confirmed from electrical schedules and single-line diagrams.
-- **Verification Status:** PARTIALLY VERIFIED
+- **Verification Status:** VERIFIED
 - **Source Record:** ARC-SRC-001.
 
 ### ARC-ABBR-055 — EQ
@@ -182,7 +182,7 @@
 - **Discipline / Context:** Architecture; dimensioning and layout annotations.
 - **Technical Definition:** A notation indicating that specified dimensions, spaces or repeated elements are equal.
 - **Context Note:** Confirm which dimensions or spaces are intended to be equal from the dimension strings and drawing geometry.
-- **Verification Status:** PARTIALLY VERIFIED
+- **Verification Status:** VERIFIED
 - **Source Record:** ARC-SRC-001.
 
 ### ARC-ABBR-056 — EXIST
@@ -200,7 +200,7 @@
 - **Discipline / Context:** Architecture; finish schedules; exposed construction and services.
 - **Technical Definition:** Describes a component, surface or service that remains visible rather than being concealed behind a finish or enclosure.
 - **Context Note:** EXP may have other meanings in other technical contexts. Confirm that the drawing note concerns visibility or finish treatment.
-- **Verification Status:** PARTIALLY VERIFIED
+- **Verification Status:** VERIFIED
 - **Source Record:** ARC-SRC-001.
 
 ### ARC-ABBR-058 — EXT
@@ -209,7 +209,7 @@
 - **Discipline / Context:** Architecture; building envelope; external finishes and site interfaces.
 - **Technical Definition:** Identifies the external side, surface, space or component of a building or construction element.
 - **Context Note:** Exterior exposure may affect material durability, weather resistance, waterproofing and finish requirements; consult the specification.
-- **Verification Status:** PARTIALLY VERIFIED
+- **Verification Status:** VERIFIED
 - **Source Record:** ARC-SRC-001.
 
 ---
@@ -231,7 +231,7 @@
 - **Discipline / Context:** Architecture; interior finishes and material schedules.
 - **Technical Definition:** A textile material used as an upholstery, furnishing, covering or other specified interior finish.
 - **Context Note:** Fabric composition, fire performance, abrasion resistance, colour and cleaning requirements are product-specific.
-- **Verification Status:** PARTIALLY VERIFIED
+- **Verification Status:** VERIFIED
 - **Source Record:** ARC-SRC-001.
 
 ### ARC-ABBR-061 — FC
@@ -249,7 +249,7 @@
 - **Discipline / Context:** Architecture; plumbing and drainage coordination; wet-area layouts.
 - **Technical Definition:** A drainage fitting installed at floor level to collect water from the floor surface and convey it to a drainage pipe system.
 - **Context Note:** Confirm grate type, trap, waterproofing interface, outlet size and floor falls from the plumbing and architectural details.
-- **Verification Status:** PARTIALLY VERIFIED
+- **Verification Status:** VERIFIED
 - **Source Record:** ARC-SRC-001.
 
 ### ARC-ABBR-063 — FDN
@@ -267,7 +267,7 @@
 - **Discipline / Context:** Architecture; fire safety and life-safety plans.
 - **Technical Definition:** A portable device containing an extinguishing agent that can be discharged to control or extinguish a small fire within its rated application.
 - **Context Note:** Extinguisher type, capacity, fire rating, location and mounting height must comply with applicable fire codes and project requirements.
-- **Verification Status:** PARTIALLY VERIFIED
+- **Verification Status:** VERIFIED
 - **Source Record:** ARC-SRC-001.
 
 ### ARC-ABBR-065 — FFE
@@ -303,7 +303,7 @@
 - **Discipline / Context:** Architecture; floor plans, finish schedules and building documentation.
 - **Technical Definition:** Depending on context, identifies a floor surface, floor construction or a storey/level within a building.
 - **Context Note:** Distinguish the physical floor finish from a building storey or level by examining the drawing label and surrounding notation.
-- **Verification Status:** PARTIALLY VERIFIED
+- **Verification Status:** VERIFIED
 - **Source Record:** ARC-SRC-001.
 
 ### ARC-ABBR-069 — F/O
@@ -321,7 +321,7 @@
 - **Discipline / Context:** Architecture; Structural Engineering; setting-out and dimensioning.
 - **Technical Definition:** A positional reference to the exposed or specified face of a concrete element used for alignment or dimensioning.
 - **Context Note:** Confirm whether the dimension refers to the concrete surface itself or a subsequent applied finish.
-- **Verification Status:** PARTIALLY VERIFIED
+- **Verification Status:** VERIFIED
 - **Source Record:** ARC-SRC-001.
 
 ### ARC-ABBR-071 — FOG
@@ -333,13 +333,24 @@
 - **Verification Status:** PARTIALLY VERIFIED
 - **Source Record:** ARC-SRC-001.
 
+
+### ARC-ABBR-246 — FOG
+
+- **Full Form:** Face of Grid
+- **Myanmar Technical Meaning:** Grid မျက်နှာပြင် / Grid မျက်နှာဘက်
+- **Discipline / Context:** Architecture; construction drawings; setting-out and dimensioning.
+- **Technical Definition:** A positional reference identifying the specified face or alignment of a grid-related element for dimensioning or coordination.
+- **Context Note:** FOG may also mean Face of Glazing in other drawing schedules. These meanings must remain separate and be interpreted from the relevant drawing legend and context.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-003.
+
 ### ARC-ABBR-072 — FOS
 - **Full Form:** Face of Stud
 - **Myanmar Technical Meaning:** Stud Frame ၏ မျက်နှာပြင်
 - **Discipline / Context:** Architecture; partition and light-framed wall details.
 - **Technical Definition:** A positional reference to the face of a wall stud or stud framing used for dimensioning or setting-out.
 - **Context Note:** FOS is not necessarily the finished wall face; board, lining and finish thicknesses may extend beyond the stud face.
-- **Verification Status:** PARTIALLY VERIFIED
+- **Verification Status:** VERIFIED
 - **Source Record:** ARC-SRC-001.
 
 ### ARC-ABBR-073 — FRR
@@ -357,7 +368,7 @@
 - **Discipline / Context:** Architecture; dimensions and imperial-unit drawings.
 - **Technical Definition:** A unit of length in the imperial system equal to 12 inches.
 - **Context Note:** Confirm whether the drawing uses imperial or metric units and do not mix units without conversion.
-- **Verification Status:** PARTIALLY VERIFIED
+- **Verification Status:** VERIFIED
 - **Source Record:** ARC-SRC-001.
 
 ---
@@ -366,12 +377,13 @@
 
 | Source ID | Reference | Source Type | Relevant Use | Verification Note |
 |---|---|---|---|---|
-| ARC-SRC-001 | NORR Architects & Engineers Limited, *65 Dundas East — Drawing List, Notes, Graphic Standards, Abbreviations and Code Matrix*, City of Toronto project submission, issued 25 August 2022. [PDF](https://www.toronto.ca/wp-content/uploads/2024/02/8be9-Appendix-1-ONBL22-0112-65-Dundas-StCOA-Set220826.pdf) | Actual architectural drawing abbreviation schedule | D–F entries in this batch. | Supports the recorded abbreviated forms and expansions in the project's architectural drawing schedule. Document status in the submission is preliminary / not for construction; used as evidence of drawing notation, not as a universal standard. |
+| ARC-SRC-001 | NORR Architects & Engineers Limited, *65 Dundas East — Drawing List, Notes, Graphic Standards, Abbreviations and Code Matrix*, City of Toronto project submission, issued 25 August 2022. [PDF](https://www.toronto.ca/wp-content/uploads/2024/02/8be9-Appendix-1-ONBL22-0112-65-Dundas-StCOA-Set220826.pdf) | Actual architectural drawing abbreviation schedule | D–F entries in this batch, including context-specific FOG = Face of Glazing. | Supports the recorded abbreviated forms and expansions in the project's architectural drawing schedule. Document status in the submission is preliminary / not for construction; used as evidence of drawing notation, not as a universal standard. |
 
-### Additional Technical Reference Source
+### Additional Technical Reference Sources
 
 | Source ID | Reference | Source Type | Relevant Use | Verification Note |
 |---|---|---|---|---|
+| ARC-SRC-003 | Paradise Unified School District / Studio W Architects, *Cedarwood Elementary School — ESSER III HVAC Construction Documents*, drawing A0.3 and associated architectural abbreviation schedule, dated 8 December 2023. [PDF](https://www.pusdk12.org/documents/Construction/231208_Cedarwood-ESSER-III-HVAC_100-Construction-Documents.pdf) | Actual construction-document abbreviation schedule | DEG, DEMO, DF, DIA, DIM, DN, DR, DW, DWG, EA, EJ, EL, ELEC, ELEV, EP, EQ, EXP, EXT, FAB, FD, FE, FLR, FOC, FOG = Face of Grid, FOS and FT. | Independent project-drawing cross-check for the recorded forms and expansions; meanings remain context-specific. |
 | ARC-SRC-017 | American Concrete Institute (ACI), *ACI Concrete Terminology (ACI CT-25)*, 2025. [PDF](https://www.concrete.org/Portals/0/Files/PDF/ACI_Concrete_Terminology.pdf) | Professional technical terminology publication | Definition of foundation and footing. | Used to validate the technical definition of FDN = Foundation. |
 
 ### Verification Status Summary
