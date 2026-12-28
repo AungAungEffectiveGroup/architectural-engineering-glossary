@@ -125,11 +125,11 @@
 ### ARC-ABBR-049 — EA
 - **Full Form:** Each
 - **Myanmar Technical Meaning:** တစ်ခုချင်းစီ / တစ်ခုလျှင်
-- **Discipline / Context:** Architecture; quantity schedules, specifications and bills of quantities.
-- **Technical Definition:** A unit-of-measure notation indicating that an item is counted individually rather than measured by length, area, volume or mass.
-- **Context Note:** Confirm the item description and measurement rules before using EA for quantity take-off or pricing.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001.
+- **Discipline / Context:** Architecture; quantity schedules, specifications, schedules of rates and bills of quantities.
+- **Technical Definition:** A unit-of-measure abbreviation indicating that the specified work item, product or assembly is measured by counting individual units rather than by length, area, volume, mass or time.
+- **Context Note:** One EA represents the unit defined by the item description and contract measurement rules; it may be one complete product or an assembly consisting of more than one part. Do not assume that one EA always means one loose component. In building-services drawings, EA may also mean “Exhaust Air”; distinguish the unit-of-measure usage by its position in the quantity or unit column and the project legend.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-148; ARC-SRC-149.
 
 ### ARC-ABBR-050 — EJ
 - **Full Form:** Expansion Joint
@@ -415,6 +415,8 @@
 | ARC-SRC-145 | US Department of Energy (DOE), *Consumer Dishwashers*, definition under 10 CFR 430.2. [Official DOE guidance](https://www.energy.gov/cmei/buildings/consumer-dishwashers) | US federal appliance regulation and technical guidance | DW — Dishwasher (ARC-ABBR-047). | Defines a dishwasher as a cabinet-like appliance that uses water and detergent to wash, rinse and dry dishware, glassware, eating utensils and most cooking utensils, and discharges to the plumbing drainage system. |
 | ARC-SRC-146 | International Organization for Standardization (ISO), *ISO 10209:2022 — Technical Product Documentation: Vocabulary*, Clause 3.10.72, “Drawing”. [Official ISO Online Browsing Platform](https://www.iso.org/obp/ui?_escaped_fragment_=iso%3Astd%3Aiso%3A10209%3Aed-2%3Av1%3Aen) | International Standard terminology for technical product documentation | DWG — Drawing (ARC-ABBR-048). | Defines a drawing as technical information presented graphically on an information carrier in accordance with agreed rules and usually to scale; directly supports the technical definition. |
 | ARC-SRC-147 | Autodesk, *About Drawing (DWG) File Changes*, AutoCAD 2026 Help. [Official Autodesk documentation](https://help.autodesk.com/cloudhelp/2026/ENU/AutoCAD-Customization/files/GUID-D029509F-A2A0-4A7E-BDD5-FE95E7235C5C.htm) | CAD software vendor technical documentation | DWG — Drawing / .dwg file format (ARC-ABBR-048). | Identifies DWG as the native drawing file format used to store 2D and 3D designs in AutoCAD-based products and explains version compatibility; supports the distinction between a drawing and its file format. |
+| ARC-SRC-148 | Florida Department of Transportation (FDOT), *Basis of Estimates Manual*, 2022 Edition, Section 2.2.1, “Unit of Measurement Abbreviations”. [Official FDOT PDF](https://fdotwww.blob.core.windows.net/sitefinity/docs/default-source/fpo/fpc/publications/boe/2022-boe-manual.pdf) | Government construction estimating and measurement manual | EA — Each (ARC-ABBR-049). | Lists EA as the unit-of-measure abbreviation for Each in the measurement of construction pay items; supports its use in quantity schedules and estimates. |
+| ARC-SRC-149 | US General Services Administration (GSA), *Construction Specifications — Measurement and Payment Definitions*, Section 01 22 00, Unit Prices, Clause 5, “Each (EA)”. [Government specification reference](https://govtribe.com/file/government-file/attachment-1-specifications-sfadsite-ac-replacement-dot-pdf) | Federal construction specification | EA — Each (ARC-ABBR-049). | Defines Each (EA) as one complete unit, which may consist of one or more parts; supports the context note that the measured unit depends on the contract item description. |
 
 ### Verification Status Summary
 
