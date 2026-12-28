@@ -510,10 +510,10 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Full Form:** Square
 - **Myanmar Technical Meaning:** စတုရန်းပုံ / ဧရိယာ သို့မဟုတ် ပုံသဏ္ဌာန်ကို ဖော်ပြသော Square
 - **Discipline / Context:** Architecture; dimensions, geometric descriptions and quantity schedules.
-- **Technical Definition:** A term indicating a square shape or, when used with a unit, a measure of area such as square foot.
-- **Context Note:** SQ alone does not identify the area unit. Distinguish SQ FT, SQ M and other specified units.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-036.
+- **Technical Definition:** A term describing a four-sided plane figure with equal sides and four right angles, or a prefix used with a unit to express area (for example, square foot, square metre or square millimetre). In roofing trade measurement, a “square” may also be a defined quantity equal to 100 square feet of roof area.
+- **Context Note:** SQ alone does not identify an area unit or a particular measurement convention. Distinguish SQ FT, SQ M and other specified units. Do not interpret a roofing “square” as a geometric square or a universal SI unit; in North American roofing practice it represents 100 ft² of roof area. Confirm the project measurement rules and jurisdiction before using it in quantity take-off or payment.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-036; ARC-SRC-151; ARC-SRC-152.
 
 ### ARC-ABBR-196 — SS
 - **Full Form:** Stainless Steel
@@ -722,6 +722,9 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 
 | ARC-SRC-149 | International Construction Information Society (ICIS), *Definition of a Specification*, Release Version, 13 June 2023. [Official ICIS definition PDF](https://www.icis.org/wp-content/uploads/2023/07/I.C.I.S.-Definition-of-a-Specification.pdf) | International construction-information industry definition | SPEC — Specification (ARC-ABBR-194). | Defines a specification as detailed information whose primary function is to define precisely the quality of materials and systems, standard of workmanship and processes for constructing the built environment; explains that specifications are read with contract documents, drawings/models, quantities and schedules; directly supports the entry.
 | ARC-SRC-150 | Construction Specifications Institute (CSI), *The CSI Construction Specifications Practice Guide*, Chapter 4, “Formats”, Sections 4.1–4.2. [Technical guide PDF](https://ndl.ethernet.edu.et/bitstream/123456789/76039/1/97.pdf) | Construction specifications professional practice guide | SPEC — Specification (ARC-ABBR-194). | Explains that specifications define qualitative requirements for products, materials, workmanship and administration, and that drawings and specifications are complementary; supports the distinction between graphic and written requirements. |
+
+| ARC-SRC-151 | National Institute of Standards and Technology (NIST), *Handbook 133: Checking the Net Contents of Packaged Goods, 2026 Edition*, Appendix E, “General Tables of Units of Measurement”, Units of Area. [Official NIST 2026 appendix PDF](https://www.nist.gov/system/files/documents/2025/12/23/2026_NIST_HB133_AppendixE-20251222.pdf) | National metrology institute reference | SQ — Square (ARC-ABBR-195). | Lists square foot, square metre and other area units with exact or specified conversion factors, supporting the distinction between a square shape and a unit of area.
+| ARC-SRC-152 | National Roofing Contractors Association (NRCA), *Roofing Guidelines Glossary*, entry “Square”. [Official NRCA glossary](https://www.nrca.net/roofingguidelines/glossary/detail/663) | Roofing industry technical glossary | SQ — Square (ARC-ABBR-195). | Defines a roofing square as a unit of roof-area measurement equivalent to 100 square feet and as the quantity of material needed to cover that area; supports the trade-specific context note. |
 
 ### Verification Status Summary
 
