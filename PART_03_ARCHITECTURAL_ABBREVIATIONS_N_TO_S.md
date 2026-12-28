@@ -437,10 +437,10 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Full Form:** Schedule
 - **Myanmar Technical Meaning:** သတ်မှတ်ချက်များနှင့် အချက်အလက်များကို စုစည်းဖော်ပြထားသော စာရင်းဇယား
 - **Discipline / Context:** Architecture; door, window, room, finish and equipment documentation.
-- **Technical Definition:** A structured tabular document listing related items and their associated identifiers, dimensions, materials, types or requirements.
-- **Context Note:** Always check the schedule reference and revision against the corresponding drawings.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-036.
+- **Technical Definition:** A structured list or tabulated document that groups related items and presents their associated identifiers, locations, quantities, dimensions, materials, types, performance data or other requirements in a consistent format. In construction documents, schedules are commonly keyed to drawings and provide detailed information that would otherwise make the drawings difficult to read.
+- **Context Note:** Always check the schedule reference and revision against the corresponding drawings and specifications. A schedule may be presented as a table or, where appropriate, as a tabulated/graphic combination; its format and content vary by project. Confirm that each scheduled item is correctly keyed to the drawing and that the current authorised schedule is being used.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-036; ARC-SRC-136; ARC-SRC-137.
 
 ### ARC-ABBR-189 — SD
 - **Full Form:** Smoke Detector
@@ -699,6 +699,9 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 | ARC-SRC-134 | UK Government, *Approved Document B: Fire Safety, Volume 2 — Buildings Other Than Dwellings*, 2019 edition incorporating 2020 amendments, Appendix E, “Definitions”, entry “Room”. [Official government guidance PDF](https://assets.publishing.service.gov.uk/media/677fa347d119b345376655ea/Approved_Document_B__fire_safety__volume_2_-_Buildings_other_than_dwellings__2019_edition_incorporating_2020_amendments.pdf) | Government building-regulation guidance | RM — Room (ARC-ABBR-183). | Defines a room as an enclosed space within a building that is not used solely as a circulation space, and includes cupboards, warehouses and auditoria while excluding service cavities; illustrates jurisdiction-specific scope and supports the context note. |
 
 | ARC-SRC-135 | Oxford University Press, *Oxford Advanced Learner’s Dictionary*, entry “South” (noun), sense 1. [Oxford dictionary](https://www.oxfordlearnersdictionaries.com/definition/english/south_1) | Authoritative English-language dictionary | S — South (ARC-ABBR-185). | Identifies south as one of the four main points of the compass and records S as its written abbreviation; supports the cardinal-direction meaning. |
+
+| ARC-SRC-136 | National Aeronautics and Space Administration (NASA), *KSC-GP-435, Volume II, Revision C — Engineering Drawing Standards Manual*, Section 6.3.7, “Schedules”. [Official NASA standards PDF](https://standards.nasa.gov/sites/default/files/standards/KSC/C/0/gp-435_vol_ii_rev_c.pdf) | Government engineering drawing standard | SCHED — Schedule (ARC-ABBR-188). | Requires detailed descriptions of doors, windows and room finishes to be listed in tabular form for identification and material takeoff, and specifies the information contained in a door schedule; supports the technical definition and drawing-coordination role.
+| ARC-SRC-137 | Construction Specifications Institute (CSI) / National Institute of Building Sciences (NIBS), *United States National CAD Standard, Version 3.1*, Uniform Drawing System, Sheet Type 6, “Schedules and Diagrams”. [NCS reference PDF](https://www.slcl.ca/arch123/US%20National%20CAD%20Standards.pdf) | National construction-documentation standard | SCHED — Schedule (ARC-ABBR-188). | Defines schedules as a consistent format for representing a related group of items, keyed to drawings and arranged in tabular form; distinguishes schedules from graphic diagrams and supports the entry's format and coordination context. |
 
 ### Verification Status Summary
 
