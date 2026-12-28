@@ -164,7 +164,7 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Discipline / Context:** Architecture; general drawing notes, dimensions and specifications.
 - **Technical Definition:** A qualification indicating that a stated rule or condition applies except where a different requirement is specifically identified.
 - **Context Note:** Check the drawing set for explicit exceptions and project-specific notes.
-- **Verification Status:** PARTIALLY VERIFIED
+- **Verification Status:** VERIFIED
 - **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-029.
 
 ### ARC-ABBR-216 — UNO
@@ -511,6 +511,9 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 
 | ARC-SRC-187 | City and County of San Francisco, *2455 Harrison Street — Construction Documents*, General Notes, Section B, “Definitions”. [Official city permit document](https://media.api.sf.gov/documents/Item_5A_and_5B_Appeal_Nos._23-026_and_23-027__2455_Harrison_Street.pdf) | Municipal construction-document definition | TYP — Typical (ARC-ABBR-214). | States that TYPICAL/TYP indicates that the identical complete system is to be provided for each occurrence of the noted condition; directly supports the representative-application meaning.
 | ARC-SRC-188 | City of Berkeley, *1581 Le Roy Avenue — Landscape Permit Drawings*, General Notes, Note 2. [Official city planning document](https://berkeleyca.gov/sites/default/files/documents/2022-11-03_LPC_Item%207_with%20attacments_1581%20Le%20Roy.pdf) | Municipal construction drawing general notes | TYP — Typical (ARC-ABBR-214). | Defines TYP as a condition representative for similar conditions throughout unless otherwise noted and states that typical details are generally keyed only once; supports the context note on application and exceptions. |
+
+| ARC-SRC-189 | New York State Department of Transportation, *Cleaning and Painting of the Kosciuszko Bridge over Newtown Creek — Contract Drawings*, General Notes and Abbreviations, Sheet G-001. [Official NYSDOT contract document](https://www.dot.ny.gov/content/delivery/region11/projects/X72977-Home/X72977-Repository/KBr_Painting_Contract.pdf) | Government construction drawing abbreviation schedule | UON — Unless Otherwise Noted (ARC-ABBR-215). | Explicitly lists UON as “Unless Otherwise Noted” in a government construction drawing abbreviation schedule; supports the abbreviation expansion.
+| ARC-SRC-190 | Portland Bolt, *What is the Meaning of U.N.O.?*, technical FAQ, updated 20 November 2023. [Technical explanation](https://www.portlandbolt.com/technical/faqs/what-is-the-meaning-of-u-n-o/) | Structural fastener and construction-industry technical guidance | UON — Unless Otherwise Noted (ARC-ABBR-215). | Explains that UON is commonly used as the equivalent of UNO and that such a note establishes a default requirement subject to specific exceptions in the construction drawings; supports the context note. |
 
 ### Verification Status Summary
 
