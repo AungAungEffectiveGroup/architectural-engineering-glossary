@@ -247,11 +247,11 @@ The entries below are compiled from architectural drawing schedules and recognis
 ### ARC-ABBR-097 — HT
 - **Full Form:** Height
 - **Myanmar Technical Meaning:** အမြင့်
-- **Discipline / Context:** Architecture; dimensions and drawing annotations.
-- **Technical Definition:** A shortened notation identifying the vertical dimension of an element or space.
-- **Context Note:** HT and HGT are both used in drawing schedules. Retain the exact form used in the project documents.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-005; ARC-SRC-006; ARC-SRC-032; ARC-SRC-027.
+- **Discipline / Context:** Architecture; dimensions, sections, elevations and drawing annotations.
+- **Technical Definition:** A shortened notation identifying the vertical dimension of a feature or object measured between defined reference points or surfaces, or above a stated horizontal reference level.
+- **Context Note:** HT and HGT are both used in architectural drawing schedules for Height and are treated as equivalent abbreviations in this glossary; retain the exact form used in the project documents. Identify the upper and lower measurement references, datum and units, and confirm whether the value refers to structural, finished, clear or overall height. See also ARC-ABBR-091 — HGT.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-005; ARC-SRC-006; ARC-SRC-032; ARC-SRC-027; ARC-SRC-244; ARC-SRC-245.
 
 ### ARC-ABBR-098 — HTG
 - **Full Form:** Heating
