@@ -301,10 +301,10 @@ The entries below are compiled from actual architectural/construction drawing sc
 - **Full Form:** Chain Link
 - **Myanmar Technical Meaning:** သံကြိုးကွင်းဆက်ယှက်လုပ်ထားသော ကာရံဇကာ / ခြံစည်းရိုး
 - **Discipline / Context:** Architecture; site works; fencing and boundary details.
-- **Technical Definition:** A wire-mesh fencing system formed by interwoven metal wires in a repeating diamond pattern, commonly used for boundary and security fencing.
+- **Technical Definition:** A chain-link fence is a fencing assembly that uses a continuous mesh fabric made from metal wire helically wound and interwoven to form a series of connected openings, commonly diamond-shaped. The fabric is supported by a framework that may include posts, rails and tension wires. Chain-link fabric is manufactured to specified mesh size, wire size, height, selvage and coating or material requirements.
 - **Context Note:** CL may also mean Centre Line. These meanings must remain separate and be interpreted from the drawing context.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001; ARC-SRC-003; ARC-SRC-042
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-003; ARC-SRC-042; ARC-SRC-133; ARC-SRC-134
 
 ### ARC-ABBR-027 — CLG
 
@@ -496,6 +496,8 @@ The following records support the entries in this batch. These are project-docum
 | ARC-SRC-130 | United States Code, Title 40, §1102, “Definitions”, paragraph (2), “Architectural and engineering services”. [Official US Code](https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title40-section1102&num=0&edition=prelim) | Federal statutory definition of architectural and engineering services | A/E — Architect / Engineer (ARC-ABBR-002). | Defines architectural and engineering services as professional services associated with research, planning, development, design, construction, alteration or repair of real property, including studies, investigations, plans, specifications, reviews and related services; supports the service scope described in the entry.
 | ARC-SRC-131 | Federal Acquisition Regulation (FAR), *48 CFR §36.601-4 — Implementation*. [Official Acquisition.gov reference](https://www.acquisition.gov/far/36.601-4) | Federal procurement regulation | A/E — Architect / Engineer (ARC-ABBR-002). | Identifies professional architectural or engineering services associated with real-property design and construction, including studies, investigations, plans, specifications, value engineering, construction-phase services and drawing reviews; supports the professional-service context.
 | ARC-SRC-132 | Princeton University, *Capital Project User Guide*, Glossary, entry “Architect-Engineer (A/E)”. [University guide PDF](https://facilities.princeton.edu/sites/g/files/toruqf5436/files/Capital%20Project%20User%20Guide%202022update.pdf) | University capital-project glossary and contract terminology | A/E — Architect / Engineer (ARC-ABBR-002). | Describes A/E as an aggregate term covering architects and engineers employed by the appointed A/E and basic and specialised subconsultants engaged under the contract; supports the project-team usage and need to check the appointment scope. |
+| ARC-SRC-133 | ASTM International, *ASTM F552-14(2023) — Standard Terminology Relating to Chain Link Fencing*, entry “fabric (chain link fence)” and “framework”. [Terminology reference](https://www.iteh.eu/catalog/standards/astm/4c9202a2-47fd-4e6b-9714-988084650a08/astm-f552-14-2023) | Consensus terminology standard for chain-link fencing | CL — Chain Link (ARC-ABBR-245). | Defines chain-link fabric as wire helically wound and interwoven to form a continuous mesh and identifies the supporting framework as posts, rails and tension wire; directly supports the construction description.
+| ARC-SRC-134 | ASTM International, *ASTM A392-11a(2026) — Standard Specification for Zinc-Coated Steel Chain-Link Fence Fabric*. [Official ASTM standard page](https://store.astm.org/a0392-11ar26.html) | Consensus material and product specification | CL — Chain Link (ARC-ABBR-245). | Specifies zinc-coated steel chain-link fence fabric and establishes requirements including mesh size, wire size, fabric height, selvage, zinc-coating weight and breaking strength; supports the product specification context. |
 
 ### Verification Status Summary
 
