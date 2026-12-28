@@ -76,11 +76,11 @@
 ### ARC-ABBR-044 — DN
 - **Full Form:** Down
 - **Myanmar Technical Meaning:** အောက်ဘက်သို့ / အောက်သို့
-- **Discipline / Context:** Architecture; stairs, ramps, levels and drawing annotations.
-- **Technical Definition:** A directional notation indicating movement or orientation towards a lower level.
-- **Context Note:** On stairs and ramps, confirm the direction arrow and level information; DN does not provide a slope or level difference by itself.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001.
+- **Discipline / Context:** Architecture; floor plans, stairs, ramps, level changes and drawing annotations.
+- **Technical Definition:** A directional label used on a plan, commonly beside an arrow, to indicate that a stair or ramp proceeds from the level represented on the drawing towards a lower level.
+- **Context Note:** Read DN together with the direction arrow, stair or ramp geometry and floor-level information. DN does not state the vertical level difference, slope or number of risers by itself. In building-services and piping documentation, DN may instead mean “nominal diameter”; use the drawing discipline and legend to distinguish the meanings.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-138; ARC-SRC-139.
 
 ### ARC-ABBR-045 — DP
 - **Full Form:** Depth
@@ -405,6 +405,8 @@
 | ARC-SRC-135 | National Institute of Standards and Technology (NIST), *SP 1336: The Metric Estimation Game*, July 2025, “Vocabulary: Basic Definitions”. [Official NIST publication](https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=960321) | National metrology and measurement education publication | DIA — Diameter (ARC-ABBR-041). | Defines diameter as a straight-line segment between two points on a circle that passes through its centre and notes that it is twice the radius; supports the geometric definition. |
 | ARC-SRC-136 | International Organization for Standardization (ISO), *ISO 10209:2022 — Technical Product Documentation: Vocabulary*, Clause 3.3.6, “Dimension”. [Official ISO Online Browsing Platform](https://www.iso.org/obp/ui?_escaped_fragment_=iso%3Astd%3Aiso%3A10209%3Aed-2%3Av1%3Aen) | International Standard terminology for technical documentation | DIM — Dimension (ARC-ABBR-042). | Defines a dimension as the distance between two features or the size of a feature of size; directly supports the technical definition. |
 | ARC-SRC-137 | International Organization for Standardization (ISO), *ISO 129-1:2018 — Technical Product Documentation: Presentation of Dimensions and Tolerances*. [Standard reference](https://www.iteh.asia/catalog/standards/iso/064b1072-265a-4281-ad72-4cc0b8f9e3ce/iso-129-1-2018) | International technical drawing standard | DIM — Dimension (ARC-ABBR-042). | Establishes principles for presenting dimensions, dimension lines, graphical symbols and tolerances on technical drawings; supports the drawing-annotation and interpretation requirements. |
+| ARC-SRC-138 | US Department of Education, *Architectural Drafting: A Manual for Students*, Chapter 2, “Stairs”, Figure 2-20, “Plan View of Stair”. [ERIC full-text publication](https://files.eric.ed.gov/fulltext/ED258033.pdf) | Architectural drafting technical training publication | DN — Down (ARC-ABBR-044). | Explains that a stair plan uses an arrow labelled UP or DN to show the direction of the stair from the floor represented; supports the specific architectural drawing convention. |
+| ARC-SRC-139 | Bentley Systems, *OpenBuildings Designer Help — Stair Construction Settings, Annotation Tab*. [Official software documentation](https://docs.bentley.com/LiveContent/web/OpenBuildings%20Designer%20Help-v8/en/StairsPropertyAnnotations.html) | Architectural design software technical documentation | DN — Down (ARC-ABBR-044). | Identifies DN as the default down label and describes the display of the down arrow and down graphics in a 2D stair representation; corroborates the plan-annotation usage. |
 
 ### Verification Status Summary
 
