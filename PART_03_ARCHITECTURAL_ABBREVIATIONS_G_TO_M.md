@@ -274,11 +274,11 @@ The entries below are compiled from architectural drawing schedules and recognis
 ### ARC-ABBR-100 — HW
 - **Full Form:** Hot Water
 - **Myanmar Technical Meaning:** ရေပူ
-- **Discipline / Context:** Architecture; plumbing and building services coordination drawings.
-- **Technical Definition:** Water supplied or distributed at an elevated temperature for domestic, building-service or process use.
-- **Context Note:** Do not confuse HW with a particular heating-water circuit unless the mechanical/plumbing context confirms that meaning.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-032; ARC-SRC-027.
+- **Discipline / Context:** Architecture; plumbing and mechanical building-services coordination; water-heating and hydronic system drawings.
+- **Technical Definition:** Water that has been heated above its cold-water supply temperature for use in sanitary fittings, cleaning, food preparation, equipment or other building services, or as a heat-transfer medium in a hydronic heating system.
+- **Context Note:** HW may refer to domestic/service hot water supplied to taps, showers and equipment, or to hot water circulating as the heat-transfer medium in a space-heating system. These are different services with different water-quality, temperature, pressure, circulation, control and safety requirements. Distinguish domestic hot water (DHW) from heating hot water (HHW/HW) using the pipe labels, system diagrams, equipment schedules and project legend; do not assume that a heating-water circuit is potable.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-032; ARC-SRC-027; ARC-SRC-258; ARC-SRC-259; ARC-SRC-260.
 
 ---
 
@@ -939,6 +939,14 @@ The entries below are compiled from architectural drawing schedules and recognis
 |---|---|---|---|---|
 | ARC-SRC-256 | American Society of Heating, Refrigerating and Air-Conditioning Engineers (ASHRAE), *ASHRAE Terminology*, entries “Heating” and “Heating System”. [Official ASHRAE terminology database](https://terminology.ashrae.org/?term=heating) | Professional engineering terminology database | HTG — Heating (ARC-ABBR-098). | Defines heating as the process of adding heat energy to cause a rise in temperature or transfer sensible heat into latent heat, and defines a heating system as one transferring heat from an energy source through a distribution network to spaces; directly supports the technical definition. |
 | ARC-SRC-257 | American Society of Heating, Refrigerating and Air-Conditioning Engineers (ASHRAE), *2024 ASHRAE Handbook — HVAC Systems and Equipment*, Chapters 32–36, “Heating Equipment and Heat-Distributing Units”. [Official ASHRAE handbook page](https://www.ashrae.org/technical-resources/ashrae-handbook) | Professional HVAC engineering handbook | HTG — Heating (ARC-ABBR-098). | Describes the range of building heating systems and equipment, including boilers, furnaces, electric heating, hydronic heat-distributing units and radiators; supports the need to identify system type and heat source separately. |
+
+### Additional Technical Reference Sources
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-258 | American Society of Heating, Refrigerating and Air-Conditioning Engineers (ASHRAE), *ASHRAE Terminology*, entries “Hot-Water Heating System” and “Hot-Water Supply Boiler”. [Official ASHRAE terminology database](https://terminology.ashrae.org/?letter=H) | Professional engineering terminology database | HW — Hot Water (ARC-ABBR-100). | Defines a hot-water heating system as a hydronic system using hot water as the heat-conveying medium and identifies hot-water supply boilers as equipment furnishing hot water for external use; supports the two building-services contexts. |
+| ARC-SRC-259 | American Society of Heating, Refrigerating and Air-Conditioning Engineers (ASHRAE), *2023 ASHRAE Handbook — HVAC Applications*, Chapter 51, “Service Water Heating”, Section 1, “System Elements”. [Official ASHRAE handbook chapter](https://handbook.ashrae.org/Handbooks/A23/SI/A23_Ch51/a23_ch51_si.aspx) | Professional HVAC and plumbing engineering handbook | HW — Hot Water (ARC-ABBR-100). | Describes service hot-water systems as comprising heat sources, heat-transfer equipment, distribution systems and end-use fixtures, and explains their delivery to plumbing fixtures and equipment; supports the domestic/service hot-water context. |
+| ARC-SRC-260 | Chartered Institution of Building Services Engineers (CIBSE), *Guide B1: Heating*, Section 1.12, “Domestic Hot Water Systems”, 2016. [Technical guide reference](https://www.cibse.org/knowledge-research/knowledge-portal/guide-b1-heating-ventilating-air-conditioning-and-refrigeration-2016) | Professional building-services engineering guide | HW — Hot Water (ARC-ABBR-100). | Describes domestic hot water as water supplied to sanitary fittings and equipment and distinguishes it from the hydronic heating system; supports the context note. |
 
 ### Verification Status Summary
 
