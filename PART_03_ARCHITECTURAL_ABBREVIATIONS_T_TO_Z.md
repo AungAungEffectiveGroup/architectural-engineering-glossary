@@ -289,10 +289,10 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Full Form:** Wood
 - **Myanmar Technical Meaning:** သစ်သား
 - **Discipline / Context:** Architecture; material, joinery, door, window and finish schedules.
-- **Technical Definition:** A general material designation referring to timber or wood-based material used in a building component.
-- **Context Note:** WD does not identify the species, grade, treatment, moisture content or finish. Refer to the material specification.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014; ARC-SRC-027.
+- **Technical Definition:** A general material designation referring to wood, a naturally formed organic material derived from trees and used in building components in solid or processed forms. Depending on the specified product, this may include sawn lumber/timber, veneer, plywood and other engineered wood products; the abbreviation alone does not identify which form is intended.
+- **Context Note:** WD does not identify the wood species, product type, structural grade, strength class, treatment, moisture content, durability class, dimensions or finish. Do not assume that a generic WD notation specifies structural-grade timber or a particular engineered wood product; refer to the material schedule, drawings and specification for the required properties and applicable standards.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014; ARC-SRC-027; ARC-SRC-208; ARC-SRC-209.
 
 ### ARC-ABBR-227 — WDW
 - **Full Form:** Window
@@ -538,6 +538,9 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 
 | ARC-SRC-206 | ASTM International, *ASTM F1141/F1141M-20 — Standard Specification for Wall Covering*, Clause 3.1.1, “Wall covering”. [ASTM standard reference](https://standards.iteh.ai/catalog/standards/astm/d8bb416f-1554-4d46-a0ea-7649a860aaf2/astm-f1141-f1141m-20) | Consensus wall-covering product standard | WC — Wall Covering (ARC-ABBR-243). | Defines wall covering as a flexible product designed to cover walls and ceilings for decorative or functional purposes, or both; directly supports the technical definition.
 | ARC-SRC-207 | European Committee for Standardization (CEN), *EN 235:2020 — Wallcoverings: Vocabulary and Symbols*, Clause 3.1.1, “Wallcovering”. [Standard reference](https://www.standards.iteh.ai/catalog/standards/cen/cc3d4cfe-f0bc-489f-bfb8-23688f171b3d/en-235-2020) | European wall-covering terminology standard | WC — Wall Covering (ARC-ABBR-243). | Defines wallcovering as flexible webs supplied in strips in roll form for hanging on walls or ceilings by means of an adhesive, and defines related product categories; corroborates the product and installation context. |
+
+| ARC-SRC-208 | U.S. Department of Agriculture (USDA), Forest Products Laboratory, *Wood Handbook: Wood as an Engineering Material*, FPL-GTR-282 (2021), Chapters 1, 2 and 17. [Official Forest Products Laboratory handbook](https://research.fs.usda.gov/fpl/wood-handbook) | Government technical handbook for architects and engineers | WD — Wood (ARC-ABBR-226). | Describes wood as an engineering and building material and covers species, physical/mechanical properties, lumber, plywood, structural panels, engineered wood products, design and building applications; supports the material definition and product distinctions.
+| ARC-SRC-209 | U.S. Department of Agriculture (USDA), Forest Products Laboratory, *Wood Handbook: Wood as an Engineering Material*, FPL-GTR-282 (2021), Chapters 4, 6 and 6. [Official Forest Products Laboratory handbook](https://research.fs.usda.gov/fpl/wood-handbook) | Government technical handbook for architects and engineers | WD — Wood (ARC-ABBR-226). | Provides technical guidance on moisture relations, commercial lumber, grading and wood properties, supporting the context note that a generic wood designation does not establish grade, moisture condition or other specified material properties. |
 
 ### Verification Status Summary
 
