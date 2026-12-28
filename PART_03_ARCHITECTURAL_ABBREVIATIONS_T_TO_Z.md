@@ -25,6 +25,26 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Verification Status:** PARTIALLY VERIFIED
 - **Source Record:** ARC-SRC-012; ARC-SRC-013.
 
+### ARC-ABBR-239 — T
+
+- **Full Form:** Top
+- **Myanmar Technical Meaning:** အစိတ်အပိုင်းတစ်ခု၏ အပေါ်ဘက် သို့မဟုတ် အပေါ်ဆုံးမျက်နှာပြင်
+- **Discipline / Context:** Architecture; drawing annotations, construction details and level references.
+- **Technical Definition:** A positional designation identifying the upper side or surface of the element indicated by the drawing note.
+- **Context Note:** Do not confuse standalone T with T/O (Top Of). Confirm the exact element and level datum.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-025.
+
+### ARC-ABBR-240 — T
+
+- **Full Form:** Toilet
+- **Myanmar Technical Meaning:** အိမ်သာအသုံးပြုရန် သတ်မှတ်ထားသော အခန်း သို့မဟုတ် Sanitary Fixture
+- **Discipline / Context:** Architecture; room labels, sanitary layouts and fixture schedules.
+- **Technical Definition:** A drawing designation referring to a toilet room or toilet fixture, as defined by the drawing schedule.
+- **Context Note:** The intended meaning may refer to a room or a fixture; confirm from the drawing location and schedule.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-025.
+
 ### ARC-ABBR-204 — T&G
 - **Full Form:** Tongue and Groove
 - **Myanmar Technical Meaning:** တစ်ချပ်၏ အဖုအထစ်ပိုင်းကို နောက်တစ်ချပ်၏ အချိုင့်ပိုင်းအတွင်း ထည့်ဆက်သည့် အစပ်ပုံစံ
@@ -60,6 +80,16 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Context Note:** TEMP may also mean Temperature in some technical documents. Use this expansion only where the drawing context confirms it.
 - **Verification Status:** PARTIALLY VERIFIED
 - **Source Record:** ARC-SRC-013; ARC-SRC-014.
+
+### ARC-ABBR-241 — TEMP
+
+- **Full Form:** Temperature
+- **Myanmar Technical Meaning:** အပူချိန်
+- **Discipline / Context:** Architecture; environmental notes, room data and building-services coordination.
+- **Technical Definition:** A physical quantity indicating the thermal state of air, water, a material or another identified substance or space.
+- **Context Note:** TEMP may also mean Temporary. These are distinct meanings and must be interpreted from the drawing context.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-025.
 
 ### ARC-ABBR-208 — THK
 - **Full Form:** Thickness / Thick
@@ -208,6 +238,16 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Verification Status:** PARTIALLY VERIFIED
 - **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014.
 
+### ARC-ABBR-242 — W
+
+- **Full Form:** Width
+- **Myanmar Technical Meaning:** အကျယ်
+- **Discipline / Context:** Architecture; dimensions, opening schedules and component details.
+- **Technical Definition:** The measured extent of an element or space across its shorter or transverse direction, as defined by the drawing dimension.
+- **Context Note:** W may also mean West on site plans and orientation symbols. Confirm whether it is a dimension or a direction.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-026.
+
 ### ARC-ABBR-223 — W/
 - **Full Form:** With
 - **Myanmar Technical Meaning:** နှင့်အတူ / ပါဝင်လျက်
@@ -234,6 +274,16 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Context Note:** WC may identify the fixture or, in some drawings, the toilet room. Confirm from the room label and fixture schedule.
 - **Verification Status:** PARTIALLY VERIFIED
 - **Source Record:** ARC-SRC-013; ARC-SRC-014.
+
+### ARC-ABBR-243 — WC
+
+- **Full Form:** Wall Covering
+- **Myanmar Technical Meaning:** နံရံမျက်နှာပြင်ပေါ်တွင် ကပ်တပ်အသုံးပြုသော အလှဆင် သို့မဟုတ် အကာအကွယ်ပစ္စည်း
+- **Discipline / Context:** Architecture; interior finish schedules and wall finish details.
+- **Technical Definition:** A material or finish applied to a wall surface for decorative, protective or functional purposes.
+- **Context Note:** WC may also mean Water Closet in other architectural schedules. Toronto's cited drawing schedule uses WC for Wall Covering and W/C for Water Closet.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-026.
 
 ### ARC-ABBR-226 — WD
 - **Full Form:** Wood
@@ -355,6 +405,13 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 | ARC-SRC-012 | Central Weber Sewer Improvement District, *Roof Repair — Drawings, Abbreviations 1*, 2025 drawing set. [PDF](https://www.centralweberut.gov/files/13f3572a3/CWSID_Roof%2BRepair_2025_Drawings.pdf) | Public utility project drawing set | T–W abbreviations and expansions. | Supports recorded usage in a project drawing schedule; not a universal standard. |
 | ARC-SRC-013 | City of Tustin, *Architectural Abbreviations and Symbols*, architectural drawing set. [PDF](https://tustin.granicus.com/MetaViewer.php?clip_id=1672&meta_id=111600&view_id=2) | Municipal architectural drawing set | T–Y abbreviations and expansions. | Supports recorded usage in an architectural drawing set; project-specific context applies. |
 | ARC-SRC-014 | City of Berkeley, *Children's Story Time — Construction Document Set*, architectural abbreviations sheet (2023). [PDF](https://berkeleyca.gov/sites/default/files/documents/230302_BPL_Children%27s%20Story%20Time_Construction%20Document%20Set%20%281%29.pdf) | Municipal construction drawing set | T–Z abbreviations and expansions. | Supports recorded usage in a project drawing schedule; not a universal standard. |
+
+### Additional Technical Reference Sources
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-025 | City of San Diego, *Citywide Computer Aided Design and Drafting (CADD) Standards*, 2018 Edition, Figure 2-1 Standard Abbreviations (T–Z). [PDF](https://www.sandiego.gov/sites/default/files/city_computer_aided_design_and_drafting_cadd_standards_2018_edition.pdf) | Municipal CADD standard | T = Top / Toilet; TEMP = Temperature / Temporary. | Confirms these meanings in the City's standard abbreviation schedule; not a universal definition. |
+| ARC-SRC-026 | NORR Architects & Engineers Limited, *65 Dundas East — Architectural Drawing Abbreviations*, City of Toronto project drawing set, issued 25 August 2022. [PDF](https://www.toronto.ca/wp-content/uploads/2024/02/8be9-Appendix-1-ONBL22-0112-65-Dundas-StCOA-Set220826.pdf) | Municipal project architectural drawing set | W = Width; WC = Wall Covering. | Confirms the recorded meanings in this specific architectural drawing schedule; project-specific usage applies. |
 
 ### Verification Status Summary
 
