@@ -193,10 +193,10 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Full Form:** Vertical
 - **Myanmar Technical Meaning:** ဒေါင်လိုက်
 - **Discipline / Context:** Architecture; dimensions, orientation, elevations and construction details.
-- **Technical Definition:** Describes a direction or orientation aligned with the vertical reference direction.
-- **Context Note:** The reference direction and datum should be clear from the drawing view and project coordinates.
+- **Technical Definition:** A direction or orientation perpendicular to the horizontal plane, generally aligned with the local direction of gravity (the plumb line). In construction, a vertical element or dimension extends upward or downward relative to the local horizontal reference and is used to describe heights, levels and upright alignment.
+- **Context Note:** Confirm the reference plane, local datum and permitted tolerance. Vertical is not necessarily perpendicular to a sloping or irregular surface, and the vertical direction is not identical to a line normal to every surface. For setting-out and surveying, vertical is referenced to the local gravity direction; verify plumbness and verticality using the specified instrument and tolerance.
 - **Verification Status:** VERIFIED
-- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014; ARC-SRC-027.
+- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014; ARC-SRC-027; ARC-SRC-194; ARC-SRC-195.
 
 ### ARC-ABBR-219 — VIF
 - **Full Form:** Verify In Field
