@@ -147,10 +147,10 @@ The entries below are compiled from actual architectural/construction drawing sc
 - **Full Form:** Bottom Of
 - **Myanmar Technical Meaning:** …၏ အောက်ခြေအဆင့် / အောက်ဘက်
 - **Discipline / Context:** Architecture; structural and construction drawings; level and component annotations.
-- **Technical Definition:** A positional notation identifying the bottom face, underside or lower elevation of the element named after the abbreviation. It is used to communicate the location of an element’s lower boundary or reference level.
+- **Technical Definition:** A positional notation identifying the bottom face, underside or lower elevation of the element named after the abbreviation. It specifies the lower boundary or reference level of that element; for example, B/O beam identifies the beam soffit, while B/O slab identifies the underside of the slab. The actual elevation or dimension must be read with its stated datum and referenced element.
 - **Context Note:** Examples include B/O beam or B/O slab. Confirm the referenced element, dimension point and project level datum. B/O is context-sensitive and may also mean “By Others” in other project drawing sets; check the specific drawing legend and note.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001; ARC-SRC-002; ARC-SRC-084.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-002; ARC-SRC-084; ARC-SRC-128; ARC-SRC-129.
 
 ### ARC-ABBR-014 — BD
 
@@ -491,6 +491,8 @@ The following records support the entries in this batch. These are project-docum
 | ARC-SRC-125 | American Institute of Architects (AIA), *Definitions for Building Performance*, entry “Curtain wall”. [AIA technical resource](https://www.aia.org/resource-center/definitions-building-performance) | Professional architectural technical guidance | CW — Curtain Wall (ARC-ABBR-035). | Describes a curtain wall as an external glazing system that separates the exterior from the interior and transfers wind and gravity loads back to the main structural frame; supports the enclosure and load-transfer functions. |
 | ARC-SRC-126 | City of Surrey, British Columbia, *Structural Drawings — Drawing Abbreviations*, tender document, 2022. [Public project PDF](https://www.surrey.ca/sites/default/files/media/tender_docs/Structural.pdf) | Municipal structural construction drawing abbreviation schedule | CW — Complete With / Connect With (ARC-ABBR-036). | The abbreviation schedule explicitly lists CW as “Complete With, Connect With”; provides project-drawing evidence of the notation and its context-sensitive usage. |
 | ARC-SRC-127 | Silver Birch Contracting, *Combined Construction Drawings*, general notes and abbreviations. [Project drawing PDF](https://www.silverbirchcontracting.net/linked/combined_540_36x24.pdf) | Construction drawing abbreviation schedule | CW — Complete With / Connect With (ARC-ABBR-036). | Lists CW as “Complete With, Connect With” in the construction drawing abbreviations; corroborates the use of CW in specification and drawing notes. |
+| ARC-SRC-128 | International Organization for Standardization (ISO), *EN ISO 7519:2024 — Technical product documentation (TPD): Construction documentation — General principles of presentation for general arrangement and assembly drawings*, Clauses 4.6–4.7. [Standard reference](https://www.iteh.in/catalog/standards/cen/9d42bf8b-29d2-417d-be84-1a1441cc7d62/en-iso-7519-2024) | International Standard for construction drawing presentation | B/O — Bottom Of (ARC-ABBR-013). | Requires drawing dimensions and notations to identify structural or finished dimensions and calls for a datum and coordinates; supports interpreting a positional notation against the identified element and drawing datum rather than as a standalone elevation.
+| ARC-SRC-129 | Building and Construction Authority (BCA), Singapore, *Structural Plans*, structural drawing example and reinforcement-layering tags, Sections 6.2–6.4. [Official government PDF](https://file.go.gov.sg/tips-fr-str-desg.pdf) | Government structural drawing example and technical drawing guidance | B/O — Bottom Of (ARC-ABBR-013). | Shows upper and lower reinforcement layers separately as T1/T2 and B1/B2, and identifies structural levels and beam/slab notation; provides technical drawing context for lower-face and lower-layer references. |
 
 ### Verification Status Summary
 
