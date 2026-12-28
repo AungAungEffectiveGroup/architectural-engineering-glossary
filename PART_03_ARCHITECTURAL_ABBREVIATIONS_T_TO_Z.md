@@ -151,7 +151,7 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Discipline / Context:** Architecture; plans, sections, details and construction notes.
 - **Technical Definition:** A notation indicating that the illustrated detail or condition is representative and applies to other similar locations or elements as identified.
 - **Context Note:** Typical does not mean every condition is identical. Check for stated exceptions, dimensions and project-specific differences.
-- **Verification Status:** PARTIALLY VERIFIED
+- **Verification Status:** VERIFIED
 - **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014; ARC-SRC-027.
 
 ---
@@ -508,6 +508,9 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 
 | ARC-SRC-185 | Telecommunications Industry Association (TIA), *ANSI/TIA-570-E — Residential Telecommunications Infrastructure Standard*, scope and applications. [Official TIA announcement](https://tiaonline.org/standardannouncement/tia-publishes-new-standard-ansi-tia-570-e-residential-telecommunications-infrastructure-standard/) | Telecommunications infrastructure standard | TV — Television (ARC-ABBR-213). | States that residential telecommunications cabling supports voice, data, video, security, audio and control systems, and covers the related pathways, spaces and cabling; supports the use of TV as a video-service provision within structured building infrastructure.
 | ARC-SRC-186 | Leviton, *Basic Residential Installer Guide*, Section 6.3.2, “Video Cable for CATV, TV, DSS, and Video Monitoring”. [Manufacturer technical guide PDF](https://leviton.com/content/dam/leviton/network-solutions/product_documents/brochure/Leviton-Basic-Residential-Installer-Guide.pdf) | Telecommunications and structured-cabling manufacturer guidance | TV — Television (ARC-ABBR-213). | Identifies coaxial cabling and associated connectors as a common medium for distributing broadcast and cable television and satellite services to building outlets; supports the outlet and signal-cabling context. |
+
+| ARC-SRC-187 | City and County of San Francisco, *2455 Harrison Street — Construction Documents*, General Notes, Section B, “Definitions”. [Official city permit document](https://media.api.sf.gov/documents/Item_5A_and_5B_Appeal_Nos._23-026_and_23-027__2455_Harrison_Street.pdf) | Municipal construction-document definition | TYP — Typical (ARC-ABBR-214). | States that TYPICAL/TYP indicates that the identical complete system is to be provided for each occurrence of the noted condition; directly supports the representative-application meaning.
+| ARC-SRC-188 | City of Berkeley, *1581 Le Roy Avenue — Landscape Permit Drawings*, General Notes, Note 2. [Official city planning document](https://berkeleyca.gov/sites/default/files/documents/2022-11-03_LPC_Item%207_with%20attacments_1581%20Le%20Roy.pdf) | Municipal construction drawing general notes | TYP — Typical (ARC-ABBR-214). | Defines TYP as a condition representative for similar conditions throughout unless otherwise noted and states that typical details are generally keyed only once; supports the context note on application and exceptions. |
 
 ### Verification Status Summary
 
