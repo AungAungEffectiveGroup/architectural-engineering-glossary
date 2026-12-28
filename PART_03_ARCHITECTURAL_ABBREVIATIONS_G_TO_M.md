@@ -256,11 +256,11 @@ The entries below are compiled from architectural drawing schedules and recognis
 ### ARC-ABBR-098 — HTG
 - **Full Form:** Heating
 - **Myanmar Technical Meaning:** အပူပေးခြင်း / အပူပေးစနစ်
-- **Discipline / Context:** Architecture; Mechanical and Building Services coordination; equipment and room schedules.
-- **Technical Definition:** A designation referring to the provision of heat to a building space or to the heating function of a building services system.
-- **Context Note:** The abbreviation does not identify the heat source, system type or design capacity. Refer to the mechanical drawings and specifications.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-033; ARC-SRC-035.
+- **Discipline / Context:** Architecture; Mechanical Engineering; building-services coordination, equipment schedules and room-condition requirements.
+- **Technical Definition:** The process of adding heat energy to raise the temperature of a space, material or fluid, or the building-services function/system that transfers heat from an energy source through a distribution arrangement to the spaces or fluids to be heated.
+- **Context Note:** HTG may refer to the heating function, a heating system or heating equipment, depending on the drawing and schedule. The abbreviation does not identify the heat source, energy carrier, system arrangement, heat emitter, control strategy, design capacity or efficiency. Confirm whether the project uses electric, hydronic, steam, warm-air, radiant, district or another heating system from the mechanical drawings, equipment schedules and specifications.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-033; ARC-SRC-035; ARC-SRC-256; ARC-SRC-257.
 
 ### ARC-ABBR-099 — HVAC
 - **Full Form:** Heating, Ventilation and Air Conditioning
@@ -932,6 +932,13 @@ The entries below are compiled from architectural drawing schedules and recognis
 |---|---|---|---|---|
 | ARC-SRC-254 | US Department of Justice, *2010 ADA Standards for Accessible Design*, Section 505, “Handrails”. [Official ADA standard](https://www.ada.gov/regs2010/2010ADAStandards/) | Federal accessibility standard | HR — Handrail (ARC-ABBR-096). | Specifies handrails along stairs and ramps, including gripping surfaces, height, continuity, extensions, clearance and structural strength; supports the technical definition and installation context. |
 | ARC-SRC-255 | Building and Construction Authority (BCA), Singapore, *Code on Accessibility in the Built Environment 2025*, Clauses 4.2 and 4.3, “Handrails”. [Official BCA publication](https://file.go.gov.sg/bca-coa2025.pdf) | Singapore government accessibility code | HR — Handrail (ARC-ABBR-096). | Specifies the provision, location, continuity, height, profile, clearance and extensions of handrails on accessible routes, ramps and stairs; supports the technical definition and code-dependent requirements. |
+
+### Additional Technical Reference Sources
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-256 | American Society of Heating, Refrigerating and Air-Conditioning Engineers (ASHRAE), *ASHRAE Terminology*, entries “Heating” and “Heating System”. [Official ASHRAE terminology database](https://terminology.ashrae.org/?term=heating) | Professional engineering terminology database | HTG — Heating (ARC-ABBR-098). | Defines heating as the process of adding heat energy to cause a rise in temperature or transfer sensible heat into latent heat, and defines a heating system as one transferring heat from an energy source through a distribution network to spaces; directly supports the technical definition. |
+| ARC-SRC-257 | American Society of Heating, Refrigerating and Air-Conditioning Engineers (ASHRAE), *2024 ASHRAE Handbook — HVAC Systems and Equipment*, Chapters 32–36, “Heating Equipment and Heat-Distributing Units”. [Official ASHRAE handbook page](https://www.ashrae.org/technical-resources/ashrae-handbook) | Professional HVAC engineering handbook | HTG — Heating (ARC-ABBR-098). | Describes the range of building heating systems and equipment, including boilers, furnaces, electric heating, hydronic heat-distributing units and radiators; supports the need to identify system type and heat source separately. |
 
 ### Verification Status Summary
 
