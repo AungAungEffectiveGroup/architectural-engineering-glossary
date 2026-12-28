@@ -305,8 +305,8 @@ The entries below are compiled from actual architectural/construction drawing sc
 - **Discipline / Context:** Architecture; site works; fencing and boundary details.
 - **Technical Definition:** A wire-mesh fencing system formed by interwoven metal wires in a repeating diamond pattern, commonly used for boundary and security fencing.
 - **Context Note:** CL may also mean Centre Line. These meanings must remain separate and be interpreted from the drawing context.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-003.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-003; ARC-SRC-042
 
 ### ARC-ABBR-027 — CLG
 
