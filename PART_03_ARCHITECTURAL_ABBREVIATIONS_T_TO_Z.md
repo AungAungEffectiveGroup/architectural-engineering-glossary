@@ -195,7 +195,7 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Discipline / Context:** Architecture; dimensions, orientation, elevations and construction details.
 - **Technical Definition:** Describes a direction or orientation aligned with the vertical reference direction.
 - **Context Note:** The reference direction and datum should be clear from the drawing view and project coordinates.
-- **Verification Status:** PARTIALLY VERIFIED
+- **Verification Status:** VERIFIED
 - **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014; ARC-SRC-027.
 
 ### ARC-ABBR-219 — VIF
@@ -516,6 +516,9 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 | ARC-SRC-190 | Portland Bolt, *What is the Meaning of U.N.O.?*, technical FAQ, updated 20 November 2023. [Technical explanation](https://www.portlandbolt.com/technical/faqs/what-is-the-meaning-of-u-n-o/) | Structural fastener and construction-industry technical guidance | UON — Unless Otherwise Noted (ARC-ABBR-215). | Explains that UON is commonly used as the equivalent of UNO and that such a note establishes a default requirement subject to specific exceptions in the construction drawings; supports the context note. |
 
 | ARC-SRC-191 | University of Florida, *Lakeside Lintel Replacement — General Notes, Symbol Legend and Abbreviations*, Sheet G001. [Official university construction bid documents](https://procurement.ufl.edu/wp-content/uploads/2023/03/ITB23KO-128_Bid_Docs.pdf) | University construction drawing abbreviation schedule | UNO — Unless Noted Otherwise (ARC-ABBR-216). | Explicitly lists UNO as “Unless Noted Otherwise” in the drawing abbreviation schedule and uses it in general drawing notes to establish a default condition; supports the expansion and context note. |
+
+| ARC-SRC-194 | Wyoming Department of Transportation, *Survey Manual*, Section III, “Measurements and Errors”, Section 1, “Horizontal and Vertical Planes”. [Official WYDOT manual PDF](https://dot.state.wy.us/files/live/sites/wydot/files/shared/Highway_Development/Surveys/Survey%20Manual/Section%20III%20-%20Measurements%20and%20Errors.pdf) | Government surveying technical manual | VERT — Vertical (ARC-ABBR-218). | Defines the vertical axis (plumb line) as parallel to the direction of gravity and the vertical plane as perpendicular to the horizontal plane; directly supports the technical definition and surveying context.
+| ARC-SRC-195 | Cambridge University Press, *Cambridge Dictionary*, entry “Vertically”. [Cambridge dictionary](https://dictionary.cambridge.org/dictionary/english/vertically) | Authoritative English-language dictionary | VERT — Vertical (ARC-ABBR-218). | Defines vertically as straight up or at an angle of 90° to a horizontal surface or line; supports the general orientation meaning. |
 
 ### Verification Status Summary
 
