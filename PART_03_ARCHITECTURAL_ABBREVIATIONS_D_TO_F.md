@@ -246,11 +246,11 @@
 ### ARC-ABBR-062 — FD
 - **Full Form:** Floor Drain
 - **Myanmar Technical Meaning:** ကြမ်းခင်းပေါ်ရှိ ရေကို စုဆောင်းထုတ်ပေးသော ရေထွက်ပေါက်
-- **Discipline / Context:** Architecture; plumbing and drainage coordination; wet-area layouts.
-- **Technical Definition:** A drainage fitting installed at floor level to collect water from the floor surface and convey it to a drainage pipe system.
-- **Context Note:** Confirm grate type, trap, waterproofing interface, outlet size and floor falls from the plumbing and architectural details.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001.
+- **Discipline / Context:** Architecture; plumbing and drainage coordination; wet-area layouts, plant rooms and service spaces.
+- **Technical Definition:** A plumbing fixture or drainage fitting set into a floor, normally with a floor-level grate or strainer, that collects water from the floor surface and discharges it into the building drainage system. It is commonly used to remove wastewater from floor cleaning and to collect accidental spills or leakage.
+- **Context Note:** Confirm whether the specified floor drain includes an integral trap or connects to a separate floor trap, and check the grate or strainer, trap seal, outlet size, drainage connection, waterproofing interface, floor falls and maintenance access from the plumbing and architectural details. Terminology and the distinction between a floor drain, floor waste and floor trap vary by jurisdiction.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-178; ARC-SRC-179.
 
 ### ARC-ABBR-063 — FDN
 - **Full Form:** Foundation
@@ -445,6 +445,8 @@
 | ARC-SRC-175 | Altro, *General Sheet Vinyl Installation Procedures*, Section 7.6, “Flash Coving”. [Manufacturer technical guide](https://www.altro.com/getmedia/e7baddae-a09e-4866-9414-ebd6a0e637cd/Chapter-7-General-sheet-vinyl-installation-procedures.pdf) | Resilient flooring manufacturer installation guidance | FC — Flash Cove (ARC-ABBR-061). | Describes flash coving using a cove stick and cap strip, with sheet flooring continued up the wall and secured into the cap; supports the construction and installation detail. |
 | ARC-SRC-176 | Forbo Flooring Systems, *Flash Coving Vinyl Products*, Version 2.10, June 2025. [Manufacturer technical guide](https://forbo.blob.core.windows.net/forbodocuments/3403ba89-9b2f-4ea4-a602-fc52dbbe23e2/IG%20Flash%20Coving%20Vinyl%20Products%20v2.10.pdf) | Resilient flooring manufacturer installation guidance | FC — Flash Cove (ARC-ABBR-061). | Defines flash coving as the extension of vinyl sheet flooring up the wall, typically using a cove stick to support the curve and a cove cap to finish the upper edge; supports the integral wall-base description. |
 | ARC-SRC-177 | TOLI North America, *Commercial Sheet Flooring Installation Guide*, July 2025, “Flash Cove Installation”. [Manufacturer technical guide](https://toli-na.com/wp-content/uploads/2025/03/TOLI-Sheet-Flooring-Installation-Guide-0725.pdf) | Resilient flooring manufacturer installation guidance | FC — Flash Cove (ARC-ABBR-061). | Describes resilient sheet flooring extended up the wall to form an integral wall base, supported by cove stick and cove cap, with heat-welded corner seams; corroborates the technical definition and installation context. |
+| ARC-SRC-178 | New York City Department of Buildings, *2022 Plumbing Code*, Chapter 2, Definitions, “Floor Drain”. [Official code PDF](https://www.nyc.gov/assets/buildings/apps/pdf_viewer/viewer.html?file=2022PC_Chapter2_DefinitionsWBwm.pdf&section=conscode_2022) | Municipal plumbing code | FD — Floor Drain (ARC-ABBR-062). | Defines a floor drain as a fixture set into a floor and used to drain water into a plumbing drainage system; directly supports the core definition. |
+| ARC-SRC-179 | Louisiana State Plumbing Code, *Louisiana Administrative Code, Title 51, Part XIV*, Section 203, “Floor Drain”. [Official state regulation reference](https://www.law.cornell.edu/regulations/louisiana/La-Admin-Code-tit-51-SS-XIV-203) | State plumbing regulation | FD — Floor Drain (ARC-ABBR-062). | Defines a floor drain as a plumbing fixture recessed in the floor with a floor-level strainer for collecting and disposing of wastewater from floor cleaning and accidental spillage; supports the typical function and application. |
 
 ### Verification Status Summary
 
