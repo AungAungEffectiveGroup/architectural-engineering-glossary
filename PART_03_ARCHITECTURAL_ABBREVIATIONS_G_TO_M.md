@@ -157,11 +157,11 @@ The entries below are compiled from architectural drawing schedules and recognis
 ### ARC-ABBR-087 — HB
 - **Full Form:** Hose Bibb
 - **Myanmar Technical Meaning:** ရေပိုက်ချိတ်ဆက်၍ ရေထုတ်ယူနိုင်သော နံရံ သို့မဟုတ် ပြင်ပရေဘုံဘိုင်
-- **Discipline / Context:** Architecture; external elevations, site and plumbing coordination drawings.
-- **Technical Definition:** A water outlet fitting, commonly installed on an external wall, to which a hose can be connected.
-- **Context Note:** Exact fitting type, frost protection, backflow protection and location depend on local requirements and the plumbing specification.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006; ARC-SRC-032; ARC-SRC-027.
+- **Discipline / Context:** Architecture; external elevations, site layouts, service areas and plumbing coordination drawings.
+- **Technical Definition:** A valved plumbing outlet fitting, commonly installed on an external wall or at a service location, with a hose-threaded outlet to which a garden or service hose can be connected. It is used to draw water from the building's water-supply system for external cleaning, irrigation or maintenance.
+- **Context Note:** Hose bibbs may be known as hose taps, sillcocks or wall hydrants, depending on the product and region. Confirm the valve type, outlet thread, pressure rating, material, operating key, wall flange, drainage provisions and location from the plumbing specification. A hose-connection vacuum breaker or other backflow-prevention device may be required to protect potable water; frost-resistant or frost-proof construction is a separate feature required only where climate and local codes demand it.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006; ARC-SRC-032; ARC-SRC-027; ARC-SRC-233; ARC-SRC-234; ARC-SRC-235.
 
 ### ARC-ABBR-088 — HC
 - **Full Form:** Hollow Core
@@ -864,6 +864,14 @@ The entries below are compiled from architectural drawing schedules and recognis
 | ARC-SRC-228 | US Geological Survey (USGS), *Mineral Commodity Summaries 2026 — Gypsum*, 2026, “Description and Uses”. [Official USGS publication](https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-gypsum.pdf) | Government mineral and materials reference | GYP — Gypsum (ARC-ABBR-085). | Identifies gypsum as calcium sulphate dihydrate and describes its use as a raw material for plaster, wallboard and other building products; supports the mineral definition and construction applications. |
 | ARC-SRC-229 | ASTM International, *ASTM C11-23 — Standard Terminology Relating to Gypsum and Related Building Materials*, 2023. [ASTM terminology reference](https://store.astm.org/c0011-23.html) | Consensus building-material terminology standard | GYP — Gypsum (ARC-ABBR-085). | Defines gypsum and related gypsum-based building-material terms, including gypsum plaster and gypsum board; supports the distinction between the raw material and manufactured products. |
 | ARC-SRC-230 | ASTM International, *ASTM C28/C28M-22 — Standard Specification for Gypsum Plasters*, 2022. [Official ASTM standard page](https://store.astm.org/c0028_c0028m-22.html) | Consensus building-material product standard | GYP — Gypsum (ARC-ABBR-085). | Specifies gypsum plasters and related gypsum-based materials used for interior plastering; supports the use of gypsum as a processed material for building finishes. |
+
+### Additional Technical Reference Sources
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-233 | ASME, *ASME A112.18.1/CSA B125.1-2024 — Plumbing Supply Fittings*, Scope and hose-bibb provisions. [Official ASME standard page](https://www.asme.org/codes-standards/find-codes-standards/a112-18-1-csa-b125-1-plumbing-supply-fittings) | Plumbing supply fitting standard | HB — Hose Bibb (ARC-ABBR-087). | Covers plumbing supply fittings, including hose-bibb/sediment-faucet types, and specifies their material, connections and performance; supports the fitting and water-supply outlet definition. |
+| ARC-SRC-234 | American Society of Sanitary Engineering (ASSE), *ASSE/ANSI 1011-2023 — Performance Requirements for Hose Connection Vacuum Breakers*. [Official ASSE standard listing](https://asse-plumbing.org/standards/product-standards/) | Plumbing backflow-prevention standard | HB — Hose Bibb (ARC-ABBR-087). | Specifies hose-connection vacuum breakers designed for installation downstream of hose bibbs, hydrants or faucets fitted with hose threads; supports the hose-threaded outlet and backflow-protection context. |
+| ARC-SRC-235 | University of Maryland, Facilities Management, *On-Call General Contractor Specifications — Division 22: Plumbing Piping*, Section 22 11 19, Clause 2.7, “Hose Bibbs”, April 2023. [University construction specification](https://facilities.umd.edu/info-resources/call-general-contractor-specs/division-22-plumbing-piping) | Institutional construction specification | HB — Hose Bibb (ARC-ABBR-087). | Specifies hose bibbs with garden-hose-thread outlets, valve body, inlet connections, pressure rating, operating key and optional/required vacuum breaker; supports the technical and installation context. |
 
 ### Verification Status Summary
 
