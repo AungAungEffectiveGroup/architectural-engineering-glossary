@@ -32,7 +32,7 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Discipline / Context:** Architecture; drawing annotations, construction details and level references.
 - **Technical Definition:** A positional designation identifying the upper side or surface of the element indicated by the drawing note.
 - **Context Note:** Do not confuse standalone T with T/O (Top Of). Confirm the exact element and level datum.
-- **Verification Status:** PARTIALLY VERIFIED
+- **Verification Status:** VERIFIED
 - **Source Record:** ARC-SRC-025.
 
 ### ARC-ABBR-240 — T
@@ -42,7 +42,7 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Discipline / Context:** Architecture; room labels, sanitary layouts and fixture schedules.
 - **Technical Definition:** A drawing designation referring to a toilet room or toilet fixture, as defined by the drawing schedule.
 - **Context Note:** The intended meaning may refer to a room or a fixture; confirm from the drawing location and schedule.
-- **Verification Status:** PARTIALLY VERIFIED
+- **Verification Status:** VERIFIED
 - **Source Record:** ARC-SRC-025.
 
 ### ARC-ABBR-204 — T&G
@@ -410,7 +410,7 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 
 | Source ID | Reference | Source Type | Relevant Use | Verification Note |
 |---|---|---|---|---|
-| ARC-SRC-025 | City of San Diego, *Citywide Computer Aided Design and Drafting (CADD) Standards*, 2018 Edition, Figure 2-1 Standard Abbreviations (T–Z). [PDF](https://www.sandiego.gov/sites/default/files/city_computer_aided_design_and_drafting_cadd_standards_2018_edition.pdf) | Municipal CADD standard | T = Top / Toilet; TEMP = Temperature / Temporary. | Confirms these meanings in the City's standard abbreviation schedule; not a universal definition. |
+| ARC-SRC-025 | City of San Diego, *Citywide Computer Aided Design and Drafting (CADD) Standards*, 2018 Edition, Figure 2-1 Standard Abbreviations (T–Z). [PDF](https://www.sandiego.gov/sites/default/files/city_computer_aided_design_and_drafting_cadd_standards_2018_edition.pdf) | Municipal CADD standard | T = Tread of Stair / Top / Toilet / Thickness; TEMP = Temperature / Temporary. | Confirms these meanings in the City's standard abbreviation schedule; not a universal definition. |
 | ARC-SRC-026 | NORR Architects & Engineers Limited, *65 Dundas East — Architectural Drawing Abbreviations*, City of Toronto project drawing set, issued 25 August 2022. [PDF](https://www.toronto.ca/wp-content/uploads/2024/02/8be9-Appendix-1-ONBL22-0112-65-Dundas-StCOA-Set220826.pdf) | Municipal project architectural drawing set | W = Width; WC = Wall Covering. | Confirms the recorded meanings in this specific architectural drawing schedule; project-specific usage applies. |
 
 ### Additional Technical Reference Source
