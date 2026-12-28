@@ -78,10 +78,10 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Full Form:** On Centre
 - **Myanmar Technical Meaning:** အလယ်ဗဟိုမျဉ်းမှ အလယ်ဗဟိုမျဉ်းအထိ တိုင်းတာသော အကွာအဝေး
 - **Discipline / Context:** Architecture; framing, stud, joist, fixing and setting-out dimensions.
-- **Technical Definition:** A spacing measurement taken from the centreline of one repeated element to the centreline of the adjacent element.
-- **Context Note:** Confirm the unit and the elements being spaced. OC spacing is not the clear gap between the elements.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-032; ARC-SRC-036.
+- **Technical Definition:** A spacing measurement taken from the centreline of one repeated element to the centreline of the next adjacent element. It establishes a regular setting-out interval for repeated components such as studs, joists, rafters, posts, fixings or other elements.
+- **Context Note:** Confirm the unit, the elements being spaced and the reference centreline of each element. OC spacing is not the clear gap between adjacent faces; the clear gap depends on the actual width of the members. Check the first-member offset and end conditions separately when setting out a layout.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-032; ARC-SRC-036; ARC-SRC-077; ARC-SRC-078.
 
 ### ARC-ABBR-152 — OD
 - **Full Form:** Outside Diameter
@@ -636,6 +636,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 | ARC-SRC-074 | International Organization for Standardization (ISO), *ISO 128-1:2020 — Technical Product Documentation (TPD): General Principles of Representation, Part 1: Introduction and Fundamental Requirements*, Clause 5. [Standard reference](https://cdn.standards.iteh.ai/samples/65246/e9f9e9d5609645a7ba390973a9116967/SIST-EN-ISO-128-1-2020.pdf) | International technical drawing standard | NTS — Not To Scale (ARC-ABBR-149). | Requires drawing representations to be proportional where drawn to scale, but expressly states that object dimensions shall not be determined or scaled directly from the drawing; supports the warning against scaling dimensions from NTS content.
 | ARC-SRC-075 | National Aeronautics and Space Administration (NASA), *KSC-GP-435, Volume II, Revision C — Engineering Drawing Standards Manual*, Section 2.3.3, “Not to Scale”. [Official NASA standards PDF](https://standards.nasa.gov/sites/default/files/standards/KSC/C/0/gp-435_vol_ii_rev_c.pdf) | Government engineering drawing standard | NTS — Not To Scale (ARC-ABBR-149). | Specifies how NTS is applied to an individual dimension, view, section, detail or an entire drawing, including the required placement of the notation; supports the entry's interpretation of notation scope. |
 | ARC-SRC-076 | Wiley, *An Introduction to Drawing for Interior Design*, Chapter “Dimensions”, construction drawing dimensioning conventions. [Publisher-hosted book excerpt](https://catalogimages.wiley.com/images/db/pdf/9781119622703.excerpt.pdf) | Architectural drawing and dimensioning textbook | OA — Overall (ARC-ABBR-150). | Explains that overall distances are placed farthest from the construction while specific dimensions are placed close to the relevant object; supports the use of OA for a complete external extent dimension. |
+| ARC-SRC-077 | International Code Council (ICC), *2024 International Residential Code*, Section R602.3.1, “Stud size, height and spacing”. [Official ICC code text](https://codes-conv.iccsafe.org/content/IRC2024V1.1/chapter-6-wall-construction) | Model residential building code | OC — On Centre (ARC-ABBR-151). | Uses “on center” to specify maximum spacing between wall studs, confirming the construction-layout convention for repeated framing members.
+| ARC-SRC-078 | APA — The Engineered Wood Association, *Advanced Framing*, “Advanced Framing vs. Conventional Framing”. [Official APA guidance](https://www.apawood.org/applications-systems/fully-sheathed-wall-systems/advanced-framing) | Engineered-wood and wood-framing technical guidance | OC — On Centre (ARC-ABBR-151). | Describes conventional framing studs spaced 16 inches on centre and advanced framing studs spaced 24 inches on centre; supports the practical use of OC as a repeated-member spacing convention. |
 
 ### Verification Status Summary
 
