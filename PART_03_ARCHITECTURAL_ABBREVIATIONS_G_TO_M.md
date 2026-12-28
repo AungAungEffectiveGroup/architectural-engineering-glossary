@@ -77,12 +77,12 @@ The entries below are compiled from architectural drawing schedules and recognis
 
 ### ARC-ABBR-080 — GFRC
 - **Full Form:** Glass Fibre Reinforced Concrete
-- **Myanmar Technical Meaning:** ဖန်မျှင်ဖြင့် အားဖြည့်ထားသော ကွန်ကရစ်ပစ္စည်း
-- **Discipline / Context:** Architecture; façade, cladding, decorative panels and precast components.
-- **Technical Definition:** A cement-based composite in which glass fibres are incorporated as reinforcement to improve tensile and flexural performance and enable relatively thin architectural components.
-- **Context Note:** Product composition, fibre type, performance and testing requirements depend on the applicable product specification. Some North American sources use the spelling “Glass Fiber Reinforced Concrete”; this book follows the project's British English convention.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-027.
+- **Myanmar Technical Meaning:** Glass Fibre အမျှင်များဖြင့် အားဖြည့်ထားသော ကွန်ကရစ်ပစ္စည်း
+- **Discipline / Context:** Architecture; façade cladding, architectural precast, decorative panels, column covers, cornices and lightweight architectural components.
+- **Technical Definition:** A cementitious composite in which alkali-resistant glass fibres are incorporated into a cementitious matrix, typically comprising cement, fine aggregate, water and selected admixtures or polymers. The fibres provide reinforcement and enable the manufacture of relatively thin, lightweight architectural components, commonly by spray-up or premix processes.
+- **Context Note:** GFRC products are often used as non-loadbearing architectural cladding or decorative components, but the abbreviation alone does not establish their structural role. Specify the product type, fibre type and content, matrix, panel thickness, curing, dimensional tolerances, surface finish, support frame, anchors, connections, testing and design responsibilities. Do not confuse GFRC with GFRP (glass-fibre-reinforced polymer) or with conventional steel-reinforced concrete. Some North American sources use the spelling “Glass Fiber Reinforced Concrete”; this book follows the project's British English convention.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-027; ARC-SRC-214; ARC-SRC-215; ARC-SRC-216.
 
 ### ARC-ABBR-081 — GL
 - **Full Form:** Glass / Glazing
@@ -817,6 +817,14 @@ The entries below are compiled from architectural drawing schedules and recognis
 |---|---|---|---|---|
 | ARC-SRC-212 | US Army Engineer Research and Development Center (ERDC), *A/E/C Graphics Standard: Release 2.0*, ERDC/ITL TR-12-1, Section 5.1.1, “General Notes”. [Official government technical report](https://www.wbdg.org/FFC/AECCAD/ERDCITL_TR-12-1_r2.pdf) | Government architectural/engineering drawing standard | GEN — General (ARC-ABBR-079). | Defines general notes as notes with universal application to contract work on all drawings or to all work on specific drawings; distinguishes project-wide and discipline-specific general notes. |
 | ARC-SRC-213 | National Institute of Building Sciences (NIBS), *United States National CAD Standard, Version 4.0*, Uniform Drawing System, Section 07.1, “General Notes”. [Standard reference](https://web.itu.edu.tr/~yamanhak/ders/mcs/U_S_N_C_S-v4.pdf) | National construction-documentation standard | GEN — General (ARC-ABBR-079). | Describes general notes as applying to the entire work and discipline-specific general notes as applying to the relevant discipline's drawings; supports the scope distinction in the context note. |
+
+### Additional Technical Reference Sources
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-214 | Precast/Prestressed Concrete Institute (PCI), *MNL-130 — Manual for Quality Control for Plants and Production of Glass Fiber-Reinforced Concrete Products*, current edition; PCI GFRC product overview. [Official PCI resource](https://pci.org/PCI/PCI-Certification/PCI_Plant_Certification.aspx) | Precast concrete industry quality-control manual and certification guidance | GFRC — Glass Fibre Reinforced Concrete (ARC-ABBR-080). | Describes GFRC architectural products as cement/sand slurry reinforced with glass fibre and identifies typical products such as cladding panels and architectural shapes; supports the material and application description. |
+| ARC-SRC-215 | American Concrete Institute (ACI), *ACI PRC-549.5-16 — Report on Spray-up and Continuous Strand Glass Fiber-Reinforced Concrete (GFRC)*, Chapter 1, “Introduction and Scope”. [Official ACI preview](https://www.concrete.org/Portals/0/Files/PDF/Previews/549_5R-16_PREVIEW.pdf) | ACI technical report | GFRC — Glass Fibre Reinforced Concrete (ARC-ABBR-080). | Defines GFRC as a composite of alkali-resistant glass fibres embedded in a cementitious mixture, which may be paste, mortar or concrete, and describes premix, spray-up, continuous-strand and textile reinforcement processes. |
+| ARC-SRC-216 | Glassfibre Reinforced Concrete Association (GRCA), *Specification for the Manufacture, Curing & Testing of Glassfibre Reinforced Concrete (GRC) Products*, 2016, Sections 2.1–2.5, “Constituent Materials”. [Industry specification](https://static1.squarespace.com/static/66f0e0286c70c3473a0f46c7/t/67a171d5df280d190441a640/1740371406538/GRCA-Specification.pdf) | International GRC industry specification | GFRC — Glass Fibre Reinforced Concrete (ARC-ABBR-080). | Specifies alkali-resistant glass fibre, cement, fine aggregate, water, polymers and admixtures as constituent materials and requires AR glass fibre suitable for the alkaline cement environment; supports the material composition and specification context. |
 
 ### Verification Status Summary
 
