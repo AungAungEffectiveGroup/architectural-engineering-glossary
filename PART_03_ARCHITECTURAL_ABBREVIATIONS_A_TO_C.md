@@ -166,11 +166,11 @@ The entries below are compiled from actual architectural/construction drawing sc
 
 - **Full Form:** Building
 - **Myanmar Technical Meaning:** အဆောက်အအုံ
-- **Discipline / Context:** Architecture; site plans, drawing notes and project documentation.
-- **Technical Definition:** A shortened designation referring to a building or building-related element, area or document.
-- **Context Note:** The abbreviation may form part of a longer label, such as BLDG SECTION or BLDG CODE.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001; ARC-SRC-002.
+- **Discipline / Context:** Architecture; site plans, building plans, drawing notes, schedules and project documentation.
+- **Technical Definition:** A shortened designation referring to a building. In the International Building Code, a building is defined as a structure used or intended for supporting or sheltering a use or occupancy.
+- **Context Note:** The abbreviation may form part of a longer label, such as BLDG SECTION, BLDG CODE or BLDG AREA. The legal definition and scope of “building” can vary between jurisdictions; apply the governing legislation and project context.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-002; ARC-SRC-087; ARC-SRC-088.
 
 ### ARC-ABBR-016 — BLK
 
@@ -452,6 +452,8 @@ The following records support the entries in this batch. These are project-docum
 | ARC-SRC-084 | City of Cambridge, Massachusetts, *Standards, General Notes & Abbreviations*, project drawing set, abbreviation schedule. [PDF](https://www.cambridgema.gov/-/media/files/inspectionalservicesdepartment/bzadocuments/33gorestbza106913documents1.pdf) | Municipal project drawing abbreviation schedule | B/O — Bottom Of (ARC-ABBR-013); alternative drawing usage. | The schedule distinguishes BO = “Bottom Of” from B/O = “By Others”, demonstrating that the slash form is project-context-sensitive and must be checked against the drawing's own legend. |
 | ARC-SRC-085 | ASTM International, *ASTM C1396/C1396M-24: Standard Specification for Gypsum Board*. [Standard page](https://store.astm.org/c1396_c1396m-24.html) | Consensus building-material product standard | BD — Board (ARC-ABBR-014). | Covers multiple gypsum-board product forms for walls, ceilings, partitions, sheathing and related construction uses; demonstrates that “board” is a product family with different types and intended applications. |
 | ARC-SRC-086 | ASTM International, *ASTM C11-23: Terminology Relating to Gypsum and Related Building Materials*. [Reference](https://standards.iteh.ai/catalog/standards/astm/2b7ce517-012e-4fd5-8a9e-47f3f3f93a14/astm-c11-23) | Consensus technical terminology | BD — Board (ARC-ABBR-014). | Defines gypsum board as a generic family of sheet products consisting primarily of a gypsum core with paper surfacing; supports the sheet-product description while illustrating why the specific board type must be stated. |
+| ARC-SRC-087 | Building and Construction Authority / Singapore Statutes Online, *Building Control Act 1989*, Section 2, Interpretation, current version in force from 1 July 2026. [Legislation](https://sso.agc.gov.sg/Act/BCA1989?ViewType=Pdf&_=20261109154730) | Singapore primary legislation | BLDG — Building (ARC-ABBR-015). | Defines “building” broadly to include permanent or temporary buildings and structures, with specified examples; demonstrates that the legal scope of the term depends on jurisdiction. |
+| ARC-SRC-088 | International Code Council (ICC), *2024 International Building Code*, Chapter 2, Definitions, “Building”. [ICC publication page](https://shop.iccsafe.org/2024-international-building-coder.html) | Model building code | BLDG — Building (ARC-ABBR-015). | Uses the definition “any structure used or intended for supporting or sheltering any use or occupancy”; supports the technical definition while remaining subject to adoption and local amendments. |
 
 ### Verification Status Summary
 
