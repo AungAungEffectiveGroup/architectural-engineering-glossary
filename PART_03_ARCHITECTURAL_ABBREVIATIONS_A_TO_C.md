@@ -273,8 +273,8 @@ The entries below are compiled from actual architectural/construction drawing sc
 - **Discipline / Context:** Architecture; concrete, masonry and finish details.
 - **Technical Definition:** A deliberately formed, tooled or saw-cut joint that creates a weakened plane or defined separation to help control the location of shrinkage-related cracking in a material.
 - **Context Note:** A control joint is not automatically equivalent to an expansion joint or movement joint. Joint function and detailing depend on the material and design.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001; ARC-SRC-002.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-002; ARC-SRC-015
 
 ### ARC-ABBR-026 — CL
 
@@ -313,8 +313,8 @@ The entries below are compiled from actual architectural/construction drawing sc
 - **Discipline / Context:** Architecture; Civil and Structural Engineering; masonry wall construction.
 - **Technical Definition:** A factory-manufactured masonry unit made from concrete and used to construct masonry walls and other building elements.
 - **Context Note:** Unit type, dimensions, density, strength, solid or hollow configuration and fire/acoustic properties must be confirmed from the specification.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001; ARC-SRC-002.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-002; ARC-SRC-016
 
 ### ARC-ABBR-030 — COL
 
@@ -333,8 +333,8 @@ The entries below are compiled from actual architectural/construction drawing sc
 - **Discipline / Context:** Architecture; Civil and Structural Engineering; material and construction notes.
 - **Technical Definition:** A composite construction material formed by mixing cementitious binder, water and aggregates, with admixtures or supplementary materials where specified, which hardens into a solid mass.
 - **Context Note:** Concrete grade, strength class, exposure class, workability and other performance requirements must be obtained from the project specification.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001; ARC-SRC-002.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-002; ARC-SRC-016
 
 ### ARC-ABBR-032 — CONT
 
