@@ -316,13 +316,13 @@
 - **Source Record:** ARC-SRC-001; ARC-SRC-032; ARC-SRC-192; ARC-SRC-193.
 
 ### ARC-ABBR-070 — FOC
-- **Full Form:** Face of Concrete
-- **Myanmar Technical Meaning:** ကွန်ကရစ်မျက်နှာပြင်
-- **Discipline / Context:** Architecture; Structural Engineering; setting-out and dimensioning.
-- **Technical Definition:** A positional reference to the exposed or specified face of a concrete element used for alignment or dimensioning.
-- **Context Note:** Confirm whether the dimension refers to the concrete surface itself or a subsequent applied finish.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001.
+- **Full Form:** Face Of Concrete
+- **Myanmar Technical Meaning:** ကွန်ကရစ်၏ မျက်နှာပြင်
+- **Discipline / Context:** Architecture; Structural Engineering; concrete setting-out, dimensioning and construction details.
+- **Technical Definition:** A positional dimensioning reference to the specified outer or inner surface of a concrete element, such as a wall, column, beam, slab edge or foundation. It identifies the concrete face as the point from which a dimension, alignment or location is established.
+- **Context Note:** FOC normally refers to the concrete surface itself, not to plaster, render, cladding, insulation or another applied finish, unless the drawing explicitly states otherwise. Confirm which face is intended (inside, outside, top, bottom or edge) and whether the dimension is to formed concrete, a cast surface or a specified finished face. Use the relevant structural and architectural dimensioning notes.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-192; ARC-SRC-194; ARC-SRC-195.
 
 ### ARC-ABBR-071 — FOG
 - **Full Form:** Face of Glazing
@@ -461,6 +461,8 @@
 | ARC-SRC-191 | International Organization for Standardization (ISO), *ISO 4157-1:1998 — Construction Drawings: Designation Systems: Part 1, Buildings and Parts of Buildings*, Clause 7.2, “Storeys”. [Standard reference](https://ecommerce.sist.si/catalog/standards/sist/a6fa0c37-21dd-4e7a-83ce-aadf40583f74/sist-en-iso-4157-1-2002) | International construction drawing standard | FLR — Floor (ARC-ABBR-068). | Defines a storey as the space between two consecutive floor planes or between a floor plane and a roof; supports the distinction between a floor and a storey in architectural documentation. |
 | ARC-SRC-192 | Ohio Department of Natural Resources, *Glass City Metropark — Architectural Dimensioning Conventions*, Volume 2, Sheet A0.1, General Notes, Sections C–E. [Government project drawing PDF](https://dam.assets.ohio.gov/image/upload/ohiodnr.gov/documents/coastal/technical-resources/Glass%20City%20Metropark%20Vol%202%2012-23-2020.pdf) | Government architectural construction-document dimensioning notes | F/O — Face Of (ARC-ABBR-069). | Specifies that face-of dimensions are measured to the face of concrete or masonry, the face of a partition assembly or the indicated work point, and distinguishes these from face-of-finish or clear dimensions; directly supports the technical definition and context note. |
 | ARC-SRC-193 | City of North Vancouver, *452 East 1st Street — Architectural Drawings*, Drawing List and Abbreviation Schedule, 9 September 2022. [Municipal project drawing PDF](https://www.cnv.org/-/media/City-of-North-Vancouver/Documents/Major-Development/452-East-1st-Street/DPA2022-00024-452-E-1st-St-Architectural-Drawings-Revised-September-9th%2C2022.PDF) | Municipal architectural drawing abbreviation schedule | F/O — Face Of (ARC-ABBR-069). | Lists F/O as “Face Of” in the architectural drawing abbreviation schedule; independently confirms the expansion used in the project-document context. |
+| ARC-SRC-194 | Sanibel Fire & Rescue District, *Fire Station 172 — Architectural Construction Documents*, Drawing G001, “General Information and Abbreviations”, 5 January 2024. [Public project drawing PDF](https://www.sanibelfire.com/files/d6cc0d1ed/SFRD%2B%23172_BID%2BSET%2B-%2BArchitectural%2BSet_2024.01.05.pdf) | Public-sector architectural construction-document dimensioning notes | FOC — Face Of Concrete (ARC-ABBR-070). | Uses “face of concrete wall” as a defined dimension reference and illustrates dimensions taken to concrete faces; supports the concrete-face setting-out context. |
+| ARC-SRC-195 | University of California, Davis, *Research Building III — General Notes and Symbols*, Drawing G010, abbreviation schedule. [University construction drawing PDF](https://health.ucdavis.edu/media-resources/facilities/documents/pdfs/9559760/9559760-plans-researchbldg-III.pdf) | University architectural construction drawing abbreviation schedule | FOC — Face Of Concrete (ARC-ABBR-070). | Explicitly lists FOC as “Face of Concrete” in the architectural drawing abbreviation schedule; independently confirms the expansion. |
 
 ### Verification Status Summary
 
