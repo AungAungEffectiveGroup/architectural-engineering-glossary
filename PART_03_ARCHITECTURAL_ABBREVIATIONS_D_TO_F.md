@@ -325,13 +325,13 @@
 - **Source Record:** ARC-SRC-001; ARC-SRC-192; ARC-SRC-194; ARC-SRC-195.
 
 ### ARC-ABBR-071 — FOG
-- **Full Form:** Face of Glazing
-- **Myanmar Technical Meaning:** မှန်တပ်ဆင်ထားသော မျက်နှာပြင်
-- **Discipline / Context:** Architecture; façade and glazing details; setting-out.
-- **Technical Definition:** A positional reference identifying the specified face of a glazing element for dimensioning, alignment or coordination.
-- **Context Note:** The relevant glass face, datum and assembly position must be confirmed from the façade or glazing detail.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001; ARC-SRC-032.
+- **Full Form:** Face Of Glazing
+- **Myanmar Technical Meaning:** Glazing မှန်ပြား၏ သတ်မှတ်ထားသော မျက်နှာပြင်
+- **Discipline / Context:** Architecture; façade, curtain-wall, storefront and glazing dimensioning.
+- **Technical Definition:** A positional dimensioning reference to the specified face or plane of the glass or glazing infill within a window, curtain-wall or other glazed assembly. It is used to establish the position of the glazing relative to the building structure, adjacent trades or other façade components.
+- **Context Note:** FOG does not by itself identify whether the reference is to the interior or exterior face of the glass. Confirm the intended glass surface and distinguish it from the exterior face of the frame, cover cap, mullion or other framing component. The selected reference plane may differ between captured glazing and structural-silicone-glazed systems; follow the project dimensioning notes and glazing shop drawings.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-196; ARC-SRC-197.
 
 
 ### ARC-ABBR-246 — FOG
@@ -463,6 +463,8 @@
 | ARC-SRC-193 | City of North Vancouver, *452 East 1st Street — Architectural Drawings*, Drawing List and Abbreviation Schedule, 9 September 2022. [Municipal project drawing PDF](https://www.cnv.org/-/media/City-of-North-Vancouver/Documents/Major-Development/452-East-1st-Street/DPA2022-00024-452-E-1st-St-Architectural-Drawings-Revised-September-9th%2C2022.PDF) | Municipal architectural drawing abbreviation schedule | F/O — Face Of (ARC-ABBR-069). | Lists F/O as “Face Of” in the architectural drawing abbreviation schedule; independently confirms the expansion used in the project-document context. |
 | ARC-SRC-194 | Sanibel Fire & Rescue District, *Fire Station 172 — Architectural Construction Documents*, Drawing G001, “General Information and Abbreviations”, 5 January 2024. [Public project drawing PDF](https://www.sanibelfire.com/files/d6cc0d1ed/SFRD%2B%23172_BID%2BSET%2B-%2BArchitectural%2BSet_2024.01.05.pdf) | Public-sector architectural construction-document dimensioning notes | FOC — Face Of Concrete (ARC-ABBR-070). | Uses “face of concrete wall” as a defined dimension reference and illustrates dimensions taken to concrete faces; supports the concrete-face setting-out context. |
 | ARC-SRC-195 | University of California, Davis, *Research Building III — General Notes and Symbols*, Drawing G010, abbreviation schedule. [University construction drawing PDF](https://health.ucdavis.edu/media-resources/facilities/documents/pdfs/9559760/9559760-plans-researchbldg-III.pdf) | University architectural construction drawing abbreviation schedule | FOC — Face Of Concrete (ARC-ABBR-070). | Explicitly lists FOC as “Face of Concrete” in the architectural drawing abbreviation schedule; independently confirms the expansion. |
+| ARC-SRC-196 | National Glass Association (NGA), *Key Elements of Fenestration System Shop Drawings*, IN03-12, 2023, Section V, “Dimensional Control”. [Industry technical guidance](https://www.glass.org/sites/default/files/2023-01/IN03-12_2023_Key_Elements_Fenestration_System_Shop_Drawings.pdf) | Glazing and fenestration industry technical guidance | FOG — Face Of Glazing (ARC-ABBR-071). | Explains that glazing-system dimensional control may be referenced to the face of glass in structural-silicone-glazed systems or to the exterior face of cover caps/framing in captured systems; supports the distinction between glass and frame reference planes. |
+| ARC-SRC-197 | MechWorks, *Architectural Plan Legend and Notes*, Drawing A201, Architectural Plan Notes, 2024 project drawing set. [Construction drawing PDF](https://www.mechworksinc.com/frm_file/aWQ6MjIyNjd8ZmlsZW5hbWU6MjQtMjc1ODItMDJBLUVDVS1CSUQtRFdHUy5wZGY%3D) | Architectural construction drawing notes and abbreviation schedule | FOG — Face Of Glazing (ARC-ABBR-071). | Explicitly identifies FOG as Face of Glazing and specifies that dimensions are taken to the face of glazing rather than the face of the adjacent partition or framing; confirms project-drawing usage. |
 
 ### Verification Status Summary
 
