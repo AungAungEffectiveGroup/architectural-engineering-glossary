@@ -21,11 +21,11 @@ The entries below are compiled from architectural drawing schedules and recognis
 ### ARC-ABBR-075 — GA
 - **Full Form:** Gauge
 - **Myanmar Technical Meaning:** ပစ္စည်း၏ အထူ သို့မဟုတ် အရွယ်အစားကို သတ်မှတ်ဖော်ပြသော Gauge အတိုင်းအတာ
-- **Discipline / Context:** Architecture; metalwork, sheet-metal and material schedules.
-- **Technical Definition:** A designation used to express a material size or thickness according to a specified gauge system.
-- **Context Note:** Gauge-to-thickness relationships differ by material and gauge standard. Do not convert GA to a thickness without identifying the applicable system and material.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-027.
+- **Discipline / Context:** Architecture; metalwork, sheet-metal, metal cladding, light-gauge framing and material schedules.
+- **Technical Definition:** A numerical designation used in certain material-specific systems to indicate a nominal material size or thickness, particularly for sheet metal and wire. A gauge number is a reference designation rather than a direct unit of length, and its relationship to actual thickness depends on the material and the gauge system used.
+- **Context Note:** Gauge-to-thickness relationships are not universal. The same gauge number can represent different thicknesses for carbon steel, stainless steel, aluminium and other materials. Where dimensional accuracy is important, specify the actual nominal thickness in millimetres or inches, together with the material grade, applicable standard and tolerance; do not convert GA to a thickness without identifying the applicable material and gauge system.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-027; ARC-SRC-203; ARC-SRC-204.
 
 ### ARC-ABBR-076 — GALV
 - **Full Form:** Galvanised
@@ -786,6 +786,13 @@ The entries below are compiled from architectural drawing schedules and recognis
 | Source ID | Reference | Source Type | Relevant Use | Verification Note |
 |---|---|---|---|---|
 | ARC-SRC-057 | International Code Council (ICC), *2015 Michigan Building Code*, Chapter 2 — Definitions. [Reference](https://codes.iccsafe.org/content/MIBC2015P1/chapter-2-definitions) | Model building code / code definitions | Live load definition and distinction from dead load. | Defines live load as a load produced by building use and occupancy, excluding construction and environmental loads such as wind, snow, rain, earthquake and dead load. |
+
+### Additional Technical Reference Sources
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-203 | ASTM International, *ASTM A480/A480M-25b — Standard Specification for General Requirements for Flat-Rolled Stainless and Heat-Resisting Steel Plate, Sheet, and Strip*, Clause 4.1.7.1. [ASTM standard reference](https://store.astm.org/a0480_a0480m-25b.html) | Consensus material product standard | GA — Gauge (ARC-ABBR-075). | States that gauge numbers are discouraged because the term has limited usefulness and no general agreement on meaning, and requires thickness to be ordered by decimal or fractional thickness; supports the context note. |
+| ARC-SRC-204 | Metal Construction Association (MCA), *Metal Roof and Wall Systems Design Manual*, Section “Thickness Recommendations”. [Industry technical guidance](https://cdn.atas.com/wp-content/uploads/2021/03/12155703/020121-MCA-Metal-Properties.pdf) | Architectural metal construction industry technical guidance | GA — Gauge (ARC-ABBR-075). | Recommends specifying sheet-metal thickness by decimal dimension rather than gauge alone and explains that a gauge designation must be tied to the material and its controlling specification; supports the material-specific gauge definition. |
 
 ### Verification Status Summary
 
