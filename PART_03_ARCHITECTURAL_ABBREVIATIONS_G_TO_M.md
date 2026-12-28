@@ -417,11 +417,11 @@ The entries below are compiled from architectural drawing schedules and recognis
 ### ARC-ABBR-112 — KIT
 - **Full Form:** Kitchen
 - **Myanmar Technical Meaning:** မီးဖိုချောင်
-- **Discipline / Context:** Architecture; room names, floor plans and room schedules.
-- **Technical Definition:** A room or designated area intended for food preparation, cooking and associated kitchen activities.
-- **Context Note:** KIT may also be used for kitchenette in some project schedules. Confirm the room description and project legend.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006; ARC-SRC-033; ARC-SRC-034; ARC-SRC-035.
+- **Discipline / Context:** Architecture; room names, floor plans, room schedules, residential layouts and food-service planning.
+- **Technical Definition:** A room or designated area equipped or intended to be equipped for the preparation and cooking of food. A kitchen may include cooking appliances, worktops, storage, sinks and associated equipment, with the extent of the facilities depending on the building use and project requirements.
+- **Context Note:** KIT normally identifies a kitchen in a room schedule or floor plan. Some project schedules also use it for a kitchenette, which may be a smaller or more limited food-preparation area; the distinction is not universal and may be defined by local regulations or project criteria. Commercial kitchens may require dedicated mechanical exhaust, fire protection, washable finishes, floor drainage and food-hygiene provisions. Confirm the room function and required facilities from the room data sheet, equipment schedule, applicable regulations and project legend.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006; ARC-SRC-033; ARC-SRC-034; ARC-SRC-035; ARC-SRC-289; ARC-SRC-290; ARC-SRC-291.
 
 ### ARC-ABBR-113 — KO
 - **Full Form:** Knockout
@@ -1022,6 +1022,14 @@ The entries below are compiled from architectural drawing schedules and recognis
 | ARC-SRC-286 | Government of Canada, Translation Bureau, *Writing Tips Plus — Thousand, K (thousand)*. [Official language guidance](https://our-languages.canada.ca/en/writing-tips-plus/thousand-k-thousand) | Government technical writing guidance | K — Thousand (1,000) (ARC-ABBR-111). | States that capital K is sometimes used informally to represent one thousand, especially in headlines, but should not be used in formal writing; supports the restricted, informal use recorded in this entry. |
 | ARC-SRC-287 | National Institute of Standards and Technology (NIST), *Metric (SI) Prefixes*, “kilo”. [Official NIST guidance](https://www.nist.gov/pml/owm/metric-si-prefixes) | National metrology reference | K — Thousand (1,000) (ARC-ABBR-111). | Defines the SI prefix kilo with the lowercase symbol k and factor 10³; supports the distinction between informal capital K and formal SI notation. |
 | ARC-SRC-288 | European Commission, Directorate-General for Translation, *English Style Guide*, Section 7.28, “Computing”. [Official style guide](https://knowledge-centre-translation-interpretation.ec.europa.eu/sites/default/files/ckeditor5-files/styleguide_english_dgt_en.pdf) | Government technical writing and style guidance | K — Thousand (1,000) (ARC-ABBR-111). | Notes that K may represent 1,024 in computing contexts, distinguishing that usage from informal K = 1,000; supports the context warning. |
+
+### Additional Technical Reference Sources
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-289 | New York City Department of Buildings, *2022 Building Code*, Chapter 12, Section 1202.1, Definitions, “Kitchen” and “Kitchenette”. [Official code text](https://codes.iccsafe.org/content/get-pdf/7664/CHAPTER12.html) | Municipal building code | KIT — Kitchen (ARC-ABBR-112). | Defines a kitchen as a room intended, arranged, designed or used for cooking or warming food and separately defines a kitchenette as a smaller space; supports the room function and context note, subject to the local code's own area thresholds. |
+| ARC-SRC-290 | California Department of General Services, Division of the State Architect, *2022 California Building Code*, Chapter 2, Section 202, “Kitchen or Kitchenette”. [Code definition reference](https://www.corada.com/documents/2022CBCPG/chapter-2-definitions) | State building-code accessibility definition | KIT — Kitchen (ARC-ABBR-112). | Defines a kitchen or kitchenette as a room, space or area with equipment for the preparation and cooking of food; supports the general functional definition without imposing a universal minimum area. |
+| ARC-SRC-291 | Singapore Civil Defence Force (SCDF), *Fire Code 2023*, Clause 7.1.13, “Exhaust System for Kitchen”. [Official SCDF code](https://www.scdf.gov.sg/fire-safety-services-listing/fire-code-2023/table-of-content/chapter-7-mechanical-ventilation-smoke-control-systems/clause-7.1-air-conditioning-and-mechanical-ventilation-systems) | Singapore fire-safety and mechanical-ventilation code | KIT — Kitchen (ARC-ABBR-112). | Establishes dedicated mechanical exhaust requirements for commercial kitchen cooking areas and specifies exhaust hood, duct routing, fire separation and discharge provisions; supports the building-services coordination context. |
 
 ### Verification Status Summary
 
