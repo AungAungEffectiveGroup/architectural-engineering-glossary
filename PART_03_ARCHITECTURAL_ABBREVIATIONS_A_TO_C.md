@@ -305,7 +305,7 @@ The entries below are compiled from actual architectural/construction drawing sc
 - **Discipline / Context:** Architecture; site works; fencing and boundary details.
 - **Technical Definition:** A wire-mesh fencing system formed by interwoven metal wires in a repeating diamond pattern, commonly used for boundary and security fencing.
 - **Context Note:** CL may also mean Centre Line. These meanings must remain separate and be interpreted from the drawing context.
-- **Verification Status:** VERIFIED
+- **Verification Status:** PARTIALLY VERIFIED
 - **Source Record:** ARC-SRC-001; ARC-SRC-003; ARC-SRC-042
 
 ### ARC-ABBR-027 — CLG
@@ -432,7 +432,7 @@ The following records support the entries in this batch. These are project-docum
 | Source ID | Reference | Source Type | Relevant Use | Verification Note |
 |---|---|---|---|---|
 | ARC-SRC-042 | U.S. Geological Survey (USGS), *Benchmarking Benchmarks*, 11 November 2024. [Reference](https://www.usgs.gov/observatories/yvo/news/benchmarking-benchmarks) | Government surveying/geodetic reference | Benchmark definition and use as a known elevation/position reference. | Supports the technical definition of BM = Bench Mark in surveying and construction setting-out. |
-| ARC-SRC-046 | City of San Diego, *CASO University/805 — Plan Abbreviations & Symbols*, Attachment 7. [PDF](https://www.sandiego.gov/sites/default/files/2026-04/item-2-verizon-caso-university-staff-report-pc-26-011.pdf) | Public project drawing set | CL = Chain Link. | Project-specific abbreviation schedule directly lists CL as Chain Link. |
+| ARC-SRC-046 | City of San Diego, *CASO University/805 — Plan Abbreviations & Symbols*, Attachment 7. [PDF](https://www.sandiego.gov/sites/default/files/2026-04/item-2-verizon-caso-university-staff-report-pc-26-011.pdf) | Public project drawing set | CL = Chain Link. | Project-specific abbreviation schedule confirms CL = Chain Link; the technical definition and product characteristics remain subject to a technical-source check. |
 
 ### Verification Status Summary
 
