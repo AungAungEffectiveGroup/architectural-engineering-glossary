@@ -465,10 +465,10 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Full Form:** Single Swing Door
 - **Myanmar Technical Meaning:** တစ်ဖက်တည်းသို့ လှည့်ဖွင့်သည့် တံခါး
 - **Discipline / Context:** Architecture; door schedules, floor plans and door hardware coordination.
-- **Technical Definition:** A door assembly with a leaf hinged to a frame and designed to swing in one direction of operation rather than in both directions.
-- **Context Note:** Confirm the handing, swing direction and door schedule. SD also has other established meanings, including Smoke Detector and Storm Drain.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-026.
+- **Technical Definition:** A door assembly with one door leaf hinged or pivoted to a frame and arranged to swing in one direction only. The leaf rotates about its hinge or pivot axis to open and returns to the closed position within its defined swing arc; it is not arranged for double-acting movement in both directions.
+- **Context Note:** Single swing describes the door's one-direction operation and, in this schedule usage, a single-leaf arrangement. Confirm handing, inward/outward swing, active/inactive leaf where applicable, closer/hinge type, fire-rating and egress requirements from the door and hardware schedules. Distinguish this meaning from Smoke Detector and Storm Drain, which use the same abbreviation in other disciplines.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-026; ARC-SRC-143.
 
 ### ARC-ABBR-191 — SECT
 - **Full Form:** Section
@@ -709,6 +709,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 
 | ARC-SRC-141 | Singapore, *Sewerage, Drainage and Coastal Protection Act 1999*, Section 2, definitions of “stormwater” and “stormwater drainage system”. [Official Singapore Statutes Online](https://sso.agc.gov.sg/Act/SDCPA1999) | National drainage and coastal-protection legislation | SD — Storm Drain (ARC-ABBR-190). | Defines stormwater as rainwater and surface water excluding sewage, and defines a stormwater drainage system as drains for conveyance or storage of stormwater with associated structures and appurtenances; supports the stormwater/sanitary distinction and system scope.
 | ARC-SRC-142 | Georgia Department of Transportation, *Drainage Design Policy Manual*, Chapter 5, Section 5.1.1, “Definition”. [Official GDOT technical manual PDF](https://www.dot.ga.gov/PartnerSmart/DesignManuals/Drainage/Drainage%20Design%20Policy%20Manual.pdf) | Government highway drainage design manual | SD — Storm Drain (ARC-ABBR-190). | Defines a storm drain as the portion of a roadway drainage system that receives runoff from inlets and conveys it through pipes to an outlet, noting that it may be a closed conduit, open channel or combination; directly supports the technical definition. |
+
+| ARC-SRC-143 | Builders Hardware Manufacturers Association (BHMA), *ANSI/BHMA A156.17-2019 — Self Closing Hinges and Pivots*, Clause 2.4, “Single Acting”, and Clause 2.5, “Double Acting”. [Standard preview PDF](https://webstore.ansi.org/preview-pages/BHMA/preview_ANSI%2BBHMA%2BA156.17-2019.pdf) | Architectural door-hardware standard | SD — Single Swing Door (ARC-ABBR-238). | Defines single acting as a door that swings in one direction only and double acting as a door arranged to swing in either direction; supports the one-direction operation described in the entry. |
 
 ### Verification Status Summary
 
