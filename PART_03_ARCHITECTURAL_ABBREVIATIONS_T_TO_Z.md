@@ -309,8 +309,8 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Discipline / Context:** Architecture; Structural Engineering coordination; steel framing and member schedules.
 - **Technical Definition:** A structural steel section with relatively wide flanges connected by a web, commonly used as beams and columns.
 - **Context Note:** Member designation, dimensions, mass and steel grade must be taken from structural schedules and applicable section standards.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-013; ARC-SRC-014; ARC-SRC-029.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-013; ARC-SRC-014; ARC-SRC-029; ARC-SRC-054
 
 ### ARC-ABBR-229 — WH
 - **Full Form:** Water Heater
@@ -380,8 +380,8 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Discipline / Context:** Architecture; site dimensions, landscape and quantity schedules.
 - **Technical Definition:** A unit of length equal to three feet or 0.9144 metres.
 - **Context Note:** YD may also be used for Yard Drain in some site drawings. Confirm the unit or drainage context before interpretation.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-013; ARC-SRC-014; ARC-SRC-029.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-013; ARC-SRC-014; ARC-SRC-029; ARC-SRC-055
 
 ---
 
@@ -453,6 +453,13 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 | ARC-SRC-051 | International Organization for Standardization (ISO), *ISO 10595:2010 — Resilient floor coverings — Semi-flexible/vinyl composition (VCT) poly(vinyl chloride) floor tiles — Specification*. [Reference](https://www.iso.org/obp/ui?_escaped_fragment_=iso%3Astd%3Aiso%3A10595%3Aed-1%3Av1%3Aen) | International Standard | VCT material composition and definition. | Defines vinyl composition tile as a resilient floor covering composed of PVC binder, filler and pigments. |
 | ARC-SRC-052 | International Organization for Standardization (ISO), *ISO 4898:2018 — Rigid cellular plastics — Thermal insulation products for buildings — Specifications*. [Reference](https://www.iso.org/obp/ui?_escaped_fragment_=iso%3Astd%3Aiso%3A4898%3Aed-6%3Av1%3Aen) | International Standard | XPS material definition and closed-cell structure. | Defines XPS as closed-cell rigid cellular plastic insulation expanded and extruded from polystyrene or copolymers. |
 | ARC-SRC-053 | California Department of Transportation (Caltrans), *Bridge Construction Records and Procedures*, Volume 2, Chapter 2 — Welded Wire Reinforcement. [PDF](https://dot.ca.gov/-/media/dot-media/programs/engineering/documents/structureconstruction/bcrp-vol2/sc-bcrp-vol2-a11y.pdf) | State transportation technical manual | Welded wire reinforcement manufacturing and intersection welding. | Confirms the welded-wire grid construction and ASTM A1064 requirements; the acronym WWF is retained as the drawing-schedule form used in this glossary. |
+
+### Additional Technical Reference Sources
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-054 | American Institute of Steel Construction (AISC), *Wide Flange Measuring Activity*. [PDF](https://www.aisc.org/contentassets/e09689484f6d48c58fa4538f13b1412e/wideflangemeasuringworksheet_2024.pdf) | Professional structural steel reference | Wide-flange section components and geometry. | Identifies the top and bottom flanges, web and flange-to-web geometry of a wide-flange section. |
+| ARC-SRC-055 | National Institute of Standards and Technology (NIST), *Handbook 44 — Appendix C: General Tables of Units of Measurement*, 2024. [PDF](https://www.nist.gov/system/files/documents/2024/01/14/NIST%20HB%2044%202024%20Appendix%20C%20General%20Tables%20of%20Units%20of%20Measurement.pdf) | National metrology reference | Yard as a unit of length and exact metric conversion. | Lists 1 yard = 3 feet = 0.9144 metres. |
 
 ### Verification Status Summary
 
