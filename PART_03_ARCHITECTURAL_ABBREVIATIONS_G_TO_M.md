@@ -174,12 +174,12 @@ The entries below are compiled from architectural drawing schedules and recognis
 
 ### ARC-ABBR-089 — HDWR
 - **Full Form:** Hardware
-- **Myanmar Technical Meaning:** တံခါး၊ ပြတင်းပေါက်နှင့် အခြားအစိတ်အပိုင်းများတွင် အသုံးပြုသော တပ်ဆင်ပစ္စည်းများ
-- **Discipline / Context:** Architecture; door, window, joinery and ironmongery schedules.
-- **Technical Definition:** A collective designation for functional fittings and accessories such as hinges, locks, handles, closers, bolts and related components.
-- **Context Note:** The abbreviation does not define the hardware set or performance grade. Refer to the door/window hardware schedule and specification.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006; ARC-SRC-032; ARC-SRC-027.
+- **Myanmar Technical Meaning:** တံခါး၊ ပြတင်းပေါက်၊ အံဆွဲနှင့် အခြားရွေ့လျားနိုင်သော အဆောက်အအုံအစိတ်အပိုင်းများတွင် အသုံးပြုသော လုပ်ဆောင်မှုဆိုင်ရာ တပ်ဆင်ပစ္စည်းများ
+- **Discipline / Context:** Architecture; door, window, cabinet, joinery and ironmongery schedules.
+- **Technical Definition:** A collective designation for functional fittings and accessories mounted on the moving parts of a building, such as doors, windows and drawers, to enable movement, fastening, locking, access control, protection or safe operation. Typical architectural hardware includes hinges, pivots, locks, latches, handles, door closers, exit devices, bolts, sliding-door fittings and cabinet hardware.
+- **Context Note:** In architectural schedules, HDWR normally refers to builders' or architectural hardware, not to all construction fasteners or structural steel connection hardware. The abbreviation does not define the hardware set, product grade, security level, durability, finish or accessibility performance. Refer to the door, window or cabinet hardware schedule and the applicable product standards and specification.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006; ARC-SRC-032; ARC-SRC-027; ARC-SRC-239; ARC-SRC-240; ARC-SRC-241.
 
 ### ARC-ABBR-090 — HDWD
 - **Full Form:** Hardwood
@@ -880,6 +880,14 @@ The entries below are compiled from architectural drawing schedules and recognis
 | ARC-SRC-236 | Building and Construction Authority (BCA), Singapore, *Good Industry Practices — Honeycomb Timber Door and Integrated Architrave Frame*, Section 10.1, “Background”. [Official BCA technical guidance](https://www1.bca.gov.sg/docs/default-source/docs-corp-buildsg/quality/design2ch7-combined.pdf) | Singapore government construction quality guidance | HC — Hollow Core (ARC-ABBR-088). | Describes a hollow-core door as a framed door containing a paper honeycomb core between its face skins, with perimeter and lock-block support; supports the door construction definition. |
 | ARC-SRC-237 | British Woodworking Federation (BWF), *Guide No. 14 — Timber Door Cores: Definitions*, Section 2, “Hollow Core”. [Industry technical guide](https://www.bwf.org.uk/wp-content/uploads/assets/14%20door%20cores.pdf) | Timber door industry technical guidance | HC — Hollow Core (ARC-ABBR-088). | Defines a hollow-core door core as mainly visible voids supported by a cellular or multicell structure, with perimeter support and lock blocks; supports the hollow-core door description. |
 | ARC-SRC-238 | British Standards Institution (BSI), *BS EN 1168:2005+A3:2011 — Precast Concrete Products: Hollow Core Slabs*, Clause 3.1.1, “Hollow Core Slab”. [Official BSI standard page](https://knowledge.bsigroup.com/products/precast-concrete-products-hollow-core-slabs) | European precast concrete product standard | HC — Hollow Core (ARC-ABBR-088). | Defines a hollow-core slab as a monolithic prestressed or reinforced element with upper and lower flanges connected by webs, forming continuous longitudinal voids; supports the structural slab description. |
+
+### Additional Technical Reference Sources
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-239 | Builders Hardware Manufacturers Association (BHMA), *Frequently Asked Questions*, “Exactly What Is Builders Hardware?”. [Official BHMA resource](https://buildershardware.com/Resources/Frequently-Asked-Questions) | Builders' hardware industry technical guidance | HDWR — Hardware (ARC-ABBR-089). | Defines builders' hardware as products mounted on moving parts of buildings (doors, windows, drawers) to move, fasten or protect them and lists locks, latches, hinges, closers, exit devices and cabinet hardware; directly supports the technical definition. |
+| ARC-SRC-240 | Builders Hardware Manufacturers Association (BHMA), *ANSI/BHMA Standards — Standards Sections and Product Categories*. [Official BHMA standards directory](https://buildershardware.com/ANSI-BHMA-Standards/Standards-Sections) | Architectural hardware performance standards directory | HDWR — Hardware (ARC-ABBR-089). | Identifies product categories and the corresponding ANSI/BHMA A156 standards for hinges, cabinet hardware, door controls, sliding/folding door hardware, locks, exit devices and architectural door trim; supports the scope and performance-specification context. |
+| ARC-SRC-241 | Florida International University, *Finish Hardware Specifications*, Section 08 71 00, “Finish Hardware”, 9 May 2012. [University construction specification](https://facilities.fiu.edu/Planning/Documents/BT904UniversityCityProsperityProject/DBandRFP/FIUBuildStandards/b._FIU_Hardware_Standards.pdf) | Institutional construction specification | HDWR — Hardware (ARC-ABBR-089). | Lists hinges, lock and latch sets, deadlocks, cylinders, bolts, exit devices, push/pull units, closers, access-control devices and protective plates as finish hardware; supports the architectural schedule context. |
 
 ### Verification Status Summary
 
