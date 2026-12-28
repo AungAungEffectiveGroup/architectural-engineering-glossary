@@ -124,10 +124,10 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Full Form:** Opposite
 - **Myanmar Technical Meaning:** ဆန့်ကျင်ဘက် / တစ်ဖက်ခြမ်း
 - **Discipline / Context:** Architecture; plans, elevations, details and component orientation.
-- **Technical Definition:** A notation indicating the corresponding element, orientation or condition on the opposing side or in the reverse direction.
-- **Context Note:** The reference side must be identifiable from the drawing. OPP is not automatically equivalent to OH (Opposite Hand).
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-032; ARC-SRC-036.
+- **Technical Definition:** A notation indicating that a referenced element, position or condition is on the other side of a defined space or reference, faces the corresponding element, or is oriented in the reverse direction, as specified by the drawing context.
+- **Context Note:** The reference element, side or direction must be identifiable from the drawing. OPP may mean the facing/other side or a contrasting/reversed condition; it is not automatically equivalent to OH (Opposite Hand), which specifically concerns handed orientation. Confirm the intended relationship from the associated plan, elevation, detail or schedule.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-032; ARC-SRC-036; ARC-SRC-087.
 
 ---
 
@@ -646,6 +646,7 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 | ARC-SRC-084 | Door and Access Systems Manufacturers Association (DASMA), *ANSI/DASMA 102-2004 — Specifications for Sectional Doors*, Sections 1–2, Scope and Definitions. [Standard text](https://law.resource.org/pub/us/cfr/regulations.gov.docket.15/dasma.102.2004.html) | American National Standard for sectional doors | OH — Overhead Door (ARC-ABBR-237). | Defines sectional doors as two or more horizontal sections hinged together and guided into horizontal tracks or an extended vertical track system; also distinguishes rigid doors and rolling-curtain doors as different operating types, supporting the need to identify the actual system. |
 | ARC-SRC-085 | *The Professional Practice of Architectural Working Drawings*, 3rd ed., Chapter “Floor Plan”, section “Windows and Doors”. [Technical textbook PDF](https://www.uceb.eu/DATA/CivBook/13.%20The%20Professional%20Practice%20of%20Architectural%20Working%20Drawings.pdf) | Architectural working-drawing textbook | OPNG — Opening (ARC-ABBR-154). | Distinguishes rough openings established in masonry before door/window installation from finished opening dimensions after the opening is prepared; supports the need to identify the opening's construction stage and dimension basis.
 | ARC-SRC-086 | Centor, *Doors Glossary*, entries “Rough Opening” and “Clear Opening”. [Manufacturer technical glossary](https://eclipsearchitectural.centor.com/sites/default/files/files/2018-09/Centor%20Doors%20Glossary%2025SEP18.pdf) | Door-system manufacturer technical glossary | OPNG — Opening (ARC-ABBR-154). | Defines rough opening as the wall opening into which the door frame is installed, including installation tolerances, and clear opening as the unobstructed opening within the frame; supports the distinction between opening types. |
+| ARC-SRC-087 | Oxford University Press, *Oxford Advanced Learner’s Dictionary*, entry “Opposite” (adjective). [Oxford dictionary](https://www.oxfordlearnersdictionaries.com/us/definition/english/opposite_1) | Authoritative English-language dictionary | OPP — Opposite (ARC-ABBR-155). | Defines opposite as being on the other side of an area, usually facing the referenced person or thing, and also as being in the reverse direction; supports the general meaning while leaving the exact drawing relationship to context. |
 
 ### Verification Status Summary
 
