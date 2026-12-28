@@ -171,10 +171,10 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Full Form:** Unless Noted Otherwise
 - **Myanmar Technical Meaning:** အခြားမှတ်ချက်ဖြင့် မဖော်ပြထားပါက
 - **Discipline / Context:** Architecture; general drawing notes, dimensions and specifications.
-- **Technical Definition:** A qualification indicating that the stated requirement applies where no different note or instruction is provided.
-- **Context Note:** UNO and UON are commonly used with similar intent, but preserve the exact form used in the project documents.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-013; ARC-SRC-014.
+- **Technical Definition:** A qualification indicating that a stated requirement, dimension, material, method or condition applies as the default unless a specific exception or different instruction is shown or noted elsewhere in the project documents.
+- **Context Note:** UNO establishes a default condition, not an absolute rule. A specific note, detail, schedule or specification requirement may override the general instruction where it clearly applies to the item or location. Read the exception in context and check document coordination and precedence provisions. UNO and UON are commonly used with the same intent, but preserve the exact form used in the project documents.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-013; ARC-SRC-014; ARC-SRC-190; ARC-SRC-191.
 
 ---
 
@@ -514,6 +514,8 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 
 | ARC-SRC-189 | New York State Department of Transportation, *Cleaning and Painting of the Kosciuszko Bridge over Newtown Creek — Contract Drawings*, General Notes and Abbreviations, Sheet G-001. [Official NYSDOT contract document](https://www.dot.ny.gov/content/delivery/region11/projects/X72977-Home/X72977-Repository/KBr_Painting_Contract.pdf) | Government construction drawing abbreviation schedule | UON — Unless Otherwise Noted (ARC-ABBR-215). | Explicitly lists UON as “Unless Otherwise Noted” in a government construction drawing abbreviation schedule; supports the abbreviation expansion.
 | ARC-SRC-190 | Portland Bolt, *What is the Meaning of U.N.O.?*, technical FAQ, updated 20 November 2023. [Technical explanation](https://www.portlandbolt.com/technical/faqs/what-is-the-meaning-of-u-n-o/) | Structural fastener and construction-industry technical guidance | UON — Unless Otherwise Noted (ARC-ABBR-215). | Explains that UON is commonly used as the equivalent of UNO and that such a note establishes a default requirement subject to specific exceptions in the construction drawings; supports the context note. |
+
+| ARC-SRC-191 | University of Florida, *Lakeside Lintel Replacement — General Notes, Symbol Legend and Abbreviations*, Sheet G001. [Official university construction bid documents](https://procurement.ufl.edu/wp-content/uploads/2023/03/ITB23KO-128_Bid_Docs.pdf) | University construction drawing abbreviation schedule | UNO — Unless Noted Otherwise (ARC-ABBR-216). | Explicitly lists UNO as “Unless Noted Otherwise” in the drawing abbreviation schedule and uses it in general drawing notes to establish a default condition; supports the expansion and context note. |
 
 ### Verification Status Summary
 
