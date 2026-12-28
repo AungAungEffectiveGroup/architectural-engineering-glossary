@@ -345,7 +345,7 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; roof plans, drainage and plumbing coordination.
 - **Technical Definition:** A drainage inlet installed at a roof or roof-deck low point to collect rainwater and convey it to a rainwater drainage system.
 - **Context Note:** Drain capacity, outlet arrangement, overflow provision and waterproofing interface must be coordinated with the drainage design.
-- **Verification Status:** PARTIALLY VERIFIED
+- **Verification Status:** VERIFIED
 - **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-036.
 
 ### ARC-ABBR-179 — REINF
