@@ -86,9 +86,9 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Full Form:** Temperature
 - **Myanmar Technical Meaning:** အပူချိန်
 - **Discipline / Context:** Architecture; environmental notes, room data and building-services coordination.
-- **Technical Definition:** A physical quantity indicating the thermal state of air, water, a material or another identified substance or space.
-- **Context Note:** TEMP may also mean Temporary. These are distinct meanings and must be interpreted from the drawing context.
-- **Verification Status:** PARTIALLY VERIFIED
+- **Technical Definition:** A physical quantity describing the thermal state of a substance, material, body or environment. Temperature is measured on a defined scale, commonly Celsius (°C) in building and environmental applications and kelvin (K) for thermodynamic temperature and scientific calculations.
+- **Context Note:** TEMP may also mean Temporary; these are distinct meanings and must be interpreted from the drawing context. A temperature value must identify or clearly imply its unit/scale and the measured medium or location. Distinguish an absolute temperature from a temperature difference or interval; a difference of 1 K has the same magnitude as 1 °C, but their zero references differ.
+- **Verification Status:** VERIFIED
 - **Source Record:** ARC-SRC-025; ARC-SRC-028; ARC-SRC-047; ARC-SRC-048
 
 ### ARC-ABBR-208 — THK
@@ -487,6 +487,9 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 
 | ARC-SRC-171 | UK Health and Safety Executive (HSE), *Temporary Works*, “What You Need to Know”. [Official HSE guidance](https://www.hse.gov.uk/construction/safetytopics/temporary-works.htm) | Government construction safety guidance | TEMP — Temporary (ARC-ABBR-207). | Defines temporary works as engineered solutions used to support or protect structures during construction, support plant/equipment or excavations, or provide access; lists examples and states that temporary structures must be designed, installed and maintained for foreseeable loads; supports the technical definition and context note.
 | ARC-SRC-172 | Building and Construction Authority (BCA), Singapore, *Temporary Building Application*, “What is a Temporary Building?”. [Official BCA guidance](https://www1.bca.gov.sg/safety-and-standards/applications-and-licenses/temporary-building-application/) | National building-control authority guidance | TEMP — Temporary (ARC-ABBR-207). | Defines temporary buildings and structures by their intended limited period of use and identifies site offices, workers’ quarters, sheds and other facilities associated with building works; supports the time-limited use meaning and jurisdiction-specific approval context. |
+
+| ARC-SRC-173 | National Institute of Standards and Technology (NIST), *Guide for the Use of the International System of Units (SI), SP 330*, Section 2, “The Kelvin” and “Celsius Temperature”. [Official NIST reference](https://www.nist.gov/pml/special-publication-330/sp-330-section-2) | National metrology institute reference | TEMP — Temperature (ARC-ABBR-241). | Defines the kelvin as the SI unit of thermodynamic temperature and the degree Celsius as the unit of Celsius temperature, and explains the relation between absolute temperature and temperature intervals; directly supports the unit and scale context.
+| ARC-SRC-174 | Bureau International des Poids et Mesures (BIPM), *The International System of Units (SI Brochure), 9th Edition, Version 4.01*, Chapter 2.3.1, “The kelvin”. [Official BIPM SI Brochure PDF](https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf/2d2b50bf-f2b4-9661-f402-5f9d66e4b507?version=7.0) | International metrology authority reference | TEMP — Temperature (ARC-ABBR-241). | Defines thermodynamic temperature and the kelvin and explains the relationship between kelvin and Celsius temperature scales, supporting the distinction between a temperature value and a temperature interval. |
 
 ### Verification Status Summary
 
