@@ -238,11 +238,11 @@ The entries below are compiled from architectural drawing schedules and recognis
 ### ARC-ABBR-096 — HR
 - **Full Form:** Handrail
 - **Myanmar Technical Meaning:** လှေကား၊ ချဉ်းကပ်လမ်း သို့မဟုတ် Ramp တစ်လျှောက် အသုံးပြုသူက ကိုင်တွယ်နိုင်ရန် တပ်ဆင်ထားသော လက်ကိုင်တန်း
-- **Discipline / Context:** Architecture; stair, ramp and guardrail details.
-- **Technical Definition:** A rail intended to be grasped by the hand to provide guidance, support or stability while using a stair, ramp or similar circulation element.
-- **Context Note:** Handrail height, continuity, extensions, profile, clearances and support requirements must comply with applicable accessibility and building regulations.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-005; ARC-SRC-037.
+- **Discipline / Context:** Architecture; stairways, ramps, accessible routes and guardrail details.
+- **Technical Definition:** A graspable rail provided along a stair, ramp or similar circulation element to give users a continuous handhold for guidance, support and stability while ascending, descending or moving along the route.
+- **Context Note:** A handrail is intended to be grasped and is distinct from a guard, which primarily prevents people from falling from an open edge; a guard may incorporate a handrail. Handrail height, continuity, extensions, gripping-surface profile, clearance, strength, mounting and support requirements must comply with the applicable accessibility and building regulations.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-005; ARC-SRC-037; ARC-SRC-254; ARC-SRC-255.
 
 ### ARC-ABBR-097 — HT
 - **Full Form:** Height
@@ -925,6 +925,13 @@ The entries below are compiled from architectural drawing schedules and recognis
 | ARC-SRC-251 | Cayuga County, New York, *Basics of Site Plan Review*, Section “Plan Reading — Survey”, “Where are the High and Low Points?”. [Official county training PDF](https://www.cayugacounty.gov/DocumentCenter/View/3024/Basics-of-Site-Plan-Review-PDF) | Government site-plan review and survey training | HP — High Point (ARC-ABBR-094). | Uses HP to identify the highest area of a site on a survey plan and explains its relationship to contour elevations; supports the site-grading use. |
 | ARC-SRC-252 | National Roofing Contractors Association (NRCA), *Guidelines for Single-Ply Membrane Roof Systems*, Chapter 4, “Slope Pattern”, Figures 4-9 to 4-14. [Technical guideline PDF](https://www.nrca.net/technical/guidelines) | Roofing industry technical guideline | HP — High Point (ARC-ABBR-094). | Illustrates roof drainage patterns using high points and low points and shows roof slopes directed from high points towards drains or perimeter outlets; supports the roof-drainage context. |
 | ARC-SRC-253 | Mission Gateway Hotel, *Site Development Plans — Grading Details*, Sheet C402, “Grading Plan Legend and Spot Elevation Legend”. [Public project drawing PDF](https://abchoa.org/wp-content/uploads/2019/09/Addendum-3-Combined.pdf) | Site-development and grading construction drawing | HP — High Point (ARC-ABBR-094). | Identifies HP as High Point on a grading plan and associates the notation with spot elevations and finished-grade contours; supports the drawing notation and level-reference context. |
+
+### Additional Technical Reference Sources
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-254 | US Department of Justice, *2010 ADA Standards for Accessible Design*, Section 505, “Handrails”. [Official ADA standard](https://www.ada.gov/regs2010/2010ADAStandards/) | Federal accessibility standard | HR — Handrail (ARC-ABBR-096). | Specifies handrails along stairs and ramps, including gripping surfaces, height, continuity, extensions, clearance and structural strength; supports the technical definition and installation context. |
+| ARC-SRC-255 | Building and Construction Authority (BCA), Singapore, *Code on Accessibility in the Built Environment 2025*, Clauses 4.2 and 4.3, “Handrails”. [Official BCA publication](https://file.go.gov.sg/bca-coa2025.pdf) | Singapore government accessibility code | HR — Handrail (ARC-ABBR-096). | Specifies the provision, location, continuity, height, profile, clearance and extensions of handrails on accessible routes, ramps and stairs; supports the technical definition and code-dependent requirements. |
 
 ### Verification Status Summary
 
