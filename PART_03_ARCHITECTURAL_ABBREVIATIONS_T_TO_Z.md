@@ -325,10 +325,10 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Full Form:** Waterproofing
 - **Myanmar Technical Meaning:** ရေစိမ့်ဝင်မှုကို တားဆီးရန် ပြုလုပ်ထားသော ရေစိုခံအလွှာ သို့မဟုတ် လုပ်ငန်းစဉ်
 - **Discipline / Context:** Architecture; roof, basement, wet-area and building-envelope details.
-- **Technical Definition:** A material system or treatment designed to prevent water penetration through or into a building element.
-- **Context Note:** WP may also mean Weatherproof or Working Point in other drawing contexts. Confirm the intended meaning and specified system.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014; ARC-SRC-027.
+- **Technical Definition:** A treatment, membrane, coating or coordinated material system designed to prevent the passage or ingress of liquid water through a building element or enclosure assembly. Depending on the application, waterproofing may be required to resist water under hydrostatic pressure and maintain watertight continuity at joints, transitions, penetrations and terminations.
+- **Context Note:** Waterproofing is distinct from dampproofing, which is generally intended to resist soil moisture without hydrostatic pressure; the required protection level depends on groundwater, exposure and design conditions. Confirm whether WP means Waterproofing, Weatherproof or Working Point from the drawing discipline and legend. Specify the substrate, membrane/coating type, thickness, continuity, joint and penetration details, protection, drainage, compatibility and required hydrostatic performance. A generic WP note does not define a complete waterproofing system.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014; ARC-SRC-027; ARC-SRC-212; ARC-SRC-213; ARC-SRC-214.
 
 ### ARC-ABBR-231 — WT
 - **Full Form:** Weight
@@ -544,6 +544,10 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 
 | ARC-SRC-210 | American Institute of Architects (AIA), *Definitions for Building Performance — Fenestration*, “Window”. [Official AIA technical definitions](https://www.aia.org/resource-center/definitions-building-performance) | Professional architectural institute technical definition | WDW — Window (ARC-ABBR-227). | Defines a window as an assembled unit consisting of a frame and one or more pieces of glazing inserted into an opening to admit light and/or air through the building enclosure; directly supports the technical definition.
 | ARC-SRC-211 | American Society of Heating, Refrigerating and Air-Conditioning Engineers (ASHRAE), *ASHRAE Handbook—Fundamentals*, Chapter 15, “Fenestration”. [Official ASHRAE Handbook chapter](https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch15/F25_Ch15_si.aspx) | Building environmental engineering handbook | WDW — Window (ARC-ABBR-227). | Explains the role of window, skylight and door systems in daylighting, solar heat gain, heat transfer, air leakage and natural ventilation, and distinguishes fixed and operable fenestration; supports the context note and performance considerations. |
+
+| ARC-SRC-212 | American Institute of Architects (AIA), *Definitions for Building Performance — Water Control Layers*, “Waterproofing”. [Official AIA technical definitions](https://www.aia.org/resource-center/definitions-building-performance) | Professional architectural institute technical definition | WP — Waterproofing (ARC-ABBR-230). | Cites ASTM D1079's definition of waterproofing as treatment of a surface to prevent passage of water under hydrostatic pressure, and explains its typical use below grade or on horizontal surfaces; supports the technical definition and distinction from general water-resistive wall layers.
+| ARC-SRC-213 | ASTM International, *ASTM D7832/D7832M-24 — Standard Guide for Performance Attributes of Waterproofing Membranes Applied to Below-Grade Walls / Vertical Surfaces*, Clause 4.1. [Official ASTM standard page](https://store.astm.org/d7832_d7832m-24.html) | Consensus waterproofing membrane performance guide | WP — Waterproofing (ARC-ABBR-230). | States that a waterproofing membrane should maintain watertight integrity in continuously or intermittently moist environments and may be subject to hydrostatic pressure; supports the required performance context.
+| ARC-SRC-214 | Concrete Masonry & Hardscapes Association (CMHA), *TEK 19-03B — Preventing Water Penetration in Below-Grade Concrete Masonry Walls*, “Waterproofing and Dampproofing”. [Official CMHA technical guidance](https://www.cmha.org/resource/tek-19-03b/) | Masonry and building-envelope technical guidance | WP — Waterproofing (ARC-ABBR-230). | Distinguishes waterproofing for conditions where hydrostatic pressure may exist from dampproofing where it does not, and describes continuous barriers, drainage and detailing requirements; supports the context note. |
 
 ### Verification Status Summary
 
