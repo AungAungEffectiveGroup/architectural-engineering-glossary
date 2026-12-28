@@ -494,7 +494,7 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; construction details, plans and drawing notes.
 - **Technical Definition:** A notation indicating that the referenced condition or detail is similar to another illustrated condition, subject to any stated differences.
 - **Context Note:** Similar does not mean identical in every dimension or condition. Check the referenced detail and project-specific differences.
-- **Verification Status:** PARTIALLY VERIFIED
+- **Verification Status:** VERIFIED
 - **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-036.
 
 ### ARC-ABBR-194 — SPEC
@@ -717,6 +717,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 
 | ARC-SRC-146 | Construction Specifications Institute (CSI) / National Institute of Building Sciences (NIBS), *United States National CAD Standard, Version 3.1*, Uniform Drawing System, Sheet Organization, “Sheet Identification Block”. [NCS reference PDF](https://www.slcl.ca/arch123/US%20National%20CAD%20Standards.pdf) | National construction-documentation standard | SHT — Sheet (ARC-ABBR-192). | Defines the sheet identification block and explains that a sheet identifier includes discipline, sheet type and sequence number; it also distinguishes sheet organisation from drawing content, supporting the document-set meaning.
 | ARC-SRC-147 | International Organization for Standardization (ISO), *ISO 7200:2004 — Technical Product Documentation: Data Fields in Title Blocks and Document Headers*, Clause 5.1.6, “Segment/Sheet Number”. [Official ISO standard page](https://www.iso.org/standard/35446.html) | International technical-documentation standard | SHT — Sheet (ARC-ABBR-192). | Identifies the segment/sheet number as a title-block field and defines its function in document identification; supports the use of sheet identifiers in controlled technical documentation. |
+
+| ARC-SRC-148 | Oxford University Press, *Oxford Advanced Learner’s Dictionary*, entry “Similar”. [Oxford dictionary](https://www.oxfordlearnersdictionaries.co.uk/definition/english/similar) | Authoritative English-language dictionary | SIM — Similar (ARC-ABBR-193). | Defines similar as like something but not exactly the same; supports the context warning that a referenced similar detail is not necessarily identical. |
 
 ### Verification Status Summary
 
