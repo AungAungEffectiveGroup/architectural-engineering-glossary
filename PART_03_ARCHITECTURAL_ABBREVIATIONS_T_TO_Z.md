@@ -76,9 +76,9 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Full Form:** Temporary
 - **Myanmar Technical Meaning:** ယာယီအသုံးပြုရန် / အချိန်ကာလတစ်ခုအတွက်သာ သတ်မှတ်ထားသော
 - **Discipline / Context:** Architecture; construction phasing, temporary works and project notes.
-- **Technical Definition:** Describes a facility, component or arrangement intended for use for a limited period rather than as a permanent part of the completed works.
-- **Context Note:** TEMP may also mean Temperature in some technical documents. Use this expansion only where the drawing context confirms it.
-- **Verification Status:** PARTIALLY VERIFIED
+- **Technical Definition:** Describes a facility, component, structure, installation or arrangement intended for use for a limited period or for a defined phase of the project, rather than as a permanent part of the completed works. Temporary items may be removed after use, or may remain in place where the design and contract expressly allow.
+- **Context Note:** TEMP may also mean Temperature in some technical documents; these are separate meanings. Temporary does not mean unengineered or exempt from design, inspection, maintenance, approval or safety requirements. Confirm the intended service period, design loads, stability, responsible party, permits, installation/inspection requirements and removal or handover arrangements. Use this expansion only where the drawing context confirms it.
+- **Verification Status:** VERIFIED
 - **Source Record:** ARC-SRC-013; ARC-SRC-014; ARC-SRC-029.
 
 ### ARC-ABBR-241 — TEMP
@@ -484,6 +484,9 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 
 | ARC-SRC-169 | Building Industry Consulting Service International (BICSI), *ANSI/BICSI 007-2017 — Information Communication Technology Design and Implementation Practices for Intelligent Buildings and Premises*, Section 5.6, “Outlets and Connectors”, and Glossary, “Telecommunications Outlet”. [Official BICSI sample PDF](https://aux.bicsi.org/om/BICSI-007-2017.pdf) | ICT infrastructure design standard | TEL — Telephone (ARC-ABBR-206). | Defines telecommunications outlets as assemblies of faceplates/housings and one or more connectors used to connect communication and data equipment, including telephones; explains that voice/data services may share the same cabling infrastructure; directly supports the definition and context note.
 | ARC-SRC-170 | Telecommunications Industry Association (TIA), *ANSI/TIA-568.2-E — Balanced Twisted-Pair Telecommunications Cabling and Components Standard*, Scope and Work Area Outlet Requirements. [Official TIA standard page](https://tiaonline.org/standard/ansi-tia-568-2-e/) | Telecommunications cabling standard | TEL — Telephone (ARC-ABBR-206). | Establishes performance requirements for balanced twisted-pair cabling and components used in commercial building telecommunications cabling systems, supporting the use of structured cabling for voice and data services. |
+
+| ARC-SRC-171 | UK Health and Safety Executive (HSE), *Temporary Works*, “What You Need to Know”. [Official HSE guidance](https://www.hse.gov.uk/construction/safetytopics/temporary-works.htm) | Government construction safety guidance | TEMP — Temporary (ARC-ABBR-207). | Defines temporary works as engineered solutions used to support or protect structures during construction, support plant/equipment or excavations, or provide access; lists examples and states that temporary structures must be designed, installed and maintained for foreseeable loads; supports the technical definition and context note.
+| ARC-SRC-172 | Building and Construction Authority (BCA), Singapore, *Temporary Building Application*, “What is a Temporary Building?”. [Official BCA guidance](https://www1.bca.gov.sg/safety-and-standards/applications-and-licenses/temporary-building-application/) | National building-control authority guidance | TEMP — Temporary (ARC-ABBR-207). | Defines temporary buildings and structures by their intended limited period of use and identifies site offices, workers’ quarters, sheds and other facilities associated with building works; supports the time-limited use meaning and jurisdiction-specific approval context. |
 
 ### Verification Status Summary
 
