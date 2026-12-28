@@ -501,8 +501,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Full Form:** Specification
 - **Myanmar Technical Meaning:** ပစ္စည်း၊ လုပ်ငန်းနှင့် တပ်ဆင်မှုအတွက် လိုအပ်ချက်များကို အသေးစိတ်သတ်မှတ်ထားသော စာတမ်း
 - **Discipline / Context:** Architecture; contract documents, technical specifications and drawing notes.
-- **Technical Definition:** A document or written requirement defining materials, products, workmanship, performance and execution criteria for a project.
-- **Context Note:** Confirm the specification section, revision and contractual status. A drawing note may refer to a particular specification section.
+- **Technical Definition:** A detailed written document or set of information defining the required quality of materials and systems, standard of workmanship, performance criteria and processes necessary to construct a built-environment asset. Construction specifications complement drawings and models by communicating requirements that cannot be fully or clearly expressed graphically.
+- **Context Note:** Specifications and drawings are complementary and must be read together with the conditions of contract, schedules, models and other contract documents. Specifications may be prescriptive, performance-based, reference-based or proprietary; the applicable format, revision, contractual status and document-precedence provisions must be confirmed. A manufacturer's product data sheet is not automatically the project specification.
 - **Verification Status:** VERIFIED
 - **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-036; ARC-SRC-149; ARC-SRC-150.
 
