@@ -651,10 +651,10 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Full Form:** Minimum
 - **Myanmar Technical Meaning:** အနည်းဆုံး / အနိမ့်ဆုံး သတ်မှတ်တန်ဖိုး
 - **Discipline / Context:** Architecture; dimensions, tolerances, clearances and specifications.
-- **Technical Definition:** The least permitted, specified or considered value for a stated parameter or condition.
-- **Context Note:** The relevant parameter, unit and acceptance criterion must be identified.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006; ARC-SRC-032; ARC-SRC-027.
+- **Technical Definition:** The least value specified, allowed or considered for a stated parameter or condition. In engineering dimensioning, MIN identifies the lower limit of a dimension or requirement; under limit dimensioning, the minimum value is the low limit and is read together with the corresponding maximum limit where both are specified.
+- **Context Note:** MIN is meaningful only when the relevant parameter, unit, reference condition and acceptance criterion are identified. A minimum limit is not necessarily a target or nominal value; do not treat it as a required operating value unless the specification says so. Where used as a single-limit dimension, confirm the governing drawing standard and any implied upper limit.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006; ARC-SRC-032; ARC-SRC-027; ARC-SRC-324.
 
 ### ARC-ABBR-138 — MISC
 - **Full Form:** Miscellaneous
