@@ -573,10 +573,10 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Full Form:** System
 - **Myanmar Technical Meaning:** သီးခြားအစိတ်အပိုင်းများ အပြန်အလှန် ဆက်စပ်လုပ်ဆောင်သော စနစ်
 - **Discipline / Context:** Architecture; specifications, building systems and drawing notes.
-- **Technical Definition:** A group of related components arranged to perform a defined function as an integrated whole.
-- **Context Note:** SYS is a generic designation. Identify the particular system from the surrounding description or specification.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-039.
+- **Technical Definition:** A set of interrelated or interacting components, elements or subsystems arranged to perform one or more defined functions as an integrated whole. In building projects, a system may include physical components, controls, connections, interfaces and associated operational requirements.
+- **Context Note:** SYS is a generic designation and does not identify the system type, boundaries, components, interfaces, performance requirements or responsible discipline. Identify the particular system from the drawing title, legend, specification and project responsibility matrix; confirm how it interfaces with other building systems.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-039; ARC-SRC-161.
 
 ---
 
@@ -737,6 +737,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 
 | ARC-SRC-159 | ASTM International, *ASTM C635/C635M-22 — Standard Specification for the Manufacture, Performance, and Testing of Metal Suspension Systems for Acoustical Tile and Lay-in Panel Ceilings*, Scope. [Official ASTM standard page](https://store.astm.org/c0635_c0635m-22.html) | Consensus ceiling-suspension product standard | SUSP — Suspended / Suspension (ARC-ABBR-201). | Specifies the manufacture, performance and testing of metal suspension systems for acoustical tile and lay-in panel ceilings; supports the use of a dedicated suspension grid and its performance requirements.
 | ARC-SRC-160 | ASTM International, *ASTM C636/C636M-19(2025) — Standard Practice for Installation of Metal Ceiling Suspension Systems for Acoustical Tile and Lay-in Panels*, Scope. [Official ASTM standard page](https://store.astm.org/c0636_c0636m-19r25.html) | Consensus installation practice for suspended ceiling systems | SUSP — Suspended / Suspension (ARC-ABBR-201). | Establishes installation requirements for metal ceiling suspension systems, including suspension and support arrangements; supports the context note that ceiling suspension must be coordinated and installed to the applicable design and standard. |
+
+| ARC-SRC-161 | International Organization for Standardization (ISO), *ISO 9000:2026 — Quality Management Systems: Fundamentals and Vocabulary*, Clause 3.4.1, “System”. [Standard text](https://cdn.standards.iteh.ai/samples/iso/iso-9000-2026/df961175b7c849369d3c44caf4912781/iso-9000-2026.pdf) | International terminology standard | SYS — System (ARC-ABBR-202). | Defines a system as a set of interrelated or interacting elements; supports the technical definition of a system as an integrated group of components or elements performing a function. |
 
 ### Verification Status Summary
 
