@@ -217,11 +217,11 @@ The entries below are compiled from actual architectural/construction drawing sc
 
 - **Full Form:** Bottom
 - **Myanmar Technical Meaning:** အောက်ခြေ / အောက်ဘက်
-- **Discipline / Context:** Architecture; construction and structural annotations.
-- **Technical Definition:** A positional term identifying the lower side, face or edge of a component.
-- **Context Note:** When used with a level or dimension, confirm the exact element and datum being referenced.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-002.
+- **Discipline / Context:** Architecture; structural and construction drawings; component, reinforcement and level annotations.
+- **Technical Definition:** A positional designation identifying the lower side, face, layer or edge of an element. In structural drawings it may identify the bottom reinforcement layer or the lower face of a structural component.
+- **Context Note:** BOT identifies a relative position, not a complete elevation or dimension. Confirm the referenced element, orientation, measurement point and project datum from the drawing. Do not confuse BOT with more specific notations such as B/O (Bottom Of), BOS (Bottom of Steel) or BOF (Bottom of Footing).
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-002; ARC-SRC-095; ARC-SRC-096.
 
 ### ARC-ABBR-020 — BRG
 
@@ -460,6 +460,8 @@ The following records support the entries in this batch. These are project-docum
 | ARC-SRC-092 | Interfor, *Builder Tips: Blocking for I-Joist Floor Systems*. [Technical guide](https://interfor.com/wp-content/uploads/2023/05/Builder_Tips_I-Joist_Blocking.pdf) | Engineered wood framing technical guide | BLKG — Blocking (ARC-ABBR-017). | Describes blocking panels between adjacent I-joists for lateral restraint and transfer of shear and vertical loads; supports the load-transfer and restraint functions of blocking. |
 | ARC-SRC-093 | American Institute of Steel Construction (AISC), *ANSI/AISC 360-16: Specification for Structural Steel Buildings*, Glossary, entry “Beam”. [Official AISC PDF](https://www.aisc.org/globalassets/aisc/publications/standards/a360-16-spec-and-commentary_march-2021_linked.pdf) | Structural steel design specification and glossary | BM — Beam (ARC-ABBR-018). | Defines a beam as a nominally horizontal structural member whose primary function is resisting bending moments; supports the structural meaning of the term. |
 | ARC-SRC-094 | Ching, Francis D.K., *Building Construction Illustrated*, 4th ed., Section 2.14, “Beams”. [Reference PDF](https://www.egyptarch.gov.eg/sites/default/files/pdf/Books/Building_Construction_Illustrated_%28fourth_edition%29_by_D.K_Ching.pdf) | Recognised architectural construction reference | BM — Beam (ARC-ABBR-018). | Describes beams as rigid structural members that carry and transfer transverse loads to supporting elements and resist the resulting bending and deflection; supports the broader building-construction definition. |
+| ARC-SRC-095 | New York State Department of Environmental Conservation, *Site Management Plan* (project document), Section 5, “General Reinforcement Abbreviations and Legends”. [PDF](https://extapps.dec.ny.gov/data/DecDocs/C224147/Report.BCP.C224147.2016-12-16.SMP.pdf) | Government project technical drawing/reference document | BOT — Bottom (ARC-ABBR-019). | Lists Bot = Bottom and uses B1/B2 and T1/T2 to identify bottom and top reinforcement layers, supporting the positional meaning in structural detailing. |
+| ARC-SRC-096 | University of Kentucky, *Structural General Notes*, structural abbreviation schedule. [PDF](https://purchasing.uky.edu/sites/default/files/2022-02/cck-2612-22add1.pdf) | University construction project structural drawing notes | BOT — Bottom (ARC-ABBR-019). | Structural abbreviation schedule explicitly defines BOT as Bottom; provides an independent project-document cross-check for the abbreviation. |
 
 ### Verification Status Summary
 
