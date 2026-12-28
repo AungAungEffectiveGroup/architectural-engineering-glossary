@@ -320,11 +320,11 @@ The entries below are compiled from actual architectural/construction drawing sc
 
 - **Full Form:** Clear / Clearance
 - **Myanmar Technical Meaning:** အတားအဆီးကင်းလွတ်သော အတိုင်းအတာ / လွတ်လပ်နေရာ
-- **Discipline / Context:** Architecture; accessibility, spatial coordination and construction details.
-- **Technical Definition:** Identifies a clear dimension or unobstructed space available between the specified faces, edges or objects.
-- **Context Note:** The measurement reference points must be established from the drawing. A clear dimension is not necessarily the same as a nominal or structural dimension.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001; ARC-SRC-002.
+- **Discipline / Context:** Architecture; accessibility, spatial coordination, circulation and construction details.
+- **Technical Definition:** Identifies the unobstructed usable distance or space between specified surfaces, edges or objects. In architectural dimensioning, a clear dimension commonly represents the actual available space between finished surfaces after construction, rather than the nominal distance between framing or structural reference lines.
+- **Context Note:** Confirm the exact measurement faces and whether the stated dimension is a minimum requirement. Finishes, trims, hardware, handrails and other projections may reduce the available clearance. Apply the governing accessibility, fire-safety and building-code requirements where clear widths or spaces are regulated.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-002; ARC-SRC-111; ARC-SRC-112; ARC-SRC-113.
 
 ### ARC-ABBR-029 — CMU
 
@@ -474,6 +474,9 @@ The following records support the entries in this batch. These are project-docum
 | ARC-SRC-108 | Singapore Civil Defence Force (SCDF), *Fire Code 2023*, Clause 1.4.19, “Ceiling”. [Official definition](https://www.scdf.gov.sg/fire-safety-services-listing/fire-code-2023/table-of-content/chapter-1-general/clause-1.4-definitions/) | Singapore fire-safety code | CLG — Ceiling (ARC-ABBR-027). | Defines a ceiling as the part of a building that encloses and is exposed overhead in a room, circulation space or protected shaft; includes a soffit or rooflight surface within the ceiling surface. |
 | ARC-SRC-109 | ASTM International, *ASTM C754-20: Standard Specification for Installation of Steel Framing Members to Receive Screw-Attached Gypsum Panel Products*. [Standard page](https://store.astm.org/c0754-20.html) | Consensus installation standard | CLG — Ceiling (ARC-ABBR-027). | Covers suspended and furred ceiling installations, including framing, runners, hangers and grid suspension systems; supports the distinction between a structural soffit and a separately formed ceiling system. |
 | ARC-SRC-110 | Building and Construction Authority (BCA), Singapore, *Understanding the Approved Document*, Section C.3.3, “Ceiling Height”. [Official technical guidance](https://www1.bca.gov.sg/docs/default-source/docs-corp-regulatory/building-control/understanding-the-approved-document-v2-0.pdf) | Singapore building-control technical guidance | CLG — Ceiling (ARC-ABBR-027). | Explains ceiling-height measurement from finished floor level to the underside of the slab, false ceiling or suspended ceiling, whichever is lower; distinguishes ceiling height from headroom to overhead obstructions. |
+| ARC-SRC-111 | Luttrell Architecture, *Bali Hai Addition — Permit Set*, General Renovation Floor Plan Notes, dimensioning convention. [Project drawing PDF](https://www.floridabuilding.org/fbc/commission/FBC_1019/Acc_Adv_Council/413/413_1_ADDITION_DOC_BaliHai-PermitSet_190806.pdf) | Architectural construction-document dimensioning notes | CLR — Clear / Clearance (ARC-ABBR-028). | States that dimensions designated CLR or MIN are measured from face of finished surface unless noted otherwise; directly supports the finished-surface reference convention. |
+| ARC-SRC-112 | National Institute of Building Sciences (NIBS), *United States National CAD Standard, Version 4.0*, Uniform Drawing System, Section 04.24, dimensioning conventions. [Standard PDF](https://web.itu.edu.tr/~yamanhak/ders/mcs/U_S_N_C_S-v4.pdf) | National construction-documentation standard | CLR — Clear / Clearance (ARC-ABBR-028). | Explains that critical clear dimensions represent the actual clearance between finished surfaces after construction and that the actual dimension must not be less than the stated clear dimension. |
+| ARC-SRC-113 | Singapore Civil Defence Force (SCDF), *Fire Code 2023*, Clause 2.2.9, “Measurement of Width”. [Official code reference](https://www.scdf.gov.sg/fire-safety-services-listing/fire-code-2023/table-of-content/chapter-2-means-of-escape/clause-2.2-determinations-of-exit-requirements) | Singapore fire-safety code | CLR — Clear / Clearance (ARC-ABBR-028). | Specifies that regulated clear widths for exit staircases are measured between defined finished surfaces or inner sides of balustrades, with allowances for projections; supports the need to identify the exact measurement boundaries. |
 
 ### Verification Status Summary
 
