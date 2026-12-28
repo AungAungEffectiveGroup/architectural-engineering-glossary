@@ -310,7 +310,7 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Technical Definition:** The distance from the centre of a circle or circular arc to its circumference or curve. In technical drawings, the letter symbol R placed before a dimension identifies the radius of the circular feature.
 - **Context Note:** Confirm the unit, centre point and arc/feature being dimensioned. ISO 129-1 uses the symbol R before a radius value; do not confuse it with the diameter symbol (Ø). R may also mean Riser in stair details; these are separate meanings and must be distinguished by the drawing context.
 - **Verification Status:** VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-036.
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-036; ARC-SRC-117; ARC-SRC-118.
 
 ### ARC-ABBR-175 — R
 - **Full Form:** Riser
