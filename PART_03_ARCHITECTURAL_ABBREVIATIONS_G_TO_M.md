@@ -69,10 +69,10 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Full Form:** Generator
 - **Myanmar Technical Meaning:** လျှပ်စစ်ဓာတ်အားထုတ်စက် / Generator
 - **Discipline / Context:** Electrical Engineering; Mechanical Engineering; power generation and equipment schedules.
-- **Technical Definition:** A machine that converts mechanical energy into electrical energy, commonly driven by an engine or turbine.
+- **Technical Definition:** An electromechanical machine that converts mechanical energy supplied by a prime mover into electrical energy, generally by electromagnetic induction. The prime mover may be an internal-combustion engine, steam or gas turbine, water turbine, wind turbine or another mechanical drive. Depending on its design and application, the generator may supply alternating-current or direct-current output.
 - **Context Note:** GEN may also mean General in architectural notes. Interpret from the equipment, electrical or general-notes context.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-036.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-036; ARC-SRC-306; ARC-SRC-307.
 
 
 ### ARC-ABBR-080 — GFRC
@@ -1069,6 +1069,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 | ARC-SRC-303 | International Association of Plumbing and Mechanical Officials (IAPMO), *2024 Uniform Plumbing Code Technical Committee Monograph*, Item 015, proposed definitions for “Lavatory” and “Sink”, 2024. [Official IAPMO committee document](https://codes.iapmo.org/docs/2027/UPC/2024%20UPC%20TC%20Meeting%20Monograph.pdf) | Plumbing code technical committee paper | LAV — Lavatory (ARC-ABBR-117). | Defines a lavatory as a fixture in the shape of a basin or fixed bowl with running water and drainage piping used for washing, typically located in a bathroom or toilet facility; distinguishes it from a sink. |
 | ARC-SRC-304 | American Society of Mechanical Engineers (ASME), *ASME A112.19.2/CSA B45.1-2024 — Ceramic Plumbing Fixtures*. [Official ASME standard page](https://www.asme.org/codes-standards/find-codes-standards/ceramic-plumbing-fixtures-%28with-10-18-errata%29) | Plumbing fixture product standard | LAV — Lavatory (ARC-ABBR-117). | Includes lavatories as a defined category of ceramic plumbing fixtures and specifies requirements for their materials, construction, performance, testing and marking; supports the fixture classification and specification context. |
 | ARC-SRC-305 | Public Utilities Board (PUB), Singapore, *Code of Practice on Sewerage and Sanitary Works*, 3rd ed., March 2025, Definitions and Section 4.3, “Technical Requirements for Sanitary Plumbing System”. [Official PUB publication](https://www.pub.gov.sg/-/media/PUB/PDF/Code-of-Practice-on-Sewerage-and-Sanitary-Works-3rd-Edition--Mar-2025.pdf) | Singapore sanitary plumbing code | LAV — Lavatory (ARC-ABBR-117). | Includes wash basins among sanitary appliances and establishes requirements for sanitary drainage connections, traps and ventilation; supports the washbasin and plumbing coordination context. |
+| ARC-SRC-306 | International Electrotechnical Commission (IEC), *IEC TR 61850-90-7:2013*, Clause 3.1.10, “Generator”. [IEC technical report PDF](https://cdn.standards.iteh.ai/samples/20212/d716b7b6747f47a0b282218dcc2f5723/IEC-TR-61850-90-7-2013.pdf) | International Electrotechnical Commission terminology reference | GEN — Generator (ARC-ABBR-247). | Defines a generator as an energy transducer converting non-electric energy into electric energy and describes conversion of kinetic energy to electrical energy, generally using electromagnetic induction; directly supports the technical definition.
+| ARC-SRC-307 | US Department of Energy, *DOE-HDBK-1011/1-92 — Electrical Science, Volume 1*, “Methods of Producing Voltage (Electricity)”, section on magnetic induction. [Official DOE handbook](https://www.energy.gov/documents/doe-hdbk-1011-92vol1) | US government electrical engineering training handbook | GEN — Generator (ARC-ABBR-247). | Explains that a generator converts mechanical energy into electrical energy by magnetic induction, using relative rotation between coils and a magnetic field; supports the operating principle and energy-conversion description. |
 
 ### Verification Status Summary
 
