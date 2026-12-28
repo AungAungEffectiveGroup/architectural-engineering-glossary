@@ -94,11 +94,11 @@
 ### ARC-ABBR-046 — DR
 - **Full Form:** Door
 - **Myanmar Technical Meaning:** တံခါး
-- **Discipline / Context:** Architecture; door plans, schedules and details.
-- **Technical Definition:** A designation identifying a door or door-related component in a drawing or schedule.
-- **Context Note:** Door number, type, material, fire rating, hardware and swing are defined by the corresponding schedule and details.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001.
+- **Discipline / Context:** Architecture; door plans, schedules, elevations and construction details.
+- **Technical Definition:** A building element or assembly provided to close an opening and allow controlled access or egress. A door may operate by hinging, pivoting, sliding, revolving or folding, and commonly consists of a frame or lining with one or more panels.
+- **Context Note:** The abbreviation identifies the door element only. Door number, type, dimensions, material, fire or acoustic rating, glazing, hardware, operation and swing direction must be taken from the door schedule and details. DR may have other meanings, such as “Dryer” in an appliance schedule; confirm the project legend and drawing context.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-142; ARC-SRC-143.
 
 ### ARC-ABBR-047 — DW
 - **Full Form:** Dishwasher
@@ -409,6 +409,8 @@
 | ARC-SRC-139 | Bentley Systems, *OpenBuildings Designer Help — Stair Construction Settings, Annotation Tab*. [Official software documentation](https://docs.bentley.com/LiveContent/web/OpenBuildings%20Designer%20Help-v8/en/StairsPropertyAnnotations.html) | Architectural design software technical documentation | DN — Down (ARC-ABBR-044). | Identifies DN as the default down label and describes the display of the down arrow and down graphics in a 2D stair representation; corroborates the plan-annotation usage. |
 | ARC-SRC-140 | City of Mercer Island, Washington, *Permit Plan Set*, architectural abbreviations schedule. [Public permit drawing PDF](https://permitbulletin.mercerisland.gov/public/2022/2211-165/SUB5/plan%20set.pdf) | Municipal building permit drawing set | DP — Deep / Depth (ARC-ABBR-045). | The architectural abbreviations schedule explicitly lists DP as “Deep/Depth”; supports the project-drawing use of the abbreviation. |
 | ARC-SRC-141 | Western Australian Department of Training and Workforce Development, *Read and Interpret Plans and Specifications*, CPCCCM2001A, Section 3, “Representing Dimensions”. [Vocational training resource](https://managemyrto.org/wp-content/uploads/2021/01/Read-_-interpret-plans-Part-A-LG-1.pdf) | Construction-industry vocational training publication | DP — Depth (ARC-ABBR-045). | Explains that in building dimensions depth commonly means the distance from front to back, including cupboard and wardrobe depth; supports the technical definition in architectural use. |
+| ARC-SRC-142 | buildingSMART International, *Industry Foundation Classes (IFC) 4 — IfcDoor*, entity definition. [IFC schema documentation](https://standards.buildingsmart.org/IFC/RELEASE/IFC4/FINAL/HTML/schema/ifcsharedbldgelements/lexical/ifcdoor.htm) | Open international building-information modelling schema documentation | DR — Door (ARC-ABBR-046). | Defines a door as a building element used primarily to provide controlled access, including hinged, pivoted, sliding, revolving and folding operations; identifies a door as consisting of a lining and one or more panels. |
+| ARC-SRC-143 | EuroWindoor, *Guidance Sheet CE.02: Distinction Between Pedestrian and Industrial, Commercial and Garage Doors*, 2014, Section A.1.3. [Technical guidance](https://www.eurowindoor.eu/wp-content/uploads/2023/02/CE02_1412_EN.pdf) | European fenestration and door industry technical guidance | DR — Door (ARC-ABBR-046). | Cites EN 12519 for pedestrian doors as building components closing wall openings to allow access, and EN 12433-1 for industrial/commercial/garage doors; supports the access and opening-closure function. |
 
 ### Verification Status Summary
 
