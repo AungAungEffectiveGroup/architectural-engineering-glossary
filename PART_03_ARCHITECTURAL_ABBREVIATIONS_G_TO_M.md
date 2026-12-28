@@ -354,11 +354,11 @@ The entries below are compiled from architectural drawing schedules and recognis
 ### ARC-ABBR-108 — JBOX
 - **Full Form:** Junction Box
 - **Myanmar Technical Meaning:** လျှပ်စစ်ဝါယာကြိုးများ ဆက်သွယ်ရန် သို့မဟုတ် ခွဲထုတ်ရန် အသုံးပြုသော Junction Box
-- **Discipline / Context:** Architecture; Electrical Engineering coordination; lighting and power layouts.
-- **Technical Definition:** An enclosure in which electrical conductors are joined, branched or terminated, with access and protection appropriate to the installation.
-- **Context Note:** This is an electrical-services term appearing on coordinated architectural drawings. Enclosure type, access and installation requirements are governed by electrical documents and applicable codes.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-033; ARC-SRC-035.
+- **Discipline / Context:** Architecture; Electrical Engineering coordination; lighting, power and low-voltage layouts.
+- **Technical Definition:** An electrical box or enclosure that provides a protected space in which electrical conductors can be connected, spliced, branched or tapped. It forms part of the wiring system and protects the conductor connections against applicable external influences.
+- **Context Note:** Junction boxes may be metal or non-metallic and may be surface-mounted, recessed or concealed within a building element. Where required by the electrical code, the box and its connections must remain accessible for inspection and maintenance. Confirm box type, size, material, ingress protection, fire performance, conductor capacity, cover, location and access requirements from the electrical drawings and specifications. Distinguish a junction box from a pull box, which is primarily provided to facilitate conductor pulling and routing.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-033; ARC-SRC-035; ARC-SRC-277; ARC-SRC-278; ARC-SRC-279.
 
 ### ARC-ABBR-109 — JST
 - **Full Form:** Joist
@@ -990,6 +990,14 @@ The entries below are compiled from architectural drawing schedules and recognis
 |---|---|---|---|---|
 | ARC-SRC-275 | US Immigration and Customs Enforcement (ICE), *IHSC Design Standard*, June 2023, Section 2.10, “Janitor's Closet”. [Federal facility design standard](https://govtribe.com/file/government-file/2-dot-2-dot-1-rfp-attachment-9-ihsc-design-standard-june-2023-dot-pdf) | Federal facility planning and design standard | JAN — Janitor / Janitor's Closet (ARC-ABBR-107). | Specifies a janitor's closet with a mop sink and storage for soap, detergents, cleaning products, mop equipment and a janitor cart; directly supports the room function and typical contents. |
 | ARC-SRC-276 | US General Services Administration (GSA), *Facilities Standards for the Public Buildings Service*, Section “Janitor's Closets”. [GSA facilities standards reference](https://www.gsa.gov/system/files/Facilities_Standards_for_the_Public_Buildings_Service_P100.pdf) | Federal public-building facilities design standard | JAN — Janitor / Janitor's Closet (ARC-ABBR-107). | Describes janitor's closets as service spaces for storing equipment and supplies required to clean the building and identifies typical mop-basin, shelving and storage provisions; supports the room-planning context. |
+
+### Additional Technical Reference Sources
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-277 | International Electrotechnical Commission (IEC), *IEC 60670-22:2024 — Boxes and Enclosures for Electrical Accessories for Household and Similar Fixed Electrical Installations: Part 22, Particular Requirements for Connecting Boxes and Enclosures*, Clause 3.101. [Official IEC standard page](https://webstore.iec.ch/en/publication/75747) | International electrical enclosure standard | JBOX — Junction Box (ARC-ABBR-108). | Defines a connecting box (junction box) as a box allowing the connection of conductors and distinguishes junction-connecting boxes from tapping-connecting boxes; directly supports the technical definition. |
+| ARC-SRC-278 | International Electrotechnical Commission (IEC), *IEC 60670-1:2024 — Boxes and Enclosures for Electrical Accessories for Household and Similar Fixed Electrical Installations: Part 1, General Requirements*. [Official IEC standard page](https://webstore.iec.ch/en/publication/75751) | International electrical enclosure standard | JBOX — Junction Box (ARC-ABBR-108). | Establishes general requirements for boxes and enclosures used in fixed electrical installations, including classification, marking and testing for protection against external influences; supports the enclosure and protection context. |
+| ARC-SRC-279 | National Fire Protection Association (NFPA), *NFPA 70: National Electrical Code*, 2023 edition, Article 314, “Outlet, Device, Pull, and Junction Boxes”. [Code reference](https://www.nfpa.org/product/nfpa-70-national-electrical-code/p0070code) | Electrical installation code | JBOX — Junction Box (ARC-ABBR-108). | Covers the installation and use of outlet, device, pull and junction boxes and associated fittings, including box sizing, conductor fill, covers and installation requirements; supports the code-dependent context. |
 
 ### Verification Status Summary
 
