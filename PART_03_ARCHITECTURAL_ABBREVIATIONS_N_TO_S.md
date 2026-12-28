@@ -22,8 +22,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; site plans, floor plans and orientation symbols.
 - **Technical Definition:** A directional designation identifying the north direction used to orient a drawing or site.
 - **Context Note:** Use the north arrow and project survey information to distinguish true north, grid north and magnetic north where relevant.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-036.
 
 ### ARC-ABBR-146 — NIC
 - **Full Form:** Not In Contract
@@ -31,8 +31,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; construction drawings, tender documents and scope demarcation.
 - **Technical Definition:** A designation identifying an item or work that is shown or referenced but is excluded from the scope of the particular construction contract.
 - **Context Note:** NIC does not automatically mean that the item will not be provided; it may be supplied or carried out by another party. Confirm contract scope and responsibility.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-032; ARC-SRC-036.
 
 ### ARC-ABBR-147 — NO
 - **Full Form:** Number
@@ -40,8 +40,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; drawing references, schedules, room and detail identification.
 - **Technical Definition:** A notation identifying a numerical designation assigned to an item, location, drawing or sequence.
 - **Context Note:** Preserve the number and its associated identifier exactly as shown in the relevant schedule or drawing.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-036.
 
 ### ARC-ABBR-148 — NOM
 - **Full Form:** Nominal
@@ -58,8 +58,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; drawings, diagrams and details.
 - **Technical Definition:** A notation indicating that a drawing or illustration is not intended to represent dimensions proportionally at a measurable drawing scale.
 - **Context Note:** Do not take dimensions by scaling an NTS drawing. Use written dimensions or obtain clarification from the responsible designer.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-032; ARC-SRC-036.
 
 ---
 
@@ -71,8 +71,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; dimensions, elevations, schedules and setting-out drawings.
 - **Technical Definition:** A dimension or description representing the complete extent of an object or assembly, including its constituent parts.
 - **Context Note:** Confirm the endpoints and components included in the overall dimension.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-009.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-009; ARC-SRC-036.
 
 ### ARC-ABBR-151 — OC
 - **Full Form:** On Centre
@@ -80,8 +80,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; framing, stud, joist, fixing and setting-out dimensions.
 - **Technical Definition:** A spacing measurement taken from the centreline of one repeated element to the centreline of the adjacent element.
 - **Context Note:** Confirm the unit and the elements being spaced. OC spacing is not the clear gap between the elements.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-032; ARC-SRC-036.
 
 ### ARC-ABBR-152 — OD
 - **Full Form:** Outside Diameter
@@ -89,8 +89,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; plumbing coordination, pipework and component dimensions.
 - **Technical Definition:** The diameter measured across the outer boundary of a hollow cylindrical component.
 - **Context Note:** Distinguish OD from inside diameter (ID) and nominal pipe size. The nominal size may not equal the actual outside diameter.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-032; ARC-SRC-036.
 
 ### ARC-ABBR-153 — OH
 - **Full Form:** Opposite Hand
@@ -98,8 +98,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; door, window, hardware and handed component schedules.
 - **Technical Definition:** A designation identifying a component manufactured or installed in the opposite handing or orientation to the referenced standard arrangement.
 - **Context Note:** Confirm the project's handing convention and viewing direction. OH may have other meanings in other contexts.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-010.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-010; ARC-SRC-036.
 
 ### ARC-ABBR-237 — OH
 
@@ -117,8 +117,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; wall, floor, roof and façade drawings.
 - **Technical Definition:** A void or aperture formed or provided within a building element to accommodate access, glazing, doors, windows or service penetrations.
 - **Context Note:** Confirm whether the dimension refers to a structural opening, rough opening or finished clear opening.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-032; ARC-SRC-036.
 
 ### ARC-ABBR-155 — OPP
 - **Full Form:** Opposite
@@ -126,8 +126,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; plans, elevations, details and component orientation.
 - **Technical Definition:** A notation indicating the corresponding element, orientation or condition on the opposing side or in the reverse direction.
 - **Context Note:** The reference side must be identifiable from the drawing. OPP is not automatically equivalent to OH (Opposite Hand).
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-032; ARC-SRC-036.
 
 ---
 
@@ -148,8 +148,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; metalwork, structural details and component schedules.
 - **Technical Definition:** A flat, relatively thin material component, commonly metal, used as a plate, connection element or part of an assembly.
 - **Context Note:** PL can also mean Property Line in site drawings. These are separate meanings; confirm the drawing context and do not merge them.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-036.
 
 ### ARC-ABBR-158 — PL
 - **Full Form:** Property Line
@@ -157,8 +157,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; site plans, surveys and planning drawings.
 - **Technical Definition:** A line representing the legal boundary of a parcel or property as established by the relevant land or survey records.
 - **Context Note:** Property boundaries must be confirmed against the current legal survey and applicable land records; a design drawing is not a substitute for a boundary survey.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-032; ARC-SRC-036.
 
 ### ARC-ABBR-159 — PLAM
 - **Full Form:** Plastic Laminate
@@ -166,8 +166,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; joinery, cabinetry, countertops and interior finish schedules.
 - **Technical Definition:** A decorative laminate sheet made by bonding resin-impregnated layers under heat and pressure, commonly applied to a substrate.
 - **Context Note:** Identify the laminate grade, thickness, finish, substrate and edge treatment from the project specification.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-036.
 
 ### ARC-ABBR-160 — PLAS
 - **Full Form:** Plaster
@@ -175,8 +175,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; wall and ceiling finish schedules and construction details.
 - **Technical Definition:** A workable coating material applied to a surface and allowed to set or dry to form a continuous finish layer.
 - **Context Note:** PLAS may be used for plaster in one drawing schedule and plastic in another. Verify the project legend and material specification.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-009.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-009; ARC-SRC-036.
 
 ### ARC-ABBR-161 — PLBG
 - **Full Form:** Plumbing
@@ -193,8 +193,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; joinery, cabinetry, partitions and timber construction.
 - **Technical Definition:** An engineered wood panel made by bonding an odd or specified number of veneer layers with adjacent grain directions generally at right angles.
 - **Context Note:** Grade, thickness, bond classification, moisture resistance and intended use must be specified.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-036.
 
 ### ARC-ABBR-163 — PNL
 - **Full Form:** Panel
@@ -202,8 +202,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; wall, ceiling, façade, joinery and finish schedules.
 - **Technical Definition:** A flat or shaped component forming part of a larger assembly, enclosure or surface.
 - **Context Note:** PNL is a generic designation. The panel material, construction, dimensions and performance must be identified separately.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-009.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-009; ARC-SRC-036.
 
 ### ARC-ABBR-164 — PNT
 - **Full Form:** Paint
@@ -211,8 +211,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; finish schedules, room finish plans and material specifications.
 - **Technical Definition:** A liquid or paste coating applied to a surface that forms a protective and/or decorative film after drying or curing.
 - **Context Note:** Paint system, substrate preparation, primer, number of coats, colour and finish must be defined in the specification.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-036.
 
 ### ARC-ABBR-165 — PORC
 - **Full Form:** Porcelain
@@ -229,8 +229,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; door, window, hardware and fixture schedules.
 - **Technical Definition:** A quantity designation indicating two associated items intended to be used together.
 - **Context Note:** Confirm which components form the pair and whether handing or orientation differs between the two items.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-036.
 
 ### ARC-ABBR-167 — PREFAB
 - **Full Form:** Prefabricated
@@ -238,8 +238,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; building components, façade, modular construction and construction details.
 - **Technical Definition:** Describes a component or assembly manufactured or assembled before being transported to the site for installation.
 - **Context Note:** Prefabrication does not by itself define the degree of factory completion, transport limits or site-connection method.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-032.
 
 ### ARC-ABBR-168 — PSF
 - **Full Form:** Pounds per Square Foot
@@ -247,8 +247,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; Structural Engineering coordination; loading notes and material data.
 - **Technical Definition:** An imperial unit expressing force or weight per unit area, commonly used for distributed loads or surface loading.
 - **Context Note:** Confirm whether the value represents a load, pressure or product rating. Do not confuse PSF with PSI (pounds per square inch).
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-036.
 
 ### ARC-ABBR-169 — PSI
 - **Full Form:** Pounds per Square Inch
@@ -256,8 +256,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; material specifications, concrete and product performance data.
 - **Technical Definition:** An imperial unit of pressure equal to one pound-force per square inch.
 - **Context Note:** Identify the parameter being specified, such as pressure or material strength. Use the relevant standard when converting or comparing values.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-036.
 
 ### ARC-ABBR-170 — PTN
 - **Full Form:** Partition
@@ -265,8 +265,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; floor plans, wall types and interior construction details.
 - **Technical Definition:** An internal dividing construction element used to separate spaces; it may be non-loadbearing or, where specifically designed, loadbearing.
 - **Context Note:** Do not assume all partitions are non-structural. Fire, acoustic, moisture and structural requirements depend on the wall type.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-036.
 
 ### ARC-ABBR-171 — PVC
 - **Full Form:** Polyvinyl Chloride
@@ -287,8 +287,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; floor finish schedules and wet-area details.
 - **Technical Definition:** An unglazed or generally through-body ceramic tile manufactured from natural clay or shale and fired to form a durable flooring product.
 - **Context Note:** Slip resistance, absorption, thickness and suitability for the intended environment must be confirmed from the product data.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-036.
 
 ### ARC-ABBR-173 — QTY
 - **Full Form:** Quantity
@@ -309,8 +309,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; curved walls, openings, ramps, landscape and setting-out dimensions.
 - **Technical Definition:** The distance from the centre of a circle or circular arc to its circumference or curve.
 - **Context Note:** Confirm the unit and centre point from the dimension or setting-out information. R may also mean Riser in stair details; these are separate meanings.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-036.
 
 ### ARC-ABBR-175 — R
 - **Full Form:** Riser
@@ -318,8 +318,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; stair plans, sections and stair schedules.
 - **Technical Definition:** The vertical portion or vertical height between successive stair treads.
 - **Context Note:** Stair riser height and uniformity are regulated by applicable building codes. Do not confuse R in a stair detail with Radius.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-036.
 
 ### ARC-ABBR-176 — RA
 - **Full Form:** Return Air
@@ -327,8 +327,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; Mechanical / HVAC coordination; reflected ceiling and services drawings.
 - **Technical Definition:** Air drawn from a conditioned space and conveyed back to an air-handling or conditioning system for recirculation or treatment.
 - **Context Note:** Return-air paths, transfer openings, grilles and fire/smoke requirements must be coordinated with mechanical and life-safety design.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-008; ARC-SRC-009.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-008; ARC-SRC-009; ARC-SRC-036.
 
 ### ARC-ABBR-177 — RCP
 - **Full Form:** Reflected Ceiling Plan
@@ -345,8 +345,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; roof plans, drainage and plumbing coordination.
 - **Technical Definition:** A drainage inlet installed at a roof or roof-deck low point to collect rainwater and convey it to a rainwater drainage system.
 - **Context Note:** Drain capacity, outlet arrangement, overflow provision and waterproofing interface must be coordinated with the drainage design.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-036.
 
 ### ARC-ABBR-179 — REINF
 - **Full Form:** Reinforce / Reinforced / Reinforcement
@@ -354,8 +354,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; concrete, masonry and structural construction notes.
 - **Technical Definition:** A notation referring to the provision or presence of additional material, commonly steel reinforcement, to improve the strength or performance of a construction element.
 - **Context Note:** The exact grammatical form and reinforcement detail must be read from the drawing note. Bar size, spacing, grade and placement require structural documentation.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-036.
 
 ### ARC-ABBR-180 — REQD
 - **Full Form:** Required
@@ -363,8 +363,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; specifications, drawing notes and schedules.
 - **Technical Definition:** A notation indicating that a stated item, condition or action is mandatory within the specified context.
 - **Context Note:** Identify the requirement source, responsible party and applicable specification or contract clause where relevant.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-036.
 
 ### ARC-ABBR-181 — REV
 - **Full Form:** Revision
@@ -372,8 +372,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; drawing title blocks, document control and revision registers.
 - **Technical Definition:** An identified issue or change made to a drawing or document after an earlier version.
 - **Context Note:** Check the revision number, date, description and issue status. Do not rely on an outdated drawing revision for construction.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-036.
 
 ### ARC-ABBR-182 — RH
 - **Full Form:** Right Hand
@@ -390,8 +390,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; floor plans, room names and room finish schedules.
 - **Technical Definition:** An enclosed or designated internal space within a building intended for a particular use or function.
 - **Context Note:** Room numbers, names, areas and uses should be cross-checked against the room schedule.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-036.
 
 ### ARC-ABBR-184 — RO
 - **Full Form:** Rough Opening
@@ -399,8 +399,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; door, window, framing and installation details.
 - **Technical Definition:** The framed or formed opening provided to receive a door, window or other installed unit before the frame and finishing works are completed.
 - **Context Note:** Rough-opening dimensions are not necessarily equal to the frame or finished clear-opening dimensions. Follow the manufacturer's installation requirements.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-036.
 
 ---
 
@@ -412,8 +412,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; site plans, floor plans and orientation symbols.
 - **Technical Definition:** A directional designation identifying the south direction used to orient a drawing or site.
 - **Context Note:** Read with the north arrow and project survey information.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-036.
 
 ### ARC-ABBR-186 — SA
 - **Full Form:** Supply Air
@@ -421,8 +421,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; Mechanical / HVAC coordination; reflected ceiling and services drawings.
 - **Technical Definition:** Conditioned or treated air delivered from an air-handling or ventilation system into a space.
 - **Context Note:** Supply-air flow rate, temperature, diffuser location and system balancing are defined by mechanical design documents.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-008; ARC-SRC-009.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-008; ARC-SRC-009; ARC-SRC-036.
 
 ### ARC-ABBR-187 — SC
 - **Full Form:** Solid Core
@@ -430,8 +430,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; door and joinery schedules.
 - **Technical Definition:** Describes a door leaf constructed with a solid or substantially filled core rather than a hollow-core construction.
 - **Context Note:** Core composition and performance vary. Confirm fire, acoustic, security and weight requirements from the door specification.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-008; ARC-SRC-009.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-008; ARC-SRC-009; ARC-SRC-036.
 
 ### ARC-ABBR-188 — SCHED
 - **Full Form:** Schedule
@@ -439,8 +439,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; door, window, room, finish and equipment documentation.
 - **Technical Definition:** A structured tabular document listing related items and their associated identifiers, dimensions, materials, types or requirements.
 - **Context Note:** Always check the schedule reference and revision against the corresponding drawings.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-036.
 
 ### ARC-ABBR-189 — SD
 - **Full Form:** Smoke Detector
@@ -448,8 +448,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; fire protection coordination; reflected ceiling and life-safety drawings.
 - **Technical Definition:** A fire-detection device that senses smoke particles or associated smoke characteristics and initiates an alarm signal or system response.
 - **Context Note:** SD may also mean Storm Drain in site or civil drawings. These are distinct meanings and must be interpreted by discipline and location.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-008; ARC-SRC-009.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-008; ARC-SRC-009; ARC-SRC-036.
 
 ### ARC-ABBR-190 — SD
 - **Full Form:** Storm Drain
@@ -457,8 +457,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; site, civil and drainage drawings.
 - **Technical Definition:** A drainage system or conveyance intended to collect and transport stormwater runoff from roofs, paved areas or land surfaces.
 - **Context Note:** SD may also mean Smoke Detector on building life-safety drawings. Confirm the drawing discipline and connected system before interpreting.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-008; ARC-SRC-009.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-008; ARC-SRC-009; ARC-SRC-036.
 
 ### ARC-ABBR-238 — SD
 
@@ -476,8 +476,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; drawing references, building sections and construction details.
 - **Technical Definition:** A drawing view showing the internal arrangement of an object or building as if it were cut through along a defined plane.
 - **Context Note:** Read the section marker, cutting-plane direction and reference drawing number to locate the corresponding view.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-036.
 
 ### ARC-ABBR-192 — SHT
 - **Full Form:** Sheet
@@ -494,8 +494,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; construction details, plans and drawing notes.
 - **Technical Definition:** A notation indicating that the referenced condition or detail is similar to another illustrated condition, subject to any stated differences.
 - **Context Note:** Similar does not mean identical in every dimension or condition. Check the referenced detail and project-specific differences.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-036.
 
 ### ARC-ABBR-194 — SPEC
 - **Full Form:** Specification
@@ -503,8 +503,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; contract documents, technical specifications and drawing notes.
 - **Technical Definition:** A document or written requirement defining materials, products, workmanship, performance and execution criteria for a project.
 - **Context Note:** Confirm the specification section, revision and contractual status. A drawing note may refer to a particular specification section.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-036.
 
 ### ARC-ABBR-195 — SQ
 - **Full Form:** Square
@@ -512,8 +512,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; dimensions, geometric descriptions and quantity schedules.
 - **Technical Definition:** A term indicating a square shape or, when used with a unit, a measure of area such as square foot.
 - **Context Note:** SQ alone does not identify the area unit. Distinguish SQ FT, SQ M and other specified units.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-036.
 
 ### ARC-ABBR-196 — SS
 - **Full Form:** Stainless Steel
@@ -530,8 +530,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; specifications, schedules and construction notes.
 - **Technical Definition:** A designation referring to an established specification, requirement or accepted standard condition.
 - **Context Note:** STD alone does not identify which standard applies. The standard number, issuing body and edition must be stated where technical compliance is intended.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-032.
 
 ### ARC-ABBR-198 — STL
 - **Full Form:** Steel
@@ -548,8 +548,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; room names, floor plans and room schedules.
 - **Technical Definition:** A designated room or area intended for the storage of materials, equipment or other items.
 - **Context Note:** Storage requirements may affect ventilation, fire protection, access and loading depending on the stored contents.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-032.
 
 ### ARC-ABBR-200 — STRUCT
 - **Full Form:** Structural / Structure
@@ -557,8 +557,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; Structural Engineering coordination; drawing discipline and document references.
 - **Technical Definition:** A designation identifying structural design information or the load-resisting framework of a building or other constructed facility.
 - **Context Note:** STRUCT may refer to the discipline, the structural system or a structural drawing set. Interpret from the title or note.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-032; ARC-SRC-036.
 
 ### ARC-ABBR-201 — SUSP
 - **Full Form:** Suspended / Suspension
@@ -566,8 +566,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; suspended ceilings, services and interior construction details.
 - **Technical Definition:** Describes a component or assembly supported from an overhead structure by hangers, rods, wires or another suspension system.
 - **Context Note:** Confirm the suspended item and its support arrangement. Ceiling suspension requirements must be coordinated with structural and services design.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-036.
 
 ### ARC-ABBR-202 — SYS
 - **Full Form:** System
@@ -604,6 +604,13 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 | Source ID | Reference | Source Type | Relevant Use | Verification Note |
 |---|---|---|---|---|
 | ARC-SRC-026 | NORR Architects & Engineers Limited, *65 Dundas East — Architectural Drawing Abbreviations*, City of Toronto project drawing set, issued 25 August 2022. [PDF](https://www.toronto.ca/wp-content/uploads/2024/02/8be9-Appendix-1-ONBL22-0112-65-Dundas-StCOA-Set220826.pdf) | Municipal project architectural drawing set | OH = Overhead Door; SD = Single Swing Door. | Confirms the recorded meanings in this specific architectural drawing schedule; project-specific usage applies. |
+
+### Additional Technical Reference Sources
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-032 | City of North Vancouver / Inspired Architecture Inc., *East 1st Residential Townhouses — Drawing List Abbreviation*, Drawing A0002, Project 20236, issued for Development Permit, 27 July 2022. [Architectural Drawings](https://www.cnv.org/-/media/City-of-North-Vancouver/Documents/Major-Development/452-East-1st-Street/DPA2022-00024-452-E-1st-St-Architectural-Drawings-Revised-September-9th%2C2022.PDF) | Municipal development-permit architectural drawing set | NIC, NTS, OC, OD, OH = Overhead Door, OPNG, OPP, PL = Property Line, PREFAB, STD, STOR, STRUCT and SUSP. | Independent architectural drawing-schedule evidence; project-specific usage applies. |
+| ARC-SRC-036 | U.S. Department of Energy / Thomas Jefferson National Accelerator Facility, *12 GeV Upgrade Conceptual Design — Hall D Complex*, HSMM Architects, Engineers and Planners, Sheet A1 Architectural Abbreviations, 28 February 2006. [Drawing Set](https://www.jlab.org/Hall-D/VERY_OLD/civil/drawings/design35/HALL-D_Concept_Dwg_Feb06.pdf) | Federal research-facility project drawing set | N, NIC, NO, NTS, OA, OC, OD, OH = Opposite Hand, OPNG, OPP, PL = Plate / Property Line, PLAM, PLAS, PLYWD, PNL, PNT, PR, PSF, PSI, PTN, QT, R = Radius / Riser, RA, RD, REINF, REQD, REV, RM, RO, S, SA, SC, SCHED, SD = Smoke Detector / Storm Drain, SECT, SIM, SPEC, SQ and SUSP. | Supports the recorded forms in a multidisciplinary project drawing abbreviation schedule; meanings are context-specific. |
 
 ### Verification Status Summary
 
