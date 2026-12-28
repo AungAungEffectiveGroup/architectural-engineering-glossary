@@ -437,6 +437,14 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 |---|---|---|---|---|
 | ARC-SRC-030 | City of Surrey / WSP, *Chuck Bailey Recreation Centre Expansion – Phase 1*, Structural Drawing Abbreviations, drawing set. [Structural Drawings](https://www.surrey.ca/sites/default/files/media/tender_docs/Structural.pdf) | Municipal project structural drawing set | T/O = Top Of. | Confirms the expansion in the structural drawing abbreviation schedule; the datum or referenced element must still be identified from the drawing context. |
 
+### Additional Technical Reference Sources
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-039 | Pima Community College, *PCC West Lab Building F Renovation — 100% Construction Documents*, 8 January 2020. [PDF](https://pima.edu/administration/contracts-purchasing/docs/21-10039-constuction-documents.pdf) | Public institutional construction drawing set | TEMP = Temperature. | Directly lists TEMP as Temperature in its architectural abbreviation schedule. |
+| ARC-SRC-040 | Madison County, *Building #4 IT Room Renovations — Permit Drawings*, 8 May 2024. [PDF](https://www.madisoncounty.ny.gov/DocumentCenter/View/23369/RFB-24-34-Attachment-1b---8288_Madison-COB-Fiber-Rm_PERMIT-DWGS_REV-1?bidId=) | Public project drawing set | T = Tread; TEMP = Temperature; W = Width. | Directly lists these meanings in its architectural abbreviation schedule. |
+| ARC-SRC-041 | JonesGillamRenz Architects, *Landmark 601 Historic Rehabilitation — Building A Permit Set*, 2026. [PDF](https://jgrarchitects.pexldesign.com/wp-content/uploads/2025/11/Landmark-601_ARCH-Building-A-Permit-Set-2-17-2026.pdf) | Architectural permit drawing set | W.C. = Wall Covering. | Directly lists W.C. as Wall Covering in the architectural abbreviation schedule. |
+
 ### Verification Status Summary
 
 - **VERIFIED:** The abbreviation, full form, technical meaning and technical definition have been checked against appropriate reliable technical references and are supported for inclusion as verified information.
