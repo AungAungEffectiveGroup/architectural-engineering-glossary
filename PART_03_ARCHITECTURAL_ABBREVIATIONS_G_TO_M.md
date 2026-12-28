@@ -123,11 +123,11 @@ The entries below are compiled from architectural drawing schedules and recognis
 ### ARC-ABBR-085 — GYP
 - **Full Form:** Gypsum
 - **Myanmar Technical Meaning:** ဂျစ်ပဆမ် (Calcium Sulphate အခြေခံ သတ္တုပစ္စည်း)
-- **Discipline / Context:** Architecture; plaster, board, ceiling and finishing specifications.
-- **Technical Definition:** A designation for gypsum material or a gypsum-based building product used in construction finishes and lining systems.
-- **Context Note:** GYP alone does not identify whether the specified product is plaster, board, block or another gypsum-based material.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-032; ARC-SRC-027.
+- **Discipline / Context:** Architecture; plaster, gypsum board, ceiling, partition, block and finishing specifications.
+- **Technical Definition:** A naturally occurring mineral composed primarily of calcium sulphate dihydrate (CaSO₄·2H₂O), used as a raw material for gypsum-based building products. When processed by heating, gypsum can be converted to calcium sulphate hemihydrate, which is used to manufacture gypsum plaster and related products that set when mixed with water.
+- **Context Note:** GYP is a general material designation and does not identify a specific gypsum product. It may refer to gypsum plaster, gypsum wallboard, gypsum blocks, ceiling products or another gypsum-based material. Confirm the product type, formulation, thickness, facing, density, setting characteristics, fire and moisture performance and installation method from the relevant schedule and specification. Do not assume GYP means gypsum wallboard unless the drawing context confirms it.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-032; ARC-SRC-027; ARC-SRC-228; ARC-SRC-229; ARC-SRC-230.
 
 ---
 
@@ -856,6 +856,14 @@ The entries below are compiled from architectural drawing schedules and recognis
 |---|---|---|---|---|
 | ARC-SRC-226 | ASTM International, *ASTM C1396/C1396M-24 — Standard Specification for Gypsum Board*, 2024. [Official ASTM standard page](https://store.astm.org/c1396_c1396m-24.html) | Consensus building-material product standard | GWB — Gypsum Wallboard (ARC-ABBR-084). | Specifies gypsum board products for walls, ceilings, partitions and related building applications, including different board types and performance characteristics; supports the product definition and specification context. |
 | ARC-SRC-227 | ASTM International, *ASTM C840-23 — Standard Specification for Application and Finishing of Gypsum Board*, 2023. [Official ASTM standard page](https://store.astm.org/c0840-23.html) | Consensus installation standard | GWB — Gypsum Wallboard (ARC-ABBR-084). | Establishes requirements for application and finishing of gypsum board, including framing support, fasteners, joint treatment and finishing; supports the installation-system context. |
+
+### Additional Technical Reference Sources
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-228 | US Geological Survey (USGS), *Mineral Commodity Summaries 2026 — Gypsum*, 2026, “Description and Uses”. [Official USGS publication](https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-gypsum.pdf) | Government mineral and materials reference | GYP — Gypsum (ARC-ABBR-085). | Identifies gypsum as calcium sulphate dihydrate and describes its use as a raw material for plaster, wallboard and other building products; supports the mineral definition and construction applications. |
+| ARC-SRC-229 | ASTM International, *ASTM C11-23 — Standard Terminology Relating to Gypsum and Related Building Materials*, 2023. [ASTM terminology reference](https://store.astm.org/c0011-23.html) | Consensus building-material terminology standard | GYP — Gypsum (ARC-ABBR-085). | Defines gypsum and related gypsum-based building-material terms, including gypsum plaster and gypsum board; supports the distinction between the raw material and manufactured products. |
+| ARC-SRC-230 | ASTM International, *ASTM C28/C28M-22 — Standard Specification for Gypsum Plasters*, 2022. [Official ASTM standard page](https://store.astm.org/c0028_c0028m-22.html) | Consensus building-material product standard | GYP — Gypsum (ARC-ABBR-085). | Specifies gypsum plasters and related gypsum-based materials used for interior plastering; supports the use of gypsum as a processed material for building finishes. |
 
 ### Verification Status Summary
 
