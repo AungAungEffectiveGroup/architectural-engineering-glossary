@@ -466,11 +466,11 @@ The entries below are compiled from architectural drawing schedules and recognis
 ### ARC-ABBR-117 — LAV
 - **Full Form:** Lavatory
 - **Myanmar Technical Meaning:** လက်ဆေးကန် / လက်ဆေးရန် တပ်ဆင်ထားသော ရေသုံးပစ္စည်း
-- **Discipline / Context:** Architecture; sanitary fixture schedules, toilet layouts and plumbing coordination.
-- **Technical Definition:** A plumbing fixture used for washing hands and face, commonly installed in a bathroom or washroom.
-- **Context Note:** In some contexts “lavatory” may refer to a toilet room rather than the basin itself. Confirm the drawing label and fixture schedule.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006; ARC-SRC-032; ARC-SRC-027.
+- **Discipline / Context:** Architecture; sanitary fixture schedules, toilet layouts, washrooms and plumbing coordination.
+- **Technical Definition:** A plumbing fixture in the form of a basin or fixed bowl, supplied with water and connected to a drainage outlet, primarily used for washing hands and face. It is commonly installed in a bathroom, washroom or toilet facility.
+- **Context Note:** In plumbing and fixture schedules, LAV normally identifies the washbasin fixture, not the water closet or the entire toilet room. In some regions, the word “lavatory” is also used informally to refer to a toilet room or washroom. Confirm the intended meaning from the room label, sanitary fixture schedule and plumbing drawings. Specify the basin type, mounting, material, dimensions, tapware, waste fitting, trap, overflow and accessibility requirements.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006; ARC-SRC-032; ARC-SRC-027; ARC-SRC-303; ARC-SRC-304; ARC-SRC-305.
 
 ### ARC-ABBR-118 — LF
 - **Full Form:** Linear Foot / Linear Feet
@@ -1061,6 +1061,14 @@ The entries below are compiled from architectural drawing schedules and recognis
 | ARC-SRC-300 | International Organization for Standardization (ISO), *ISO 4586-1:2018 — High-Pressure Decorative Laminates (HPL, HPDL): Sheets Based on Thermosetting Resins: Part 1, Introduction and General Information*, Clauses 3.1–3.2. [Official ISO Online Browsing Platform](https://www.iso.org/obp/ui?_escaped_fragment_=iso%3Astd%3Aiso%3A4586%3A-1%3Aed-7%3Av1%3Aen) | International decorative laminate product standard | LAM — Laminate / Laminated (ARC-ABBR-116). | Defines HPL as sheets of cellulosic fibrous material impregnated with thermosetting resins and bonded by a high-pressure process; supports the decorative-laminate example and product-specific process. |
 | ARC-SRC-301 | European Committee for Standardization (CEN), *EN 438-1:2016 — High-Pressure Decorative Laminates (HPL): Sheets Based on Thermosetting Resins: Part 1, Introduction and General Information*, Clauses 3.1–3.3. [Standard text](https://cdn.standards.iteh.ai/samples/39147/d2816ccba98c44a79ec2d1a0d0746cd3/SIST-EN-438-1-2016.pdf) | European decorative laminate product standard | LAM — Laminate / Laminated (ARC-ABBR-116). | Defines HPL sheets as decorative surface and core layers bonded by a high-pressure process and distinguishes the surface and core layers; supports the material-layer definition. |
 | ARC-SRC-302 | International Organization for Standardization (ISO), *ISO 12543-1:2021 — Glass in Building: Laminated Glass and Laminated Safety Glass: Part 1, Vocabulary and Description of Component Parts*, Clause 3.1.1. [Official ISO standard page](https://www.iso.org/standard/76072.html) | International glazing product terminology standard | LAM — Laminate / Laminated (ARC-ABBR-116). | Defines laminated glass as an assembly of glass sheets and/or plastic glazing sheet material joined together with one or more interlayers; supports the glazing-specific use and distinction. |
+
+### Additional Technical Reference Sources
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-303 | International Association of Plumbing and Mechanical Officials (IAPMO), *2024 Uniform Plumbing Code Technical Committee Monograph*, Item 015, proposed definitions for “Lavatory” and “Sink”, 2024. [Official IAPMO committee document](https://codes.iapmo.org/docs/2027/UPC/2024%20UPC%20TC%20Meeting%20Monograph.pdf) | Plumbing code technical committee paper | LAV — Lavatory (ARC-ABBR-117). | Defines a lavatory as a fixture in the shape of a basin or fixed bowl with running water and drainage piping used for washing, typically located in a bathroom or toilet facility; distinguishes it from a sink. |
+| ARC-SRC-304 | American Society of Mechanical Engineers (ASME), *ASME A112.19.2/CSA B45.1-2024 — Ceramic Plumbing Fixtures*. [Official ASME standard page](https://www.asme.org/codes-standards/find-codes-standards/ceramic-plumbing-fixtures-%28with-10-18-errata%29) | Plumbing fixture product standard | LAV — Lavatory (ARC-ABBR-117). | Includes lavatories as a defined category of ceramic plumbing fixtures and specifies requirements for their materials, construction, performance, testing and marking; supports the fixture classification and specification context. |
+| ARC-SRC-305 | Public Utilities Board (PUB), Singapore, *Code of Practice on Sewerage and Sanitary Works*, 3rd ed., March 2025, Definitions and Section 4.3, “Technical Requirements for Sanitary Plumbing System”. [Official PUB publication](https://www.pub.gov.sg/-/media/PUB/PDF/Code-of-Practice-on-Sewerage-and-Sanitary-Works-3rd-Edition--Mar-2025.pdf) | Singapore sanitary plumbing code | LAV — Lavatory (ARC-ABBR-117). | Includes wash basins among sanitary appliances and establishes requirements for sanitary drainage connections, traps and ventilation; supports the washbasin and plumbing coordination context. |
 
 ### Verification Status Summary
 
