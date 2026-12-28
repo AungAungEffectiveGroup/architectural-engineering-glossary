@@ -290,14 +290,12 @@ The entries below are compiled from actual architectural/construction drawing sc
 ### ARC-ABBR-026 — CL
 
 - **Full Form:** Centre Line
-- **Myanmar Technical Meaning:** အလယ်ဗဟိုမျဉ်း
-- **Discipline / Context:** Architecture; structural and construction drawings; setting-out and dimensioning.
-- **Technical Definition:** A reference line representing the geometric centre or designated alignment of an element, space or component.
-- **Context Note:** CL may have other meanings in other disciplines or drawing contexts. Confirm its meaning from the drawing legend and the element being dimensioned.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001; ARC-SRC-002.
-
-
+- **Myanmar Technical Meaning:** ဗဟိုမျဉ်း / အလယ်ဗဟိုကို ကိုယ်စားပြုသော မျဉ်း
+- **Discipline / Context:** Architecture; Structural Engineering; setting-out, dimensioning and construction drawings.
+- **Technical Definition:** A reference line representing the axis, centre point or centre plane of an element or symmetrical feature. In building drawings, it may identify the centre of a column, wall, opening, structural member or setting-out grid and provide a reference for locating or dimensioning that element.
+- **Context Note:** A centre line is a geometric reference, not a dimension line. Confirm whether it represents an element centre, a structural grid line or another defined axis. CL may also mean “Chain Link” in fencing and site-work schedules; that meaning is recorded separately as ARC-ABBR-245.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-002; ARC-SRC-106; ARC-SRC-107.
 ### ARC-ABBR-245 — CL
 
 - **Full Form:** Chain Link
@@ -471,6 +469,8 @@ The following records support the entries in this batch. These are project-docum
 | ARC-SRC-103 | Federal Highway Administration (FHWA), *Urban Drainage Design Manual (HEC-22)*, 4th ed., Chapter 8, “Storm Drain Structures”, Sections 8.1–8.1.2. [Official FHWA PDF](https://www.fhwa.dot.gov/engineering/hydraulics/pubs/hif24006.pdf) | US federal highway drainage design manual | CB — Catch Basin (ARC-ABBR-023). | Explains that inlet structures, sometimes called catch basins, admit surface water to storm drains; describes typical inlet configurations and the sump arrangement used to retain sediment and debris. |
 | ARC-SRC-104 | US Environmental Protection Agency (EPA), *Green Streets Handbook*, Section 5.4, “Pretreatment: Modified Catch Basins”. [EPA technical publication](https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P1012A44.txt) | US federal stormwater management technical guidance | CB — Catch Basin (ARC-ABBR-023). | Describes catch basins as inlet devices designed to capture sediment and debris and explains how a sump allows coarse sediments and trash to settle before flow continues to the drainage network. |
 | ARC-SRC-105 | American Concrete Institute (ACI), *ACI CT-25: ACI Concrete Terminology*, 2025, entry “cast-in-place concrete”. [Official ACI PDF](https://www.concrete.org/portals/0/files/pdf/ACI_Concrete_Terminology.pdf) | ACI technical terminology publication | CIP — Cast In Place (ARC-ABBR-024). | Defines cast-in-place concrete as concrete deposited and allowed to harden where it is required in the completed structure, as opposed to precast concrete; directly supports the technical definition. |
+| ARC-SRC-106 | International Organization for Standardization (ISO), *ISO 10209:2022 — Technical product documentation: Vocabulary*, Clause 3.4.1, “Centre line”. [Standard reference](https://standards.iteh.ai/catalog/standards/iso/7d10d09b-e734-4d5e-a014-540050430881/iso-10209-2022) | International Standard terminology for technical drawings | CL — Centre Line (ARC-ABBR-026). | Defines a centre line as a line or set of two perpendicular lines used to represent a median feature, such as an axis or centre plane; directly supports the technical definition. |
+| ARC-SRC-107 | US Army Engineer Research and Development Center (ERDC), *A/E/C Graphics Standard*, Release 2.0, August 2015, Section 4.3, “Linework”. [Official USACE PDF](https://www.swt.usace.army.mil/Portals/41/docs/business/Engineering/CAD%20Standards/ERDC_ITL%20TR-12-1%20_A_E_C%20Graphics%20Standard_%20Release%202.0.pdf) | Government architectural/engineering construction drawing standard | CL — Centre Line (ARC-ABBR-026). | Identifies the centre line as a specific drawing line type and describes its use to indicate the travel of a centre; supports its graphic and drafting use in A/E/C drawings. |
 
 ### Verification Status Summary
 
