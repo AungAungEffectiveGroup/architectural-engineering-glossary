@@ -39,11 +39,11 @@ The entries below are compiled from architectural drawing schedules and recognis
 ### ARC-ABBR-077 — GB
 - **Full Form:** Grab Bar
 - **Myanmar Technical Meaning:** အသုံးပြုသူက ကိုင်တွယ်၍ ကိုယ်ခန္ဓာကို ထောက်ကူနိုင်ရန် တပ်ဆင်ထားသော လက်ကိုင်တန်း
-- **Discipline / Context:** Architecture; accessible toilets, bathrooms and public facilities.
-- **Technical Definition:** A fixed support bar designed to provide a secure handhold and assist users with balance, transfer or movement.
-- **Context Note:** Location, height, clearance, fixing and load capacity must comply with the applicable accessibility requirements and project specifications.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-032; ARC-SRC-027.
+- **Discipline / Context:** Architecture; accessible toilets, bathrooms, shower facilities, changing rooms and public buildings.
+- **Technical Definition:** A fixed support bar designed to provide a secure gripping surface and assist users with balance, transfer, repositioning or movement, particularly when using toilets, baths, showers and other accessible facilities.
+- **Context Note:** A grab bar is a support fitting, not simply a decorative rail. Its position, orientation, diameter or gripping profile, wall clearance, fixing, supporting substrate and structural strength must comply with the applicable accessibility code and project specification. Distinguish a grab bar from a handrail, which is generally provided along stairs and ramps for continuous guidance and support. Confirm the relevant jurisdiction and use-specific requirements.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-032; ARC-SRC-027; ARC-SRC-208; ARC-SRC-209.
 
 ### ARC-ABBR-078 — GC
 - **Full Form:** General Contractor
@@ -796,6 +796,13 @@ The entries below are compiled from architectural drawing schedules and recognis
 | ARC-SRC-205 | International Organization for Standardization (ISO), *ISO 1461:2022 — Hot Dip Galvanized Coatings on Fabricated Iron and Steel Articles: Specifications and Test Methods*, Clauses 3.1–3.2. [Official ISO standard page](https://www.iso.org/standard/81435.html) | International Standard | GALV — Galvanised (ARC-ABBR-076). | Defines hot-dip galvanising as the formation of a zinc or zinc-iron alloy coating on fabricated iron or steel articles by immersion in molten zinc; supports the hot-dip process description. |
 | ARC-SRC-206 | ASTM International, *ASTM A123/A123M-24 — Standard Specification for Zinc (Hot-Dip Galvanized) Coatings on Iron and Steel Products*. [ANSI standard listing](https://webstore.ansi.org/standards/astm/ASTMA123A123M24) | Consensus material coating standard | GALV — Galvanised (ARC-ABBR-076). | Specifies hot-dip zinc coating requirements for iron and steel products, including structural steel fabrications; supports the application to architectural and structural metalwork. |
 | ARC-SRC-207 | ASTM International, *ASTM B633-23 — Standard Specification for Electrodeposited Coatings of Zinc on Iron and Steel*. [Official ASTM standard page](https://store.astm.org/standards/b633) | Consensus electroplating and coating standard | GALV — Galvanised (ARC-ABBR-076). | Specifies electrodeposited zinc coatings on iron and steel articles for corrosion protection and distinguishes this process from hot-dip galvanising; supports the process distinction in the context note. |
+
+### Additional Technical Reference Sources
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-208 | US Department of Justice, *2010 ADA Standards for Accessible Design*, Section 609, “Grab Bars”. [Official ADA standard](https://www.ada.gov/regs2010/2010ADAStandards/) | Federal accessibility standard | GB — Grab Bar (ARC-ABBR-077). | Specifies the gripping-surface dimensions, clearances, positioning, non-rotating fittings and structural strength requirements for grab bars in toilet and bathing facilities; supports the technical definition and context note. |
+| ARC-SRC-209 | Building and Construction Authority (BCA), Singapore, *Code on Accessibility in the Built Environment 2025*, Clauses 5.8.2 and 9.4. [Official BCA publication](https://file.go.gov.sg/bca-coa2025.pdf) | Singapore government accessibility code | GB — Grab Bar (ARC-ABBR-077). | Specifies the provision, placement, gripping dimensions, wall clearances and structural strength of grab bars in accessible washrooms, water-closet cubicles, changing rooms and other facilities; supports the accessibility and installation context. |
 
 ### Verification Status Summary
 
