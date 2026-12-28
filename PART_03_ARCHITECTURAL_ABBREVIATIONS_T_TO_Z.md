@@ -113,10 +113,10 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Full Form:** Top Of
 - **Myanmar Technical Meaning:** သတ်မှတ်ထားသော အစိတ်အပိုင်း၏ အပေါ်ဆုံးမျက်နှာပြင် သို့မဟုတ် အမြင့်အဆင့်
 - **Discipline / Context:** Architecture; elevations, sections, setting-out and construction details.
-- **Technical Definition:** A positional notation identifying the upper surface or elevation of the element named after the abbreviation.
-- **Context Note:** Examples include T/O wall and T/O slab. The element and project datum must be clear.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-013; ARC-SRC-014; ARC-SRC-030.
+- **Technical Definition:** A positional notation identifying the uppermost specified surface or elevation of the element named after it. It is commonly used in level references and construction setting-out notes, such as T/O slab, T/O footing, T/O wall or T/O steel.
+- **Context Note:** The element and project datum must be clear. Confirm whether the reference is to the structural material, the top of a supporting member, a finished surface or another defined interface; T/O concrete, T/O steel and finished floor level may be different elevations. Read the level together with its stated datum and drawing reference.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-013; ARC-SRC-014; ARC-SRC-030; ARC-SRC-164; ARC-SRC-179; ARC-SRC-180.
 
 ### ARC-ABBR-211 — TOS
 - **Full Form:** Top of Steel
@@ -496,6 +496,9 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 
 | ARC-SRC-177 | American Society of Mechanical Engineers (ASME), *ASME Y14.5-2018 (R2024) — Dimensioning and Tolerancing*, Section 4.5.10, “Round Holes”. [Standard reference PDF](https://previewnorm.com/asme/ASME%20Y14.5%202018.pdf) | Engineering drawing and dimensioning standard | THRU — Through (ARC-ABBR-209). | Specifies that where it is not clear from the drawing that a hole goes through, the abbreviation THRU follows the dimension; directly supports the notation's through-hole meaning.
 | ARC-SRC-178 | International Code Council (ICC), *2024 International Building Code*, Section 714, “Penetrations”, and Section 714.4, “Fire-Resistance-Rated Assemblies”. [Official ICC code text](https://codes.iccsafe.org/content/IBC2024V2.0/chapter-7-fire-and-smoke-protection-features) | Model building and fire-safety code | THRU — Through (ARC-ABBR-209). | Establishes requirements for penetrations through fire-resistance-rated walls, horizontal assemblies and other barriers, including protection of openings and annular spaces; supports the context note that a through-penetration may require a tested firestop system. |
+
+| ARC-SRC-179 | San Juan County Regional Development Agency, *Structural Drawings — Drawing Abbreviations*, Structural General Notes and Abbreviations, Sheet TG-ABBR-01. [Public project drawing PDF](https://www.scrd.ca/wp-content/uploads/2025/05/2540001-Appendix-F-Structural-Drawings-Cemetery-Landscape-Infill-Phase-1.pdf) | Public structural construction drawing abbreviation schedule | T/O — Top Of (ARC-ABBR-210). | Explicitly lists T/O as “Top Of” and gives related top-of-element terms such as TOB, TOC and TOF; supports the abbreviation and its use with named structural elements.
+| ARC-SRC-180 | Government of Connecticut, *Structural Drawing — Notes, Structural Symbols and Abbreviations*, structural drawing set, sheet S-001. [Official state project drawing PDF](https://portal.ct.gov/-/media/csc/2_ems-medialibrary/newfairfield/ballpondrd/t_mobile/emtmobile091150507filingballpondrdpdf.pdf) | State project structural drawing and level-notation reference | T/O — Top Of (ARC-ABBR-210). | Uses top-of references such as T/O, TOS, TOC and TOW in structural drawing notes and abbreviation schedules, illustrating that the named element and datum are required to interpret the level reference. |
 
 ### Verification Status Summary
 
