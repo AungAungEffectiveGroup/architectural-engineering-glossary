@@ -131,10 +131,10 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Full Form:** Top of Wall
 - **Myanmar Technical Meaning:** နံရံ၏ အပေါ်ဆုံးမျက်နှာပြင်အဆင့်
 - **Discipline / Context:** Architecture; wall sections, elevations, parapets and site retaining walls.
-- **Technical Definition:** A level reference identifying the uppermost surface or elevation of a wall.
-- **Context Note:** Confirm whether the reference is to the structural wall, coping or finished top surface.
+- **Technical Definition:** A level reference identifying the upper surface or specified elevation of a wall, parapet, retaining wall or other wall-like construction element. It is commonly used to establish the vertical extent or termination level of the wall relative to the project datum.
+- **Context Note:** Confirm whether the reference is to the top of the structural wall, coping, parapet, cap, flashing or finished wall surface. These may be at different elevations. Identify the wall segment, local datum and any required falls or slopes; do not infer the coping or finished height from a TOW note unless explicitly stated.
 - **Verification Status:** VERIFIED
-- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-027.
+- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-027; ARC-SRC-164; ARC-SRC-179; ARC-SRC-183; ARC-SRC-184.
 
 ### ARC-ABBR-213 — TV
 - **Full Form:** Television
