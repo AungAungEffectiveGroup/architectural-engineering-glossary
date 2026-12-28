@@ -206,11 +206,11 @@
 ### ARC-ABBR-058 — EXT
 - **Full Form:** Exterior
 - **Myanmar Technical Meaning:** အဆောက်အအုံ၏ အပြင်ဘက်ပိုင်း / ပြင်ပ
-- **Discipline / Context:** Architecture; building envelope; external finishes and site interfaces.
-- **Technical Definition:** Identifies the external side, surface, space or component of a building or construction element.
-- **Context Note:** Exterior exposure may affect material durability, weather resistance, waterproofing and finish requirements; consult the specification.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001.
+- **Discipline / Context:** Architecture; building envelope; external walls, façades, external finishes and site interfaces.
+- **Technical Definition:** Identifies the outside or outward-facing side, surface, space or component of a building or construction element. In building-envelope documentation, it commonly refers to the surfaces and assemblies that separate the building interior from the external environment.
+- **Context Note:** EXT may identify an exterior face, external space, external finish or work located outside the building envelope. Exterior exposure can involve rain, wind, solar radiation, temperature changes and other environmental conditions; material durability, weather resistance, waterproofing, thermal performance and finish requirements must be specified for the intended exposure. Distinguish exterior from “external works”, which may refer to site or landscape works associated with the building.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-167; ARC-SRC-168; ARC-SRC-169.
 
 ---
 
@@ -434,6 +434,9 @@
 | ARC-SRC-164 | New York City Department of Citywide Administrative Services (DCAS), *Waterside Economizer — Construction Specifications*, Section 09 90 00, “Painting”, Clause 1.3, Definitions. [Public project specification](https://www.fitnyc.edu/about/administration/finance/purchasing/files/c1672-feldmancenternewwatersideeconomizerfinal.pdf) | Government construction specification | EXP — Exposed (ARC-ABBR-057). | Defines “exposed” as an item that is not concealed and distinguishes “exposed to public view” from concealed surfaces, piping, ducts and conduit; supports the visibility-based definition. |
 | ARC-SRC-165 | Painting and Decorating Contractors of America (PDCA), *P9 — Standard Terminology for Painting and Decorating*, entry “Exposed” and “Exposed Construction”. [Industry standard reference](https://www.brennancontractor.com/wp-content/uploads/2022/01/PCA-Standards-Nov2019.pdf) | Painting and decorating industry standard | EXP — Exposed (ARC-ABBR-057). | Defines exposed surfaces as visible from a position of normal use and exposed construction as basic construction materials such as joists, pipes, ducts and studs that are not encased by a finished wall or ceiling; notes that exposure alone does not imply a paint finish. |
 | ARC-SRC-166 | American Concrete Institute (ACI), *ACI 301-20 — Specifications for Concrete Construction*, Clause 2, Definitions, entries “Architectural Concrete” and “Exposed to View”. [ACI technical reference](https://www.concrete.org/frequentlyaskedquestions/faqid/861.aspx) | ACI concrete construction specification and terminology | EXP — Exposed (ARC-ABBR-057). | Defines architectural concrete as concrete permanently exposed to view and requiring special care in materials, forming, placing and finishing; supports the visible-surface context and the need to specify appearance requirements separately. |
+| ARC-SRC-167 | Singapore Civil Defence Force (SCDF), *Fire Code 2023*, Clause 1.4.52, “External Wall (or Side of a Building)”. [Official code definition](https://www.scdf.gov.sg/fire-safety-services-listing/fire-code-2023/table-of-content/chapter-1-general/clause-1.4-definitions/) | Singapore fire-safety code | EXT — Exterior (ARC-ABBR-058). | Defines an external wall or external side of a building as an outer wall or vertical enclosure, including specified roof portions; supports the outside-facing building-element meaning. |
+| ARC-SRC-168 | US Department of Housing and Urban Development (HUD), *National Standards for the Physical Inspection of Real Estate (NSPIRE): Wall — Exterior*, Version 3.0, 20 June 2023. [Official HUD PDF](https://www.hud.gov/sites/dfiles/PIH/documents/NSPIRE-Standard-Wall-Exterior_20230620.pdf) | US federal housing inspection standard | EXT — Exterior (ARC-ABBR-058). | Defines an exterior wall as the finished or unfinished surface separating the building interior from the exterior and identifies its environmental-control, weather-resistance and other envelope functions. |
+| ARC-SRC-169 | International Organization for Standardization (ISO), *ISO 6707-1:2020 — Buildings and Civil Engineering Works: Vocabulary: General Terms*, Clause 3.1.1.4, “External Works”. [Standard reference](https://standards.iteh.ai/catalog/standards/iso/5342c075-9c0e-4199-8e63-49c92895e64b/iso-6707-1-2020) | International construction terminology standard | EXT — Exterior (ARC-ABBR-058). | Defines external works as construction or landscape works on land associated with and adjacent to civil engineering works or a building; supports the distinction between exterior building surfaces and associated site/external works. |
 
 ### Verification Status Summary
 
