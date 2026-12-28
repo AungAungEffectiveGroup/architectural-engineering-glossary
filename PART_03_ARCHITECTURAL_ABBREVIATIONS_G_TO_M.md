@@ -388,8 +388,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; drawing dimensions, quantities, schedules and cost information where explicitly defined.
 - **Technical Definition:** A shorthand notation representing one thousand units of the stated quantity or value.
 - **Context Note:** K is highly context-dependent and may represent other technical meanings. Use this expansion only where the drawing legend or schedule confirms it.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-005.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-005; ARC-SRC-041.
 
 
 ### ARC-ABBR-248 — K
@@ -759,6 +759,12 @@ The entries below are compiled from architectural drawing schedules and recognis
 | ARC-SRC-036 | U.S. Department of Energy / Thomas Jefferson National Accelerator Facility, *12 GeV Upgrade Conceptual Design — Hall D Complex*, HSMM Architects, Engineers and Planners, Sheet A1 Architectural Abbreviations, 28 February 2006. [Drawing Set](https://www.jlab.org/Hall-D/VERY_OLD/civil/drawings/design35/HALL-D_Concept_Dwg_Feb06.pdf) | Federal research-facility project drawing set | GEN = Generator; GR = Grade; H = High; HGT = Height; K = Key Operated / Kip; MTG = Mounting; MUL = Mullion. | Supports the recorded forms in a multidisciplinary project drawing abbreviation schedule; meanings are context-specific. |
 | ARC-SRC-037 | New York State Department of Transportation, *City of Hornell — Hornell Environmental Remediation Project*, Stantec, drawing abbreviation schedule, 2015. [Contract Plans](https://www.dot.ny.gov/portal/pls/portal/MEXIS_APP.BC_CONST_NOTICE_ADMIN.VIEWFILE?p_file_id=8569&p_is_digital=Y) | State transportation agency project drawing set | GEN = General; HR = Handrail / Hour; HGT = Height; HP = High Point; HTG = Heating; INV = Invert; JT = Joint; KIT = Kitchen; LAB = Laboratory; LAM = Laminate; LAV = Lavatory; LF = Linear Foot; LLH / LLV = Long Leg Horizontal / Vertical; LP = Low Point; LT = Light. | Official NYSDOT project drawing schedule; entries are evidence of recorded project notation, not universal standardisation. |
 | ARC-SRC-038 | State of Hawaii, Department of Transportation — Airports, *T-Hangar Roof Replacement at Lihue Airport*, Project CK1421-33, Sheet G-102, Construction Documents, 12 July 2024. [Construction Documents](https://hiepro.ehawaii.gov/resources/150140/T-Hanger%20A.pdf) | State-government architectural and engineering construction-document set | H / HGT / HT = Height. | Confirms the height abbreviation family in the project's architectural abbreviation schedule. |
+
+### Additional Technical Reference Source
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-041 | City of Fort Lauderdale, *Kriste Auto Plaza (New Automotive Repair)*, Fortis Lamas Architects, Sheet A0.0 — Project Data / Index of Drawings, Construction Documents, 27 February 2014. [Permit Plan Set](https://ftlweb04app.azurewebsites.us/documents/drc/2014comments/042214/R14012_web.pdf) | Municipal development-review architectural drawing set | K = Thousand (1,000). | Confirms the abbreviation in the project's architectural drawing schedule. The entry is distinct from K = Kip and K = Key Operated in other technical contexts. |
 
 ### Verification Status Summary
 
