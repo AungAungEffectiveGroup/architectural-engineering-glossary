@@ -113,10 +113,10 @@ The entries below are compiled from actual architectural/construction drawing sc
 - **Full Form:** Aluminium
 - **Myanmar Technical Meaning:** အလူမီနီယမ်
 - **Discipline / Context:** Architecture; material, door, window, façade and finish schedules.
-- **Technical Definition:** A material designation indicating that the relevant component or finish is made from aluminium or an aluminium-based product, subject to the specified alloy, temper, finish and fabrication requirements.
-- **Context Note:** Follow the project specification for alloy, thickness, coating, finish and performance. “ALUM” is a material abbreviation, not a complete product specification.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001; ARC-SRC-002.
+- **Technical Definition:** A material designation identifying a component or product made from unalloyed aluminium or an aluminium alloy. Architectural applications may include extruded profiles, sheet or plate products and fabricated components; the applicable alloy and product form determine the relevant material properties.
+- **Context Note:** “ALUM” identifies the material family only; it is not a complete product or performance specification. Confirm alloy designation, temper, product form, dimensions, thickness, finish or coating, fabrication and applicable product standard from the project specification.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-002; ARC-SRC-078; ARC-SRC-079.
 
 ### ARC-ABBR-011 — ANOD
 
@@ -443,6 +443,8 @@ The following records support the entries in this batch. These are project-docum
 | ARC-SRC-075 | Whitney, Terry A., *Architectural Drafting: Commercial Applications — Teacher Guide*, Mid-America Vocational Curriculum Consortium, 1992, Unit 7, Student Supplement 2, “Guidelines for Dimensioning Elevation Drawings”. [ERIC full text](https://files.eric.ed.gov/fulltext/ED337611.pdf) | Architectural drafting technical training publication | AFF — Above Finished Floor (ARC-ABBR-007). | Explains that vertical dimensions are taken from an established datum line and that the finished first-floor elevation is commonly used as the datum; supports the floor-based vertical measurement context. |
 | ARC-SRC-076 | Organica Studio + Inc., *Kitchenette Design, 8141 Martin Grove Rd, Vaughan, Ontario — Architectural / Interior Drawings*, issued for tender, 9 December 2024, drawing A0.1, General Notes. [PDF](https://anacond.ca/wp-content/uploads/2025/01/Q25-006-Drawings.pdf) | Issued-for-tender architectural drawing and project dimensioning notes | AFF — Above Finished Floor (ARC-ABBR-007). | Abbreviation schedule explicitly expands AFF as “Above Finish Floor”; general note states vertical dimensions are measured from floor elevation to the face of finished material at the dimension point unless noted “-AFF-”, supporting AFF as a finished-floor-based dimension reference. |
 | ARC-SRC-077 | City of Warrensville Heights, Ohio, *Codified Ordinances*, Chapter 1121, Section 1121.21, “Grade”. [Code reference](https://codelibrary.amlegal.com/codes/warrnesvillehts/latest/warrensvillehts_oh/0-0-0-30620) | Municipal planning and zoning code definition | AFG — Above Finished Grade (ARC-ABBR-008). | Defines finished grade as the elevation of the finished ground surface adjoining the building after final grading and normal settlement; distinguishes it from natural grade and describes grade as a reference plane. Used as a jurisdiction-specific technical reference, not a universal definition. |
+| ARC-SRC-078 | European Aluminium, *How to Order Aluminium According to European Standards*, June 2019, Section 1.1, “Terms and Conditions”. [Technical guide](https://european-aluminium.eu/wp-content/uploads/2022/10/how-to-order-aluminium-according-to-european-standards_june-2019.pdf) | European aluminium industry technical guidance based on EN 12258 terminology | ALUM — Aluminium (ARC-ABBR-010). | Defines aluminium as unalloyed aluminium or aluminium alloy and distinguishes the definitions of unalloyed aluminium and aluminium alloy; supports the material-family definition. |
+| ARC-SRC-079 | ASTM International, *ASTM B221-21: Standard Specification for Aluminum and Aluminum-Alloy Extruded Bars, Rods, Wire, Profiles, and Tubes*. [Standard page](https://store.astm.org/standards/b221) | Consensus material product standard | ALUM — Aluminium (ARC-ABBR-010). | Covers extruded aluminium and aluminium-alloy profiles and related product forms, with alloy and temper requirements; supports the architectural use of aluminium alloy profiles and the need to specify alloy/temper separately. |
 
 ### Verification Status Summary
 
