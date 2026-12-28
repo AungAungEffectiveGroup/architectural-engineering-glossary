@@ -29,10 +29,10 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Full Form:** Not In Contract
 - **Myanmar Technical Meaning:** သက်ဆိုင်ရာ Contract ၏ လုပ်ငန်းအကျုံးဝင်မှုအတွင်း မပါဝင်သော
 - **Discipline / Context:** Architecture; construction drawings, tender documents and scope demarcation.
-- **Technical Definition:** A designation identifying an item or work that is shown or referenced but is excluded from the scope of the particular construction contract.
-- **Context Note:** NIC does not automatically mean that the item will not be provided; it may be supplied or carried out by another party. Confirm contract scope and responsibility.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-032; ARC-SRC-036.
+- **Technical Definition:** A drawing or schedule designation identifying an item, supply or work that is shown or referenced for coordination but is excluded from the scope of the particular construction contract. The exclusion applies to the identified contract package, not necessarily to the overall project.
+- **Context Note:** NIC does not automatically mean that the item will not be provided or installed; it may be owner-supplied, supplied by another contractor or included in a separate contract. Confirm the agreement, contract documents, scope matrix, procurement responsibility and installation responsibility. NIC on a drawing is not, by itself, a complete contractual allocation of responsibility.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-032; ARC-SRC-036; ARC-SRC-069; ARC-SRC-070.
 
 ### ARC-ABBR-147 — NO
 - **Full Form:** Number
@@ -628,6 +628,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 | ARC-SRC-066 | Occupational Safety and Health Administration (OSHA), *29 CFR 1910.21 — Scope and Definitions*. [Reference](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.21) | Federal workplace safety regulation | Stair riser definition. | Defines a riser as the upright or inclined member at the back of a stair tread and near the front edge of the next higher tread. |
 | ARC-SRC-067 | ASHRAE, *ASHRAE Terminology — Return Air and Supply Air*. [Reference](https://terminology.ashrae.org/?term=heating) | Professional engineering terminology glossary | Return-air and supply-air definitions in HVAC systems. | Defines return air as air removed from a space for recirculation or exhaust and supply air as air delivered to a space by ventilation or conditioning equipment. |
 | ARC-SRC-068 | U.S. Geological Survey (USGS), *What do the different north arrows on a USGS topographic map mean?* [Official USGS guidance](https://www.usgs.gov/faqs/what-do-different-north-arrows-a-usgs-topographic-map-mean) | Government mapping and survey reference | N — North (ARC-ABBR-145). | Defines and distinguishes true, grid and magnetic north and explains their relationship on map north-arrow diagrams; supports the entry's directional meaning and survey-reference qualification. |
+| ARC-SRC-069 | American Institute of Architects (AIA), *Construction Contract Glossary*, entry “Scope of Work”. [AIA Contract Documents glossary](https://learn.aiacontracts.com/glossary/) | Construction contract terminology guidance | NIC — Not In Contract (ARC-ABBR-146). | Explains that a party's scope of work defines that party's project role and obligations and establishes boundaries for work for which the party is not responsible; supports the contract-package exclusion meaning.
+| ARC-SRC-070 | American Institute of Architects (AIA), *A201–2017: General Conditions of the Contract for Construction*, Sections 1.1.1 and 1.1.3. [AIA contract sample](https://assets.aiacontracts.com/ctrzdweb02/zdpdfs/preview_a201sp-2007.pdf) | Standard form construction contract | NIC — Not In Contract (ARC-ABBR-146). | Defines the Contract Documents as the agreement, conditions, drawings, specifications, addenda and listed modifications, and defines the Work as the construction and services required by those documents; supports the requirement to confirm NIC exclusions against the executed contract documents. |
 
 ### Verification Status Summary
 
