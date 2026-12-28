@@ -175,12 +175,12 @@ The entries below are compiled from actual architectural/construction drawing sc
 ### ARC-ABBR-016 — BLK
 
 - **Full Form:** Block
-- **Myanmar Technical Meaning:** အုတ်တုံး / ဘလောက်ပစ္စည်း
-- **Discipline / Context:** Architecture; construction and material notes.
-- **Technical Definition:** A general designation for a block-shaped construction unit or component. The material and product type must be established from the drawing or specification.
-- **Context Note:** Do not assume that BLK always means concrete masonry block; the abbreviation may be used more generally.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-002.
+- **Myanmar Technical Meaning:** အုတ်တုံး / ဘလောက်ပုံစံ ဆောက်လုပ်ရေးပစ္စည်း
+- **Discipline / Context:** Architecture; masonry, construction and material notes.
+- **Technical Definition:** In masonry construction, a block is a solid or hollow manufactured masonry unit larger than a brick-sized unit, commonly used to build walls and related building elements. In drawing notes, BLK may also be used more generally for a block-form component or material designation.
+- **Context Note:** Do not assume that BLK always means concrete masonry block or CMU. Masonry blocks may be made from different materials, and the abbreviation alone does not establish composition, dimensions, strength, density, finish or intended use. Confirm the specific product from the drawing detail and specification.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-002; ARC-SRC-089; ARC-SRC-090.
 
 ### ARC-ABBR-017 — BLKG
 
@@ -454,6 +454,8 @@ The following records support the entries in this batch. These are project-docum
 | ARC-SRC-086 | ASTM International, *ASTM C11-23: Terminology Relating to Gypsum and Related Building Materials*. [Reference](https://standards.iteh.ai/catalog/standards/astm/2b7ce517-012e-4fd5-8a9e-47f3f3f93a14/astm-c11-23) | Consensus technical terminology | BD — Board (ARC-ABBR-014). | Defines gypsum board as a generic family of sheet products consisting primarily of a gypsum core with paper surfacing; supports the sheet-product description while illustrating why the specific board type must be stated. |
 | ARC-SRC-087 | Building and Construction Authority / Singapore Statutes Online, *Building Control Act 1989*, Section 2, Interpretation, current version in force from 1 July 2026. [Legislation](https://sso.agc.gov.sg/Act/BCA1989?ViewType=Pdf&_=20261109154730) | Singapore primary legislation | BLDG — Building (ARC-ABBR-015). | Defines “building” broadly to include permanent or temporary buildings and structures, with specified examples; demonstrates that the legal scope of the term depends on jurisdiction. |
 | ARC-SRC-088 | International Code Council (ICC), *2024 International Building Code*, Chapter 2, Definitions, “Building”. [ICC publication page](https://shop.iccsafe.org/2024-international-building-coder.html) | Model building code | BLDG — Building (ARC-ABBR-015). | Uses the definition “any structure used or intended for supporting or sheltering any use or occupancy”; supports the technical definition while remaining subject to adoption and local amendments. |
+| ARC-SRC-089 | Concrete Masonry & Hardscapes Association (CMHA), *Glossary of Concrete Masonry Terms (TEK 01-04)*, entry “Block”. [Technical glossary](https://www.cmha.org/resource/tek-01-04/) | Industry technical glossary | BLK — Block (ARC-ABBR-016). | Defines a block as a solid or hollow masonry unit larger than brick-sized units; also distinguishes concrete block and other masonry-unit types. |
+| ARC-SRC-090 | Concrete Masonry & Hardscapes Association (CMHA), *What Is the Difference Between a “Cinder Block” and a “Concrete Block”?* (CMU-FAQ-014-14), revised 2014. [Technical FAQ](https://www.cmha.org/resource/cmu-faq-014/) | Industry technical guidance | BLK — Block (ARC-ABBR-016). | Explains that “block” is commonly used colloquially for concrete masonry units, while noting the range of related products and terminology; supports the context note that BLK alone does not specify a precise product type. |
 
 ### Verification Status Summary
 
