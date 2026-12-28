@@ -343,10 +343,10 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Full Form:** Roof Drain
 - **Myanmar Technical Meaning:** အမိုးမျက်နှာပြင်ပေါ်ရှိ မိုးရေကို စုဆောင်း၍ ရေထုတ်စနစ်သို့ ပို့ပေးသော ရေထွက်ပေါက်
 - **Discipline / Context:** Architecture; roof plans, drainage and plumbing coordination.
-- **Technical Definition:** A drainage inlet installed at a roof or roof-deck low point to collect rainwater and convey it to a rainwater drainage system.
-- **Context Note:** Drain capacity, outlet arrangement, overflow provision and waterproofing interface must be coordinated with the drainage design.
+- **Technical Definition:** A drain installed to receive rainwater collecting on the surface of a roof and discharge it into a leader, conductor or other connected storm-drainage system. A roof drain typically includes an inlet body and grate or dome and may incorporate a sump, clamping ring, flashing flange or other components according to the roof and drainage system.
+- **Context Note:** Distinguish primary roof drains from secondary/overflow drains and scuppers. Drain location, inlet capacity, design rainfall, head of water, roof falls, overflow level, ponding depth, membrane interface, leaf/debris protection and discharge route must be coordinated with the roof and plumbing design and applicable code. A roof drain abbreviation does not specify its flow capacity or prove that secondary drainage has been provided.
 - **Verification Status:** VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-036.
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-036; ARC-SRC-121; ARC-SRC-122.
 
 ### ARC-ABBR-179 — REINF
 - **Full Form:** Reinforce / Reinforced / Reinforcement
