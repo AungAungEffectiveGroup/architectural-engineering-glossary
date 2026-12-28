@@ -87,11 +87,11 @@ The entries below are compiled from architectural drawing schedules and recognis
 ### ARC-ABBR-081 — GL
 - **Full Form:** Glass / Glazing
 - **Myanmar Technical Meaning:** မှန် / မှန်တပ်ဆင်ခြင်းဆိုင်ရာ အစိတ်အပိုင်း
-- **Discipline / Context:** Architecture; doors, windows, façade and glazing schedules.
-- **Technical Definition:** A drawing or schedule designation referring to glass material or a glazing component.
-- **Context Note:** GL may identify the material generally; it does not specify glass type, thickness, safety classification, coating or performance. Check the glazing schedule.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006; ARC-SRC-032; ARC-SRC-027.
+- **Discipline / Context:** Architecture; doors, windows, curtain walls, façades and glazing schedules.
+- **Technical Definition:** A drawing or schedule designation referring either to glass as a material or, where the context indicates, to the glazing installed in a building opening or façade system. Architectural glass is commonly supplied as flat transparent, tinted, patterned or coated glass and may be processed into laminated, insulating, heat-strengthened or fully tempered products.
+- **Context Note:** Distinguish the glass product from the glazing assembly. The glazing assembly may also include the frame, gaskets, setting blocks, sealants, spacers and other supporting components. GL alone does not specify glass composition, type, thickness, safety classification, coating, thermal or acoustic performance, or the glazing method. Confirm the glass make-up and performance requirements from the glazing schedule, façade details and product specification.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006; ARC-SRC-032; ARC-SRC-027; ARC-SRC-217; ARC-SRC-218; ARC-SRC-219.
 
 ### ARC-ABBR-082 — GL BLK
 - **Full Form:** Glass Block
@@ -825,6 +825,14 @@ The entries below are compiled from architectural drawing schedules and recognis
 | ARC-SRC-214 | Precast/Prestressed Concrete Institute (PCI), *MNL-130 — Manual for Quality Control for Plants and Production of Glass Fiber-Reinforced Concrete Products*, current edition; PCI GFRC product overview. [Official PCI resource](https://pci.org/PCI/PCI-Certification/PCI_Plant_Certification.aspx) | Precast concrete industry quality-control manual and certification guidance | GFRC — Glass Fibre Reinforced Concrete (ARC-ABBR-080). | Describes GFRC architectural products as cement/sand slurry reinforced with glass fibre and identifies typical products such as cladding panels and architectural shapes; supports the material and application description. |
 | ARC-SRC-215 | American Concrete Institute (ACI), *ACI PRC-549.5-16 — Report on Spray-up and Continuous Strand Glass Fiber-Reinforced Concrete (GFRC)*, Chapter 1, “Introduction and Scope”. [Official ACI preview](https://www.concrete.org/Portals/0/Files/PDF/Previews/549_5R-16_PREVIEW.pdf) | ACI technical report | GFRC — Glass Fibre Reinforced Concrete (ARC-ABBR-080). | Defines GFRC as a composite of alkali-resistant glass fibres embedded in a cementitious mixture, which may be paste, mortar or concrete, and describes premix, spray-up, continuous-strand and textile reinforcement processes. |
 | ARC-SRC-216 | Glassfibre Reinforced Concrete Association (GRCA), *Specification for the Manufacture, Curing & Testing of Glassfibre Reinforced Concrete (GRC) Products*, 2016, Sections 2.1–2.5, “Constituent Materials”. [Industry specification](https://static1.squarespace.com/static/66f0e0286c70c3473a0f46c7/t/67a171d5df280d190441a640/1740371406538/GRCA-Specification.pdf) | International GRC industry specification | GFRC — Glass Fibre Reinforced Concrete (ARC-ABBR-080). | Specifies alkali-resistant glass fibre, cement, fine aggregate, water, polymers and admixtures as constituent materials and requires AR glass fibre suitable for the alkaline cement environment; supports the material composition and specification context. |
+
+### Additional Technical Reference Sources
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-217 | ASTM International, *ASTM C1036-25 — Standard Specification for Flat Glass*, 2025. [Official ASTM standard page](https://store.astm.org/c1036-25.html) | Consensus glass product standard | GL — Glass / Glazing (ARC-ABBR-081). | Covers monolithic flat glass, including transparent, tinted, low-iron and patterned products intended primarily for architectural glazing, coated glass, insulating glass units, laminated glass, mirrors and spandrel glass; supports the glass-product definition. |
+| ARC-SRC-218 | ASTM International, *ASTM C1048-25 — Standard Specification for Heat-Strengthened and Fully Tempered Flat Glass*, 2025. [Official ASTM standard page](https://store.astm.org/c1048-25.html) | Consensus glass processing and product standard | GL — Glass / Glazing (ARC-ABBR-081). | Specifies requirements for heat-strengthened and fully tempered flat glass used in general building construction, including coated and uncoated products; supports the range of architectural glass products and the need to specify glass type. |
+| ARC-SRC-219 | National Glass Association (NGA), *GANA Glazing Manual*, 2022, Chapters 4–5, “Glazing Systems and Installation Materials”. [Industry technical manual](https://www.glass.org/sites/default/files/2023-01/GANA_Glazing_Manual_2022_pw.pdf) | Glazing industry technical manual | GL — Glass / Glazing (ARC-ABBR-081). | Describes glazing systems and their associated gaskets, sealants, setting blocks, spacers, shims and framing components; supports the distinction between glass as a product and the installed glazing assembly. |
 
 ### Verification Status Summary
 
