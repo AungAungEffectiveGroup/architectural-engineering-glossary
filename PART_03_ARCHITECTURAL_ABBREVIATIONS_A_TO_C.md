@@ -120,10 +120,10 @@ The entries below are compiled from actual architectural/construction drawing sc
 
 ### ARC-ABBR-011 — ANOD
 
-- **Full Form:** Anodized
-- **Myanmar Technical Meaning:** Anodizing လုပ်ငန်းစဉ်ဖြင့် မျက်နှာပြင်အောက်ဆိုဒ်အလွှာ ဖွဲ့စည်းထားသော
+- **Full Form:** Anodised
+- **Myanmar Technical Meaning:** Anodising လုပ်ငန်းစဉ်ဖြင့် မျက်နှာပြင်အောက်ဆိုဒ်အလွှာ ဖွဲ့စည်းထားသော
 - **Discipline / Context:** Architecture; aluminium doors, windows, façade and finish schedules.
-- **Technical Definition:** Describes an aluminium surface treated by an electrolytic anodizing process to produce a controlled oxide layer, typically to improve corrosion resistance and/or provide a decorative finish.
+- **Technical Definition:** Describes an aluminium surface treated by an electrolytic anodising process to produce a controlled oxide layer, typically to improve corrosion resistance and/or provide a decorative finish.
 - **Context Note:** The required coating class, thickness, colour and performance must be specified separately.
 - **Verification Status:** PARTIALLY VERIFIED
 - **Source Record:** ARC-SRC-001; ARC-SRC-002.
