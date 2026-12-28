@@ -96,11 +96,11 @@ The entries below are compiled from architectural drawing schedules and recognis
 ### ARC-ABBR-082 — GL BLK
 - **Full Form:** Glass Block
 - **Myanmar Technical Meaning:** အလင်းရောင် ဖြတ်သန်းနိုင်သော ဖန်တုံးဖြင့် တည်ဆောက်ထားသည့် နံရံအစိတ်အပိုင်း
-- **Discipline / Context:** Architecture; wall, partition and daylighting details.
-- **Technical Definition:** A hollow or solid glass masonry unit used to form a translucent wall or partition while allowing diffuse daylight transmission.
-- **Context Note:** Structural capacity, fire performance, dimensions and installation system must be confirmed from the specified product and detail.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-005; ARC-SRC-027.
+- **Discipline / Context:** Architecture; wall, partition, façade infill and daylighting details.
+- **Technical Definition:** A hollow or solid glass masonry unit, commonly formed from two glass halves fused together, used to construct translucent wall panels or partitions that admit and diffuse daylight while providing visual screening. Units may have clear, patterned, textured or coloured faces.
+- **Context Note:** Glass block panels are generally designed as non-loadbearing infill and must be supported by an appropriate frame or surrounding construction. Provide for differential movement and expansion at panel perimeters; mortar joints, reinforcement, anchors, support details and panel dimensions must follow the applicable code and manufacturer's system. Confirm the required fire, impact, thermal, acoustic and weather-resistance performance from the project specification. Do not assume that a glass-block panel can support building floor or roof loads.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-005; ARC-SRC-027; ARC-SRC-220; ARC-SRC-221; ARC-SRC-222.
 
 ### ARC-ABBR-083 — GR
 - **Full Form:** Grade / Grading
@@ -833,6 +833,14 @@ The entries below are compiled from architectural drawing schedules and recognis
 | ARC-SRC-217 | ASTM International, *ASTM C1036-25 — Standard Specification for Flat Glass*, 2025. [Official ASTM standard page](https://store.astm.org/c1036-25.html) | Consensus glass product standard | GL — Glass / Glazing (ARC-ABBR-081). | Covers monolithic flat glass, including transparent, tinted, low-iron and patterned products intended primarily for architectural glazing, coated glass, insulating glass units, laminated glass, mirrors and spandrel glass; supports the glass-product definition. |
 | ARC-SRC-218 | ASTM International, *ASTM C1048-25 — Standard Specification for Heat-Strengthened and Fully Tempered Flat Glass*, 2025. [Official ASTM standard page](https://store.astm.org/c1048-25.html) | Consensus glass processing and product standard | GL — Glass / Glazing (ARC-ABBR-081). | Specifies requirements for heat-strengthened and fully tempered flat glass used in general building construction, including coated and uncoated products; supports the range of architectural glass products and the need to specify glass type. |
 | ARC-SRC-219 | National Glass Association (NGA), *GANA Glazing Manual*, 2022, Chapters 4–5, “Glazing Systems and Installation Materials”. [Industry technical manual](https://www.glass.org/sites/default/files/2023-01/GANA_Glazing_Manual_2022_pw.pdf) | Glazing industry technical manual | GL — Glass / Glazing (ARC-ABBR-081). | Describes glazing systems and their associated gaskets, sealants, setting blocks, spacers, shims and framing components; supports the distinction between glass as a product and the installed glazing assembly. |
+
+### Additional Technical Reference Sources
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-220 | The Masonry Society (TMS), *TMS 402/602-22 — Building Code Requirements and Specification for Masonry Structures*, Chapter 13, “Glass Unit Masonry”. [Official TMS standard page](https://masonrysociety.org/product/tms-402-602-22/) | Masonry design and construction standard | GL BLK — Glass Block (ARC-ABBR-082). | Provides requirements for glass unit masonry as non-loadbearing wall elements and addresses units, panel design, movement and installation; supports the non-loadbearing and construction context. |
+| ARC-SRC-221 | International Organization for Standardization (ISO), *ISO 21690:2021 — Glass in Building: Glass Blocks: Specification and Test Methods*. [BSI standard page](https://knowledge.bsigroup.com/products/glass-in-building-glass-blocks-specification-and-test-methods-1) | International glass product standard | GL BLK — Glass Block (ARC-ABBR-082). | Specifies the properties and test methods for glass blocks used in non-loadbearing walls and horizontally spanning panels; supports the product definition and performance-specification context. |
+| ARC-SRC-222 | Ching, Francis D.K., *Building Construction Illustrated*, 4th ed., Section 5.29, “Glass Block”. [Reference PDF](https://www.egyptarch.gov.eg/sites/default/files/pdf/Books/Building_Construction_Illustrated_%28fourth_edition%29_by_D.K_Ching.pdf) | Recognised architectural construction reference | GL BLK — Glass Block (ARC-ABBR-082). | Describes hollow glass blocks formed by fusing two halves, their use in translucent interior and exterior wall panels, and typical mortar, support and expansion-joint requirements; supports the technical definition and context note. |
 
 ### Verification Status Summary
 
