@@ -104,9 +104,9 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Full Form:** Through
 - **Myanmar Technical Meaning:** တစ်ဖက်မှ တစ်ဖက်သို့ ဖြတ်သန်းသော / အပြည့်အဝ ဖြတ်ဖောက်ထားသော
 - **Discipline / Context:** Architecture; construction details, openings and penetration notes.
-- **Technical Definition:** A notation indicating that an opening, penetration or condition extends through the full thickness or extent of the referenced element.
-- **Context Note:** Confirm which element is penetrated and whether fire-stopping, sealing or structural provisions are required.
-- **Verification Status:** PARTIALLY VERIFIED
+- **Technical Definition:** A notation indicating that a hole, opening, penetration or other feature extends completely through the full thickness or extent of the referenced component or construction element, rather than terminating as a blind or partial-depth feature.
+- **Context Note:** Confirm the element penetrated, the full extent and the required opening size. THRU does not by itself define the method of forming the opening, sleeve, clearance, sealing, fire-stopping, waterproofing, acoustic treatment or structural reinforcement. Where the penetration crosses a fire-resistance-rated or weatherproof assembly, the required tested/approved penetration system and interface details must be specified.
+- **Verification Status:** VERIFIED
 - **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-029.
 
 ### ARC-ABBR-210 — T/O
@@ -493,6 +493,9 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 
 | ARC-SRC-175 | International Organization for Standardization (ISO), *ISO 129-1:2018 — Technical Product Documentation: Presentation of Dimensions and Tolerances, Part 1: General Principles*, Clause 3.2.2, “Dimensional Value”, and Clause 3.2.4, “Linear Dimension”. [Official ISO Online Browsing Platform](https://www.iso.org/obp/ui?_escaped_fragment_=iso%3Astd%3Aiso%3A129%3A-1%3Aed-2%3Av1%3Aen) | International technical drawing and dimensioning standard | THK — Thickness (ARC-ABBR-208). | Defines a dimension as the distance between two features or the size of a feature, and a linear dimension as the linear size of a feature or distance between features; supports the geometric basis for thickness as a linear dimension.
 | ARC-SRC-176 | ASTM International, *ASTM C1396/C1396M-24 — Standard Specification for Gypsum Board*, Section 5.2, “Dimensions and Tolerances of Gypsum Wallboard”. [Official ASTM standard page](https://store.astm.org/c1396_c1396m-24.html) | Consensus gypsum-board product standard | THK — Thickness (ARC-ABBR-208). | Specifies nominal thickness ranges and dimensional tolerances for gypsum board and distinguishes nominal thickness from permitted actual variation; supports the context note on product thickness and tolerances. |
+
+| ARC-SRC-177 | American Society of Mechanical Engineers (ASME), *ASME Y14.5-2018 (R2024) — Dimensioning and Tolerancing*, Section 4.5.10, “Round Holes”. [Standard reference PDF](https://previewnorm.com/asme/ASME%20Y14.5%202018.pdf) | Engineering drawing and dimensioning standard | THRU — Through (ARC-ABBR-209). | Specifies that where it is not clear from the drawing that a hole goes through, the abbreviation THRU follows the dimension; directly supports the notation's through-hole meaning.
+| ARC-SRC-178 | International Code Council (ICC), *2024 International Building Code*, Section 714, “Penetrations”, and Section 714.4, “Fire-Resistance-Rated Assemblies”. [Official ICC code text](https://codes.iccsafe.org/content/IBC2024V2.0/chapter-7-fire-and-smoke-protection-features) | Model building and fire-safety code | THRU — Through (ARC-ABBR-209). | Establishes requirements for penetrations through fire-resistance-rated walls, horizontal assemblies and other barriers, including protection of openings and annular spaces; supports the context note that a through-penetration may require a tested firestop system. |
 
 ### Verification Status Summary
 
