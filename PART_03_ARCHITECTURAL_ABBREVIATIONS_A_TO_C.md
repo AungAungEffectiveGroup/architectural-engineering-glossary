@@ -1,0 +1,413 @@
+# PART 3 — ARCHITECTURAL ABBREVIATIONS & ACRONYMS
+
+**Project:** ARCHITECTURE & ENGINEERING TERMS AND GLOSSARY  
+**Content Batch:** Architectural Abbreviations — A to C  
+**Batch Version:** 0.1  
+**Editorial Status:** DRAFT — Technical source checked; Myanmar Translation Review pending  
+**Entry ID Prefix:** ARC-ABBR
+
+---
+
+## Reader Notice
+
+Architectural drawing abbreviations are not universally standardised. Their meanings can vary between countries, organisations, disciplines and individual projects. Always check the abbreviation schedule, legend, general notes and specifications issued with the relevant drawing set. Where an abbreviated form has more than one established meaning, this book records the meanings as separate, context-specific entries.
+
+The entries below are compiled from actual architectural/construction drawing schedules. The cited project documents demonstrate recorded usage; they are not claimed to be universal standards.
+
+---
+
+## A
+
+### ARC-ABBR-001 — A/C
+
+- **Full Form:** Air Conditioning
+- **Myanmar Technical Meaning:** လေအေးပေးစနစ်
+- **Discipline / Context:** Architecture; Building Services coordination; architectural/construction drawing notes.
+- **Technical Definition:** A building service or system used to condition indoor air, principally by controlling its temperature and, depending on the system, humidity, cleanliness and circulation.
+- **Context Note:** A/C may refer to the air-conditioning system or equipment in a drawing. Do not confuse it with AC meaning *Alternating Current* in Electrical Engineering or other project-specific meanings.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-003.
+
+### ARC-ABBR-002 — A/E
+
+- **Full Form:** Architect / Engineer
+- **Myanmar Technical Meaning:** ဗိသုကာပညာရှင် / အင်ဂျင်နီယာ
+- **Discipline / Context:** Architecture; Engineering; project documentation and professional coordination.
+- **Technical Definition:** A combined reference to the architect and/or engineer responsible for the relevant design, documentation, review or professional service. The exact responsibility depends on the contract and project organisation.
+- **Context Note:** The slash may indicate a combined role or either of the two professional parties. It does not, by itself, define contractual responsibility.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-003.
+
+### ARC-ABBR-003 — AB
+
+- **Full Form:** Anchor Bolt
+- **Myanmar Technical Meaning:** ချိတ်ဆက်တပ်ဆင်ရန် အသုံးပြုသော ကျောက်ဆူးဘော့
+- **Discipline / Context:** Architecture; Structural and construction drawings.
+- **Technical Definition:** A bolt embedded in or otherwise secured to concrete, masonry or another supporting material to connect and restrain a structural or non-structural component.
+- **Context Note:** Confirm the bolt type, size, embedment and installation requirements from the relevant structural details and specifications; the abbreviation alone does not provide these design parameters.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-003.
+
+### ARC-ABBR-004 — ACC
+
+- **Full Form:** Accessible
+- **Myanmar Technical Meaning:** မသန်စွမ်းသူများနှင့် အသုံးပြုသူအားလုံး အဆင်ပြေစွာ အသုံးပြုနိုင်သော
+- **Discipline / Context:** Architecture; accessibility and building design drawings.
+- **Technical Definition:** A designation indicating that a space, route, facility or building element is intended to meet the applicable accessibility provisions.
+- **Context Note:** The abbreviation does not itself certify compliance. Applicable accessibility legislation, codes, dimensions and project requirements must be checked.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-002; ARC-SRC-003.
+
+### ARC-ABBR-005 — ACT
+
+- **Full Form:** Acoustical Ceiling Tile
+- **Myanmar Technical Meaning:** အသံစုပ်ယူမှုဆိုင်ရာ ဂုဏ်သတ္တိရှိသော မျက်နှာကြက်ပြား
+- **Discipline / Context:** Architecture; interior design; ceiling and finish schedules.
+- **Technical Definition:** A modular ceiling panel designed to form part of a suspended ceiling system and to provide specified acoustic and/or decorative performance.
+- **Context Note:** Acoustic performance, fire classification, dimensions and finish depend on the selected product and specification.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-002.
+
+### ARC-ABBR-006 — AD
+
+- **Full Form:** Area Drain
+- **Myanmar Technical Meaning:** ဧရိယာအတွင်းရှိ မျက်နှာပြင်ရေကို စုဆောင်းထုတ်ပေးသော ရေမြောင်းပေါက်
+- **Discipline / Context:** Architectural; site and building drainage drawings.
+- **Technical Definition:** A drainage inlet installed at a low point or designated area to collect surface water and convey it into a drainage system.
+- **Context Note:** Confirm whether the drawing refers to an internal floor area drain or an external surface-water inlet from the location and drainage details.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-003.
+
+### ARC-ABBR-007 — AFF
+
+- **Full Form:** Above Finished Floor
+- **Myanmar Technical Meaning:** အချောသတ်ပြီးသော ကြမ်းခင်းမျက်နှာပြင်အထက်
+- **Discipline / Context:** Architecture; interior fit-out; building services installation and setting-out drawings.
+- **Technical Definition:** A vertical dimension or level reference measured upward from the finished floor surface.
+- **Context Note:** AFF is a datum reference, not a floor-level value by itself. The relevant finished floor and measurement point must be identified. Some drawing schedules use the expanded wording “Above Finished Floor” or “Above Finished Floors”.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-002; ARC-SRC-003.
+
+### ARC-ABBR-008 — AFG
+
+- **Full Form:** Above Finished Grade
+- **Myanmar Technical Meaning:** မြေပြင်အချောသတ်အဆင့်အထက်
+- **Discipline / Context:** Architecture; site and landscape coordination; building elevations.
+- **Technical Definition:** A vertical dimension or level reference measured upward from the finished ground surface at the relevant location.
+- **Context Note:** Distinguish finished grade from existing grade and from finished floor level. The project datum and site grading information govern the actual measurement.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-003.
+
+### ARC-ABBR-009 — AHU
+
+- **Full Form:** Air Handling Unit
+- **Myanmar Technical Meaning:** လေကို စစ်ထုတ်၊ အပူချိန်နှင့် စိုထိုင်းဆ ထိန်းညှိပြီး ဖြန့်ဝေပေးသော လေကိုင်တွယ်စက်
+- **Discipline / Context:** Architecture; Mechanical / HVAC; building services coordination.
+- **Technical Definition:** A packaged or assembled HVAC unit that conditions and circulates air through components such as filters, heating or cooling coils, fans and dampers.
+- **Context Note:** Detailed configuration varies by system. Equipment schedules and mechanical specifications define the actual components and duty.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-002; ARC-SRC-003.
+
+### ARC-ABBR-010 — ALUM
+
+- **Full Form:** Aluminium
+- **Myanmar Technical Meaning:** အလူမီနီယမ်
+- **Discipline / Context:** Architecture; material, door, window, façade and finish schedules.
+- **Technical Definition:** A material designation indicating that the relevant component or finish is made from aluminium or an aluminium-based product, subject to the specified alloy, temper, finish and fabrication requirements.
+- **Context Note:** Follow the project specification for alloy, thickness, coating, finish and performance. “ALUM” is a material abbreviation, not a complete product specification.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-002.
+
+### ARC-ABBR-011 — ANOD
+
+- **Full Form:** Anodized
+- **Myanmar Technical Meaning:** Anodizing လုပ်ငန်းစဉ်ဖြင့် မျက်နှာပြင်အောက်ဆိုဒ်အလွှာ ဖွဲ့စည်းထားသော
+- **Discipline / Context:** Architecture; aluminium doors, windows, façade and finish schedules.
+- **Technical Definition:** Describes an aluminium surface treated by an electrolytic anodizing process to produce a controlled oxide layer, typically to improve corrosion resistance and/or provide a decorative finish.
+- **Context Note:** The required coating class, thickness, colour and performance must be specified separately.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-002.
+
+### ARC-ABBR-012 — ARCH
+
+- **Full Form:** Architectural / Architecture
+- **Myanmar Technical Meaning:** ဗိသုကာဆိုင်ရာ / ဗိသုကာပညာ
+- **Discipline / Context:** Architectural drawing titles, discipline codes and project documentation.
+- **Technical Definition:** A discipline or document designation identifying architectural design information, drawings, specifications or related work.
+- **Context Note:** In some drawing schedules ARCH may mean “Architect” rather than “Architectural”. Interpret it from the label or sentence in which it appears.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-002.
+
+---
+
+## B
+
+### ARC-ABBR-013 — B/O
+
+- **Full Form:** Bottom Of
+- **Myanmar Technical Meaning:** …၏ အောက်ခြေအဆင့် / အောက်ဘက်
+- **Discipline / Context:** Architecture; structural and construction drawings; level and component annotations.
+- **Technical Definition:** A positional notation identifying the bottom face, edge or level of the element named after the abbreviation.
+- **Context Note:** Examples include B/O beam or B/O slab. The referenced element and the project’s level datum must be clear.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-002.
+
+### ARC-ABBR-014 — BD
+
+- **Full Form:** Board
+- **Myanmar Technical Meaning:** ဘုတ်ပြား / ပြားပစ္စည်း
+- **Discipline / Context:** Architecture; material, partition and finish schedules.
+- **Technical Definition:** A general material abbreviation for a board-form product. The specific board type must be identified by its accompanying description or specification.
+- **Context Note:** BD alone does not identify whether the material is gypsum board, plywood, cement board or another board product.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-002.
+
+### ARC-ABBR-015 — BLDG
+
+- **Full Form:** Building
+- **Myanmar Technical Meaning:** အဆောက်အအုံ
+- **Discipline / Context:** Architecture; site plans, drawing notes and project documentation.
+- **Technical Definition:** A shortened designation referring to a building or building-related element, area or document.
+- **Context Note:** The abbreviation may form part of a longer label, such as BLDG SECTION or BLDG CODE.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-002.
+
+### ARC-ABBR-016 — BLK
+
+- **Full Form:** Block
+- **Myanmar Technical Meaning:** အုတ်တုံး / ဘလောက်ပစ္စည်း
+- **Discipline / Context:** Architecture; construction and material notes.
+- **Technical Definition:** A general designation for a block-shaped construction unit or component. The material and product type must be established from the drawing or specification.
+- **Context Note:** Do not assume that BLK always means concrete masonry block; the abbreviation may be used more generally.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-002.
+
+### ARC-ABBR-017 — BLKG
+
+- **Full Form:** Blocking
+- **Myanmar Technical Meaning:** အခြားအစိတ်အပိုင်းများကို ခိုင်ခံ့စွာ တပ်ဆင်နိုင်ရန် ထည့်သွင်းပံ့ပိုးထားသော အထောက်အကူပိတ်ဆို့ပစ္စည်း
+- **Discipline / Context:** Architecture; timber and light-gauge framing; interior fit-out details.
+- **Technical Definition:** Additional pieces of timber, metal or other material installed within or between framing members to provide support, fixing points or restraint for attached components.
+- **Context Note:** Material, size, spacing and fixing method must follow the relevant detail and specification.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-002.
+
+### ARC-ABBR-018 — BM
+
+- **Full Form:** Beam
+- **Myanmar Technical Meaning:** တန်း / ဝန်အားခံ အလျားလိုက်ဖွဲ့စည်းပုံအစိတ်အပိုင်း
+- **Discipline / Context:** Architecture; Structural Engineering; architectural and structural drawings.
+- **Technical Definition:** A structural member that primarily transfers loads acting transverse to its longitudinal axis to supports or other structural elements.
+- **Context Note:** BM is used as a drawing abbreviation for beam in the cited schedule. Structural design properties and member identification must be taken from structural documents.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-002.
+
+### ARC-ABBR-019 — BOT
+
+- **Full Form:** Bottom
+- **Myanmar Technical Meaning:** အောက်ခြေ / အောက်ဘက်
+- **Discipline / Context:** Architecture; construction and structural annotations.
+- **Technical Definition:** A positional term identifying the lower side, face or edge of a component.
+- **Context Note:** When used with a level or dimension, confirm the exact element and datum being referenced.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-002.
+
+### ARC-ABBR-020 — BRG
+
+- **Full Form:** Bearing
+- **Myanmar Technical Meaning:** ဝန်အားလွှဲပြောင်းခံယူသည့် ထောက်ပံ့ထိတွေ့နေရာ / Bearing
+- **Discipline / Context:** Architecture; Structural Engineering; construction details.
+- **Technical Definition:** A contact or support region through which a structural member or component transfers load to another supporting element.
+- **Context Note:** The abbreviation may also be used for a bearing component. Identify whether the note refers to a support condition, bearing length or a manufactured bearing product.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-003.
+
+### ARC-ABBR-021 — BSMT
+
+- **Full Form:** Basement
+- **Myanmar Technical Meaning:** မြေအောက်ထပ်
+- **Discipline / Context:** Architecture; building plans, sections and level designations.
+- **Technical Definition:** A building storey or occupied/unoccupied floor level located partly or wholly below the adjacent ground level, as defined by the applicable building regulations and project design.
+- **Context Note:** The regulatory definition of a basement can vary by jurisdiction. The abbreviation alone does not determine code classification.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-002.
+
+---
+
+## C
+
+### ARC-ABBR-022 — CAB
+
+- **Full Form:** Cabinet
+- **Myanmar Technical Meaning:** ပစ္စည်းသိုလှောင်ရန် သို့မဟုတ် ထည့်သွင်းထားရန် အသုံးပြုသော ဗီရို / Cabinet
+- **Discipline / Context:** Architecture; interior design; joinery and furniture schedules.
+- **Technical Definition:** A built-in or movable storage or enclosure unit, generally formed from panels, doors, shelves and associated hardware.
+- **Context Note:** Confirm whether the cabinet is fixed joinery, loose furniture, an equipment enclosure or another specified product.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-002.
+
+### ARC-ABBR-023 — CB
+
+- **Full Form:** Catch Basin
+- **Myanmar Technical Meaning:** မျက်နှာပြင်ရေကို စုဆောင်းပြီး အနည်အနှစ်များကို ခွဲထားပေးနိုင်သော ရေစုကန်ငယ်
+- **Discipline / Context:** Architecture; civil/site and drainage drawings.
+- **Technical Definition:** A drainage structure that receives surface runoff through an inlet and conveys water to a drainage network; it may also provide a sump for collecting sediment.
+- **Context Note:** The presence and arrangement of a sump, trap or outlet depend on the specified drainage design.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001.
+
+### ARC-ABBR-024 — CIP
+
+- **Full Form:** Cast In Place
+- **Myanmar Technical Meaning:** လုပ်ငန်းခွင်တွင် Formwork ထဲသို့ လောင်းသွင်း၍ တည်ဆောက်သော
+- **Discipline / Context:** Architecture; Civil and Structural Engineering; concrete construction drawings.
+- **Technical Definition:** Describes concrete or another material placed and formed at its final location on site, rather than being manufactured as a precast component elsewhere.
+- **Context Note:** For concrete work, reinforcement, formwork, concrete grade, placement and curing requirements are specified separately.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001.
+
+### ARC-ABBR-025 — CJ
+
+- **Full Form:** Control Joint
+- **Myanmar Technical Meaning:** ကွဲအက်မှုကို သတ်မှတ်ထားသောနေရာတွင် ဖြစ်ပေါ်စေရန် ထည့်သွင်းထားသည့် ထိန်းချုပ်အဆက်
+- **Discipline / Context:** Architecture; concrete, masonry and finish details.
+- **Technical Definition:** A deliberately formed, tooled or saw-cut joint that creates a weakened plane or defined separation to help control the location of shrinkage-related cracking in a material.
+- **Context Note:** A control joint is not automatically equivalent to an expansion joint or movement joint. Joint function and detailing depend on the material and design.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-002.
+
+### ARC-ABBR-026 — CL
+
+- **Full Form:** Centre Line
+- **Myanmar Technical Meaning:** အလယ်ဗဟိုမျဉ်း
+- **Discipline / Context:** Architecture; structural and construction drawings; setting-out and dimensioning.
+- **Technical Definition:** A reference line representing the geometric centre or designated alignment of an element, space or component.
+- **Context Note:** CL may have other meanings in other disciplines or drawing contexts. Confirm its meaning from the drawing legend and the element being dimensioned.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-002.
+
+### ARC-ABBR-027 — CLG
+
+- **Full Form:** Ceiling
+- **Myanmar Technical Meaning:** မျက်နှာကြက်
+- **Discipline / Context:** Architecture; reflected ceiling plans; interior finish and room schedules.
+- **Technical Definition:** A drawing designation identifying a ceiling, ceiling finish, ceiling height or ceiling-related component, depending on the associated note or schedule.
+- **Context Note:** CLG alone does not identify the ceiling construction, level, material or fire/acoustic performance.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-002.
+
+### ARC-ABBR-028 — CLR
+
+- **Full Form:** Clear / Clearance
+- **Myanmar Technical Meaning:** အတားအဆီးကင်းလွတ်သော အတိုင်းအတာ / လွတ်လပ်နေရာ
+- **Discipline / Context:** Architecture; accessibility, spatial coordination and construction details.
+- **Technical Definition:** Identifies a clear dimension or unobstructed space available between the specified faces, edges or objects.
+- **Context Note:** The measurement reference points must be established from the drawing. A clear dimension is not necessarily the same as a nominal or structural dimension.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-002.
+
+### ARC-ABBR-029 — CMU
+
+- **Full Form:** Concrete Masonry Unit
+- **Myanmar Technical Meaning:** ကွန်ကရစ်ဖြင့် ထုတ်လုပ်ထားသော အုတ်တုံးပုံစံ အုတ်စီပစ္စည်း
+- **Discipline / Context:** Architecture; Civil and Structural Engineering; masonry wall construction.
+- **Technical Definition:** A factory-manufactured masonry unit made from concrete and used to construct masonry walls and other building elements.
+- **Context Note:** Unit type, dimensions, density, strength, solid or hollow configuration and fire/acoustic properties must be confirmed from the specification.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-002.
+
+### ARC-ABBR-030 — COL
+
+- **Full Form:** Column
+- **Myanmar Technical Meaning:** တိုင် / ဒေါင်လိုက် ဝန်အားခံဖွဲ့စည်းပုံအစိတ်အပိုင်း
+- **Discipline / Context:** Architecture; Structural Engineering; building plans and structural drawings.
+- **Technical Definition:** A primarily vertical structural member that transfers loads from beams, slabs or other supported elements to foundations or lower structural members.
+- **Context Note:** The abbreviation identifies the element only; material, section, reinforcement and design capacity are specified in structural documents.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-002.
+
+### ARC-ABBR-031 — CONC
+
+- **Full Form:** Concrete
+- **Myanmar Technical Meaning:** ကွန်ကရစ်
+- **Discipline / Context:** Architecture; Civil and Structural Engineering; material and construction notes.
+- **Technical Definition:** A composite construction material formed by mixing cementitious binder, water and aggregates, with admixtures or supplementary materials where specified, which hardens into a solid mass.
+- **Context Note:** Concrete grade, strength class, exposure class, workability and other performance requirements must be obtained from the project specification.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-002.
+
+### ARC-ABBR-032 — CONT
+
+- **Full Form:** Continuous
+- **Myanmar Technical Meaning:** အဆက်မပြတ် ဆက်လက်တည်ရှိသော
+- **Discipline / Context:** Architecture; structural and construction drawings; material and finish notes.
+- **Technical Definition:** Indicates that an element, material, finish or condition continues without an intended break across the stated extent.
+- **Context Note:** The actual extent of continuity must be read from the drawing, detail and specification.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-002.
+
+### ARC-ABBR-033 — CPT
+
+- **Full Form:** Carpet
+- **Myanmar Technical Meaning:** ကော်ဇောခင်းပစ္စည်း
+- **Discipline / Context:** Architecture; interior design; floor finish schedules.
+- **Technical Definition:** A textile floor covering, supplied in rolls, tiles or other formats, used as a floor finish.
+- **Context Note:** Carpet type, backing, pile, installation method, fire performance and acoustic requirements must be specified separately.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-002.
+
+### ARC-ABBR-034 — CT
+
+- **Full Form:** Ceramic Tile
+- **Myanmar Technical Meaning:** ကြွေပြား
+- **Discipline / Context:** Architecture; interior and exterior finish schedules.
+- **Technical Definition:** A tile manufactured from ceramic materials and used as a finish for floors, walls or other surfaces.
+- **Context Note:** Tile type, water absorption, slip resistance, size, finish, location suitability and installation system must be confirmed from the specification.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-002.
+
+### ARC-ABBR-035 — CW
+
+- **Full Form:** Curtain Wall
+- **Myanmar Technical Meaning:** အဆောက်အအုံ၏ အဓိကဖွဲ့စည်းပုံဝန်အားကို မထမ်းဆောင်ဘဲ အပြင်ဘက်မျက်နှာစာကို ကာရံပေးသော Curtain Wall စနစ်
+- **Discipline / Context:** Architecture; façade design; building envelope drawings.
+- **Technical Definition:** A non-load-bearing external building envelope system, typically supported by the building's structural frame, that provides enclosure against weather and may incorporate glazing and opaque panels.
+- **Context Note:** CW is ambiguous: some drawing schedules also use CW for “Complete With”. These are different meanings and must be treated as separate entries. Check the specific drawing note.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001.
+
+### ARC-ABBR-036 — CW
+
+- **Full Form:** Complete With
+- **Myanmar Technical Meaning:** …နှင့်အတူ အပြည့်အစုံ ပါဝင်စေရန် / …ပါဝင်ပြီး
+- **Discipline / Context:** Architecture; specifications, schedules and drawing notes.
+- **Technical Definition:** A notation indicating that the described item is to be supplied or provided together with the components or accessories stated after the notation.
+- **Context Note:** This is a separate meaning from CW = Curtain Wall. Interpret it only where the drawing's abbreviation schedule or sentence structure confirms this usage.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001.
+
+---
+
+## Internal Research and Verification Register
+
+The following records support the entries in this batch. These are project-document examples, not a declaration that the abbreviations are universally standardised.
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-001 | NORR Architects & Engineers Limited, *65 Dundas East — Drawing List, Notes, Graphic Standards, Abbreviations and Code Matrix*, City of Toronto project submission, issued 25 August 2022. [PDF](https://www.toronto.ca/wp-content/uploads/2024/02/8be9-Appendix-1-ONBL22-0112-65-Dundas-StCOA-Set220826.pdf) | Actual architectural drawing abbreviation schedule | A–F entries including ACC, ACT, AD, AFF, ALUM, ANOD, ARCH, B/O, CAB, CIP, CJ, CL, CLG, CLR, CMU, COL, CONC, CONT, CPT, CT and the two CW meanings. | Primary project-document evidence for the recorded forms and expansions. Document status in the submission is preliminary / not for construction; used here only as evidence of drawing notation. |
+| ARC-SRC-002 | Mye fski Architects / Kingsley & Co, *100 E Corry Street — Architectural Drawings*, 100% Design Development, Cincinnati, Ohio, 2024. [PDF](https://www.cincinnati-oh.gov/sites/planning/assets/2024%20-%20PDs/PD%20102%20-%20100%20E%20Corry%20St%20FDP/Architectural-Drawings.pdf) | Actual architectural drawing abbreviation index | ACC, ACT, AFF, AHU, B/O, BLDG, BLKG, BM, BSMT, CJ, CL, CLG, CLR, CMU, CONC, CONT, CPT and related entries. | Independent project drawing cross-check for the recorded forms and expansions. |
+| ARC-SRC-003 | Paradise Unified School District / Studio W Architects, *Cedarwood Elementary School — ESSER III HVAC Construction Documents*, drawing A0.1 and associated architectural abbreviation schedule, dated 8 December 2023. [PDF](https://www.pusdk12.org/documents/Construction/231208_Cedarwood-ESSER-III-HVAC_100-Construction-Documents.pdf) | Actual construction-document abbreviation schedule | A/C, A/E, AB, ACC, AFF, AFG and AHU. | Project construction-document evidence. Abbreviations are interpreted within the drawing set and not generalised beyond their context. |
+
+### Verification Status Summary
+
+- **VERIFIED:** The abbreviated form and stated expansion are supported by one or more identified project drawing schedules. This status confirms the recorded usage in the cited context; it does not mean the abbreviation is universal.
+- **PARTIALLY VERIFIED:** The expansion is supported by a drawing schedule, but the abbreviated form is broad or the exact technical interpretation needs further context.
+- **UNVERIFIED:** No entry in this batch has been deliberately promoted to VERIFIED without identified documentary evidence.
+
+### Translation Review Status
+
+All Myanmar Technical Meanings and definitions in this batch are AI-prepared drafts. **Final Myanmar translation review and approval remain the responsibility of the Project Owner / designated Translation Reviewer.** No Myanmar translation in this file is marked as finally approved.
+
+---
+
+**End of Content Batch — Architectural Abbreviations A to C**
