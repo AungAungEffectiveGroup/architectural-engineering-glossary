@@ -385,11 +385,11 @@ The entries below are compiled from architectural drawing schedules and recognis
 ### ARC-ABBR-111 — K
 - **Full Form:** Thousand (1,000)
 - **Myanmar Technical Meaning:** တစ်ထောင် (၁,၀၀၀)
-- **Discipline / Context:** Architecture; drawing dimensions, quantities, schedules and cost information where explicitly defined.
-- **Technical Definition:** A shorthand notation representing one thousand units of the stated quantity or value.
-- **Context Note:** K is highly context-dependent and may represent other technical meanings. Use this expansion only where the drawing legend or schedule confirms it.
+- **Discipline / Context:** Architecture; drawing schedules, quantity summaries and cost information where explicitly defined.
+- **Technical Definition:** In some informal or project-specific notations, the capital letter K is used as shorthand for one thousand (1,000) of the stated quantity or value, for example in a cost or quantity summary. This is an informal convention, not a standard SI unit symbol or a universal architectural drawing abbreviation.
+- **Context Note:** Use this expansion only where the drawing legend, schedule or document convention explicitly confirms it. In formal SI usage, the prefix kilo is written with the lowercase symbol k and is attached to a unit symbol (for example, kW); uppercase K is the SI symbol for kelvin. In some computing contexts, K may represent 1,024 rather than 1,000. To avoid ambiguity in technical documents, write the full number or use the correct unit and prefix notation.
 - **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-005; ARC-SRC-041.
+- **Source Record:** ARC-SRC-005; ARC-SRC-041; ARC-SRC-286; ARC-SRC-287; ARC-SRC-288.
 
 
 ### ARC-ABBR-248 — K
@@ -1014,6 +1014,14 @@ The entries below are compiled from architectural drawing schedules and recognis
 | ARC-SRC-283 | International Organization for Standardization (ISO), *ISO 6707-1:2020 — Buildings and Civil Engineering Works: Vocabulary: General Terms*, Clause 3.3.4, “Joint”. [Official ISO standard page](https://www.iso.org/standard/68449.html) | International construction terminology standard | JT — Joint (ARC-ABBR-110). | Defines a joint as the location or part where two or more components are joined or connected; supports the general interface definition. |
 | ARC-SRC-284 | American Concrete Institute (ACI), *ACI CT-25: ACI Concrete Terminology*, 2025, entries “Construction Joint”, “Contraction Joint”, “Expansion Joint” and “Isolation Joint”. [Official ACI terminology publication](https://www.concrete.org/portals/0/files/pdf/ACI_Concrete_Terminology.pdf) | ACI concrete construction terminology | JT — Joint (ARC-ABBR-110). | Defines distinct concrete joint types according to their purpose, including construction sequencing, contraction control, expansion accommodation and isolation; supports the need to identify the joint type from the detail. |
 | ARC-SRC-285 | ASTM International, *ASTM C1193-25 — Standard Guide for Use of Joint Sealants*, 2025. [Official ASTM standard page](https://store.astm.org/c1193-25.html) | Consensus building joint-sealant standard | JT — Joint (ARC-ABBR-110). | Provides guidance for the design and use of sealant joints in building construction, including joint movement, dimensions, backing and sealant selection; supports the joint-sealing and movement-accommodation context. |
+
+### Additional Technical Reference Sources
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-286 | Government of Canada, Translation Bureau, *Writing Tips Plus — Thousand, K (thousand)*. [Official language guidance](https://our-languages.canada.ca/en/writing-tips-plus/thousand-k-thousand) | Government technical writing guidance | K — Thousand (1,000) (ARC-ABBR-111). | States that capital K is sometimes used informally to represent one thousand, especially in headlines, but should not be used in formal writing; supports the restricted, informal use recorded in this entry. |
+| ARC-SRC-287 | National Institute of Standards and Technology (NIST), *Metric (SI) Prefixes*, “kilo”. [Official NIST guidance](https://www.nist.gov/pml/owm/metric-si-prefixes) | National metrology reference | K — Thousand (1,000) (ARC-ABBR-111). | Defines the SI prefix kilo with the lowercase symbol k and factor 10³; supports the distinction between informal capital K and formal SI notation. |
+| ARC-SRC-288 | European Commission, Directorate-General for Translation, *English Style Guide*, Section 7.28, “Computing”. [Official style guide](https://knowledge-centre-translation-interpretation.ec.europa.eu/sites/default/files/ckeditor5-files/styleguide_english_dgt_en.pdf) | Government technical writing and style guidance | K — Thousand (1,000) (ARC-ABBR-111). | Notes that K may represent 1,024 in computing contexts, distinguishing that usage from informal K = 1,000; supports the context warning. |
 
 ### Verification Status Summary
 
