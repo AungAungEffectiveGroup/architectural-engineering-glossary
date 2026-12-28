@@ -264,11 +264,11 @@
 ### ARC-ABBR-064 — FE
 - **Full Form:** Fire Extinguisher
 - **Myanmar Technical Meaning:** မီးသတ်ဆေးဘူး
-- **Discipline / Context:** Architecture; fire safety and life-safety plans.
-- **Technical Definition:** A portable device containing an extinguishing agent that can be discharged to control or extinguish a small fire within its rated application.
-- **Context Note:** Extinguisher type, capacity, fire rating, location and mounting height must comply with applicable fire codes and project requirements.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001.
+- **Discipline / Context:** Architecture; fire-safety and life-safety plans; fire equipment schedules.
+- **Technical Definition:** A portable device, carried by hand or on wheels and operated manually, that contains an extinguishing agent which can be expelled under pressure to suppress or extinguish a fire. It is intended primarily as a first line of defence against fires of limited size.
+- **Context Note:** Select the extinguisher type and rating to suit the anticipated fire hazards and applicable fire classes. Confirm the agent, capacity, classification, quantity, location, access, mounting, signage, inspection and maintenance requirements from the governing fire code and project fire strategy. A portable extinguisher is not a substitute for evacuation, fire-alarm notification, automatic suppression systems or emergency response.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-180; ARC-SRC-181.
 
 ### ARC-ABBR-065 — FFE
 - **Full Form:** Finish Floor Elevation
@@ -447,6 +447,8 @@
 | ARC-SRC-177 | TOLI North America, *Commercial Sheet Flooring Installation Guide*, July 2025, “Flash Cove Installation”. [Manufacturer technical guide](https://toli-na.com/wp-content/uploads/2025/03/TOLI-Sheet-Flooring-Installation-Guide-0725.pdf) | Resilient flooring manufacturer installation guidance | FC — Flash Cove (ARC-ABBR-061). | Describes resilient sheet flooring extended up the wall to form an integral wall base, supported by cove stick and cove cap, with heat-welded corner seams; corroborates the technical definition and installation context. |
 | ARC-SRC-178 | New York City Department of Buildings, *2022 Plumbing Code*, Chapter 2, Definitions, “Floor Drain”. [Official code PDF](https://www.nyc.gov/assets/buildings/apps/pdf_viewer/viewer.html?file=2022PC_Chapter2_DefinitionsWBwm.pdf&section=conscode_2022) | Municipal plumbing code | FD — Floor Drain (ARC-ABBR-062). | Defines a floor drain as a fixture set into a floor and used to drain water into a plumbing drainage system; directly supports the core definition. |
 | ARC-SRC-179 | Louisiana State Plumbing Code, *Louisiana Administrative Code, Title 51, Part XIV*, Section 203, “Floor Drain”. [Official state regulation reference](https://www.law.cornell.edu/regulations/louisiana/La-Admin-Code-tit-51-SS-XIV-203) | State plumbing regulation | FD — Floor Drain (ARC-ABBR-062). | Defines a floor drain as a plumbing fixture recessed in the floor with a floor-level strainer for collecting and disposing of wastewater from floor cleaning and accidental spillage; supports the typical function and application. |
+| ARC-SRC-180 | National Fire Protection Association (NFPA), *NFPA 10: Standard for Portable Fire Extinguishers*, 2026 edition, Clause 3.4.3, “Portable Fire Extinguisher”. [Official NFPA standard page](https://www.nfpa.org/product/nfpa-10-standard/p0010code) | Consensus fire-protection standard | FE — Fire Extinguisher (ARC-ABBR-064). | Defines a portable fire extinguisher as a portable device, carried or on wheels and operated by hand, containing an extinguishing agent expelled under pressure to suppress or extinguish fire; supports the technical definition. |
+| ARC-SRC-181 | Singapore Civil Defence Force (SCDF), *Fire Code 2023*, Clause 6.1, “Portable Extinguishers”. [Official code reference](https://www.scdf.gov.sg/fire-safety-services-listing/fire-code-2023/table-of-content/chapter-6-firefighting-systems) | Singapore fire-safety code | FE — Fire Extinguisher (ARC-ABBR-064). | Requires portable extinguishers to be selected by hazard classification, type, size and siting, and installed, marked, tested and maintained in accordance with SS EN 3 and SS 578; supports the context note. |
 
 ### Verification Status Summary
 
