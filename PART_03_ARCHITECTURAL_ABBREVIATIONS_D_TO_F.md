@@ -179,11 +179,11 @@
 ### ARC-ABBR-055 — EQ
 - **Full Form:** Equal
 - **Myanmar Technical Meaning:** တူညီသော / ညီမျှသော
-- **Discipline / Context:** Architecture; dimensioning and layout annotations.
-- **Technical Definition:** A notation indicating that specified dimensions, spaces or repeated elements are equal.
-- **Context Note:** Confirm which dimensions or spaces are intended to be equal from the dimension strings and drawing geometry.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001.
+- **Discipline / Context:** Architecture; dimension strings, setting-out, layout and repeated-element annotations.
+- **Technical Definition:** A dimensioning notation indicating that two or more specified spaces or dimensions are equal to one another. It is commonly used to show equal spacing between repeated elements, such as openings, balusters, columns or framing members, without writing the same numerical dimension at every interval.
+- **Context Note:** EQ establishes equality between the indicated intervals; it does not provide their numerical value by itself. Determine the actual spacing from the overall dimension, number of equal spaces and relevant reference points. Confirm which intervals are included in the equality notation and follow the project dimensioning convention.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-160; ARC-SRC-161.
 
 ### ARC-ABBR-056 — EXIST
 - **Full Form:** Existing
@@ -427,6 +427,8 @@
 | ARC-SRC-157 | International Electrotechnical Commission (IEC), *IEC 61439-1:2020 — Low-Voltage Switchgear and Controlgear Assemblies: Part 1, General Rules*, Clauses 3.1.1–3.1.2. [Official IEC publication](https://webstore.iec.ch/en/publication/32338) | International electrotechnical assembly standard | EP — Electrical Panel (ARC-ABBR-054). | Defines a low-voltage switchgear and controlgear assembly as a combination of switching devices with associated control, measuring, signalling, protective and regulating equipment, internal interconnections and structural parts; supports the general electrical-assembly definition. |
 | ARC-SRC-158 | National Fire Protection Association (NFPA), *NFPA 70: National Electrical Code*, 2023 edition, Article 100, definition “Panelboard”. [Code text reference](https://www.accindia.org/document_management/NFPA-70-2023.pdf) | US electrical installation code | EP — Electrical Panel (ARC-ABBR-054). | Defines a panelboard as one or more panel units including buses and automatic overcurrent devices, with or without switches, installed in a cabinet, enclosure or cutout box; supports the panelboard-specific description. |
 | ARC-SRC-159 | Underwriters Laboratories (UL), *UL 67 — Panelboards*, 14th ed., 31 July 2026, Scope. [Official UL standard page](https://www.shopulstandards.com/ProductDetail.aspx?ShowFreeviewModal=1&productId=UL67) | Product safety standard | EP — Electrical Panel (ARC-ABBR-054). | States that panelboards are intended primarily for control and protection of electrical circuits; corroborates the function and product-specific requirements of panelboards. |
+| ARC-SRC-160 | Triton College, *CADD Standards Manual*, August 2005, Section “Dimensioning Standards”. [Technical manual](https://openlab.citytech.cuny.edu/bt2resources/files/2019/03/Triton-CADD-Standards-Manual.pdf) | Educational institution CAD and architectural drafting standard | EQ — Equal (ARC-ABBR-055). | States that when an object is placed at equal dimensions along a line, the EQ symbol is used instead of writing an actual number; directly supports the dimensioning convention. |
+| ARC-SRC-161 | County of Maui, *Plans and Photos — Abbreviations, Numbering and Dimensioning*, dimensioning convention sheet. [County drawing reference](https://www.mauicounty.gov/DocumentCenter/View/156577/120425_agenda-item_B2_Plans-and-Photos) | Municipal architectural drawing and dimensioning reference | EQ — Equal (ARC-ABBR-055). | Shows an EQ–DIM–EQ dimension string and states that dimensions in a string marked EQ are equal to each other; supports the interpretation and the need for an overall/reference dimension. |
 
 ### Verification Status Summary
 
