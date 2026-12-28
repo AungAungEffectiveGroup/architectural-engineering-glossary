@@ -343,13 +343,13 @@ The entries below are compiled from architectural drawing schedules and recognis
 ## J
 
 ### ARC-ABBR-107 — JAN
-- **Full Form:** Janitor
-- **Myanmar Technical Meaning:** သန့်ရှင်းရေးနှင့် အဆောက်အအုံထိန်းသိမ်းရေး ဝန်ထမ်း
-- **Discipline / Context:** Architecture; room names, room schedules and floor plans.
-- **Technical Definition:** A designation identifying a janitor or a space intended for cleaning and maintenance staff or their supplies.
-- **Context Note:** JAN may label a janitor's room or closet rather than a staff position. Interpret from the room schedule and plan.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006; ARC-SRC-027.
+- **Full Form:** Janitor / Janitor's Closet
+- **Myanmar Technical Meaning:** သန့်ရှင်းရေးပစ္စည်းများ ထားရှိပြီး သန့်ရှင်းရေးလုပ်ငန်းအတွက် အသုံးပြုသော အခန်းငယ်
+- **Discipline / Context:** Architecture; room layouts, space planning, room schedules and facilities-management planning.
+- **Technical Definition:** A dedicated room or closet used by custodial or cleaning staff to store cleaning equipment and supplies and, where required, to carry out cleaning-related tasks. A typical janitor's closet includes a mop basin or service sink, shelving or storage, mop and broom holders and space for cleaning carts and supplies.
+- **Context Note:** JAN on a room plan or room schedule normally identifies the janitor's closet or janitor's room, not the individual janitor. Room size, service sink, floor drain, water supply, ventilation, shelving, secure chemical storage and access requirements depend on the building use, cleaning strategy and applicable codes. Do not confuse a janitor's closet with a general store, waste room or maintenance workshop.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006; ARC-SRC-027; ARC-SRC-275; ARC-SRC-276.
 
 ### ARC-ABBR-108 — JBOX
 - **Full Form:** Junction Box
@@ -983,6 +983,13 @@ The entries below are compiled from architectural drawing schedules and recognis
 | ARC-SRC-272 | Federal Highway Administration (FHWA), *Urban Drainage Design Manual (HEC-22)*, 4th ed., Glossary, “Invert”. [Official FHWA glossary](https://highways.dot.gov/media/211721) | US federal highway drainage design manual | INV — Invert (ARC-ABBR-106). | Defines invert as the inside bottom elevation of a culvert, storm drain or other hydraulic structure; directly supports the technical definition. |
 | ARC-SRC-273 | US Army Corps of Engineers (USACE), Hydrologic Engineering Center, *HEC-RAS User's Manual*, “Pipe Network Geometry”, “Invert Elevation”. [Official HEC technical documentation](https://www.hec.usace.army.mil/confluence/rasdocs/rasum/latest/pipe-networks/pipe-network-geometry) | Government hydraulic modelling technical documentation | INV — Invert (ARC-ABBR-106). | Defines invert elevation as the elevation of the bottom of a pipe or hydraulic structure at a node, including manholes and culvert ends; supports the local elevation and datum context. |
 | ARC-SRC-274 | North Carolina Department of Transportation (NCDOT), *Culvert Identification Field Guide*, Section “Commonly Used Terms”, “Invert”. [Official NCDOT technical guide](https://connect.ncdot.gov/resources/hydro/DrainageStudiesGuidelines/Culvert_Identification_Field_Guide.pdf) | Government culvert inspection and drainage guidance | INV — Invert (ARC-ABBR-106). | Defines invert as the bottom floor of the structure and explains the inlet/outlet invert relationship used to provide the required flow direction; supports the hydraulic and drainage context. |
+
+### Additional Technical Reference Sources
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-275 | US Immigration and Customs Enforcement (ICE), *IHSC Design Standard*, June 2023, Section 2.10, “Janitor's Closet”. [Federal facility design standard](https://govtribe.com/file/government-file/2-dot-2-dot-1-rfp-attachment-9-ihsc-design-standard-june-2023-dot-pdf) | Federal facility planning and design standard | JAN — Janitor / Janitor's Closet (ARC-ABBR-107). | Specifies a janitor's closet with a mop sink and storage for soap, detergents, cleaning products, mop equipment and a janitor cart; directly supports the room function and typical contents. |
+| ARC-SRC-276 | US General Services Administration (GSA), *Facilities Standards for the Public Buildings Service*, Section “Janitor's Closets”. [GSA facilities standards reference](https://www.gsa.gov/system/files/Facilities_Standards_for_the_Public_Buildings_Service_P100.pdf) | Federal public-building facilities design standard | JAN — Janitor / Janitor's Closet (ARC-ABBR-107). | Describes janitor's closets as service spaces for storing equipment and supplies required to clean the building and identifies typical mop-basin, shelving and storage provisions; supports the room-planning context. |
 
 ### Verification Status Summary
 
