@@ -686,7 +686,11 @@ The entries below are compiled from architectural drawing schedules and recognis
 
 | Source ID | Reference | Source Type | Relevant Use | Verification Note |
 |---|---|---|---|---|
-| ARC-SRC-018 | ASHRAE, *ASHRAE Terminology — A Comprehensive Glossary of Terms for the Built Environment*. [Reference](https://terminology.ashrae.org/) | Professional engineering terminology glossary | HVAC and air-conditioning terminology. | Used to validate the technical description of HVAC. |\n| ARC-SRC-019 | Composite Panel Association (CPA), *Medium Density Fiberboard (MDF)*. [Reference](https://www.compositepanel.org/products/medium-density-fiberboard/) | Industry technical product reference | MDF composition and manufacturing description. | The source uses North American “fiberboard”; the project follows British “fibreboard”. |\n| ARC-SRC-020 | Concrete Masonry & Hardscapes Association (CMHA), *Glossary of Concrete Masonry Terms (TEK 01-04)*. [Reference](https://www.cmha.org/resource/tek-01-04/) | Industry technical glossary | Masonry definition and terminology. | Used to validate the general technical definition of masonry. |\n\n### Verification Status Summary
+| ARC-SRC-018 | ASHRAE, *ASHRAE Terminology — A Comprehensive Glossary of Terms for the Built Environment*. [Reference](https://terminology.ashrae.org/) | Professional engineering terminology glossary | HVAC and air-conditioning terminology. | Used to validate the technical description of HVAC. |
+| ARC-SRC-019 | Composite Panel Association (CPA), *Medium Density Fiberboard (MDF)*. [Reference](https://www.compositepanel.org/products/medium-density-fiberboard/) | Industry technical product reference | MDF composition and manufacturing description. | The source uses North American “fiberboard”; the project follows British “fibreboard”. |
+| ARC-SRC-020 | Concrete Masonry & Hardscapes Association (CMHA), *Glossary of Concrete Masonry Terms (TEK 01-04)*. [Reference](https://www.cmha.org/resource/tek-01-04/) | Industry technical glossary | Masonry definition and terminology. | Used to validate the general technical definition of masonry. |
+
+### Verification Status Summary
 
 - **VERIFIED:** Appropriate reliable technical sources have been checked and the content is approved for inclusion as verified information.
 - **PARTIALLY VERIFIED:** The abbreviated form and/or expansion is evidenced in drawing schedules, but the technical interpretation, product-specific meaning or contextual application requires further review.
