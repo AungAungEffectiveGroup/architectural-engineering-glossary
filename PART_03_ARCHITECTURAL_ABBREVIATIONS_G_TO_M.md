@@ -30,11 +30,11 @@ The entries below are compiled from architectural drawing schedules and recognis
 ### ARC-ABBR-076 — GALV
 - **Full Form:** Galvanised
 - **Myanmar Technical Meaning:** သံချေးတက်ခြင်းကို ကာကွယ်ရန် သွပ်အလွှာဖြင့် ဖုံးအုပ်ထားသော
-- **Discipline / Context:** Architecture; metalwork, steel components, fasteners and finish schedules.
-- **Technical Definition:** Describes iron or steel protected by a zinc coating, commonly applied by hot-dip galvanising or another specified galvanising process.
-- **Context Note:** The abbreviation does not identify the coating process, coating thickness or applicable performance class. Refer to the material specification.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006; ARC-SRC-027.
+- **Discipline / Context:** Architecture; metalwork, structural steel, sheet-metal components, fasteners and finish schedules.
+- **Technical Definition:** Describes an iron or steel product protected by a zinc-based metallic coating applied to reduce corrosion. The coating may be formed by hot-dip galvanising, in which the fabricated article is immersed in molten zinc, or by an electrodeposition process, depending on the product and specification.
+- **Context Note:** GALV does not identify the coating process, coating mass or thickness, surface finish, supplementary treatment or applicable performance class. Hot-dip galvanising and electrogalvanising are different processes with different coating characteristics and standards. Confirm the required process and coating requirements from the material specification and applicable product standard; do not assume that every galvanised component is hot-dip galvanised.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006; ARC-SRC-027; ARC-SRC-205; ARC-SRC-206; ARC-SRC-207.
 
 ### ARC-ABBR-077 — GB
 - **Full Form:** Grab Bar
@@ -793,6 +793,9 @@ The entries below are compiled from architectural drawing schedules and recognis
 |---|---|---|---|---|
 | ARC-SRC-203 | ASTM International, *ASTM A480/A480M-25b — Standard Specification for General Requirements for Flat-Rolled Stainless and Heat-Resisting Steel Plate, Sheet, and Strip*, Clause 4.1.7.1. [ASTM standard reference](https://store.astm.org/a0480_a0480m-25b.html) | Consensus material product standard | GA — Gauge (ARC-ABBR-075). | States that gauge numbers are discouraged because the term has limited usefulness and no general agreement on meaning, and requires thickness to be ordered by decimal or fractional thickness; supports the context note. |
 | ARC-SRC-204 | Metal Construction Association (MCA), *Metal Roof and Wall Systems Design Manual*, Section “Thickness Recommendations”. [Industry technical guidance](https://cdn.atas.com/wp-content/uploads/2021/03/12155703/020121-MCA-Metal-Properties.pdf) | Architectural metal construction industry technical guidance | GA — Gauge (ARC-ABBR-075). | Recommends specifying sheet-metal thickness by decimal dimension rather than gauge alone and explains that a gauge designation must be tied to the material and its controlling specification; supports the material-specific gauge definition. |
+| ARC-SRC-205 | International Organization for Standardization (ISO), *ISO 1461:2022 — Hot Dip Galvanized Coatings on Fabricated Iron and Steel Articles: Specifications and Test Methods*, Clauses 3.1–3.2. [Official ISO standard page](https://www.iso.org/standard/81435.html) | International Standard | GALV — Galvanised (ARC-ABBR-076). | Defines hot-dip galvanising as the formation of a zinc or zinc-iron alloy coating on fabricated iron or steel articles by immersion in molten zinc; supports the hot-dip process description. |
+| ARC-SRC-206 | ASTM International, *ASTM A123/A123M-24 — Standard Specification for Zinc (Hot-Dip Galvanized) Coatings on Iron and Steel Products*. [ANSI standard listing](https://webstore.ansi.org/standards/astm/ASTMA123A123M24) | Consensus material coating standard | GALV — Galvanised (ARC-ABBR-076). | Specifies hot-dip zinc coating requirements for iron and steel products, including structural steel fabrications; supports the application to architectural and structural metalwork. |
+| ARC-SRC-207 | ASTM International, *ASTM B633-23 — Standard Specification for Electrodeposited Coatings of Zinc on Iron and Steel*. [Official ASTM standard page](https://store.astm.org/standards/b633) | Consensus electroplating and coating standard | GALV — Galvanised (ARC-ABBR-076). | Specifies electrodeposited zinc coatings on iron and steel articles for corrosion protection and distinguishes this process from hot-dip galvanising; supports the process distinction in the context note. |
 
 ### Verification Status Summary
 
