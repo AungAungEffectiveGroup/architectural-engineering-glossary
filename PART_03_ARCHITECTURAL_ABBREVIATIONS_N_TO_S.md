@@ -266,7 +266,7 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Technical Definition:** An interior wall or dividing construction element that subdivides a building space into separate rooms or areas. Partitions are commonly non-loadbearing, but the term is also used in some codes and construction documents for bearing partitions; the structural function must therefore be established from the design and applicable terminology.
 - **Context Note:** Do not assume that a partition is non-structural solely because it is labelled PTN. Confirm whether it supports floors, roofs or other structural elements, and check the structural drawings and wall type schedule. Fire-resistance, acoustic separation, moisture resistance, impact resistance and service-integration requirements depend on the partition type and applicable code.
 - **Verification Status:** VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-036.
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-036; ARC-SRC-111; ARC-SRC-112.
 
 ### ARC-ABBR-171 — PVC
 - **Full Form:** Polyvinyl Chloride
