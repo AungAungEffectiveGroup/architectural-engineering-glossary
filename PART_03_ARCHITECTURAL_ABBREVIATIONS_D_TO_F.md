@@ -365,11 +365,11 @@
 ### ARC-ABBR-074 — FT
 - **Full Form:** Foot / Feet
 - **Myanmar Technical Meaning:** ပေ (အလျားတိုင်းတာမှု ယူနစ်)
-- **Discipline / Context:** Architecture; dimensions and imperial-unit drawings.
-- **Technical Definition:** A unit of length in the imperial system equal to 12 inches.
-- **Context Note:** Confirm whether the drawing uses imperial or metric units and do not mix units without conversion.
+- **Discipline / Context:** Architecture; dimensions, setting-out and drawings using foot-based measurement units.
+- **Technical Definition:** A non-SI unit of length equal to 12 inches and exactly 0.3048 metre. The singular form is “foot” and the plural form is “feet”; the internationally standardised unit is commonly abbreviated ft.
+- **Context Note:** Confirm the units and measurement convention stated in the project documents and do not mix foot-based and metric dimensions without conversion. The former US survey foot is obsolete for new work from 1 January 2023 and should be retained only for historical or legacy surveying applications; use the international foot for current technical work where a foot unit is required.
 - **Verification Status:** VERIFIED
-- **Source Record:** ARC-SRC-001; ARC-SRC-059
+- **Source Record:** ARC-SRC-001; ARC-SRC-059; ARC-SRC-201; ARC-SRC-202
 
 ---
 
@@ -378,6 +378,8 @@
 | Source ID | Reference | Source Type | Relevant Use | Verification Note |
 |---|---|---|---|---|
 | ARC-SRC-001 | NORR Architects & Engineers Limited, *65 Dundas East — Drawing List, Notes, Graphic Standards, Abbreviations and Code Matrix*, City of Toronto project submission, issued 25 August 2022. [PDF](https://www.toronto.ca/wp-content/uploads/2024/02/8be9-Appendix-1-ONBL22-0112-65-Dundas-StCOA-Set220826.pdf) | Actual architectural drawing abbreviation schedule | D–F entries in this batch, including context-specific FOG = Face of Glazing. | Supports the recorded abbreviated forms and expansions in the project's architectural drawing schedule. Document status in the submission is preliminary / not for construction; used as evidence of drawing notation, not as a universal standard. |
+| ARC-SRC-201 | National Institute of Standards and Technology (NIST), *Handbook 44 — 2026*, Appendix C, Table 1, “Units of Length”. [Official NIST publication](https://nvlpubs.nist.gov/nistpubs/hb/2026/NIST.HB.44-2026.pdf) | National metrology and measurement reference | FT — Foot / Feet (ARC-ABBR-074). | Lists 1 foot as exactly 12 inches and exactly 0.3048 metre; supports the unit definition and conversion. |
+| ARC-SRC-202 | National Institute of Standards and Technology (NIST), *U.S. Survey Foot*, “New Year’s Eve 2023 Marked the Retirement of the U.S. Survey Foot”, 6 January 2023. [Official NIST guidance](https://www.nist.gov/news-events/news/2023/01/new-years-eve-2023-marked-retirement-us-survey-foot) | National metrology and surveying guidance | FT — Foot / Feet (ARC-ABBR-074). | Confirms that the international foot of exactly 0.3048 metre superseded the US survey foot on 1 January 2023 and that the survey foot should be retained only for historic and legacy applications. |
 
 ### Additional Technical Reference Sources
 
