@@ -31,11 +31,11 @@
 ### ARC-ABBR-039 — DEMO
 - **Full Form:** Demolition
 - **Myanmar Technical Meaning:** ဖျက်သိမ်းခြင်း / ဖြိုဖျက်ခြင်း
-- **Discipline / Context:** Architecture; renovation, alteration and demolition drawings.
-- **Technical Definition:** Work involving the removal or dismantling of an existing building element, component or construction.
-- **Context Note:** Demolition limits, protection requirements, disposal and temporary works must be established from the demolition drawings and specifications.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001.
+- **Discipline / Context:** Architecture; renovation, alteration and demolition drawings; existing-condition and strip-out documentation.
+- **Technical Definition:** The process of dismantling, razing, destroying or removing a building, structure or part of it, including the removal of individual structural or non-structural elements and components.
+- **Context Note:** Demolition is not limited to the removal of an entire building; it may include selective demolition and internal strip-out. The work must be planned with regard to structural stability, demolition sequence, temporary support, adjacent property, existing services, hazardous materials, debris and site protection. The demolition drawings and specifications define the limits and required method or constraints.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-132; ARC-SRC-133.
 
 ### ARC-ABBR-040 — DF
 - **Full Form:** Drinking Fountain
@@ -399,6 +399,8 @@
 | ARC-SRC-131 | National Institute of Standards and Technology (NIST), *Special Publication 330: The International System of Units (SI)*, Section 5.4.8, “Plane angles, solid angles and phase angles”. [Official reference](https://www.nist.gov/pml/special-publication-330/sp-330-section-5) | US national metrology publication | DEG — Degree / Degrees (ARC-ABBR-038). | Explains the plane-angle definition and conversion relationship 360° = 2π rad; supports the angular meaning and unit conversion. |
 | ARC-SRC-128 | buildingSMART International, *Industry Foundation Classes (IFC) 4 — IfcDoorTypeOperationEnum*, values DOUBLE_SWING_LEFT and DOUBLE_SWING_RIGHT. [IFC schema documentation](https://standards.buildingsmart.org/IFC/RELEASE/IFC4_2/FINAL/HTML/schema/ifcsharedbldgelements/lexical/ifcdoortypeoperationenum.htm) | Open international building-information modelling schema documentation | DD — Double Swing Door (ARC-ABBR-037). | Defines a double-swing door as a door panel that swings in both directions and identifies it as double acting; distinguishes it from other double-door operating types. |
 | ARC-SRC-129 | Builders Hardware Manufacturers Association (BHMA), *ANSI/BHMA A156.17-2019 — Self Closing Hinges & Pivots*, Clause 2.4, “Double Acting”. [ANSI preview](https://webstore.ansi.org/preview-pages/BHMA/preview_ANSI%2BBHMA%2BA156.17-2019.pdf) | American National hardware standard | DD — Double Swing Door (ARC-ABBR-037). | Defines double acting as a door arranged to swing in either direction; supports the door-operation definition and the role of suitable hinges or pivots. |
+| ARC-SRC-132 | US Occupational Safety and Health Administration (OSHA), *Demolition: Construction in Reverse, with Additional Hazards*, Demolition Safety and Health Topics. [Official guidance](https://www.osha.gov/demolition) | US federal occupational safety guidance | DEMO — Demolition (ARC-ABBR-039). | Describes demolition as the dismantling, razing, destroying or wrecking of a building or structure or any part thereof; supports the scope of the definition beyond whole-building removal. |
+| ARC-SRC-133 | UK Health and Safety Executive (HSE), *Structural Stability During Alteration, Demolition and Dismantling*. [Official guidance](https://www.hse.gov.uk/construction/safetytopics/buildings.htm) | Government construction safety guidance | DEMO — Demolition (ARC-ABBR-039). | Requires competent survey and assessment, planned demolition or dismantling arrangements, attention to structural stability, temporary supports, services and protection of workers and the public; supports the technical context note. |
 
 ### Verification Status Summary
 
