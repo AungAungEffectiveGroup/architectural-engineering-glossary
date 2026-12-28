@@ -122,10 +122,10 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Full Form:** Top of Steel
 - **Myanmar Technical Meaning:** သံမဏိဖွဲ့စည်းပုံအစိတ်အပိုင်း၏ အပေါ်ဆုံးမျက်နှာပြင်အဆင့်
 - **Discipline / Context:** Architecture; Structural Engineering coordination; steelwork elevations and setting-out.
-- **Technical Definition:** A level reference identifying the upper surface or elevation of a specified steel member or steel assembly.
-- **Context Note:** Confirm the member and datum. TOS is not necessarily the same as the finished floor level or top of slab.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014; ARC-SRC-027.
+- **Technical Definition:** A level reference identifying the upper surface or specified elevation of a structural steel member or steel assembly. For horizontal members, the reference commonly relates to the top flange or top surface at the defined working point, as established by the structural drawings and setting-out convention.
+- **Context Note:** Confirm the member, working point and project datum. TOS is not necessarily the same as finished floor level, top of concrete or top of slab; for unsymmetrical or sloping members, the contract documents may define an alternative reference point. Check the structural plans and details before setting out or fabricating steelwork.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014; ARC-SRC-027; ARC-SRC-180; ARC-SRC-181; ARC-SRC-182.
 
 ### ARC-ABBR-212 — TOW
 - **Full Form:** Top of Wall
@@ -499,6 +499,9 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 
 | ARC-SRC-179 | San Juan County Regional Development Agency, *Structural Drawings — Drawing Abbreviations*, Structural General Notes and Abbreviations, Sheet TG-ABBR-01. [Public project drawing PDF](https://www.scrd.ca/wp-content/uploads/2025/05/2540001-Appendix-F-Structural-Drawings-Cemetery-Landscape-Infill-Phase-1.pdf) | Public structural construction drawing abbreviation schedule | T/O — Top Of (ARC-ABBR-210). | Explicitly lists T/O as “Top Of” and gives related top-of-element terms such as TOB, TOC and TOF; supports the abbreviation and its use with named structural elements.
 | ARC-SRC-180 | Government of Connecticut, *Structural Drawing — Notes, Structural Symbols and Abbreviations*, structural drawing set, sheet S-001. [Official state project drawing PDF](https://portal.ct.gov/-/media/csc/2_ems-medialibrary/newfairfield/ballpondrd/t_mobile/emtmobile091150507filingballpondrdpdf.pdf) | State project structural drawing and level-notation reference | T/O — Top Of (ARC-ABBR-210). | Uses top-of references such as T/O, TOS, TOC and TOW in structural drawing notes and abbreviation schedules, illustrating that the named element and datum are required to interpret the level reference. |
+
+| ARC-SRC-181 | American Institute of Steel Construction (AISC), *ANSI/AISC 303-22 — Code of Standard Practice for Steel Buildings and Bridges*, Section 11.3, “Erection Tolerances”, paragraph (b) and Commentary. [Official AISC standard page](https://www.aisc.org/aisc/publications/steel-standards/aisc-303/) | Structural steel industry standard | TOS — Top of Steel (ARC-ABBR-211). | Defines working points for horizontal members at the actual centreline of the top flange or top surface at each end, while noting that this may not be the uppermost point for some unsymmetrical members; supports the technical reference and context note.
+| ARC-SRC-182 | American Institute of Steel Construction (AISC), *ANSI/AISC 303-22 — Code of Standard Practice for Steel Buildings and Bridges*, Section 3.1, “Structural Design Documents and Specifications”. [Official AISC standard page](https://www.aisc.org/aisc/publications/steel-standards/aisc-303/) | Structural steel industry standard | TOS — Top of Steel (ARC-ABBR-211). | Requires structural design documents to identify member sizes, locations, geometry, working points and floor elevations with sufficient dimensions for fabrication; supports the need to establish TOS from project-specific drawings and datums. |
 
 ### Verification Status Summary
 
