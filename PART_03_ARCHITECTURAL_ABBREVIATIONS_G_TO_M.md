@@ -323,11 +323,11 @@ The entries below are compiled from architectural drawing schedules and recognis
 ### ARC-ABBR-105 — INT
 - **Full Form:** Interior
 - **Myanmar Technical Meaning:** အဆောက်အအုံအတွင်းပိုင်း
-- **Discipline / Context:** Architecture; room, finish, elevation and drawing designations.
-- **Technical Definition:** A designation identifying the internal space, surface, finish or architectural work within a building.
-- **Context Note:** INT may be used to distinguish interior from exterior work or views. Confirm the drawing title and finish schedule.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006; ARC-SRC-032; ARC-SRC-027.
+- **Discipline / Context:** Architecture; room, finish, interior elevation, detail and drawing designations.
+- **Technical Definition:** A designation identifying the inside of a building or the internal side, space, surface, finish or architectural work associated with an enclosed or partly enclosed building environment. In drawing references it may distinguish an interior view or detail from an exterior view or detail.
+- **Context Note:** INT may identify an interior space, interior finish, interior elevation or interior-facing component, depending on the drawing and schedule. It does not, by itself, identify a particular interior-design discipline, material or finish specification. Confirm the drawing title, view direction, room-finish schedule and project legend; distinguish interior from exterior and from internal building-services spaces where the project uses separate conventions.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006; ARC-SRC-032; ARC-SRC-027; ARC-SRC-270; ARC-SRC-271.
 
 ### ARC-ABBR-106 — INV
 - **Full Form:** Invert
@@ -968,6 +968,13 @@ The entries below are compiled from architectural drawing schedules and recognis
 | ARC-SRC-266 | ASTM International, *ASTM C168-22 — Standard Terminology Relating to Thermal Insulation*, 2022. [Official ASTM standard page](https://store.astm.org/c0168-22.html) | Consensus thermal-insulation terminology standard | INSUL — Insulation (ARC-ABBR-104). | Defines terms used for thermal insulation materials and systems, including thermal conductivity, thermal resistance and related properties; supports the thermal-insulation definition and specification context. |
 | ARC-SRC-267 | International Organization for Standardization (ISO), *ISO 9229:2020 — Thermal Insulation: Vocabulary*. [Official ISO standard page](https://www.iso.org/standard/75619.html) | International thermal-insulation terminology standard | INSUL — Insulation (ARC-ABBR-104). | Establishes terminology for thermal-insulation products, systems and performance, including materials and assemblies used to reduce heat transfer; supports the technical definition. |
 | ARC-SRC-268 | International Organization for Standardization (ISO), *ISO 10140-2:2021 — Acoustics: Laboratory Measurement of Sound Insulation of Building Elements, Part 2: Measurement of Airborne Sound Insulation*. [Official ISO standard page](https://www.iso.org/standard/70243.html) | International acoustic performance test standard | INSUL — Insulation (ARC-ABBR-104). | Specifies laboratory measurement of airborne sound insulation provided by building elements; supports the distinction between sound insulation performance of an assembly and the acoustic absorption of an individual material. |
+
+### Additional Technical Reference Sources
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-270 | City of Elk Grove, California, *Architectural Drawing Standards and Abbreviations*, Section “Architectural Drawing Title Abbreviations”, 2023. [Official municipal drawing standard](https://elkgrove.gov/sites/default/files/city-files/archive/city-government/city-council/resolutions/2023/archive-10-25-23-8-1-2023-253.pdf) | Municipal architectural drawing standard | INT — Interior (ARC-ABBR-105). | Defines I = Interior for architectural drawing titles and distinguishes it from E = Exterior; supports the interior/exterior drawing designation context. |
+| ARC-SRC-271 | Council for Interior Design Qualification (CIDQ), *What Is Interior Design?*, Professional Practice Overview. [Official professional resource](https://www.cidq.org/about-cidq/) | Interior-design professional practice reference | INT — Interior (ARC-ABBR-105). | Describes interior design as the professional practice concerned with the analysis, planning and design of interior environments; supports the broader interior-space and interior-work context. |
 
 ### Verification Status Summary
 
