@@ -272,10 +272,10 @@ The entries below are compiled from actual architectural/construction drawing sc
 - **Full Form:** Cast In Place
 - **Myanmar Technical Meaning:** လုပ်ငန်းခွင်တွင် Formwork ထဲသို့ လောင်းသွင်း၍ တည်ဆောက်သော
 - **Discipline / Context:** Architecture; Civil and Structural Engineering; concrete construction drawings.
-- **Technical Definition:** Describes concrete or another material placed and formed at its final location on site, rather than being manufactured as a precast component elsewhere.
-- **Context Note:** For concrete work, reinforcement, formwork, concrete grade, placement and curing requirements are specified separately.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001.
+- **Technical Definition:** In concrete construction, cast-in-place concrete is concrete deposited and allowed to harden at the location where it is required in the completed structure. It is distinguished from precast concrete, which is cast and cured at another location before being transported and installed.
+- **Context Note:** CIP is commonly used for cast-in-place concrete in architectural and structural documentation. In plumbing or piping documentation, CIP may have a different expansion, such as Cast Iron Pipe; interpret it from the discipline, material description and drawing legend. Reinforcement, formwork, concrete grade, placement and curing requirements must be specified separately.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-105.
 
 ### ARC-ABBR-025 — CJ
 
@@ -470,6 +470,7 @@ The following records support the entries in this batch. These are project-docum
 | ARC-SRC-102 | Architectural Woodwork Institute (AWI), *ANSI/AWI 0641-2019 — Architectural Wood Casework*, Foreword, Purpose and Scope. [Standard overview](https://awinet.org/standards/architectural-wood-casework/introduction-foreword-1-0-2-0-architectural-wood-casework/) | Industry consensus standard for architectural wood casework | CAB — Cabinet (ARC-ABBR-022). | Covers architectural cabinets and related casework products, including veneer-faced and plastic-laminate-clad cabinets and associated hardware; supports the architectural joinery context and need for project-specific material/performance requirements. |
 | ARC-SRC-103 | Federal Highway Administration (FHWA), *Urban Drainage Design Manual (HEC-22)*, 4th ed., Chapter 8, “Storm Drain Structures”, Sections 8.1–8.1.2. [Official FHWA PDF](https://www.fhwa.dot.gov/engineering/hydraulics/pubs/hif24006.pdf) | US federal highway drainage design manual | CB — Catch Basin (ARC-ABBR-023). | Explains that inlet structures, sometimes called catch basins, admit surface water to storm drains; describes typical inlet configurations and the sump arrangement used to retain sediment and debris. |
 | ARC-SRC-104 | US Environmental Protection Agency (EPA), *Green Streets Handbook*, Section 5.4, “Pretreatment: Modified Catch Basins”. [EPA technical publication](https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P1012A44.txt) | US federal stormwater management technical guidance | CB — Catch Basin (ARC-ABBR-023). | Describes catch basins as inlet devices designed to capture sediment and debris and explains how a sump allows coarse sediments and trash to settle before flow continues to the drainage network. |
+| ARC-SRC-105 | American Concrete Institute (ACI), *ACI CT-25: ACI Concrete Terminology*, 2025, entry “cast-in-place concrete”. [Official ACI PDF](https://www.concrete.org/portals/0/files/pdf/ACI_Concrete_Terminology.pdf) | ACI technical terminology publication | CIP — Cast In Place (ARC-ABBR-024). | Defines cast-in-place concrete as concrete deposited and allowed to harden where it is required in the completed structure, as opposed to precast concrete; directly supports the technical definition. |
 
 ### Verification Status Summary
 
