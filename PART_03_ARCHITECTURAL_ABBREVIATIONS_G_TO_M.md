@@ -150,7 +150,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; dimensions, elevations and building details.
 - **Technical Definition:** The vertical dimension of an object, component, space or building element measured between specified reference points.
 - **Context Note:** H may also mean High. Use the drawing context to distinguish the dimension from a positional description.
-- **Verification Status:** VERIFIED
+- **Verification Status:** PARTIALLY VERIFIED
 - **Source Record:** ARC-SRC-038; ARC-SRC-039
 
 
@@ -770,7 +770,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 
 | Source ID | Reference | Source Type | Relevant Use | Verification Note |
 |---|---|---|---|---|
-| ARC-SRC-039 | Pima Community College, *PCC West Lab Building F Renovation — 100% Construction Documents*, 8 January 2020. [PDF](https://pima.edu/administration/contracts-purchasing/docs/21-10039-constuction-documents.pdf) | Public institutional construction drawing set | H(T) = Height. | Directly lists H(T) as Height in its architectural abbreviation schedule. |
+| ARC-SRC-039 | Pima Community College, *PCC West Lab Building F Renovation — 100% Construction Documents*, 8 January 2020. [PDF](https://pima.edu/administration/contracts-purchasing/docs/21-10039-constuction-documents.pdf) | Public institutional construction drawing set | H(T) = Height. | Directly lists H(T) as Height in its architectural abbreviation schedule; the technical definition remains subject to dimensional-standard cross-check. |
 | ARC-SRC-043 | Federal Highway Administration, *Bridge Inspector’s Reference Manual*, FHWA NHI 03-001, 2002. [PDF](https://rosap.ntl.bts.gov/view/dot/54492/dot_54492_DS1.pdf) | Federal technical manual | Kip as a structural engineering force unit. | Defines a kip as 1,000 pounds; interpreted as pound-force (lbf) in structural force notation. |
 | ARC-SRC-044 | National Institute of Standards and Technology (NIST), *Guide to the SI, Appendix B.9*. [Reference](https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors) | National metrology reference | Conversion of kip to SI force units. | Gives 1 kip = 4.448222 kN (4,448.222 N). |
 | ARC-SRC-045 | Los Alamos National Laboratory, *Drafting Manual: Symbols*. [Reference](https://engstandards.lanl.gov/DM_symbols.html) | National laboratory drafting standard | Key-operated switch and generator symbols. | Provides drawing-symbol support for key-operated control and generator designations; project legend remains controlling. |
