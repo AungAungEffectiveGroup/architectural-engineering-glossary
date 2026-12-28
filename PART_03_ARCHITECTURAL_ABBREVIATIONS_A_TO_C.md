@@ -75,8 +75,8 @@ The entries below are compiled from actual architectural/construction drawing sc
 - **Discipline / Context:** Architectural; site and building drainage drawings.
 - **Technical Definition:** A drainage inlet installed at a low point or designated area to collect surface water and convey it into a drainage system.
 - **Context Note:** Confirm whether the drawing refers to an internal floor area drain or an external surface-water inlet from the location and drainage details.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001; ARC-SRC-003.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-003; ARC-SRC-073; ARC-SRC-074.
 
 ### ARC-ABBR-007 — AFF
 
@@ -438,6 +438,8 @@ The following records support the entries in this batch. These are project-docum
 | ARC-SRC-070 | ASHRAE, *ASHRAE Terminology*, entry “air-handling unit (AHU)”. [Terminology Database](https://terminology.ashrae.org/?term=air-handling+unit) | Professional technical terminology database | AHU — Air Handling Unit (ARC-ABBR-009). | Defines an AHU as an assembly of sections containing fans and equipment for air circulation, filtration, heating, cooling, heat recovery, humidification, dehumidification, mixing and control; supports the revised technical definition and VERIFIED status. |
 | ARC-SRC-071 | ASTM International, *ASTM E1264-23: Standard Classification for Acoustical Ceiling Products*. [Standard page](https://store.astm.org/e1264-23.html) | International consensus standard | ACT — Acoustical Ceiling Tile (ARC-ABBR-005). | Scope covers ceiling products providing acoustical performance and interior finish; classifies products by type, pattern and specified acoustical, light-reflectance and fire-safety ratings. Supports the revised technical definition. |
 | ARC-SRC-072 | U.S. Department of Justice, *2010 ADA Standards for Accessible Design*, Section 106.5, Defined Terms. [Official standard](https://www.ada.gov/regs2010/2010ADAStandards/) | Government accessibility standard | ACC — Accessible (ARC-ABBR-004). | Defines “Accessible” as a site, building, facility or portion thereof that complies with the applicable part; supports the corrected definition. Scope is explicitly tied to the 2010 ADA Standards and must not be treated as universal code wording. |
+| ARC-SRC-073 | Ching, Francis D.K., *Building Construction Illustrated*, 4th ed., site drainage section. [Reference PDF](https://www.egyptarch.gov.eg/sites/default/files/pdf/Books/Building_Construction_Illustrated_%28fourth_edition%29_by_D.K_Ching.pdf) | Recognised architectural construction reference | AD — Area Drain (ARC-ABBR-006). | Describes area drains as collecting surface water from basement floors or paved areas; supports the functional definition. |
+| ARC-SRC-074 | Utah Department of Transportation, *Engineering Standard Drawing: Area Drain*. [Standard drawing](https://www.uii.utah.gov/pmn/files/889029.pdf) | Government engineering standard drawing | AD — Area Drain (ARC-ABBR-006). | Shows an area-drain inlet box collecting drainage from an adjacent paved area and conveying it through an area-drain pipe to a catch basin; corroborates the physical arrangement and function. |
 
 ### Verification Status Summary
 
