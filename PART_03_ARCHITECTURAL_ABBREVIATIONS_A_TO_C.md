@@ -227,11 +227,11 @@ The entries below are compiled from actual architectural/construction drawing sc
 
 - **Full Form:** Bearing
 - **Myanmar Technical Meaning:** ဝန်အားလွှဲပြောင်းခံယူသည့် ထောက်ပံ့ထိတွေ့နေရာ / Bearing
-- **Discipline / Context:** Architecture; Structural Engineering; construction details.
-- **Technical Definition:** A contact or support region through which a structural member or component transfers load to another supporting element.
-- **Context Note:** The abbreviation may also be used for a bearing component. Identify whether the note refers to a support condition, bearing length or a manufactured bearing product.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-003.
+- **Discipline / Context:** Architecture; Structural Engineering; structural connections, supports and construction details.
+- **Technical Definition:** A bearing is the contact or support interface through which a structural member transfers a reaction or other load to a supporting member or surface. Depending on the detail, the term may refer to the bearing area, bearing length, a bearing condition or a separate bearing device.
+- **Context Note:** In steel connections, bearing may also describe a local compressive-yielding limit state at contacting components. Identify whether BRG refers to the support interface, a dimension such as bearing length, a connection condition or a manufactured bearing product; use the applicable structural detail and design specification.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-003; ARC-SRC-097; ARC-SRC-098.
 
 ### ARC-ABBR-021 — BSMT
 
@@ -462,6 +462,8 @@ The following records support the entries in this batch. These are project-docum
 | ARC-SRC-094 | Ching, Francis D.K., *Building Construction Illustrated*, 4th ed., Section 2.14, “Beams”. [Reference PDF](https://www.egyptarch.gov.eg/sites/default/files/pdf/Books/Building_Construction_Illustrated_%28fourth_edition%29_by_D.K_Ching.pdf) | Recognised architectural construction reference | BM — Beam (ARC-ABBR-018). | Describes beams as rigid structural members that carry and transfer transverse loads to supporting elements and resist the resulting bending and deflection; supports the broader building-construction definition. |
 | ARC-SRC-095 | New York State Department of Environmental Conservation, *Site Management Plan* (project document), Section 5, “General Reinforcement Abbreviations and Legends”. [PDF](https://extapps.dec.ny.gov/data/DecDocs/C224147/Report.BCP.C224147.2016-12-16.SMP.pdf) | Government project technical drawing/reference document | BOT — Bottom (ARC-ABBR-019). | Lists Bot = Bottom and uses B1/B2 and T1/T2 to identify bottom and top reinforcement layers, supporting the positional meaning in structural detailing. |
 | ARC-SRC-096 | University of Kentucky, *Structural General Notes*, structural abbreviation schedule. [PDF](https://purchasing.uky.edu/sites/default/files/2022-02/cck-2612-22add1.pdf) | University construction project structural drawing notes | BOT — Bottom (ARC-ABBR-019). | Structural abbreviation schedule explicitly defines BOT as Bottom; provides an independent project-document cross-check for the abbreviation. |
+| ARC-SRC-097 | American Institute of Steel Construction (AISC), *ANSI/AISC 360-16: Specification for Structural Steel Buildings*, Glossary and Section J7, “Bearing Strength”. [Official AISC PDF](https://www.aisc.org/globalassets/aisc/publications/standards/a360-16-spec-and-commentary_march-2021_linked.pdf) | Structural steel design specification | BRG — Bearing (ARC-ABBR-020). | Defines bearing as a connection limit state involving local compressive yielding at contacting components and provides design provisions for bearing strength; supports the structural connection context. |
+| ARC-SRC-098 | UGL Regional Linx, *Structures Assessment*, Version 3.0, 24 January 2022, Section C4-8, “Bearings”. [Technical reference](https://www.uglregionallinx.com.au/api/getdocument?document=%7B6F4FFCD6-BB9C-44DC-8234-B742E02FB2C1%7D) | Rail infrastructure structural assessment guidance | BRG — Bearing (ARC-ABBR-020). | Describes bearings as structural support devices that provide support for and resist applied loads, including vertical and lateral loads; corroborates the support and load-transfer function of a bearing. |
 
 ### Verification Status Summary
 
