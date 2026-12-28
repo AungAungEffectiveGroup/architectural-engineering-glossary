@@ -298,10 +298,10 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Full Form:** Window
 - **Myanmar Technical Meaning:** အလင်းရောင်နှင့် လေဝင်လေထွက် ရရှိစေရန် နံရံတွင် တပ်ဆင်ထားသော ပြတင်းပေါက်
 - **Discipline / Context:** Architecture; window schedules, elevations and façade drawings.
-- **Technical Definition:** An opening assembly, usually containing glazing and a frame, installed in a wall or roof to provide daylight, view and, where designed, ventilation.
-- **Context Note:** Window type, dimensions, opening operation, glazing, frame and performance must be taken from the window schedule and specification.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-013; ARC-SRC-014; ARC-SRC-027.
+- **Technical Definition:** An assembled fenestration unit consisting of a frame and one or more pieces of glazing, inserted into an opening in the building enclosure to admit light and/or air and, where applicable, provide an external view. A window may be fixed or operable; operable types may also provide natural ventilation.
+- **Context Note:** A window is not necessarily operable; fixed windows provide daylight and view but do not open for ventilation. Confirm window type, frame and sash materials, glazing build-up, opening operation, hardware, dimensions, safety provisions, thermal/solar performance, air and water tightness, fire and acoustic requirements from the window schedule, details and specification.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-013; ARC-SRC-014; ARC-SRC-027; ARC-SRC-210; ARC-SRC-211.
 
 ### ARC-ABBR-228 — WF
 - **Full Form:** Wide Flange
@@ -541,6 +541,9 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 
 | ARC-SRC-208 | U.S. Department of Agriculture (USDA), Forest Products Laboratory, *Wood Handbook: Wood as an Engineering Material*, FPL-GTR-282 (2021), Chapters 1, 2 and 17. [Official Forest Products Laboratory handbook](https://research.fs.usda.gov/fpl/wood-handbook) | Government technical handbook for architects and engineers | WD — Wood (ARC-ABBR-226). | Describes wood as an engineering and building material and covers species, physical/mechanical properties, lumber, plywood, structural panels, engineered wood products, design and building applications; supports the material definition and product distinctions.
 | ARC-SRC-209 | U.S. Department of Agriculture (USDA), Forest Products Laboratory, *Wood Handbook: Wood as an Engineering Material*, FPL-GTR-282 (2021), Chapters 4, 6 and 6. [Official Forest Products Laboratory handbook](https://research.fs.usda.gov/fpl/wood-handbook) | Government technical handbook for architects and engineers | WD — Wood (ARC-ABBR-226). | Provides technical guidance on moisture relations, commercial lumber, grading and wood properties, supporting the context note that a generic wood designation does not establish grade, moisture condition or other specified material properties. |
+
+| ARC-SRC-210 | American Institute of Architects (AIA), *Definitions for Building Performance — Fenestration*, “Window”. [Official AIA technical definitions](https://www.aia.org/resource-center/definitions-building-performance) | Professional architectural institute technical definition | WDW — Window (ARC-ABBR-227). | Defines a window as an assembled unit consisting of a frame and one or more pieces of glazing inserted into an opening to admit light and/or air through the building enclosure; directly supports the technical definition.
+| ARC-SRC-211 | American Society of Heating, Refrigerating and Air-Conditioning Engineers (ASHRAE), *ASHRAE Handbook—Fundamentals*, Chapter 15, “Fenestration”. [Official ASHRAE Handbook chapter](https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch15/F25_Ch15_si.aspx) | Building environmental engineering handbook | WDW — Window (ARC-ABBR-227). | Explains the role of window, skylight and door systems in daylighting, solar heat gain, heat transfer, air leakage and natural ventilation, and distinguishes fixed and operable fenestration; supports the context note and performance considerations. |
 
 ### Verification Status Summary
 
