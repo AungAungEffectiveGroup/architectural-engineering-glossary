@@ -53,20 +53,20 @@ The entries below are compiled from actual architectural/construction drawing sc
 - **Full Form:** Accessible
 - **Myanmar Technical Meaning:** မသန်စွမ်းသူများနှင့် အသုံးပြုသူအားလုံး အဆင်ပြေစွာ အသုံးပြုနိုင်သော
 - **Discipline / Context:** Architecture; accessibility and building design drawings.
-- **Technical Definition:** A designation indicating that a space, route, facility or building element is intended to meet the applicable accessibility provisions.
+- **Technical Definition:** Under the 2010 ADA Standards, “accessible” describes a site, building, facility or portion thereof that complies with the applicable accessibility requirements. In drawing notes, ACC may be used as a shorthand designation for an accessible space, facility or element; actual compliance must be assessed against the governing code and project requirements.
 - **Context Note:** The abbreviation does not itself certify compliance. Applicable accessibility legislation, codes, dimensions and project requirements must be checked.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001; ARC-SRC-002; ARC-SRC-003.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-002; ARC-SRC-003; ARC-SRC-072.
 
 ### ARC-ABBR-005 — ACT
 
 - **Full Form:** Acoustical Ceiling Tile
 - **Myanmar Technical Meaning:** အသံစုပ်ယူမှုဆိုင်ရာ ဂုဏ်သတ္တိရှိသော မျက်နှာကြက်ပြား
 - **Discipline / Context:** Architecture; interior design; ceiling and finish schedules.
-- **Technical Definition:** A modular ceiling panel designed to form part of a suspended ceiling system and to provide specified acoustic and/or decorative performance.
+- **Technical Definition:** A modular ceiling panel used as part of a suspended ceiling system to provide specified sound-absorption or sound-attenuation performance and an interior ceiling finish. Product classification may include type, pattern, acoustical ratings, light reflectance and fire-safety ratings.
 - **Context Note:** Acoustic performance, fire classification, dimensions and finish depend on the selected product and specification.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001; ARC-SRC-002.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-002; ARC-SRC-071.
 
 ### ARC-ABBR-006 — AD
 
@@ -436,6 +436,8 @@ The following records support the entries in this batch. These are project-docum
 | ARC-SRC-068 | ASHRAE, *ASHRAE Terminology*, entries “air conditioning” and “air-conditioning system”. [Terminology Database](https://terminology.ashrae.org/?searchType=contains&term=air+condition) | Professional technical terminology database maintained by ASHRAE Technical Committee 1.6 | A/C — Air Conditioning (ARC-ABBR-001). | Defines air conditioning as treatment of air to control temperature, humidity, cleanliness and distribution; supports the technical definition and VERIFIED status of this entry. |
 | ARC-SRC-069 | California Department of General Services, Division of the State Architect, *IR 22-2: Anchor Rods Connecting Steel to Concrete: 2025 CBC*, revised 23 December 2025. [PDF](https://www.dgs.ca.gov/-/media/Divisions/DSA/Publications/interpretations_of_regs/IR-22-2_2025-CBC.pdf) | Government structural-code interpretation | AB — Anchor Bolt (ARC-ABBR-003). | Defines an anchor rod as a mechanical device cast or post-installed into concrete and/or masonry for subsequent attachment of structural steel; used with AISC guidance to distinguish anchor rods from structural bolts and avoid overgeneralisation. |
 | ARC-SRC-070 | ASHRAE, *ASHRAE Terminology*, entry “air-handling unit (AHU)”. [Terminology Database](https://terminology.ashrae.org/?term=air-handling+unit) | Professional technical terminology database | AHU — Air Handling Unit (ARC-ABBR-009). | Defines an AHU as an assembly of sections containing fans and equipment for air circulation, filtration, heating, cooling, heat recovery, humidification, dehumidification, mixing and control; supports the revised technical definition and VERIFIED status. |
+| ARC-SRC-071 | ASTM International, *ASTM E1264-23: Standard Classification for Acoustical Ceiling Products*. [Standard page](https://store.astm.org/e1264-23.html) | International consensus standard | ACT — Acoustical Ceiling Tile (ARC-ABBR-005). | Scope covers ceiling products providing acoustical performance and interior finish; classifies products by type, pattern and specified acoustical, light-reflectance and fire-safety ratings. Supports the revised technical definition. |
+| ARC-SRC-072 | U.S. Department of Justice, *2010 ADA Standards for Accessible Design*, Section 106.5, Defined Terms. [Official standard](https://www.ada.gov/regs2010/2010ADAStandards/) | Government accessibility standard | ACC — Accessible (ARC-ABBR-004). | Defines “Accessible” as a site, building, facility or portion thereof that complies with the applicable part; supports the corrected definition. Scope is explicitly tied to the 2010 ADA Standards and must not be treated as universal code wording. |
 
 ### Verification Status Summary
 
