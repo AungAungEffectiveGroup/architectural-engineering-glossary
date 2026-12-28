@@ -193,11 +193,11 @@ The entries below are compiled from architectural drawing schedules and recognis
 ### ARC-ABBR-091 — HGT
 - **Full Form:** Height
 - **Myanmar Technical Meaning:** အမြင့်
-- **Discipline / Context:** Architecture; dimensions, elevations, schedules and setting-out drawings.
-- **Technical Definition:** The vertical measurement of an object, space or building element between defined reference points.
-- **Context Note:** Identify the upper and lower measurement references, datum and whether the dimension is structural or finished.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-036; ARC-SRC-038.
+- **Discipline / Context:** Architecture; dimensions, elevations, sections, schedules and setting-out drawings.
+- **Technical Definition:** The vertical dimension of a feature or object measured above a horizontal reference level. In building documentation, height may describe the vertical distance between two defined surfaces or points, such as floor-to-ceiling height, door height, parapet height or building height above a stated datum.
+- **Context Note:** Identify both the upper and lower measurement references, the datum and the units. Confirm whether the dimension refers to structural construction, finished surfaces, clear height or overall height. Distinguish HGT = Height from H = High, which may be used as a positional modifier in drawing notes.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-036; ARC-SRC-038; ARC-SRC-244; ARC-SRC-245.
 
 ### ARC-ABBR-092 — HM
 - **Full Form:** Hollow Metal
@@ -895,6 +895,13 @@ The entries below are compiled from architectural drawing schedules and recognis
 |---|---|---|---|---|
 | ARC-SRC-242 | US Department of Agriculture (USDA), Forest Products Laboratory, *Wood Handbook: Wood as an Engineering Material*, General Technical Report FPL-GTR-282, Chapter 2, “Structure and Function of Wood”, 2021. [Official USDA publication](https://www.fpl.fs.usda.gov/documnts/fplgtr/fplgtr282/fpl_gtr282.pdf) | Government wood science and engineering reference | HDWD — Hardwood (ARC-ABBR-090). | Explains that hardwoods are botanically angiosperms and that the terms hardwood and softwood do not necessarily correspond to the actual hardness of the wood; supports the definition and context note. |
 | ARC-SRC-243 | ASTM International, *ASTM D1165-23 — Standard Nomenclature of Commercial Hardwoods and Softwoods*, 2023. [Official ASTM standard page](https://store.astm.org/d1165-23.html) | Consensus wood terminology standard | HDWD — Hardwood (ARC-ABBR-090). | Establishes common and botanical names for commercial hardwood and softwood species and groups; supports the species-based classification and need to identify the actual timber species. |
+
+### Additional Technical Reference Sources
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-244 | International Organization for Standardization (ISO), *ISO 7078:2020 — Buildings and Civil Engineering Works: Procedures for Setting Out, Measurement and Surveying: Vocabulary*, Clause 3.1.24, “Height”. [Official ISO standard page](https://www.iso.org/standard/75610.html) | International surveying and construction terminology standard | HGT — Height (ARC-ABBR-091). | Defines height as the vertical dimension above a horizontal reference level and gives the height of a building as an example; directly supports the technical definition. |
+| ARC-SRC-245 | Building and Construction Authority (BCA), Singapore, *Singapore VDC Guide*, Version 1, Section “Control Elements — Levels and Dimensions”. [Official BCA/CORNET PDF](https://corenet.gov.sg/media/2157461/sgvdcguidev1final.pdf) | Singapore government BIM and project-coordination guidance | HGT — Height (ARC-ABBR-091). | Describes the establishment and coordination of project levels and dimensions against defined reference datums in building models and construction documentation; supports the datum and coordination context. |
 
 ### Verification Status Summary
 
