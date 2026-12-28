@@ -300,11 +300,11 @@
 ### ARC-ABBR-068 — FLR
 - **Full Form:** Floor
 - **Myanmar Technical Meaning:** ကြမ်းခင်း / အထပ်
-- **Discipline / Context:** Architecture; floor plans, finish schedules and building documentation.
-- **Technical Definition:** Depending on context, identifies a floor surface, floor construction or a storey/level within a building.
-- **Context Note:** Distinguish the physical floor finish from a building storey or level by examining the drawing label and surrounding notation.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001.
+- **Discipline / Context:** Architecture; floor plans, floor-finish schedules, building sections and level documentation.
+- **Technical Definition:** Depending on context, FLR may identify (1) the floor construction or horizontal building element that provides the lower surface of a space, (2) the finished floor surface or floor finish, or (3) a storey or building level. In building terminology, a storey is the space between two consecutive floors or between a floor and a roof.
+- **Context Note:** Distinguish the physical floor assembly or finish from a storey or level by examining the drawing title, schedule heading and surrounding notation. Where FLR is used to identify a floor level, confirm the level datum and whether the value refers to structural floor level or finished floor level.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-190; ARC-SRC-191.
 
 ### ARC-ABBR-069 — F/O
 - **Full Form:** Face Of
@@ -457,6 +457,8 @@
 | ARC-SRC-187 | Singapore Civil Defence Force (SCDF), *Fire Code 2023*, Clause 6.2.5, “Standby Fire Hose for Rising Mains”. [Official code reference](https://www.scdf.gov.sg/fire-safety-services-listing/fire-code-2023/table-of-content/chapter-6-firefighting-systems/clause-6.2-rising-main-and-hose-reel-systems/) | Singapore fire-safety code | FHC — Fire Hose Cabinet (ARC-ABBR-067). | Requires standby fire hoses to be housed in a glass-fronted cabinet near the landing valve and specifies cabinet mounting, material, access, dimensions and identification; directly supports the architectural/fire-protection context. |
 | ARC-SRC-188 | National Fire Protection Association (NFPA), *NFPA 14: Standard for the Installation of Standpipe and Hose Systems*, 2027 edition, Section 7.6, “Closets, Cabinets, and Chases”. [Official NFPA standard page](https://www.nfpa.org/product/nfpa-14-standard-development/p0014code) | Consensus standpipe and hose-system installation standard | FHC — Fire Hose Cabinet (ARC-ABBR-067). | Establishes requirements for cabinets used to contain fire hose, including sufficient space for hose-station equipment, unobstructed prompt use and conspicuous identification; supports the cabinet function and access requirements. |
 | ARC-SRC-189 | US Occupational Safety and Health Administration (OSHA), *29 CFR 1910.158 — Standpipe and Hose Systems*, paragraph (c)(1), “Reels and Cabinets”. [Official regulation](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.158) | US federal occupational safety regulation | FHC — Fire Hose Cabinet (ARC-ABBR-067). | Requires hose reels or cabinets to be designed to facilitate prompt use of hose valves, hose and associated equipment during a fire or other emergency; supports the access and operational purpose. |
+| ARC-SRC-190 | International Organization for Standardization (ISO), *ISO 6707-1:2020 — Buildings and Civil Engineering Works: Vocabulary: General Terms*, Clause 3.3.2.10, “Floor”. [Standard reference](https://standards.iteh.ai/catalog/standards/iso/5342c075-9c0e-4199-8e63-49c92895e64b/iso-6707-1-2020) | International construction terminology standard | FLR — Floor (ARC-ABBR-068). | Defines a floor as a horizontal construction that provides the lowest surface in any space in a building; supports the physical floor/assembly meaning. |
+| ARC-SRC-191 | International Organization for Standardization (ISO), *ISO 4157-1:1998 — Construction Drawings: Designation Systems: Part 1, Buildings and Parts of Buildings*, Clause 7.2, “Storeys”. [Standard reference](https://ecommerce.sist.si/catalog/standards/sist/a6fa0c37-21dd-4e7a-83ce-aadf40583f74/sist-en-iso-4157-1-2002) | International construction drawing standard | FLR — Floor (ARC-ABBR-068). | Defines a storey as the space between two consecutive floor planes or between a floor plane and a roof; supports the distinction between a floor and a storey in architectural documentation. |
 
 ### Verification Status Summary
 
