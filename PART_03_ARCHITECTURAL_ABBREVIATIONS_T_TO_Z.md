@@ -211,10 +211,10 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Full Form:** Vent Through Roof
 - **Myanmar Technical Meaning:** အမိုးကို ဖြတ်၍ အပြင်ဘက်သို့ လေထုတ်ပေးသော Vent ပိုက်
 - **Discipline / Context:** Architecture; roof plans and plumbing/mechanical coordination.
-- **Technical Definition:** A vent pipe or termination that extends through the roof to discharge or admit air as required by the connected building service.
-- **Context Note:** Confirm whether the vent is part of a sanitary plumbing system or another ventilation arrangement. Roof penetration, flashing and termination requirements must be coordinated.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014; ARC-SRC-027.
+- **Technical Definition:** A sanitary plumbing vent pipe or vent terminal that extends through the roof to connect the drainage-system vent to outdoor air. It permits the plumbing drainage system to admit or release air and helps maintain trap seals and proper drainage operation.
+- **Context Note:** VTR normally refers to a plumbing drainage vent terminal, not a roof-mounted mechanical exhaust or general room-ventilation outlet. Confirm the vent system, pipe size, termination location and height, clearances from openings and air intakes, weather protection and approved watertight flashing in accordance with the adopted plumbing code. Coordinate the roof penetration with the roofing/waterproofing system.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014; ARC-SRC-027; ARC-SRC-197; ARC-SRC-198.
 
 ### ARC-ABBR-221 — VWC
 - **Full Form:** Vinyl Wall Covering
@@ -521,6 +521,9 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 | ARC-SRC-195 | Cambridge University Press, *Cambridge Dictionary*, entry “Vertically”. [Cambridge dictionary](https://dictionary.cambridge.org/dictionary/english/vertically) | Authoritative English-language dictionary | VERT — Vertical (ARC-ABBR-218). | Defines vertically as straight up or at an angle of 90° to a horizontal surface or line; supports the general orientation meaning. |
 
 | ARC-SRC-196 | American Institute of Architects (AIA), *A201–2017: General Conditions of the Contract for Construction*, Sections 3.2.1–3.2.4, “Review of Contract Documents and Field Conditions by Contractor”. [AIA contract text](https://www.hocmc.org/wp-content/uploads/2024/12/Exhibit-F-AIA-A201-2017-General-Conditions.pdf) | Standard form construction contract | VIF — Verify In Field (ARC-ABBR-219). | Requires the contractor to take field measurements of existing conditions related to the work, observe site conditions, review dimensions and clearances, and promptly report discrepancies to the architect before affected work proceeds; directly supports the instruction and its limitations. |
+
+| ARC-SRC-197 | International Code Council (ICC), *2024 International Plumbing Code*, Chapter 9, Sections 903.1–903.5, “Vent Terminals”, and Section 904, “Outdoor Vent Extensions”. [Official ICC code text](https://codes.iccsafe.org/content/IPC2024V2.0/chapter-9-vents) | Model plumbing code | VTR — Vent Through Roof (ARC-ABBR-220). | Requires plumbing vent pipes to terminate outdoors through the roof or side wall, specifies termination conditions and requires approved watertight flashing at the roof junction; directly supports the technical definition and installation context.
+| ARC-SRC-198 | International Association of Plumbing and Mechanical Officials (IAPMO), *2024 Uniform Plumbing Code*, Chapter 9, Section 906, “Vent Termination”. [Official IAPMO code portal](https://codes.iapmo.org/) | Model plumbing code | VTR — Vent Through Roof (ARC-ABBR-220). | Requires vent pipes or stacks to extend through roof flashing and terminate above the roof, with specified clearances from openings and property boundaries; corroborates the vent-terminal and roof-interface requirements. |
 
 ### Verification Status Summary
 
