@@ -104,10 +104,10 @@
 - **Full Form:** Dishwasher
 - **Myanmar Technical Meaning:** ပန်းကန်ဆေးစက်
 - **Discipline / Context:** Architecture; kitchen layouts; appliance and equipment schedules.
-- **Technical Definition:** An electrically operated appliance that washes and typically rinses dishware using water and detergent.
-- **Context Note:** Confirm whether the item is built-in or freestanding and check service clearances and utility connections in the relevant schedules.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001.
+- **Technical Definition:** A powered appliance that uses water and detergent, together with mechanical, thermal and/or electrical action, to wash and rinse tableware and utensils and, where the programme includes it, dry them. Dishwashers may be freestanding, built-in or integrated into kitchen cabinetry.
+- **Context Note:** Confirm whether the appliance is freestanding, built-in or integrated, and check its dimensions, capacity, door clearance, ventilation, electrical supply, water supply and drainage requirements against the manufacturer's data and project schedules. In building-services drawings, DW may also mean “Domestic Water”; use the discipline and drawing legend to distinguish the appliance abbreviation.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-144; ARC-SRC-145.
 
 ### ARC-ABBR-048 — DWG
 - **Full Form:** Drawing
@@ -411,6 +411,8 @@
 | ARC-SRC-141 | Western Australian Department of Training and Workforce Development, *Read and Interpret Plans and Specifications*, CPCCCM2001A, Section 3, “Representing Dimensions”. [Vocational training resource](https://managemyrto.org/wp-content/uploads/2021/01/Read-_-interpret-plans-Part-A-LG-1.pdf) | Construction-industry vocational training publication | DP — Depth (ARC-ABBR-045). | Explains that in building dimensions depth commonly means the distance from front to back, including cupboard and wardrobe depth; supports the technical definition in architectural use. |
 | ARC-SRC-142 | buildingSMART International, *Industry Foundation Classes (IFC) 4 — IfcDoor*, entity definition. [IFC schema documentation](https://standards.buildingsmart.org/IFC/RELEASE/IFC4/FINAL/HTML/schema/ifcsharedbldgelements/lexical/ifcdoor.htm) | Open international building-information modelling schema documentation | DR — Door (ARC-ABBR-046). | Defines a door as a building element used primarily to provide controlled access, including hinged, pivoted, sliding, revolving and folding operations; identifies a door as consisting of a lining and one or more panels. |
 | ARC-SRC-143 | EuroWindoor, *Guidance Sheet CE.02: Distinction Between Pedestrian and Industrial, Commercial and Garage Doors*, 2014, Section A.1.3. [Technical guidance](https://www.eurowindoor.eu/wp-content/uploads/2023/02/CE02_1412_EN.pdf) | European fenestration and door industry technical guidance | DR — Door (ARC-ABBR-046). | Cites EN 12519 for pedestrian doors as building components closing wall openings to allow access, and EN 12433-1 for industrial/commercial/garage doors; supports the access and opening-closure function. |
+| ARC-SRC-144 | International Electrotechnical Commission (IEC), *IEC 60436:2015+A1:2020 — Electric Dishwashers for Household Use: Methods for Measuring the Performance*, Clause 3.1.1, “Dishwasher”. [Official IEC publication](https://webstore.iec.ch/en/publication/67116) | International electrotechnical standard | DW — Dishwasher (ARC-ABBR-047). | Defines a dishwasher as a machine that cleans, rinses and dries tableware by chemical, mechanical, thermal and electric means; distinguishes freestanding, built-in and integrated dishwasher types. |
+| ARC-SRC-145 | US Department of Energy (DOE), *Consumer Dishwashers*, definition under 10 CFR 430.2. [Official DOE guidance](https://www.energy.gov/cmei/buildings/consumer-dishwashers) | US federal appliance regulation and technical guidance | DW — Dishwasher (ARC-ABBR-047). | Defines a dishwasher as a cabinet-like appliance that uses water and detergent to wash, rinse and dry dishware, glassware, eating utensils and most cooking utensils, and discharges to the plumbing drainage system. |
 
 ### Verification Status Summary
 
