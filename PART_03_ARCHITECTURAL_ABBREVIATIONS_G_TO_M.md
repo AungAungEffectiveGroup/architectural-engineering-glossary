@@ -220,11 +220,11 @@ The entries below are compiled from architectural drawing schedules and recognis
 ### ARC-ABBR-094 — HP
 - **Full Form:** High Point
 - **Myanmar Technical Meaning:** အမြင့်ဆုံးအမှတ် / အမြင့်ဆုံးအဆင့်
-- **Discipline / Context:** Architecture; roof plans, site grading, drainage and floor-fall details.
-- **Technical Definition:** The highest designated point or elevation within the area or element being described.
-- **Context Note:** HP may have other meanings in Engineering or equipment schedules. Confirm the drawing discipline and nearby level information.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-005; ARC-SRC-006; ARC-SRC-033; ARC-SRC-034; ARC-SRC-035.
+- **Discipline / Context:** Architecture; roof plans, site grading, drainage layouts and floor-fall details.
+- **Technical Definition:** The point or location having the greatest elevation within a defined area, surface or element. On a grading plan it identifies a local high point of the ground; on a roof or floor drainage plan it identifies a high point from which the surface falls or drains in one or more directions.
+- **Context Note:** HP is relative to the defined area or element and does not necessarily represent the highest point on the entire site or building. It does not provide a numerical elevation by itself; confirm the associated spot level, datum, slope arrows and drainage direction. In equipment or mechanical schedules, HP may mean horsepower; interpret it from the drawing discipline and context.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-005; ARC-SRC-006; ARC-SRC-033; ARC-SRC-034; ARC-SRC-035; ARC-SRC-251; ARC-SRC-252; ARC-SRC-253.
 
 ### ARC-ABBR-095 — HR
 - **Full Form:** Hour
@@ -917,6 +917,14 @@ The entries below are compiled from architectural drawing schedules and recognis
 |---|---|---|---|---|
 | ARC-SRC-249 | International Organization for Standardization (ISO), *ISO 7078:2020 — Buildings and Civil Engineering Works: Procedures for Setting Out, Measurement and Surveying: Vocabulary*, Clauses 3.1.23 and 3.6.33–3.6.34. [Official ISO standard page](https://www.iso.org/standard/75610.html) | International surveying and construction terminology standard | HORIZ — Horizontal (ARC-ABBR-093). | Defines the plumb line as the vertical reference established by a plumb bob or optical plumbing and describes inclination relative to horizontal and vertical planes; supports the gravity-based reference. |
 | ARC-SRC-250 | Wyoming Department of Transportation, *Survey Manual*, Section III, “Measurements and Errors”, “Horizontal and Vertical Planes”. [Official government survey manual](https://www.dot.state.wy.us/files/live/sites/wydot/files/shared/Highway_Development/Surveys/Survey%20Manual/Section%20III%20-%20Measurements%20and%20Errors.pdf) | Government surveying technical manual | HORIZ — Horizontal (ARC-ABBR-093). | Defines the horizontal plane as a level surface perpendicular to the vertical axis and the vertical axis as parallel to the direction of gravity; directly supports the technical definition. |
+
+### Additional Technical Reference Sources
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-251 | Cayuga County, New York, *Basics of Site Plan Review*, Section “Plan Reading — Survey”, “Where are the High and Low Points?”. [Official county training PDF](https://www.cayugacounty.gov/DocumentCenter/View/3024/Basics-of-Site-Plan-Review-PDF) | Government site-plan review and survey training | HP — High Point (ARC-ABBR-094). | Uses HP to identify the highest area of a site on a survey plan and explains its relationship to contour elevations; supports the site-grading use. |
+| ARC-SRC-252 | National Roofing Contractors Association (NRCA), *Guidelines for Single-Ply Membrane Roof Systems*, Chapter 4, “Slope Pattern”, Figures 4-9 to 4-14. [Technical guideline PDF](https://www.nrca.net/technical/guidelines) | Roofing industry technical guideline | HP — High Point (ARC-ABBR-094). | Illustrates roof drainage patterns using high points and low points and shows roof slopes directed from high points towards drains or perimeter outlets; supports the roof-drainage context. |
+| ARC-SRC-253 | Mission Gateway Hotel, *Site Development Plans — Grading Details*, Sheet C402, “Grading Plan Legend and Spot Elevation Legend”. [Public project drawing PDF](https://abchoa.org/wp-content/uploads/2019/09/Addendum-3-Combined.pdf) | Site-development and grading construction drawing | HP — High Point (ARC-ABBR-094). | Identifies HP as High Point on a grading plan and associates the notation with spot elevations and finished-grade contours; supports the drawing notation and level-reference context. |
 
 ### Verification Status Summary
 
