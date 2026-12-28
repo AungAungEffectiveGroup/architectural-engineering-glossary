@@ -439,11 +439,11 @@ The entries below are compiled from architectural drawing schedules and recognis
 ### ARC-ABBR-114 — L
 - **Full Form:** Length
 - **Myanmar Technical Meaning:** အလျား
-- **Discipline / Context:** Architecture; dimensions, schedules and setting-out drawings.
-- **Technical Definition:** The linear measurement of an element or distance along its designated longitudinal direction.
-- **Context Note:** L may also be used for other meanings in a specific drawing. Confirm the dimension label and units.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-027.
+- **Discipline / Context:** Architecture; dimensions, schedules, setting-out and construction drawings.
+- **Technical Definition:** The linear extent in space between two points. In architectural dimensioning, L commonly identifies the length of an element or space along its designated longitudinal direction, as distinct from its width, height or depth.
+- **Context Note:** The direction represented by length depends on the element and drawing view; it is not always the longest dimension. Confirm the reference points, dimension line, units and drawing convention. In structural calculations, L may also represent live load or another variable, while in other contexts it may be used as a unit symbol or a different abbreviation. Interpret it from the drawing discipline and context.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-027; ARC-SRC-295; ARC-SRC-296.
 
 ### ARC-ABBR-115 — LAB
 - **Full Form:** Laboratory
@@ -1038,6 +1038,13 @@ The entries below are compiled from architectural drawing schedules and recognis
 | ARC-SRC-292 | Concrete Masonry & Hardscapes Association (CMHA), *Glossary of Concrete Masonry Terms*, entry “Bond Beam Block”. [Industry technical glossary](https://www.cmha.org/resource/tek-01-04/) | Concrete masonry industry technical reference | KO — Knockout (ARC-ABBR-113). | Defines a bond-beam block as a hollow unit with depressed or knock-out webs that are removed before placement to accommodate horizontal reinforcement and grout; supports the masonry use of knockout sections. |
 | ARC-SRC-293 | Underwriters Laboratories (UL), *UL 50E — Enclosures for Electrical Equipment, Environmental Considerations*, Clause 27, “Connections for Wiring Systems”. [Official UL standard page](https://www.shopulstandards.com/ProductDetail.aspx?productId=UL50E) | Electrical enclosure safety standard | KO — Knockout (ARC-ABBR-113). | Specifies removable knockout closures in electrical enclosures for unused wiring-system openings and requires them to remain secure during ordinary handling while being readily removable; supports the preformed/removable-section definition. |
 | ARC-SRC-294 | UL Solutions, *Grounding and Bonding with Concentric and Eccentric Knockouts*, Electrical Safety Fact Sheet. [Official UL guidance](https://www.ul.com/thecodeauthority/knowledge/grounding-bonding-concentric-eccentric-knockout) | Electrical product safety and installation guidance | KO — Knockout (ARC-ABBR-113). | Explains the use of concentric and eccentric knockouts in electrical enclosures and the grounding/bonding implications when their integrity is compromised during installation; supports the performance and approval context. |
+
+### Additional Technical Reference Sources
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-295 | International Organization for Standardization (ISO), *ISO 80000-3:2019 — Quantities and Units: Part 3, Space and Time*, Table 1, Item 3-1.1, “Length”. [Standard reference](https://www.iso.org/standard/64973.html) | International quantities and units standard | L — Length (ARC-ABBR-114). | Defines length as the linear extent in space between any two points and identifies the metre as its SI unit; directly supports the technical definition. |
+| ARC-SRC-296 | International Organization for Standardization (ISO), *ISO 129-1:2018 — Technical Product Documentation: Presentation of Dimensions and Tolerances: Part 1, General Principles*, Clauses 3.2.2 and 3.2.4. [Official ISO standard page](https://www.iso.org/standard/64007.html) | International technical drawing standard | L — Length (ARC-ABBR-114). | Defines a linear dimension as a linear size of a feature or a linear distance between two features and establishes drawing presentation rules; supports the dimensioning context. |
 
 ### Verification Status Summary
 
