@@ -294,10 +294,10 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Full Form:** Quantity
 - **Myanmar Technical Meaning:** အရေအတွက် / ပမာဏ
 - **Discipline / Context:** Architecture; schedules, bills of quantities and material take-offs.
-- **Technical Definition:** A numerical amount or count of items, materials or work units.
-- **Context Note:** The unit of measurement must be stated or understood from the schedule; quantity alone does not define whether the value is a count, length, area or volume.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-008; ARC-SRC-009; ARC-SRC-039.
+- **Technical Definition:** A numerical amount, count or measured extent of items, materials or work to be provided, installed or executed. Depending on the item and measurement rules, quantity may be expressed as a count, length, area, volume, mass, time or another defined unit.
+- **Context Note:** The unit of measurement and the method of measurement must be stated or clearly identified by the applicable schedule, bill of quantities or measurement standard. QTY alone does not indicate whether the value is a count, length, area, volume, mass or time. Check the measurement basis, rounding, deductions and inclusions before using quantities for procurement, valuation or payment.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-008; ARC-SRC-009; ARC-SRC-039; ARC-SRC-115; ARC-SRC-116.
 
 ---
 
@@ -674,6 +674,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 | ARC-SRC-112 | National Fire Protection Association (NFPA), *NFPA 5000: Building Construction and Safety Code*, 2024 Edition, Section 3.3.482, “Partition”. [Standard reference](https://nfpanorm.com/wp-content/preview/5000%202024.pdf) | Building construction and safety code | PTN — Partition (ARC-ABBR-170). | Defines a partition as a nonstructural interior wall spanning between supports; provides a code-specific example of a nonstructural definition and supports the warning that the governing standard's terminology must be checked. |
 | ARC-SRC-113 | International Organization for Standardization (ISO), *ISO 13006:2018 — Ceramic Tiles: Definitions, Classification, Characteristics and Marking*, Clause 3.6, Note 2, “Extruded Tile”. [International Standard text](https://cdn.standards.iteh.ai/samples/63406/15e46e89b1ca44098a24ce182c51bcc0/ISO-13006-2018.pdf) | International ceramic tile product standard | QT — Quarry Tile (ARC-ABBR-172). | Identifies quarry tile as a traditional term for extruded ceramic tiles, commonly single-extruded, with water absorption not exceeding 6 % by mass; directly supports the product definition and classification.
 | ARC-SRC-114 | Tile Council of North America (TCNA), *ANSI A137.1-2021 — American National Standard Specifications for Ceramic Tile*, product categories and definitions, including quarry tile. [Official TCNA standard page](https://tcnatile.com/products/publications/ansi-a137-1-2021-american-national-standard-specifications-for-ceramic-tile/) | North American ceramic tile product standard | QT — Quarry Tile (ARC-ABBR-172). | Identifies quarry tile as a defined ceramic-tile category and establishes product specifications and testing criteria for ceramic tile types, supporting the need to specify the exact tile classification and performance properties. |
+| ARC-SRC-115 | Royal Institution of Chartered Surveyors (RICS), *NRM 2: Detailed Measurement for Building Works*, October 2022, Section 3.2.1, “Quantities”. [Official RICS standard PDF](https://www.rics.org/content/dam/ricsglobal/documents/standards/NRM2_Oct2022.pdf) | Professional construction measurement standard | QTY — Quantity (ARC-ABBR-173). | Sets rules for quantifying building components and items, including net measurement, inclusions, rounding and void deductions; supports the definition of quantity as a measured amount of work and the need to state the measurement basis.
+| ARC-SRC-116 | Royal Institution of Chartered Surveyors (RICS), *NRM 2: Detailed Measurement for Building Works*, October 2022, Appendix A.6, “Unit of Measurement”. [Official RICS standard PDF](https://www.rics.org/content/dam/ricsglobal/documents/standards/NRM2_Oct2022.pdf) | Professional construction measurement standard | QTY — Quantity (ARC-ABBR-173). | Requires the unit of measurement to be entered against each bill-of-quantities item and explains that units are stipulated by the applicable measurement rules; directly supports the context note. |
 
 ### Verification Status Summary
 
