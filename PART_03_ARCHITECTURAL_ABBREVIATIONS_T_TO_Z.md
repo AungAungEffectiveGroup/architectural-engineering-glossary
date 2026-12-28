@@ -22,8 +22,8 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Discipline / Context:** Architecture; stair plans, sections and stair schedules.
 - **Technical Definition:** The approximately horizontal part of a stair on which a user places their foot when ascending or descending.
 - **Context Note:** T may have other meanings in other drawing contexts. Confirm from the stair detail and schedule.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-012; ARC-SRC-013.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-027.
 
 ### ARC-ABBR-239 — T
 
@@ -51,8 +51,8 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Discipline / Context:** Architecture; timber flooring, wall/ceiling lining and panel details.
 - **Technical Definition:** A joint in which a projecting tongue along one component fits into a corresponding groove in an adjacent component.
 - **Context Note:** The joint profile, material, fixing and movement allowance depend on the specified product and installation system.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014; ARC-SRC-027.
 
 ### ARC-ABBR-205 — TBD
 - **Full Form:** To Be Determined
@@ -97,8 +97,8 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Discipline / Context:** Architecture; material, wall, floor, roof and component dimensions.
 - **Technical Definition:** A dimension or description indicating the distance between the opposing faces of a material or component.
 - **Context Note:** State the unit and identify whether the dimension is nominal, actual or finished thickness.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-012; ARC-SRC-013.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-027.
 
 ### ARC-ABBR-209 — THRU
 - **Full Form:** Through
@@ -124,8 +124,8 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Discipline / Context:** Architecture; Structural Engineering coordination; steelwork elevations and setting-out.
 - **Technical Definition:** A level reference identifying the upper surface or elevation of a specified steel member or steel assembly.
 - **Context Note:** Confirm the member and datum. TOS is not necessarily the same as the finished floor level or top of slab.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014; ARC-SRC-027.
 
 ### ARC-ABBR-212 — TOW
 - **Full Form:** Top of Wall
@@ -133,8 +133,8 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Discipline / Context:** Architecture; wall sections, elevations, parapets and site retaining walls.
 - **Technical Definition:** A level reference identifying the uppermost surface or elevation of a wall.
 - **Context Note:** Confirm whether the reference is to the structural wall, coping or finished top surface.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-012; ARC-SRC-013.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-027.
 
 ### ARC-ABBR-213 — TV
 - **Full Form:** Television
@@ -142,8 +142,8 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Discipline / Context:** Architecture; room layouts, audiovisual and low-voltage coordination drawings.
 - **Technical Definition:** A designation identifying television equipment, outlets or associated audiovisual service provisions.
 - **Context Note:** Confirm whether the drawing identifies the display location, signal outlet, mounting provision or complete audiovisual system.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-012; ARC-SRC-013.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-027.
 
 ### ARC-ABBR-214 — TYP
 - **Full Form:** Typical
@@ -151,8 +151,8 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Discipline / Context:** Architecture; plans, sections, details and construction notes.
 - **Technical Definition:** A notation indicating that the illustrated detail or condition is representative and applies to other similar locations or elements as identified.
 - **Context Note:** Typical does not mean every condition is identical. Check for stated exceptions, dimensions and project-specific differences.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014; ARC-SRC-027.
 
 ---
 
@@ -186,8 +186,8 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Discipline / Context:** Architecture; floor finish schedules and interior specifications.
 - **Technical Definition:** A resilient flooring tile manufactured primarily from vinyl-based materials and other constituents, installed as a modular floor finish.
 - **Context Note:** Product composition, dimensions, adhesive, maintenance and performance depend on the specified product. Do not assume all vinyl flooring products are VCT.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014; ARC-SRC-027.
 
 ### ARC-ABBR-218 — VERT
 - **Full Form:** Vertical
@@ -195,8 +195,8 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Discipline / Context:** Architecture; dimensions, orientation, elevations and construction details.
 - **Technical Definition:** Describes a direction or orientation aligned with the vertical reference direction.
 - **Context Note:** The reference direction and datum should be clear from the drawing view and project coordinates.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014; ARC-SRC-027.
 
 ### ARC-ABBR-219 — VIF
 - **Full Form:** Verify In Field
@@ -204,8 +204,8 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Discipline / Context:** Architecture; renovation, refurbishment, existing-building and construction drawings.
 - **Technical Definition:** An instruction requiring a dimension, condition or existing feature to be checked at the project site before proceeding with the related work.
 - **Context Note:** VIF is not permission to guess or omit a dimension. Record discrepancies and obtain design clarification where the verified condition affects the design or work.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-013; ARC-SRC-014.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-013; ARC-SRC-014; ARC-SRC-027.
 
 ### ARC-ABBR-220 — VTR
 - **Full Form:** Vent Through Roof
@@ -213,8 +213,8 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Discipline / Context:** Architecture; roof plans and plumbing/mechanical coordination.
 - **Technical Definition:** A vent pipe or termination that extends through the roof to discharge or admit air as required by the connected building service.
 - **Context Note:** Confirm whether the vent is part of a sanitary plumbing system or another ventilation arrangement. Roof penetration, flashing and termination requirements must be coordinated.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014; ARC-SRC-027.
 
 ### ARC-ABBR-221 — VWC
 - **Full Form:** Vinyl Wall Covering
@@ -222,8 +222,8 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Discipline / Context:** Architecture; interior finish schedules and wall finish details.
 - **Technical Definition:** A flexible wall-finish material with a vinyl surface or construction, applied to a wall as a decorative and/or protective covering.
 - **Context Note:** Confirm product type, backing, fire performance, cleanability, adhesive and substrate requirements.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014; ARC-SRC-027.
 
 ---
 
@@ -254,8 +254,8 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Discipline / Context:** Architecture; drawing notes, specifications and schedules.
 - **Technical Definition:** A notation indicating that an item or condition is provided or described together with another stated item.
 - **Context Note:** Read the complete note to identify what is included. W/ is not a substitute for a precise scope description in contract documents.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014; ARC-SRC-027.
 
 ### ARC-ABBR-224 — W/O
 - **Full Form:** Without
@@ -263,8 +263,8 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Discipline / Context:** Architecture; drawing notes, specifications and schedules.
 - **Technical Definition:** A notation indicating that the stated item or condition is excluded or absent from the described arrangement.
 - **Context Note:** Confirm the exact item excluded and whether the exclusion affects another component or work package.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014; ARC-SRC-027.
 
 ### ARC-ABBR-225 — WC
 - **Full Form:** Water Closet
@@ -272,8 +272,8 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Discipline / Context:** Architecture; toilet layouts, sanitary fixture schedules and room plans.
 - **Technical Definition:** A plumbing fixture designed to receive and discharge human waste through a trapped outlet and sanitary drainage connection.
 - **Context Note:** WC may identify the fixture or, in some drawings, the toilet room. Confirm from the room label and fixture schedule.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-013; ARC-SRC-014.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-013; ARC-SRC-014; ARC-SRC-027.
 
 ### ARC-ABBR-243 — WC
 
@@ -291,8 +291,8 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Discipline / Context:** Architecture; material, joinery, door, window and finish schedules.
 - **Technical Definition:** A general material designation referring to timber or wood-based material used in a building component.
 - **Context Note:** WD does not identify the species, grade, treatment, moisture content or finish. Refer to the material specification.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014; ARC-SRC-027.
 
 ### ARC-ABBR-227 — WDW
 - **Full Form:** Window
@@ -300,8 +300,8 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Discipline / Context:** Architecture; window schedules, elevations and façade drawings.
 - **Technical Definition:** An opening assembly, usually containing glazing and a frame, installed in a wall or roof to provide daylight, view and, where designed, ventilation.
 - **Context Note:** Window type, dimensions, opening operation, glazing, frame and performance must be taken from the window schedule and specification.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-013; ARC-SRC-014.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-013; ARC-SRC-014; ARC-SRC-027.
 
 ### ARC-ABBR-228 — WF
 - **Full Form:** Wide Flange
@@ -327,8 +327,8 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Discipline / Context:** Architecture; roof, basement, wet-area and building-envelope details.
 - **Technical Definition:** A material system or treatment designed to prevent water penetration through or into a building element.
 - **Context Note:** WP may also mean Weatherproof or Working Point in other drawing contexts. Confirm the intended meaning and specified system.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014; ARC-SRC-027.
 
 ### ARC-ABBR-231 — WT
 - **Full Form:** Weight
@@ -336,8 +336,8 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Discipline / Context:** Architecture; material, equipment and component schedules.
 - **Technical Definition:** The force exerted on an object due to gravity, or, in common product schedules, the stated mass/weight value of an item.
 - **Context Note:** Confirm the unit and whether the value represents mass or force. WT may have other meanings in particular technical schedules.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014; ARC-SRC-027.
 
 ### ARC-ABBR-232 — WWF
 - **Full Form:** Welded Wire Fabric
@@ -345,8 +345,8 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Discipline / Context:** Architecture; concrete slab, pavement and reinforcement details.
 - **Technical Definition:** A prefabricated reinforcement product made from intersecting steel wires welded together at their crossings to form a grid or mesh.
 - **Context Note:** Wire size, spacing, grade, sheet/roll dimensions and placement must follow the structural drawings and applicable standards.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014; ARC-SRC-027.
 
 ---
 
@@ -358,8 +358,8 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Discipline / Context:** Architecture; roof, wall, floor and below-grade thermal insulation details.
 - **Technical Definition:** A rigid closed-cell thermoplastic foam insulation manufactured by an extrusion process and used to reduce heat transfer in building assemblies.
 - **Context Note:** Thermal conductivity, compressive strength, water absorption, fire performance and suitability depend on the specified product and installation conditions.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-012; ARC-SRC-014.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-012; ARC-SRC-014; ARC-SRC-027.
 
 ### ARC-ABBR-234 — XFMR
 - **Full Form:** Transformer
@@ -412,6 +412,12 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 |---|---|---|---|---|
 | ARC-SRC-025 | City of San Diego, *Citywide Computer Aided Design and Drafting (CADD) Standards*, 2018 Edition, Figure 2-1 Standard Abbreviations (T–Z). [PDF](https://www.sandiego.gov/sites/default/files/city_computer_aided_design_and_drafting_cadd_standards_2018_edition.pdf) | Municipal CADD standard | T = Top / Toilet; TEMP = Temperature / Temporary. | Confirms these meanings in the City's standard abbreviation schedule; not a universal definition. |
 | ARC-SRC-026 | NORR Architects & Engineers Limited, *65 Dundas East — Architectural Drawing Abbreviations*, City of Toronto project drawing set, issued 25 August 2022. [PDF](https://www.toronto.ca/wp-content/uploads/2024/02/8be9-Appendix-1-ONBL22-0112-65-Dundas-StCOA-Set220826.pdf) | Municipal project architectural drawing set | W = Width; WC = Wall Covering. | Confirms the recorded meanings in this specific architectural drawing schedule; project-specific usage applies. |
+
+### Additional Technical Reference Source
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-027 | Loudoun County, *Lakeside 3 – DIT Renovation*, Architectural Site / General Architectural Information, Sheet A0.1, Project C02788, 27 March 2026. [Drawing Set](https://www.loudoun.gov/DocumentCenter/View/220611/Attachment-4---Drawings-PDF?bidId=) | Official county project drawing set prepared by Moseley Architects | T, T&G, THK, TOS, TOW, TV, TYP, VCT, VERT, VIF, VTR, VWC, W/, W/O, WC, WD, WDW, WP, WT, WWF and XPS. | Confirms these abbreviations and full forms in this specific architectural drawing schedule. It is evidence of project usage, not a universal standard. |
 
 ### Verification Status Summary
 
