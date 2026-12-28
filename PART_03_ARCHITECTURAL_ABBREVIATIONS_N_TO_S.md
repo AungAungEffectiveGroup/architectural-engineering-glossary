@@ -555,10 +555,10 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Full Form:** Structural / Structure
 - **Myanmar Technical Meaning:** ဖွဲ့စည်းပုံဆိုင်ရာ / အဆောက်အအုံ၏ ဝန်အားခံဖွဲ့စည်းပုံ
 - **Discipline / Context:** Architecture; Structural Engineering coordination; drawing discipline and document references.
-- **Technical Definition:** A designation identifying structural design information or the load-resisting framework of a building or other constructed facility.
-- **Context Note:** STRUCT may refer to the discipline, the structural system or a structural drawing set. Interpret from the title or note.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-032; ARC-SRC-036.
+- **Technical Definition:** A designation identifying the structural engineering discipline, structural design information or the load-resisting system of a building or other constructed facility. The structural system is an interconnected arrangement of members, joints and connections that carries and transfers gravity and lateral actions through a continuous load path to the foundations and supporting ground.
+- **Context Note:** STRUCT may refer to the structural discipline, the structural system or a structural drawing set. Interpret it from the drawing title, discipline code or note. Structural elements, connections, diaphragms, foundations and supporting ground form part of the load path; do not assume that the architectural or building-services components shown on a structural drawing are all designed as primary load-resisting elements.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-032; ARC-SRC-036; ARC-SRC-157; ARC-SRC-158.
 
 ### ARC-ABBR-201 — SUSP
 - **Full Form:** Suspended / Suspension
@@ -731,6 +731,9 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 
 | ARC-SRC-155 | International Code Council (ICC), *2024 International Building Code*, Chapter 3, Section 311, “Storage Group S”. [Official ICC code text](https://codes.iccsafe.org/content/IBC2024V2.0/chapter-3-occupancy-classification-and-use) | Model building code | STOR — Storage (ARC-ABBR-199). | Classifies building or portions thereof used for storage into Storage Group S, including moderate-hazard S-1 and low-hazard S-2, and addresses accessory storage spaces; supports the storage-use context and code-specific classification.
 | ARC-SRC-156 | National Fire Protection Association (NFPA), *Occupancy Classifications Used in the NFPA 13 Occupancy Hazard Design Approach for Fire Sprinkler Systems*, 14 January 2025. [Official NFPA technical article](https://www.nfpa.org/news-blogs-and-articles/blogs/2025/01/14/occupancy-classifications-in-nfpa-13-occupancy-hazard-design-approach) | Fire-protection industry technical guidance | STOR — Storage (ARC-ABBR-199). | Explains that storage and occupancy hazard classifications depend on the quantity and combustibility of contents, storage height and other conditions, and that the classification drives sprinkler design criteria; supports the context note. |
+
+| ARC-SRC-157 | International Code Council (ICC), *2024 International Building Code*, Section 1604.4, “Analysis”. [Official ICC code text](https://codes.iccsafe.org/content/IBC2024V2.0/chapter-16-structural-design) | Model structural design code | STRUCT — Structural / Structure (ARC-ABBR-200). | Requires a rational structural analysis resulting in a complete load path capable of transferring loads from their point of origin to the load-resisting elements, and addresses distribution of lateral forces to the lateral-force-resisting system; supports the load-transfer definition.
+| ARC-SRC-158 | American Concrete Institute (ACI), *ACI CODE-318-25 — Building Code Requirements for Structural Concrete*, Section 4.4.1, “Structural System”. [Official ACI code page](https://www.concrete.org/store/productdetail.aspx?ItemID=318U25) | Structural concrete design code | STRUCT — Structural / Structure (ARC-ABBR-200). | Requires the structural system to include, as applicable, floor and roof construction, beams and joists, columns, walls, diaphragms and foundations; the commentary describes a structural system as members, joints and connections performing specific roles; supports the system definition. |
 
 ### Verification Status Summary
 
