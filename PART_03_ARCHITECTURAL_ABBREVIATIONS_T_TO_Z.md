@@ -149,10 +149,10 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Full Form:** Typical
 - **Myanmar Technical Meaning:** အလားတူအခြေအနေများတွင် ထပ်တူအသုံးပြုရန် ရည်ညွှန်းထားသော ပုံမှန်အသေးစိတ်
 - **Discipline / Context:** Architecture; plans, sections, details and construction notes.
-- **Technical Definition:** A notation indicating that the illustrated detail or condition is representative and applies to other similar locations or elements as identified.
-- **Context Note:** Typical does not mean every condition is identical. Check for stated exceptions, dimensions and project-specific differences.
+- **Technical Definition:** A notation indicating that the illustrated detail, dimension, note or requirement is representative and applies to each occurrence of the same defined condition, unless a specific exception or different detail is shown or noted.
+- **Context Note:** TYP applies only to occurrences that match the condition represented in the detail in all relevant respects. It does not automatically apply to merely similar conditions with different geometry, materials, loads, interfaces, exposure, fire/acoustic performance or installation constraints. Check the plans, sections, elevations, schedules and project notes for exceptions and confirm the extent of application with the responsible designer where unclear.
 - **Verification Status:** VERIFIED
-- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014; ARC-SRC-027.
+- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014; ARC-SRC-027; ARC-SRC-187; ARC-SRC-188.
 
 ---
 
