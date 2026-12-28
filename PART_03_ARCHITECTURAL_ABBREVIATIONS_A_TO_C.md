@@ -400,11 +400,11 @@ The entries below are compiled from actual architectural/construction drawing sc
 
 - **Full Form:** Complete With
 - **Myanmar Technical Meaning:** …နှင့်အတူ အပြည့်အစုံ ပါဝင်စေရန် / …ပါဝင်ပြီး
-- **Discipline / Context:** Architecture; specifications, schedules and drawing notes.
-- **Technical Definition:** A notation indicating that the described item is to be supplied or provided together with the components or accessories stated after the notation.
-- **Context Note:** This is a separate meaning from CW = Curtain Wall. Interpret it only where the drawing's abbreviation schedule or sentence structure confirms this usage.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001.
+- **Discipline / Context:** Architecture; specifications, schedules, construction notes and component descriptions.
+- **Technical Definition:** A drawing or specification notation indicating that the stated item is to be provided as a complete assembly together with the components, accessories or associated items identified after the notation.
+- **Context Note:** CW describes the required inclusions but does not, by itself, establish which party is responsible for supply, installation or coordination; those responsibilities must be determined from the contract documents and scope-of-work provisions. This is a separate meaning from CW = Curtain Wall. Interpret it only where the drawing's abbreviation schedule or sentence structure confirms this usage. Some project documents use C/W for the same phrase.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-126; ARC-SRC-127.
 
 ---
 
@@ -489,6 +489,8 @@ The following records support the entries in this batch. These are project-docum
 | ARC-SRC-123 | European Committee for Standardization (CEN), *EN 13830:2015+A1:2020 — Curtain Walling: Product Standard*, Clause 3.1.1, “Curtain walling”. [Standard reference](https://www.iteh.eu/catalog/standards/sist/465a5aee-b1d9-4b05-9530-2d7b18193da3/sist-en-13830-2015a1-2020) | European product standard for curtain-wall systems | CW — Curtain Wall (ARC-ABBR-035). | Defines curtain walling as part of the building envelope comprising a framed assembly anchored to the supporting structure, not contributing to the building's load-bearing capacity or stability, but transmitting its own dead load and imposed/environmental loads to the main structure. |
 | ARC-SRC-124 | Government of Ontario, *2024 Building Code Compendium*, Appendix A, A-5.9.3.1.(1), “Terminology for Other Fenestration Assemblies — Curtain Wall”. [Official code guidance](https://www.ontario.ca/document/2024-building-code-compendium/appendix-a-explanatory-material) | Provincial building-code explanatory material | CW — Curtain Wall (ARC-ABBR-035). | Describes curtain wall as a continuous cladding assembly hung away from the primary floor-structure edge and generally not supporting vertical loads other than its own weight; supports the non-load-bearing distinction. |
 | ARC-SRC-125 | American Institute of Architects (AIA), *Definitions for Building Performance*, entry “Curtain wall”. [AIA technical resource](https://www.aia.org/resource-center/definitions-building-performance) | Professional architectural technical guidance | CW — Curtain Wall (ARC-ABBR-035). | Describes a curtain wall as an external glazing system that separates the exterior from the interior and transfers wind and gravity loads back to the main structural frame; supports the enclosure and load-transfer functions. |
+| ARC-SRC-126 | City of Surrey, British Columbia, *Structural Drawings — Drawing Abbreviations*, tender document, 2022. [Public project PDF](https://www.surrey.ca/sites/default/files/media/tender_docs/Structural.pdf) | Municipal structural construction drawing abbreviation schedule | CW — Complete With / Connect With (ARC-ABBR-036). | The abbreviation schedule explicitly lists CW as “Complete With, Connect With”; provides project-drawing evidence of the notation and its context-sensitive usage. |
+| ARC-SRC-127 | Silver Birch Contracting, *Combined Construction Drawings*, general notes and abbreviations. [Project drawing PDF](https://www.silverbirchcontracting.net/linked/combined_540_36x24.pdf) | Construction drawing abbreviation schedule | CW — Complete With / Connect With (ARC-ABBR-036). | Lists CW as “Complete With, Connect With” in the construction drawing abbreviations; corroborates the use of CW in specification and drawing notes. |
 
 ### Verification Status Summary
 
