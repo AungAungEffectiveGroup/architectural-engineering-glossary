@@ -49,11 +49,11 @@
 ### ARC-ABBR-041 — DIA
 - **Full Form:** Diameter
 - **Myanmar Technical Meaning:** အချင်း
-- **Discipline / Context:** Architecture; construction details; circular components and dimensions.
-- **Technical Definition:** The straight-line distance across a circle through its centre, or the corresponding dimension of a cylindrical or circular component.
-- **Context Note:** Check the specified units and whether the dimension refers to an internal, external or nominal diameter.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001.
+- **Discipline / Context:** Architecture; construction details; circular and cylindrical components, openings and dimensions.
+- **Technical Definition:** The straight-line distance across a circle passing through its centre, or the corresponding size of a circular or cylindrical feature. In technical drawings, the diameter symbol (⌀ or Ø) is placed before the dimensional value to identify a diameter dimension.
+- **Context Note:** Check the specified units and whether the dimension refers to an internal, external, pitch or nominal diameter. For pipes, ducts, holes and manufactured components, a nominal diameter may not equal the measured physical diameter.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-134; ARC-SRC-135.
 
 ### ARC-ABBR-042 — DIM
 - **Full Form:** Dimension
@@ -401,6 +401,8 @@
 | ARC-SRC-129 | Builders Hardware Manufacturers Association (BHMA), *ANSI/BHMA A156.17-2019 — Self Closing Hinges & Pivots*, Clause 2.4, “Double Acting”. [ANSI preview](https://webstore.ansi.org/preview-pages/BHMA/preview_ANSI%2BBHMA%2BA156.17-2019.pdf) | American National hardware standard | DD — Double Swing Door (ARC-ABBR-037). | Defines double acting as a door arranged to swing in either direction; supports the door-operation definition and the role of suitable hinges or pivots. |
 | ARC-SRC-132 | US Occupational Safety and Health Administration (OSHA), *Demolition: Construction in Reverse, with Additional Hazards*, Demolition Safety and Health Topics. [Official guidance](https://www.osha.gov/demolition) | US federal occupational safety guidance | DEMO — Demolition (ARC-ABBR-039). | Describes demolition as the dismantling, razing, destroying or wrecking of a building or structure or any part thereof; supports the scope of the definition beyond whole-building removal. |
 | ARC-SRC-133 | UK Health and Safety Executive (HSE), *Structural Stability During Alteration, Demolition and Dismantling*. [Official guidance](https://www.hse.gov.uk/construction/safetytopics/buildings.htm) | Government construction safety guidance | DEMO — Demolition (ARC-ABBR-039). | Requires competent survey and assessment, planned demolition or dismantling arrangements, attention to structural stability, temporary supports, services and protection of workers and the public; supports the technical context note. |
+| ARC-SRC-134 | International Organization for Standardization (ISO), *ISO 129-1:2018 — Technical Product Documentation: Presentation of Dimensions and Tolerances*, Clause 7.2, “Diameters”. [Standard extract](https://www.uc3m.es/pruebasacceso/media/pruebasacceso/doc/archivo/doc_dtaapd-norma-une/dibujo-tecnico-ap.arpldis-norma.pdf) | International technical drawing standard | DIA — Diameter (ARC-ABBR-041). | Specifies the diameter symbol ⌀ for identifying circular cross-sections and diameter dimensions on technical drawings; supports the drafting convention. |
+| ARC-SRC-135 | National Institute of Standards and Technology (NIST), *SP 1336: The Metric Estimation Game*, July 2025, “Vocabulary: Basic Definitions”. [Official NIST publication](https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=960321) | National metrology and measurement education publication | DIA — Diameter (ARC-ABBR-041). | Defines diameter as a straight-line segment between two points on a circle that passes through its centre and notes that it is twice the radius; supports the geometric definition. |
 
 ### Verification Status Summary
 
