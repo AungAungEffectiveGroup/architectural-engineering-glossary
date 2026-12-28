@@ -222,7 +222,7 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Discipline / Context:** Architecture; interior finish schedules and wall finish details.
 - **Technical Definition:** A flexible wall-finish material with a vinyl surface or construction, applied to a wall as a decorative and/or protective covering.
 - **Context Note:** Confirm product type, backing, fire performance, cleanability, adhesive and substrate requirements.
-- **Verification Status:** PARTIALLY VERIFIED
+- **Verification Status:** VERIFIED
 - **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014; ARC-SRC-027.
 
 ---
@@ -524,6 +524,9 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 
 | ARC-SRC-197 | International Code Council (ICC), *2024 International Plumbing Code*, Chapter 9, Sections 903.1–903.5, “Vent Terminals”, and Section 904, “Outdoor Vent Extensions”. [Official ICC code text](https://codes.iccsafe.org/content/IPC2024V2.0/chapter-9-vents) | Model plumbing code | VTR — Vent Through Roof (ARC-ABBR-220). | Requires plumbing vent pipes to terminate outdoors through the roof or side wall, specifies termination conditions and requires approved watertight flashing at the roof junction; directly supports the technical definition and installation context.
 | ARC-SRC-198 | International Association of Plumbing and Mechanical Officials (IAPMO), *2024 Uniform Plumbing Code*, Chapter 9, Section 906, “Vent Termination”. [Official IAPMO code portal](https://codes.iapmo.org/) | Model plumbing code | VTR — Vent Through Roof (ARC-ABBR-220). | Requires vent pipes or stacks to extend through roof flashing and terminate above the roof, with specified clearances from openings and property boundaries; corroborates the vent-terminal and roof-interface requirements. |
+
+| ARC-SRC-199 | Wallcoverings Association (WA), *Commercial Products — Vinyl Wallcoverings*, entries “Vinyl Coated Paper”, “Paper Backed Vinyl” and “Fabric Backed Vinyl”. [Official industry guidance](https://www.wallcoverings.org/page/CommProducts) | Wallcoverings industry technical guidance | VWC — Vinyl Wall Covering (ARC-ABBR-221). | Describes vinyl wallcoverings as vinyl or PVC decorative coatings/films applied to paper or fabric backings and distinguishes coated-paper, paper-backed and fabric-backed constructions; directly supports the technical definition.
+| ARC-SRC-200 | ASTM International, *ASTM F793/F793M-20 — Standard Classification of Wall Coverings by Use Characteristics*, Sections 1, 4 and 5. [Standard reference](https://www.astm.org/f0793_f0793m-20.html) | Consensus wallcovering performance classification standard | VWC — Vinyl Wall Covering (ARC-ABBR-221). | Classifies wallcoverings by serviceability and use characteristics, including abrasion, stain resistance, scrubbability, tear strength, washability and flammability, with specific categories for vinyl-coated wallcoverings; supports the performance context. |
 
 ### Verification Status Summary
 
