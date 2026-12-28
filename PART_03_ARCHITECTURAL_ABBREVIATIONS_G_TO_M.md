@@ -687,8 +687,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Full Form:** Mounted
 - **Myanmar Technical Meaning:** သတ်မှတ်ထားသော မျက်နှာပြင် သို့မဟုတ် အထောက်အပံ့ပေါ်တွင် တပ်ဆင်ထားသော
 - **Discipline / Context:** Architecture; equipment, accessory and fixture schedules.
-- **Technical Definition:** Describes an item that is fixed or installed onto a supporting surface, structure or mounting arrangement.
-- **Context Note:** The mounting method, height, support and fixing requirements must be confirmed from the relevant detail or specification.
+- **Technical Definition:** Describes an item, component or piece of equipment that is fixed or attached to a supporting surface, frame or structure so that it can be used in its intended position. The mounting arrangement may be wall-mounted, ceiling-mounted, floor-mounted, surface-mounted or otherwise supported, as stated in the drawing or specification.
+- **Context Note:** MTD indicates an attached or supported condition but does not define the mounting orientation, bracket, fixing method, substrate capacity, design load, vibration isolation, access clearance or installation height. These requirements must be specified and coordinated separately.
 - **Verification Status:** VERIFIED
 - **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-032; ARC-SRC-027; ARC-SRC-341.
 
