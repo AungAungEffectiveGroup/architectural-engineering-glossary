@@ -503,8 +503,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; contract documents, technical specifications and drawing notes.
 - **Technical Definition:** A document or written requirement defining materials, products, workmanship, performance and execution criteria for a project.
 - **Context Note:** Confirm the specification section, revision and contractual status. A drawing note may refer to a particular specification section.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-036.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-036; ARC-SRC-149; ARC-SRC-150.
 
 ### ARC-ABBR-195 — SQ
 - **Full Form:** Square
@@ -719,6 +719,9 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 | ARC-SRC-147 | International Organization for Standardization (ISO), *ISO 7200:2004 — Technical Product Documentation: Data Fields in Title Blocks and Document Headers*, Clause 5.1.6, “Segment/Sheet Number”. [Official ISO standard page](https://www.iso.org/standard/35446.html) | International technical-documentation standard | SHT — Sheet (ARC-ABBR-192). | Identifies the segment/sheet number as a title-block field and defines its function in document identification; supports the use of sheet identifiers in controlled technical documentation. |
 
 | ARC-SRC-148 | Oxford University Press, *Oxford Advanced Learner’s Dictionary*, entry “Similar”. [Oxford dictionary](https://www.oxfordlearnersdictionaries.co.uk/definition/english/similar) | Authoritative English-language dictionary | SIM — Similar (ARC-ABBR-193). | Defines similar as like something but not exactly the same; supports the context warning that a referenced similar detail is not necessarily identical. |
+
+| ARC-SRC-149 | International Construction Information Society (ICIS), *Definition of a Specification*, Release Version, 13 June 2023. [Official ICIS definition PDF](https://www.icis.org/wp-content/uploads/2023/07/I.C.I.S.-Definition-of-a-Specification.pdf) | International construction-information industry definition | SPEC — Specification (ARC-ABBR-194). | Defines a specification as detailed information whose primary function is to define precisely the quality of materials and systems, standard of workmanship and processes for constructing the built environment; explains that specifications are read with contract documents, drawings/models, quantities and schedules; directly supports the entry.
+| ARC-SRC-150 | Construction Specifications Institute (CSI), *The CSI Construction Specifications Practice Guide*, Chapter 4, “Formats”, Sections 4.1–4.2. [Technical guide PDF](https://ndl.ethernet.edu.et/bitstream/123456789/76039/1/97.pdf) | Construction specifications professional practice guide | SPEC — Specification (ARC-ABBR-194). | Explains that specifications define qualitative requirements for products, materials, workmanship and administration, and that drawings and specifications are complementary; supports the distinction between graphic and written requirements. |
 
 ### Verification Status Summary
 
