@@ -188,11 +188,11 @@
 ### ARC-ABBR-056 — EXIST
 - **Full Form:** Existing
 - **Myanmar Technical Meaning:** လက်ရှိတည်ရှိပြီးသား
-- **Discipline / Context:** Architecture; renovation, alteration and existing-condition drawings.
-- **Technical Definition:** Identifies a building element, component, condition or service that is already present at the project site before the proposed work.
-- **Context Note:** Existing conditions should be verified on site where required; drawings may not fully represent concealed or altered conditions.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001; ARC-SRC-032.
+- **Discipline / Context:** Architecture; renovation, alteration, extension and existing-condition drawings.
+- **Technical Definition:** Identifies a building element, component, site feature, installation or condition that is already present at the project site before the proposed construction or alteration work.
+- **Context Note:** Existing does not automatically mean “to remain”. On renovation drawings, distinguish existing construction to remain from existing construction to be removed or relocated and from new work. Existing-condition information should be verified on site where required, because drawings may not show concealed, modified or undocumented conditions.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-032; ARC-SRC-162; ARC-SRC-163.
 
 ### ARC-ABBR-057 — EXP
 - **Full Form:** Exposed
@@ -429,6 +429,8 @@
 | ARC-SRC-159 | Underwriters Laboratories (UL), *UL 67 — Panelboards*, 14th ed., 31 July 2026, Scope. [Official UL standard page](https://www.shopulstandards.com/ProductDetail.aspx?ShowFreeviewModal=1&productId=UL67) | Product safety standard | EP — Electrical Panel (ARC-ABBR-054). | States that panelboards are intended primarily for control and protection of electrical circuits; corroborates the function and product-specific requirements of panelboards. |
 | ARC-SRC-160 | Triton College, *CADD Standards Manual*, August 2005, Section “Dimensioning Standards”. [Technical manual](https://openlab.citytech.cuny.edu/bt2resources/files/2019/03/Triton-CADD-Standards-Manual.pdf) | Educational institution CAD and architectural drafting standard | EQ — Equal (ARC-ABBR-055). | States that when an object is placed at equal dimensions along a line, the EQ symbol is used instead of writing an actual number; directly supports the dimensioning convention. |
 | ARC-SRC-161 | County of Maui, *Plans and Photos — Abbreviations, Numbering and Dimensioning*, dimensioning convention sheet. [County drawing reference](https://www.mauicounty.gov/DocumentCenter/View/156577/120425_agenda-item_B2_Plans-and-Photos) | Municipal architectural drawing and dimensioning reference | EQ — Equal (ARC-ABBR-055). | Shows an EQ–DIM–EQ dimension string and states that dimensions in a string marked EQ are equal to each other; supports the interpretation and the need for an overall/reference dimension. |
+| ARC-SRC-162 | US Army Engineer Research and Development Center (ERDC), *A/E/C Graphics Standard: Release 2.1*, ERDC/ITL TR-19-6, Section 4.3.1.2, “New Work vs. Existing Conditions”. [Official government technical report](https://cadbimcenter.erdc.dren.mil/protected-download?file_download=4b976ad0784ef0d1d485c9082a7451d8_cIY52AYSqCnsveqC_27421_1793573007) | Government architectural/engineering construction drawing standard | EXIST — Existing (ARC-ABBR-056). | Requires existing conditions to be graphically distinguished from new work on construction drawings and describes the use of screening to differentiate the two; supports the existing-condition drawing context. |
+| ARC-SRC-163 | International Organization for Standardization (ISO), *ISO 7519:2024 — Technical Product Documentation: Construction Documentation: General Principles of Presentation for General Arrangement and Assembly Drawings*, Clause 4.1. [Standard reference](https://ecommerce.sist.si/catalog/standards/cen/9d42bf8b-29d2-417d-be84-1a1441cc7d62/en-iso-7519-2024) | International construction-documentation standard | EXIST — Existing (ARC-ABBR-056). | Requires construction drawings to present information clearly and unambiguously through lines, hatching, shading, colour, text, schedules and legends; supports the need to distinguish existing, demolition and new-work information through documented drawing conventions. |
 
 ### Verification Status Summary
 
