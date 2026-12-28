@@ -133,7 +133,7 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Discipline / Context:** Architecture; wall sections, elevations, parapets and site retaining walls.
 - **Technical Definition:** A level reference identifying the uppermost surface or elevation of a wall.
 - **Context Note:** Confirm whether the reference is to the structural wall, coping or finished top surface.
-- **Verification Status:** PARTIALLY VERIFIED
+- **Verification Status:** VERIFIED
 - **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-027.
 
 ### ARC-ABBR-213 — TV
@@ -502,6 +502,9 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 
 | ARC-SRC-181 | American Institute of Steel Construction (AISC), *ANSI/AISC 303-22 — Code of Standard Practice for Steel Buildings and Bridges*, Section 11.3, “Erection Tolerances”, paragraph (b) and Commentary. [Official AISC standard page](https://www.aisc.org/aisc/publications/steel-standards/aisc-303/) | Structural steel industry standard | TOS — Top of Steel (ARC-ABBR-211). | Defines working points for horizontal members at the actual centreline of the top flange or top surface at each end, while noting that this may not be the uppermost point for some unsymmetrical members; supports the technical reference and context note.
 | ARC-SRC-182 | American Institute of Steel Construction (AISC), *ANSI/AISC 303-22 — Code of Standard Practice for Steel Buildings and Bridges*, Section 3.1, “Structural Design Documents and Specifications”. [Official AISC standard page](https://www.aisc.org/aisc/publications/steel-standards/aisc-303/) | Structural steel industry standard | TOS — Top of Steel (ARC-ABBR-211). | Requires structural design documents to identify member sizes, locations, geometry, working points and floor elevations with sufficient dimensions for fabrication; supports the need to establish TOS from project-specific drawings and datums. |
+
+| ARC-SRC-183 | City of West University Place, Texas, *WWTP Improvements — Project Symbols and Abbreviations*, Structural and Construction Terms, “Top of Wall (TOW)”. [Official municipal project plans](https://westutx.gov/DocumentCenter/View/7805/West-University-Place-WWTP-Improvements---30-Design-Plans) | Municipal structural construction drawing abbreviation schedule | TOW — Top of Wall (ARC-ABBR-212). | Explicitly lists TOW as “Top of Wall” alongside TOC, TOS and other top-of-element elevation references; supports the abbreviation and its use in structural setting-out notes.
+| ARC-SRC-184 | Cherokee Nation, *Wilma P. Mankiller Health Center Expansion — Structural Steel Details*, Sheet S5.53, elevation and level callouts. [Public structural drawing PDF](https://www.cherokeebids.org/WebsiteAdmin/docs/2020/1/88452_20191101_WPMHC-Expansion_BID_PACKAGE_01_-_DRAWINGS.pdf) | Public project structural drawing set | TOW — Top of Wall (ARC-ABBR-212). | Shows TOW and related top-of-element elevation references in structural drawing notes and details, illustrating that the wall and its elevation datum must be identified from the drawing context. |
 
 ### Verification Status Summary
 
