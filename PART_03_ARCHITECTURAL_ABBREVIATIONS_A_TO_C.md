@@ -260,12 +260,12 @@ The entries below are compiled from actual architectural/construction drawing sc
 ### ARC-ABBR-023 — CB
 
 - **Full Form:** Catch Basin
-- **Myanmar Technical Meaning:** မျက်နှာပြင်ရေကို စုဆောင်းပြီး အနည်အနှစ်များကို ခွဲထားပေးနိုင်သော ရေစုကန်ငယ်
-- **Discipline / Context:** Architecture; civil/site and drainage drawings.
-- **Technical Definition:** A drainage structure that receives surface runoff through an inlet and conveys water to a drainage network; it may also provide a sump for collecting sediment.
-- **Context Note:** The presence and arrangement of a sump, trap or outlet depend on the specified drainage design.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001.
+- **Myanmar Technical Meaning:** မိုးရေစီးဆင်းမှုကို လက်ခံစုဆောင်း၍ မြောင်းစနစ်သို့ ပို့ဆောင်ပေးသော ရေဝင်ပေါက် / Catch Basin
+- **Discipline / Context:** Architecture; Civil Engineering and drainage coordination; site and external works drawings.
+- **Technical Definition:** A subsurface stormwater inlet structure that receives surface runoff through a grate, curb opening or inlet pipe and conveys it into an underground drainage network. A typical catch basin may include a sump below the outlet level to collect sediment and debris before they enter the downstream pipework.
+- **Context Note:** Catch basin configurations and terminology vary between jurisdictions. Some standards use “inlet” as a broader term and distinguish catch basins by the presence of a sediment sump; others use “catch basin” more generally for stormwater inlets. Confirm the grate or opening, sump arrangement, outlet invert, pipe connection, access and maintenance requirements from the drainage drawings and local standard details.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-103; ARC-SRC-104.
 
 ### ARC-ABBR-024 — CIP
 
@@ -468,6 +468,8 @@ The following records support the entries in this batch. These are project-docum
 | ARC-SRC-100 | Urban Redevelopment Authority (URA), Singapore, *Basements*, Development Control Handbook, last updated 6 June 2026. [Official planning guidance](https://www.ura.gov.sg/guidelines/development-control/development-control-handbooks/non-residential/b1/basements/) | Singapore planning and development-control guidance | BSMT — Basement (ARC-ABBR-021). | Describes a basement storey as potentially partially or wholly below existing ground level and applies additional protrusion controls; corroborates the general description while showing that planning classification depends on jurisdiction and purpose. |
 | ARC-SRC-101 | Architectural Woodwork Institute (AWI), *Architectural Woodwork Institute Glossary*, entry “Cabinet Unit”. [Glossary](https://awinet.org/glossary/) | Architectural woodwork industry glossary | CAB — Cabinet (ARC-ABBR-022). | Defines a cabinet unit as a manufactured case typically consisting of two ends, a top and a bottom, with optional back, shelves, doors, drawer fronts, drawers, dividers and hardware; supports the cabinet-unit description. |
 | ARC-SRC-102 | Architectural Woodwork Institute (AWI), *ANSI/AWI 0641-2019 — Architectural Wood Casework*, Foreword, Purpose and Scope. [Standard overview](https://awinet.org/standards/architectural-wood-casework/introduction-foreword-1-0-2-0-architectural-wood-casework/) | Industry consensus standard for architectural wood casework | CAB — Cabinet (ARC-ABBR-022). | Covers architectural cabinets and related casework products, including veneer-faced and plastic-laminate-clad cabinets and associated hardware; supports the architectural joinery context and need for project-specific material/performance requirements. |
+| ARC-SRC-103 | Federal Highway Administration (FHWA), *Urban Drainage Design Manual (HEC-22)*, 4th ed., Chapter 8, “Storm Drain Structures”, Sections 8.1–8.1.2. [Official FHWA PDF](https://www.fhwa.dot.gov/engineering/hydraulics/pubs/hif24006.pdf) | US federal highway drainage design manual | CB — Catch Basin (ARC-ABBR-023). | Explains that inlet structures, sometimes called catch basins, admit surface water to storm drains; describes typical inlet configurations and the sump arrangement used to retain sediment and debris. |
+| ARC-SRC-104 | US Environmental Protection Agency (EPA), *Green Streets Handbook*, Section 5.4, “Pretreatment: Modified Catch Basins”. [EPA technical publication](https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P1012A44.txt) | US federal stormwater management technical guidance | CB — Catch Basin (ARC-ABBR-023). | Describes catch basins as inlet devices designed to capture sediment and debris and explains how a sump allows coarse sediments and trash to settle before flow continues to the drainage network. |
 
 ### Verification Status Summary
 
