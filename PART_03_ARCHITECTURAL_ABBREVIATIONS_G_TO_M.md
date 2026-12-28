@@ -150,8 +150,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; dimensions, elevations and building details.
 - **Technical Definition:** The vertical dimension of an object, component, space or building element measured between specified reference points.
 - **Context Note:** H may also mean High. Use the drawing context to distinguish the dimension from a positional description.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-038.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-038; ARC-SRC-039
 
 
 ### ARC-ABBR-087 — HB
@@ -399,8 +399,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Structural Engineering; structural calculations and drawing notes using US customary units.
 - **Technical Definition:** A unit of force equal to 1,000 pounds-force (lbf), commonly used in structural engineering.
 - **Context Note:** K may also mean Thousand or Key Operated in other contexts. Confirm the unit and drawing discipline.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-036.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-036; ARC-SRC-043; ARC-SRC-044
 
 
 ### ARC-ABBR-249 — K
@@ -410,8 +410,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Electrical Engineering; control switches and equipment schedules.
 - **Technical Definition:** Describes a switch or control device that is operated by means of a key rather than a standard manual actuator.
 - **Context Note:** K may also mean Kip or Thousand. Confirm the equipment schedule and control-device context.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-036.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-036; ARC-SRC-045
 
 
 ### ARC-ABBR-112 — KIT
