@@ -182,10 +182,10 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Full Form:** Plumbing
 - **Myanmar Technical Meaning:** ရေပေးဝေရေး၊ ရေဆင်းစနစ်နှင့် သက်ဆိုင်သော ပိုက်လိုင်းနှင့် ရေသုံးပစ္စည်းလုပ်ငန်း
 - **Discipline / Context:** Architecture; Building Services coordination; plumbing drawings and room layouts.
-- **Technical Definition:** The building-services discipline concerned with water supply, sanitary drainage, venting and associated plumbing fixtures and pipework.
-- **Context Note:** The exact scope may differ by project and jurisdiction. Refer to the plumbing drawings and specifications.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-039.
+- **Technical Definition:** The building-services discipline concerned with the design, installation and maintenance of plumbing fixtures, water-supply and distribution systems, sanitary drainage, waste and vent piping, traps, associated equipment and, where included by the applicable code or project scope, storm drainage and related appurtenances.
+- **Context Note:** The exact scope differs by project and jurisdiction. Some projects place storm drainage, fire protection, gas services, water treatment or specialist process piping under separate disciplines or packages. Confirm the project responsibility matrix, applicable plumbing code, drawing index and specification; do not assume that every pipework system belongs to PLBG.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-039; ARC-SRC-096; ARC-SRC-097.
 
 ### ARC-ABBR-162 — PLYWD
 - **Full Form:** Plywood
@@ -655,6 +655,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 | ARC-SRC-093 | National Electrical Manufacturers Association (NEMA), *NEMA LD 3 — High-Pressure Decorative Laminates*, scope and performance classifications. [NEMA standard information](https://www.nema.org/standards/view/high-pressure-decorative-laminates) | Decorative-laminate industry product standard | PLAM — Plastic Laminate (ARC-ABBR-159). | Establishes performance classifications and test requirements for high-pressure decorative laminates used in furniture, countertops and interior surfacing; supports the need to specify laminate grade and intended application. |
 | ARC-SRC-094 | ASTM International, *ASTM C842-05(2025) — Standard Specification for Application of Interior Gypsum Plaster*, Scope. [Official ASTM standard page](https://store.astm.org/standards/c842) | Consensus standard for interior gypsum plastering | PLAS — Plaster (ARC-ABBR-160). | Specifies full-thickness interior gypsum plaster application on prepared gypsum, metal, masonry or concrete bases and excludes exterior locations and interior wet areas; supports the gypsum-plaster application and exposure qualification.
 | ARC-SRC-095 | ASTM International, *ASTM C926-26a — Standard Specification for Application of Portland Cement-Based Plaster*, Scope. [Official ASTM standard page](https://store.astm.org/standards/c926) | Consensus standard for cement-based plastering | PLAS — Plaster (ARC-ABBR-160). | Specifies application requirements for full-thickness Portland cement-based plaster for exterior (stucco) and interior work, including mix proportions, thickness, substrate preparation and curing; supports the broader plaster definition and distinction between plaster types. |
+| ARC-SRC-096 | International Code Council (ICC), *2024 International Plumbing Code*, Chapter 2, Definitions, entry “Plumbing System”. [Official ICC code portal](https://codes.iccsafe.org/content/IPC2024V2.0) | Model plumbing code | PLBG — Plumbing (ARC-ABBR-161). | Defines a plumbing system to include water-distribution pipes, plumbing fixtures and traps, water-using equipment, soil/waste/vent pipes, building drains and related connections, devices and appurtenances; directly supports the discipline's core technical scope.
+| ARC-SRC-097 | International Code Council (ICC), *2024 International Plumbing Code*, Overview and Table of Contents. [Official ICC code portal](https://codes.iccsafe.org/content/IPC2024V2.0) | Model plumbing code | PLBG — Plumbing (ARC-ABBR-161). | Identifies the code's regulated subjects as plumbing fixtures, water heaters, water supply and distribution, sanitary drainage, special wastes, venting, storm drainage and other systems; supports the scope qualification and the need to check jurisdictional adoption. |
 
 ### Verification Status Summary
 
