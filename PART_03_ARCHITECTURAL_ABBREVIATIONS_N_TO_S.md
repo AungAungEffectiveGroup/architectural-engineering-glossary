@@ -256,8 +256,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; material specifications, concrete and product performance data.
 - **Technical Definition:** An imperial unit of pressure equal to one pound-force per square inch.
 - **Context Note:** Identify the parameter being specified, such as pressure or material strength. Use the relevant standard when converting or comparing values.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-036.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-065
 
 ### ARC-ABBR-170 — PTN
 - **Full Form:** Partition
@@ -316,10 +316,10 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Full Form:** Riser
 - **Myanmar Technical Meaning:** လှေကားတစ်ဆင့်၏ အပေါ်ခြေနင်းနှစ်ခုကြားရှိ ဒေါင်လိုက်အမြင့်
 - **Discipline / Context:** Architecture; stair plans, sections and stair schedules.
-- **Technical Definition:** The vertical portion or vertical height between successive stair treads.
+- **Technical Definition:** The vertical face or member of a stair step, located at the back of a lower tread and near the leading edge of the next higher tread. The vertical distance between tread surfaces is the riser height (rise).
 - **Context Note:** Stair riser height and uniformity are regulated by applicable building codes. Do not confuse R in a stair detail with Radius.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-036.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-066
 
 ### ARC-ABBR-176 — RA
 - **Full Form:** Return Air
@@ -327,8 +327,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; Mechanical / HVAC coordination; reflected ceiling and services drawings.
 - **Technical Definition:** Air drawn from a conditioned space and conveyed back to an air-handling or conditioning system for recirculation or treatment.
 - **Context Note:** Return-air paths, transfer openings, grilles and fire/smoke requirements must be coordinated with mechanical and life-safety design.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-008; ARC-SRC-009; ARC-SRC-036.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-008; ARC-SRC-009; ARC-SRC-067
 
 ### ARC-ABBR-177 — RCP
 - **Full Form:** Reflected Ceiling Plan
@@ -421,8 +421,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; Mechanical / HVAC coordination; reflected ceiling and services drawings.
 - **Technical Definition:** Conditioned or treated air delivered from an air-handling or ventilation system into a space.
 - **Context Note:** Supply-air flow rate, temperature, diffuser location and system balancing are defined by mechanical design documents.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-008; ARC-SRC-009; ARC-SRC-036.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-008; ARC-SRC-009; ARC-SRC-067
 
 ### ARC-ABBR-187 — SC
 - **Full Form:** Solid Core
@@ -619,6 +619,14 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 | ARC-SRC-039 | Columbus Metropolitan Housing Authority (CMHA) / Moody Nolan, *Canal’s Edge Renovations*, Sheet G001 — Drawing Index, Bid / Permit Set, Project 25036, 31 October 2025; Addendum No. 1 dated 18 November 2025. [Drawing Addendum](https://cmhanet.com/media/documents/2025/Addendum_1_CanalEdge.pdf) | Housing-authority project architectural drawing set | NOM, PLBG, PORC, QTY, RH, SHT and SYS. | Confirms the abbreviations and expansions in the project's drawing schedule. |
 
 | ARC-SRC-040 | City of Des Moines / MA Architecture, *Harriet Street Solar Field*, Drawing G001 — Abbreviations & Symbols, Activity ID 10-2022-019, 26 September 2022. [Bid Set](https://cms2.revize.com/revize/desmoines/document_center/ENGINEERING%20BIDS%202022/102022019/102022019%20Plans.pdf) | Municipal project drawing set | RCP = Reflected Ceiling Plan. | Confirms the abbreviation in the project's architectural/engineering drawing schedule. |
+
+### Additional Technical Reference Sources
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-065 | National Institute of Standards and Technology (NIST), *Pressure and Gas Flow Unit Conversions*. [Reference](https://www.nist.gov/pml/owm/metric-si/unit-conversion/pressure-and-gas-flow-unit-conversions) | National metrology reference | PSI as a pressure unit and conversion to pascals. | Lists 1 psi = 6,894.757 Pa and distinguishes pressure units from other quantities. |
+| ARC-SRC-066 | Occupational Safety and Health Administration (OSHA), *29 CFR 1910.21 — Scope and Definitions*. [Reference](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.21) | Federal workplace safety regulation | Stair riser definition. | Defines a riser as the upright or inclined member at the back of a stair tread and near the front edge of the next higher tread. |
+| ARC-SRC-067 | ASHRAE, *ASHRAE Terminology — Return Air and Supply Air*. [Reference](https://terminology.ashrae.org/?term=heating) | Professional engineering terminology glossary | Return-air and supply-air definitions in HVAC systems. | Defines return air as air removed from a space for recirculation or exhaust and supply air as air delivered to a space by ventilation or conditioning equipment. |
 
 ### Verification Status Summary
 
