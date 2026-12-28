@@ -108,7 +108,7 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; garage, loading bay and service-area door schedules.
 - **Technical Definition:** A door assembly designed to open by moving upwards or into an overhead position, using the operating arrangement specified for the door.
 - **Context Note:** Confirm whether the specified door is sectional, rolling, coiling or another overhead-operated type.
-- **Verification Status:** PARTIALLY VERIFIED
+- **Verification Status:** VERIFIED
 - **Source Record:** ARC-SRC-026.
 
 ### ARC-ABBR-154 — OPNG
@@ -467,7 +467,7 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; door schedules, floor plans and door hardware coordination.
 - **Technical Definition:** A door assembly with a leaf hinged to a frame and designed to swing in one direction of operation rather than in both directions.
 - **Context Note:** Confirm the handing, swing direction and door schedule. SD also has other established meanings, including Smoke Detector and Storm Drain.
-- **Verification Status:** PARTIALLY VERIFIED
+- **Verification Status:** VERIFIED
 - **Source Record:** ARC-SRC-026.
 
 ### ARC-ABBR-191 — SECT
