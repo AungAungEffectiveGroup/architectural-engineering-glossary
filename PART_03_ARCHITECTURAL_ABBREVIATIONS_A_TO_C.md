@@ -156,11 +156,11 @@ The entries below are compiled from actual architectural/construction drawing sc
 
 - **Full Form:** Board
 - **Myanmar Technical Meaning:** ဘုတ်ပြား / ပြားပစ္စည်း
-- **Discipline / Context:** Architecture; material, partition and finish schedules.
-- **Technical Definition:** A general material abbreviation for a board-form product. The specific board type must be identified by its accompanying description or specification.
-- **Context Note:** BD alone does not identify whether the material is gypsum board, plywood, cement board or another board product.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-002.
+- **Discipline / Context:** Architecture; material, partition, lining, sheathing and finish schedules.
+- **Technical Definition:** A general material designation for a manufactured sheet or panel product used in building construction. Board products are available in different compositions and forms, including gypsum-based boards and wood-based panels, and are selected for specific lining, partition, sheathing or finish applications.
+- **Context Note:** BD alone does not identify the board material, product type, thickness, grade, edge profile, moisture or fire performance, or intended application. Confirm these properties from the drawing callout and project specification; do not assume that BD means gypsum board or plywood.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-002; ARC-SRC-085; ARC-SRC-086.
 
 ### ARC-ABBR-015 — BLDG
 
@@ -450,6 +450,8 @@ The following records support the entries in this batch. These are project-docum
 | ARC-SRC-082 | Texas Facilities Commission, *2018 Architectural/Engineering Guidelines*, “Abbreviations — Design Disciplines”, p. 4. [PDF](https://www.tfc.texas.gov/divisions/facilities/prog/construct/formsindex/01%20-%202018%20A-E%20GUIDELINES.pdf) | Government facilities design guideline | ARCH — Architecture (ARC-ABBR-012). | Lists ARCH as the abbreviation for the Architecture design discipline, supporting its use as a discipline/document designation. |
 | ARC-SRC-083 | Quality Assurance Agency for Higher Education (QAA), *Subject Benchmark Statement: Architecture*, Section 1, “Nature and Extent of Architecture”. [PDF](https://www.qaa.ac.uk/docs/qaa/subject-benchmark-statements/subject-benchmark-statement-architecture.pdf) | UK higher-education subject benchmark statement | ARCH — Architectural / Architecture (ARC-ABBR-012). | Describes architecture as a discipline concerned with the design and production of spaces, buildings, cities and landscapes; supports the scope described in the technical definition. |
 | ARC-SRC-084 | City of Cambridge, Massachusetts, *Standards, General Notes & Abbreviations*, project drawing set, abbreviation schedule. [PDF](https://www.cambridgema.gov/-/media/files/inspectionalservicesdepartment/bzadocuments/33gorestbza106913documents1.pdf) | Municipal project drawing abbreviation schedule | B/O — Bottom Of (ARC-ABBR-013); alternative drawing usage. | The schedule distinguishes BO = “Bottom Of” from B/O = “By Others”, demonstrating that the slash form is project-context-sensitive and must be checked against the drawing's own legend. |
+| ARC-SRC-085 | ASTM International, *ASTM C1396/C1396M-24: Standard Specification for Gypsum Board*. [Standard page](https://store.astm.org/c1396_c1396m-24.html) | Consensus building-material product standard | BD — Board (ARC-ABBR-014). | Covers multiple gypsum-board product forms for walls, ceilings, partitions, sheathing and related construction uses; demonstrates that “board” is a product family with different types and intended applications. |
+| ARC-SRC-086 | ASTM International, *ASTM C11-23: Terminology Relating to Gypsum and Related Building Materials*. [Reference](https://standards.iteh.ai/catalog/standards/astm/2b7ce517-012e-4fd5-8a9e-47f3f3f93a14/astm-c11-23) | Consensus technical terminology | BD — Board (ARC-ABBR-014). | Defines gypsum board as a generic family of sheet products consisting primarily of a gypsum core with paper surfacing; supports the sheet-product description while illustrating why the specific board type must be stated. |
 
 ### Verification Status Summary
 
