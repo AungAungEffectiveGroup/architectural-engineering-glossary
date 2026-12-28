@@ -132,11 +132,11 @@ The entries below are compiled from actual architectural/construction drawing sc
 
 - **Full Form:** Architectural / Architecture
 - **Myanmar Technical Meaning:** ဗိသုကာဆိုင်ရာ / ဗိသုကာပညာ
-- **Discipline / Context:** Architectural drawing titles, discipline codes and project documentation.
-- **Technical Definition:** A discipline or document designation identifying architectural design information, drawings, specifications or related work.
-- **Context Note:** In some drawing schedules ARCH may mean “Architect” rather than “Architectural”. Interpret it from the label or sentence in which it appears.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001; ARC-SRC-002.
+- **Discipline / Context:** Architectural drawing titles, design-discipline codes, document registers and project coordination.
+- **Technical Definition:** A designation identifying the architecture discipline or architectural scope of project information, such as building design, spatial planning, architectural drawings, specifications and related construction documentation.
+- **Context Note:** ARCH may be used as a discipline code or as an adjective meaning “Architectural”. In some drawing schedules or notes it may instead mean “Architect”. Interpret it from the document title, discipline-code convention, label or sentence; do not assume the same expansion in every context.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-002; ARC-SRC-075; ARC-SRC-082; ARC-SRC-083.
 
 ---
 
@@ -447,6 +447,8 @@ The following records support the entries in this batch. These are project-docum
 | ARC-SRC-079 | ASTM International, *ASTM B221-21: Standard Specification for Aluminum and Aluminum-Alloy Extruded Bars, Rods, Wire, Profiles, and Tubes*. [Standard page](https://store.astm.org/standards/b221) | Consensus material product standard | ALUM — Aluminium (ARC-ABBR-010). | Covers extruded aluminium and aluminium-alloy profiles and related product forms, with alloy and temper requirements; supports the architectural use of aluminium alloy profiles and the need to specify alloy/temper separately. |
 | ARC-SRC-080 | International Organization for Standardization (ISO), *ISO 7599:2018 — Anodizing of aluminium and its alloys: Method for specifying decorative and protective anodic oxidation coatings on aluminium*. [Standard page](https://www.iso.org/standard/70156.html) | International Standard | ANOD — Anodised (ARC-ABBR-011). | Specifies decorative and protective anodic oxidation coatings on aluminium and aluminium-based alloys, including coating characteristics, test methods and performance requirements; supports the anodised-surface definition and the need to specify coating properties. |
 | ARC-SRC-081 | ASTM International, *ASTM B580-25: Standard Specification for Anodic Oxide Coatings on Aluminum*. [Standard page](https://store.astm.org/b0580-25.html) | Consensus material and coating standard | ANOD — Anodised (ARC-ABBR-011). | Covers electrolytically deposited porous oxide coatings on aluminium and aluminium-alloy parts, including appearance, abrasion resistance, electrical properties and corrosion protection; corroborates the anodic oxide coating process and functional characteristics. |
+| ARC-SRC-082 | Texas Facilities Commission, *2018 Architectural/Engineering Guidelines*, “Abbreviations — Design Disciplines”, p. 4. [PDF](https://www.tfc.texas.gov/divisions/facilities/prog/construct/formsindex/01%20-%202018%20A-E%20GUIDELINES.pdf) | Government facilities design guideline | ARCH — Architecture (ARC-ABBR-012). | Lists ARCH as the abbreviation for the Architecture design discipline, supporting its use as a discipline/document designation. |
+| ARC-SRC-083 | Quality Assurance Agency for Higher Education (QAA), *Subject Benchmark Statement: Architecture*, Section 1, “Nature and Extent of Architecture”. [PDF](https://www.qaa.ac.uk/docs/qaa/subject-benchmark-statements/subject-benchmark-statement-architecture.pdf) | UK higher-education subject benchmark statement | ARCH — Architectural / Architecture (ARC-ABBR-012). | Describes architecture as a discipline concerned with the design and production of spaces, buildings, cities and landscapes; supports the scope described in the technical definition. |
 
 ### Verification Status Summary
 
