@@ -152,11 +152,11 @@
 ### ARC-ABBR-052 — ELEC
 - **Full Form:** Electrical
 - **Myanmar Technical Meaning:** လျှပ်စစ်ဆိုင်ရာ
-- **Discipline / Context:** Architecture; multidisciplinary drawing sets; building services coordination.
-- **Technical Definition:** A discipline or work designation relating to electrical systems, installations, equipment or documentation.
-- **Context Note:** The abbreviation identifies the discipline only; system design and installation requirements are defined in the electrical drawings and specifications.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001.
+- **Discipline / Context:** Architecture; multidisciplinary drawing sets; building-services coordination and electrical construction documentation.
+- **Technical Definition:** A discipline or work designation relating to the design, installation, coordination, testing or documentation of electrical systems and equipment in a building or facility. This may include power distribution, wiring, lighting, electrical equipment, control and signalling systems, subject to the project scope and applicable standards.
+- **Context Note:** ELEC identifies the electrical discipline or scope; it does not define a complete system or installation requirement. Confirm the applicable voltage range, system boundaries, equipment, installation standards and interfaces from the electrical drawings and specifications. Distinguish “ELEC” as a discipline label from specific electrical abbreviations and symbols.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-153; ARC-SRC-154.
 
 ### ARC-ABBR-053 — ELEV
 - **Full Form:** Elevator
@@ -420,6 +420,8 @@
 | ARC-SRC-150 | International Organization for Standardization (ISO), *ISO 10209:2022 — Technical Product Documentation: Vocabulary*, Clause 3.2.15, “Elevation”. [Official ISO Online Browsing Platform](https://www.iso.org/obp/ui?_escaped_fragment_=iso%3Astd%3Aiso%3A10209%3Aed-2%3Av1%3Aen) | International Standard terminology for technical drawings | EL — Elevation (ARC-ABBR-051). | Defines an elevation as a view on a vertical plane; directly supports the drawing-view meaning. |
 | ARC-SRC-151 | International Organization for Standardization (ISO), *ISO 7078:2020 — Buildings and Civil Engineering Works: Procedures for Setting Out, Measurement and Surveying: Vocabulary*, Clauses 3.1.23–3.1.24. [Official ISO Online Browsing Platform](https://www.iso.org/obp/ui?_escaped_fragment_=iso%3Astd%3Aiso%3A7078%3Aed-2%3Av1%3Aen) | International Standard surveying and setting-out terminology | EL — Elevation (ARC-ABBR-051). | Defines level as the value of a point's vertical dimension above or below a defined reference and height as the vertical dimension above a horizontal reference level; supports the datum-based level meaning. |
 | ARC-SRC-152 | Singapore Land Authority / Singapore Government, *Standard and Specifications for Utility Survey in Singapore*, Version 1.2, Glossary, “Elevation” and “Datum”. [Official government PDF](https://isomer-user-content.by.gov.sg/73/41ac4407-fc7f-4cb2-9ac1-3dbb90b4d78c/Standard_and_Specifications_for_Utility_Survey_in_Singapore_Version_1.2.pdf) | Singapore government surveying standard | EL — Elevation (ARC-ABBR-051). | Defines elevation as the height of something above a given or implied place, often above datum, and defines datum as the reference from which measurements are made; corroborates the level-reference meaning. |
+| ARC-SRC-153 | International Electrotechnical Commission (IEC), *IEC 60364-1:2025 — Low-Voltage Electrical Installations: Fundamental Principles, Assessment of General Characteristics and Definitions*. [Official IEC publication](https://webstore.iec.ch/en/publication/63699) | International electrotechnical installation standard | ELEC — Electrical (ARC-ABBR-052). | Defines the scope and fundamental safety requirements for low-voltage electrical installations and the IEC 60364 series rules for their design, erection and verification; supports the building electrical-systems context. |
+| ARC-SRC-154 | National Electrical Contractors Association (NECA), *NECA 100 — Standard for Symbols for Electrical Construction Drawings*, Section 13.0, “Abbreviations”. [Standard reference](https://studylib.net/doc/26032251/neca100) | Electrical construction drawing standard | ELEC — Electrical (ARC-ABBR-052). | Lists ELEC as “Electric(al)” in the abbreviations for electrical construction drawings; corroborates the discipline and drawing-label usage. |
 
 ### Verification Status Summary
 
