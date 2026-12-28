@@ -219,11 +219,11 @@
 ### ARC-ABBR-059 — F
 - **Full Form:** Frame
 - **Myanmar Technical Meaning:** ဘောင် / Frame
-- **Discipline / Context:** Architecture; door, window and opening schedules.
-- **Technical Definition:** The supporting perimeter assembly into which a door, window or other infill component is installed.
-- **Context Note:** The frame material, profile, anchorage, finish and fire/acoustic performance must be specified separately.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001; ARC-SRC-032.
+- **Discipline / Context:** Architecture; door and window schedules, opening details and façade documentation.
+- **Technical Definition:** The fixed supporting structure of a door or window assembly, generally comprising a head and two jambs and, where applicable, a sill or threshold, mullions and transoms. The frame is fixed to the surrounding building construction and supports or receives the door leaf or window sash, while maintaining the geometry of the opening and transferring applicable local forces to the surrounding structure.
+- **Context Note:** Distinguish the frame from the movable door leaf or window sash and from the decorative casing or trim around the opening. Frame material, profile, dimensions, anchorage, seals, finish, thermal performance and fire or acoustic requirements must be specified separately.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-032; ARC-SRC-170; ARC-SRC-171.
 
 ### ARC-ABBR-060 — FAB
 - **Full Form:** Fabric
@@ -437,6 +437,8 @@
 | ARC-SRC-167 | Singapore Civil Defence Force (SCDF), *Fire Code 2023*, Clause 1.4.52, “External Wall (or Side of a Building)”. [Official code definition](https://www.scdf.gov.sg/fire-safety-services-listing/fire-code-2023/table-of-content/chapter-1-general/clause-1.4-definitions/) | Singapore fire-safety code | EXT — Exterior (ARC-ABBR-058). | Defines an external wall or external side of a building as an outer wall or vertical enclosure, including specified roof portions; supports the outside-facing building-element meaning. |
 | ARC-SRC-168 | US Department of Housing and Urban Development (HUD), *National Standards for the Physical Inspection of Real Estate (NSPIRE): Wall — Exterior*, Version 3.0, 20 June 2023. [Official HUD PDF](https://www.hud.gov/sites/dfiles/PIH/documents/NSPIRE-Standard-Wall-Exterior_20230620.pdf) | US federal housing inspection standard | EXT — Exterior (ARC-ABBR-058). | Defines an exterior wall as the finished or unfinished surface separating the building interior from the exterior and identifies its environmental-control, weather-resistance and other envelope functions. |
 | ARC-SRC-169 | International Organization for Standardization (ISO), *ISO 6707-1:2020 — Buildings and Civil Engineering Works: Vocabulary: General Terms*, Clause 3.1.1.4, “External Works”. [Standard reference](https://standards.iteh.ai/catalog/standards/iso/5342c075-9c0e-4199-8e63-49c92895e64b/iso-6707-1-2020) | International construction terminology standard | EXT — Exterior (ARC-ABBR-058). | Defines external works as construction or landscape works on land associated with and adjacent to civil engineering works or a building; supports the distinction between exterior building surfaces and associated site/external works. |
+| ARC-SRC-170 | Australian Glass and Window Association (AGWA), *Window Terminology*, Version 2.2021, Section 1.2, “Window and Door Frame”. [Industry technical guide](https://www.agwa.com.au/common/Uploaded%20files/AGWA/Technical/Consumers/WindowTerminology.pdf) | Fenestration industry technical terminology guide | F — Frame (ARC-ABBR-059). | Defines the frame as the supporting structure common to windows and doors and identifies its head, jambs, mullions, transoms and sill/threshold; directly supports the frame assembly description. |
+| ARC-SRC-171 | Steel Door Institute (SDI), *ANSI/SDI 100 — Specifications for Standard Steel Doors and Frames*, current standard overview and frame installation guidance. [Official SDI standards and guidance](https://steeldoor.org/ansi/) | Door and frame industry standard | F — Frame (ARC-ABBR-059). | Covers steel door frames, their construction, accessories, anchors and installation in surrounding wall construction; supports the frame's role as a fixed assembly secured to the building opening. |
 
 ### Verification Status Summary
 
