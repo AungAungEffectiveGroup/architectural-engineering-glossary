@@ -313,12 +313,12 @@ The entries below are compiled from architectural drawing schedules and recognis
 
 ### ARC-ABBR-104 — INSUL
 - **Full Form:** Insulation
-- **Myanmar Technical Meaning:** အပူ၊ အသံ သို့မဟုတ် အခြားသက်ရောက်မှုများ ကူးပြောင်းမှုကို လျှော့ချရန် အသုံးပြုသော လျှပ်ကာ / အကာပစ္စည်း
-- **Discipline / Context:** Architecture; wall, roof, floor and building-envelope details; building services coordination.
-- **Technical Definition:** A material or layer intended to reduce the transfer of heat, sound or another specified form of energy through a building element or service.
-- **Context Note:** Identify whether thermal, acoustic, fire or another type of insulation is intended. Material and performance requirements must be specified.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006; ARC-SRC-027.
+- **Myanmar Technical Meaning:** အပူ၊ အသံ သို့မဟုတ် သတ်မှတ်ထားသော စွမ်းအင်ကူးပြောင်းမှုကို လျှော့ချရန် အသုံးပြုသော အကာပစ္စည်း
+- **Discipline / Context:** Architecture; wall, roof, floor and building-envelope details; building-services and mechanical coordination.
+- **Technical Definition:** A material, product or assembled layer installed within or on a building element or service to reduce a specified form of energy transfer. In building construction, insulation most commonly refers to thermal insulation, which reduces heat flow, or sound insulation, which reduces sound transmission between spaces. Specialised insulation products may also provide protection against high temperatures or fire exposure.
+- **Context Note:** Identify the intended function: thermal insulation, sound insulation, acoustic absorption, pipe/equipment insulation or high-temperature/fire-protective insulation. These functions are not interchangeable. Thermal performance depends on the product's thermal conductivity, thickness, continuity and installation; sound insulation depends on the complete separating construction and its junctions, not simply on the presence of an absorptive material. Fire-resistance ratings apply to tested or assessed assemblies, not to the insulation material alone. Confirm the material, thickness, density, facing, vapour-control requirements, fire classification and tested system from the project specification.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006; ARC-SRC-027; ARC-SRC-266; ARC-SRC-267; ARC-SRC-268.
 
 ### ARC-ABBR-105 — INT
 - **Full Form:** Interior
@@ -960,6 +960,14 @@ The entries below are compiled from architectural drawing schedules and recognis
 | Source ID | Reference | Source Type | Relevant Use | Verification Note |
 |---|---|---|---|---|
 | ARC-SRC-265 | American Institute of Architects (AIA), *AIA Document A201-2017 — General Conditions of the Contract for Construction*, Article 1, Section 1.1.3, “The Work”. [Official AIA contract document page](https://www.aiacontracts.com/contract-documents/25131-general-conditions-of-the-contract-for-construction) | Standard construction contract conditions | INCL — Include / Including (ARC-ABBR-103). | Defines “The Work” as construction and services required by the Contract Documents, including labour, materials, equipment and services provided or to be provided by the Contractor; supports the need to interpret inclusion within the complete contract scope rather than from the abbreviation alone. |
+
+### Additional Technical Reference Sources
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-266 | ASTM International, *ASTM C168-22 — Standard Terminology Relating to Thermal Insulation*, 2022. [Official ASTM standard page](https://store.astm.org/c0168-22.html) | Consensus thermal-insulation terminology standard | INSUL — Insulation (ARC-ABBR-104). | Defines terms used for thermal insulation materials and systems, including thermal conductivity, thermal resistance and related properties; supports the thermal-insulation definition and specification context. |
+| ARC-SRC-267 | International Organization for Standardization (ISO), *ISO 9229:2020 — Thermal Insulation: Vocabulary*. [Official ISO standard page](https://www.iso.org/standard/75619.html) | International thermal-insulation terminology standard | INSUL — Insulation (ARC-ABBR-104). | Establishes terminology for thermal-insulation products, systems and performance, including materials and assemblies used to reduce heat transfer; supports the technical definition. |
+| ARC-SRC-268 | International Organization for Standardization (ISO), *ISO 10140-2:2021 — Acoustics: Laboratory Measurement of Sound Insulation of Building Elements, Part 2: Measurement of Airborne Sound Insulation*. [Official ISO standard page](https://www.iso.org/standard/70243.html) | International acoustic performance test standard | INSUL — Insulation (ARC-ABBR-104). | Specifies laboratory measurement of airborne sound insulation provided by building elements; supports the distinction between sound insulation performance of an assembly and the acoustic absorption of an individual material. |
 
 ### Verification Status Summary
 
