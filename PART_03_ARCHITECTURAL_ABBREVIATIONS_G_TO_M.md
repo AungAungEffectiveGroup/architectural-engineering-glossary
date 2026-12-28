@@ -199,8 +199,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; roof plans, site grading, drainage and floor-fall details.
 - **Technical Definition:** The highest designated point or elevation within the area or element being described.
 - **Context Note:** HP may have other meanings in Engineering or equipment schedules. Confirm the drawing discipline and nearby level information.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-005; ARC-SRC-006.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-005; ARC-SRC-006; ARC-SRC-033; ARC-SRC-034; ARC-SRC-035.
 
 ### ARC-ABBR-095 — HR
 - **Full Form:** Hour
@@ -235,8 +235,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; Mechanical and Building Services coordination; equipment and room schedules.
 - **Technical Definition:** A designation referring to the provision of heat to a building space or to the heating function of a building services system.
 - **Context Note:** The abbreviation does not identify the heat source, system type or design capacity. Refer to the mechanical drawings and specifications.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-033; ARC-SRC-034; ARC-SRC-035.
 
 ### ARC-ABBR-099 — HVAC
 - **Full Form:** Heating, Ventilation and Air Conditioning
@@ -311,8 +311,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; civil/site and drainage coordination drawings.
 - **Technical Definition:** The elevation of the lowest internal surface at the bottom of a pipe, channel or other drainage conveyance.
 - **Context Note:** Invert level is a vertical elevation referenced to the project datum; it is not the pipe centreline or external underside level.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-033; ARC-SRC-034; ARC-SRC-035.
 
 ---
 
@@ -333,8 +333,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; Electrical Engineering coordination; lighting and power layouts.
 - **Technical Definition:** An enclosure in which electrical conductors are joined, branched or terminated, with access and protection appropriate to the installation.
 - **Context Note:** This is an electrical-services term appearing on coordinated architectural drawings. Enclosure type, access and installation requirements are governed by electrical documents and applicable codes.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-033; ARC-SRC-034; ARC-SRC-035.
 
 ### ARC-ABBR-109 — JST
 - **Full Form:** Joist
@@ -342,8 +342,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; timber and light-gauge framing; structural coordination drawings.
 - **Technical Definition:** A relatively closely spaced horizontal structural member that supports floor, roof or ceiling construction and transfers loads to beams, walls or other supports.
 - **Context Note:** Joist material, spacing, span and structural capacity must be taken from the structural drawings and specifications.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006; ARC-SRC-033; ARC-SRC-034; ARC-SRC-035.
 
 ### ARC-ABBR-110 — JT
 - **Full Form:** Joint
@@ -373,8 +373,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; room names, floor plans and room schedules.
 - **Technical Definition:** A room or designated area intended for food preparation, cooking and associated kitchen activities.
 - **Context Note:** KIT may also be used for kitchenette in some project schedules. Confirm the room description and project legend.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006; ARC-SRC-033; ARC-SRC-034; ARC-SRC-035.
 
 ### ARC-ABBR-113 — KO
 - **Full Form:** Knockout
@@ -382,8 +382,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; concrete, masonry, metalwork and service-opening details.
 - **Technical Definition:** A preformed or designated portion of a component intended to be removed or opened to provide a hole, penetration or access point.
 - **Context Note:** The location, size and permitted removal must be checked against the structural, fire-stopping and services requirements. Do not remove material without approval where structural performance may be affected.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-033; ARC-SRC-034; ARC-SRC-035.
 
 ---
 
@@ -404,8 +404,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; room names, space planning and room schedules.
 - **Technical Definition:** A room or facility designed and equipped for testing, measurement, experimentation or technical research.
 - **Context Note:** Laboratory planning may require specific ventilation, safety, utility and containment provisions depending on its function.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-033; ARC-SRC-034; ARC-SRC-035.
 
 ### ARC-ABBR-116 — LAM
 - **Full Form:** Laminate / Laminated
@@ -431,8 +431,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; quantity take-offs, material measurement and cost schedules.
 - **Technical Definition:** A unit-based quantity expressing length in feet, without implying area or volume.
 - **Context Note:** One linear foot is 304.8 millimetres. Do not confuse LF with square feet (SF) or cubic feet (CF).
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-033; ARC-SRC-034; ARC-SRC-035.
 
 ### ARC-ABBR-119 — LH
 - **Full Form:** Left Hand
@@ -458,8 +458,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; steel angle and metalwork details; structural coordination.
 - **Technical Definition:** A designation describing an unequal-leg angle orientation in which the longer leg is positioned horizontally.
 - **Context Note:** Confirm the section orientation from the drawing detail. This notation does not specify the angle size or steel grade.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-033; ARC-SRC-034; ARC-SRC-035.
 
 ### ARC-ABBR-122 — LLV
 - **Full Form:** Long Leg Vertical
@@ -467,8 +467,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; steel angle and metalwork details; structural coordination.
 - **Technical Definition:** A designation describing an unequal-leg angle orientation in which the longer leg is positioned vertically.
 - **Context Note:** Confirm the section orientation from the drawing detail. This notation does not specify the angle size or steel grade.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-033; ARC-SRC-034; ARC-SRC-035.
 
 ### ARC-ABBR-123 — LP
 - **Full Form:** Low Point
@@ -476,8 +476,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; roof plans, site grading, drainage and floor-fall details.
 - **Technical Definition:** The lowest designated point or elevation within the area or element being described.
 - **Context Note:** LP may have other meanings in other disciplines. Confirm the drawing context and level datum.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-005.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-005; ARC-SRC-033; ARC-SRC-034; ARC-SRC-035.
 
 ### ARC-ABBR-124 — LT
 - **Full Form:** Light
@@ -485,8 +485,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; reflected ceiling plans, lighting layouts and fixture schedules.
 - **Technical Definition:** A designation referring to a lighting fixture or light source shown or scheduled on a drawing.
 - **Context Note:** LT may also mean another term in non-lighting contexts. Fixture type, output and electrical characteristics must be taken from the lighting schedule.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006; ARC-SRC-033; ARC-SRC-034; ARC-SRC-035.
 
 ### ARC-ABBR-125 — LTG
 - **Full Form:** Lighting
@@ -494,8 +494,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; reflected ceiling plans, lighting design and building-services coordination.
 - **Technical Definition:** The design and arrangement of luminaires, controls and associated components used to provide illumination within or around a building.
 - **Context Note:** Architectural lighting intent and electrical installation details may be documented on different coordinated drawing sets.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-033; ARC-SRC-034; ARC-SRC-035.
 
 ### ARC-ABBR-126 — LVR
 - **Full Form:** Louvre (American English: Louver)
@@ -696,6 +696,14 @@ The entries below are compiled from architectural drawing schedules and recognis
 |---|---|---|---|---|
 | ARC-SRC-027 | Loudoun County, *Lakeside 3 – DIT Renovation*, Architectural Site / General Architectural Information, Sheet A0.1, Project C02788, 27 March 2026. [Drawing Set](https://www.loudoun.gov/DocumentCenter/View/220611/Attachment-4---Drawings-PDF?bidId=) | Official county project drawing set | GA, GALV, GFRC, GL, GL-BLK, GYP, HB, HC, HDWD, HDWR, HM, HORIZ, HT, ID, IN, INCL, INSUL, INT, JAN, JT, L, LAM, LAV, LH, LVR, MATL, MAX, MDO, MECH, MEMB, MFR, MIN, MIR, MISC, MO, MTD and MTL. | Confirms these abbreviations and full forms in this specific architectural drawing schedule. It is evidence of project usage, not a universal standard. |
 | ARC-SRC-032 | City of North Vancouver / Inspired Architecture Inc., *East 1st Residential Townhouses — Drawing List Abbreviation*, Drawing A0002, Project 20236, issued for Development Permit, 27 July 2022. [Architectural Drawings](https://www.cnv.org/-/media/City-of-North-Vancouver/Documents/Major-Development/452-East-1st-Street/DPA2022-00024-452-E-1st-St-Architectural-Drawings-Revised-September-9th%2C2022.PDF) | Municipal development-permit architectural drawing set | GB, GC, GL, GWB, GYP, HB, HC, HDWD, HDWR, HM, HORIZ, HR, HT, HVAC, HW, ID, INT, LAV, LL, LVR, MATL, MAX, MECH, MEZZ, MFR, MH, MIN, MISC, MTD and MTL. | Independent architectural drawing-schedule evidence for the recorded abbreviations and full forms; project-specific usage applies. |
+
+### Additional Technical Reference Sources
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-033 | Michigan Department of Natural Resources, *Ontonagon County Shooting Range — Architectural Plans*, drawing abbreviation schedule, 2020. [Architectural Plans](https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Ranges/Archive/Ontonagon/Ontonagon_Architectural_Plans.pdf?rev=6f5d78869b4549fd96ed3521c79b1f48) | State-government project drawing set | HP, HTG, INV, JST, KIT, KO, LAB, LLH, LLV, LP, LT and LTG. | Confirms the recorded abbreviated forms and full forms in a government project drawing schedule. |
+| ARC-SRC-034 | University of Central Arkansas, *Schichtl Hall HVAC Upgrades — 100% Construction Documents*, drawing abbreviation schedule, 17 January 2023. [Construction Documents](https://uca.edu/procurement/files/2023/02/UCA-Schichtl-Hall-HVAC-Upgrades-100-CDs-01-17-23.pdf) | University construction-document set | HP, HTG, INV, JST, KIT, KO, LAB, LF, LL, LLH, LLV, LP and LT. | Independent project drawing schedule corroboration; meanings remain discipline- and drawing-context dependent. |
+| ARC-SRC-035 | City of Palo Alto, *3000 El Camino Real — Plan Set*, Sheet G0.02, Project Abbreviations and General Notes. [Plan Set](https://www.paloalto.gov/files/assets/public/v/2/planning-amp-development-services/new-development-projects/3000-el-camino/c4_3000-el-camino-real_plan.pdf) | Municipal project drawing set | H = High; HP = High Point; HT = Height; HTG = Heating; INV = Invert; J-BOX = Junction Box; JST = Joist; KIT = Kitchen; KO = Knockout; LAB = Laboratory; LL = Live Load; LLH / LLV = Long Leg Horizontal / Vertical; LP = Low Point; LT = Light; LTG = Lighting. | Official project abbreviation schedule; used as evidence of project usage, not universal standardisation. |
 
 ### Verification Status Summary
 
