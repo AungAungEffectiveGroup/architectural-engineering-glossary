@@ -35,15 +35,15 @@ The entries below are compiled from actual architectural/construction drawing sc
 - **Discipline / Context:** Architecture; Engineering; project documentation and professional coordination.
 - **Technical Definition:** A combined reference to the architect and/or engineer responsible for the relevant design, documentation, review or professional service. The exact responsibility depends on the contract and project organisation.
 - **Context Note:** The slash may indicate a combined role or either of the two professional parties. It does not, by itself, define contractual responsibility.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-003.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-003; ARC-SRC-069.
 
 ### ARC-ABBR-003 — AB
 
 - **Full Form:** Anchor Bolt
 - **Myanmar Technical Meaning:** ချိတ်ဆက်တပ်ဆင်ရန် အသုံးပြုသော ကျောက်ဆူးဘော့
 - **Discipline / Context:** Architecture; Structural and construction drawings.
-- **Technical Definition:** A bolt embedded in or otherwise secured to concrete, masonry or another supporting material to connect and restrain a structural or non-structural component.
+- **Technical Definition:** A metal bolt or stud, typically headed or threaded, that is cast into concrete, grouted into place or post-installed in hardened concrete to anchor a structural or non-structural component. In structural-steel foundation connections, the more precise term may be “anchor rod”; configuration and material requirements are defined by the applicable standards and project documents.
 - **Context Note:** Confirm the bolt type, size, embedment and installation requirements from the relevant structural details and specifications; the abbreviation alone does not provide these design parameters.
 - **Verification Status:** PARTIALLY VERIFIED
 - **Source Record:** ARC-SRC-003.
@@ -103,10 +103,10 @@ The entries below are compiled from actual architectural/construction drawing sc
 - **Full Form:** Air Handling Unit
 - **Myanmar Technical Meaning:** လေကို စစ်ထုတ်၊ အပူချိန်နှင့် စိုထိုင်းဆ ထိန်းညှိပြီး ဖြန့်ဝေပေးသော လေကိုင်တွယ်စက်
 - **Discipline / Context:** Architecture; Mechanical / HVAC; building services coordination.
-- **Technical Definition:** A packaged or assembled HVAC unit that conditions and circulates air through components such as filters, heating or cooling coils, fans and dampers.
+- **Technical Definition:** An assembly of sections containing one or more fans and the equipment needed to perform functions such as air circulation, filtration, heating, cooling, heat recovery, humidification, dehumidification, air mixing and associated control.
 - **Context Note:** Detailed configuration varies by system. Equipment schedules and mechanical specifications define the actual components and duty.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-002; ARC-SRC-003.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-002; ARC-SRC-003; ARC-SRC-070.
 
 ### ARC-ABBR-010 — ALUM
 
@@ -434,6 +434,8 @@ The following records support the entries in this batch. These are project-docum
 | ARC-SRC-042 | U.S. Geological Survey (USGS), *Benchmarking Benchmarks*, 11 November 2024. [Reference](https://www.usgs.gov/observatories/yvo/news/benchmarking-benchmarks) | Government surveying/geodetic reference | Benchmark definition and use as a known elevation/position reference. | Supports the technical definition of BM = Bench Mark in surveying and construction setting-out. |
 | ARC-SRC-046 | City of San Diego, *CASO University/805 — Plan Abbreviations & Symbols*, Attachment 7. [PDF](https://www.sandiego.gov/sites/default/files/2026-04/item-2-verizon-caso-university-staff-report-pc-26-011.pdf) | Public project drawing set | CL = Chain Link. | Project-specific abbreviation schedule confirms CL = Chain Link; the technical definition and product characteristics remain subject to a technical-source check. |
 | ARC-SRC-068 | ASHRAE, *ASHRAE Terminology*, entries “air conditioning” and “air-conditioning system”. [Terminology Database](https://terminology.ashrae.org/?searchType=contains&term=air+condition) | Professional technical terminology database maintained by ASHRAE Technical Committee 1.6 | A/C — Air Conditioning (ARC-ABBR-001). | Defines air conditioning as treatment of air to control temperature, humidity, cleanliness and distribution; supports the technical definition and VERIFIED status of this entry. |
+| ARC-SRC-069 | California Department of General Services, Division of the State Architect, *IR 22-2: Anchor Rods Connecting Steel to Concrete: 2025 CBC*, revised 23 December 2025. [PDF](https://www.dgs.ca.gov/-/media/Divisions/DSA/Publications/interpretations_of_regs/IR-22-2_2025-CBC.pdf) | Government structural-code interpretation | AB — Anchor Bolt (ARC-ABBR-003). | Defines an anchor rod as a mechanical device cast or post-installed into concrete and/or masonry for subsequent attachment of structural steel; used with AISC guidance to distinguish anchor rods from structural bolts and avoid overgeneralisation. |
+| ARC-SRC-070 | ASHRAE, *ASHRAE Terminology*, entry “air-handling unit (AHU)”. [Terminology Database](https://terminology.ashrae.org/?term=air-handling+unit) | Professional technical terminology database | AHU — Air Handling Unit (ARC-ABBR-009). | Defines an AHU as an assembly of sections containing fans and equipment for air circulation, filtration, heating, cooling, heat recovery, humidification, dehumidification, mixing and control; supports the revised technical definition and VERIFIED status. |
 
 ### Verification Status Summary
 
