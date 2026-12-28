@@ -60,8 +60,8 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Discipline / Context:** Architecture; design development, schedules and project documentation.
 - **Technical Definition:** A notation indicating that a value, selection or requirement has not yet been finalised.
 - **Context Note:** TBD identifies an outstanding decision, not an approved final requirement. Confirm the responsible party and required resolution date.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-014.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-014; ARC-SRC-029.
 
 ### ARC-ABBR-206 — TEL
 - **Full Form:** Telephone
@@ -78,8 +78,8 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Discipline / Context:** Architecture; construction phasing, temporary works and project notes.
 - **Technical Definition:** Describes a facility, component or arrangement intended for use for a limited period rather than as a permanent part of the completed works.
 - **Context Note:** TEMP may also mean Temperature in some technical documents. Use this expansion only where the drawing context confirms it.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-013; ARC-SRC-014.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-013; ARC-SRC-014; ARC-SRC-029.
 
 ### ARC-ABBR-241 — TEMP
 
@@ -106,8 +106,8 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Discipline / Context:** Architecture; construction details, openings and penetration notes.
 - **Technical Definition:** A notation indicating that an opening, penetration or condition extends through the full thickness or extent of the referenced element.
 - **Context Note:** Confirm which element is penetrated and whether fire-stopping, sealing or structural provisions are required.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-012; ARC-SRC-013.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-029.
 
 ### ARC-ABBR-210 — T/O
 - **Full Form:** Top Of
@@ -164,8 +164,8 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Discipline / Context:** Architecture; general drawing notes, dimensions and specifications.
 - **Technical Definition:** A qualification indicating that a stated rule or condition applies except where a different requirement is specifically identified.
 - **Context Note:** Check the drawing set for explicit exceptions and project-specific notes.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-012; ARC-SRC-013.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-029.
 
 ### ARC-ABBR-216 — UNO
 - **Full Form:** Unless Noted Otherwise
@@ -309,8 +309,8 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Discipline / Context:** Architecture; Structural Engineering coordination; steel framing and member schedules.
 - **Technical Definition:** A structural steel section with relatively wide flanges connected by a web, commonly used as beams and columns.
 - **Context Note:** Member designation, dimensions, mass and steel grade must be taken from structural schedules and applicable section standards.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-013; ARC-SRC-014.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-013; ARC-SRC-014; ARC-SRC-029.
 
 ### ARC-ABBR-229 — WH
 - **Full Form:** Water Heater
@@ -318,8 +318,8 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Discipline / Context:** Architecture; plant/equipment schedules and plumbing/mechanical coordination.
 - **Technical Definition:** Equipment that heats water for domestic, building-service or other specified uses.
 - **Context Note:** Capacity, energy source, recovery rate, temperature control and safety provisions must be defined in the equipment schedule and services design.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-013; ARC-SRC-014.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-013; ARC-SRC-014; ARC-SRC-029.
 
 ### ARC-ABBR-230 — WP
 - **Full Form:** Waterproofing
@@ -367,8 +367,8 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Discipline / Context:** Architecture; Electrical Engineering coordination; electrical room and equipment layouts.
 - **Technical Definition:** An electrical device that transfers energy between circuits by electromagnetic induction, commonly changing voltage and current levels.
 - **Context Note:** This is an electrical-services term appearing on coordinated architectural drawings. Rating, location, clearances and installation requirements are defined by electrical design documents.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-013.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-013; ARC-SRC-029.
 
 ---
 
@@ -380,8 +380,8 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Discipline / Context:** Architecture; site dimensions, landscape and quantity schedules.
 - **Technical Definition:** A unit of length equal to three feet or 0.9144 metres.
 - **Context Note:** YD may also be used for Yard Drain in some site drawings. Confirm the unit or drainage context before interpretation.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-013; ARC-SRC-014.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-013; ARC-SRC-014; ARC-SRC-029.
 
 ---
 
@@ -393,8 +393,8 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Discipline / Context:** Architecture; metal finish and material schedules.
 - **Technical Definition:** A metallic chemical element used in building products and coatings, including galvanizing and selected roofing or façade materials.
 - **Context Note:** ZN is included only where the drawing or material schedule explicitly defines it as Zinc. Do not assume it is a universal abbreviation.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-014.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-014; ARC-SRC-029.
 
 ---
 
@@ -424,6 +424,12 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 | Source ID | Reference | Source Type | Relevant Use | Verification Note |
 |---|---|---|---|---|
 | ARC-SRC-028 | DeKalb Park District, *Additions and Alterations to Hopkins Park Pool Facility*, Architectural Abbreviations Schedule, Sheet A0.1B, 18 July 2024. [Board Packet PDF](https://dekalbparkdistrict.com/upload/1-0%20Board%20Packet%20July%202024%20%281%29.pdf) | Public-sector project drawing set | TEMP = Temperature. | Confirms this abbreviation in the project's architectural drawing schedule; other project schedules may use TEMP for Temporary. |
+
+### Additional Technical Reference Source
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-029 | Arizona Water Company, *Stanfield Wells No. 1 and No. 3 Arsenic and Nitrate Treatment Improvements*, Sheet G-003, Standard Abbreviations, 90% Submittal, 9 March 2026. [Drawing Set](https://www.azwater.com/news/docs/3-7386_Stanfield_NRF-ARF/3-7386_ST_ARF_NRF_Drawings.pdf) | Utility-owner project drawing set prepared by civil, structural and electrical engineering consultants | TBD, TEMP, THRU, UON, WF, WH, XFMR, YD and ZN. | Confirms the listed abbreviations in the project's standard abbreviation schedule. The schedule is project reference material and does not establish universal usage. |
 
 ### Verification Status Summary
 
