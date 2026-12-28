@@ -237,11 +237,11 @@ The entries below are compiled from actual architectural/construction drawing sc
 
 - **Full Form:** Basement
 - **Myanmar Technical Meaning:** မြေအောက်ထပ်
-- **Discipline / Context:** Architecture; building plans, sections and level designations.
-- **Technical Definition:** A building storey or occupied/unoccupied floor level located partly or wholly below the adjacent ground level, as defined by the applicable building regulations and project design.
-- **Context Note:** The regulatory definition of a basement can vary by jurisdiction. The abbreviation alone does not determine code classification.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-002.
+- **Discipline / Context:** Architecture; building plans, sections, site sections and level designations.
+- **Technical Definition:** A storey of a building that is wholly or partly below the surrounding ground level. The extent to which a storey must be below ground to qualify as a basement is determined by the applicable building or fire-safety regulations.
+- **Context Note:** Do not classify every partially sunken floor automatically as a basement. For example, Singapore Fire Code 2023 defines a basement storey using both the proportion of storey height below ground and the length of perimeter walls adjoining the ground. Other jurisdictions apply different tests and planning controls; check the governing code and approved site levels.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-002; ARC-SRC-099; ARC-SRC-100.
 
 ---
 
@@ -464,6 +464,8 @@ The following records support the entries in this batch. These are project-docum
 | ARC-SRC-096 | University of Kentucky, *Structural General Notes*, structural abbreviation schedule. [PDF](https://purchasing.uky.edu/sites/default/files/2022-02/cck-2612-22add1.pdf) | University construction project structural drawing notes | BOT — Bottom (ARC-ABBR-019). | Structural abbreviation schedule explicitly defines BOT as Bottom; provides an independent project-document cross-check for the abbreviation. |
 | ARC-SRC-097 | American Institute of Steel Construction (AISC), *ANSI/AISC 360-16: Specification for Structural Steel Buildings*, Glossary and Section J7, “Bearing Strength”. [Official AISC PDF](https://www.aisc.org/globalassets/aisc/publications/standards/a360-16-spec-and-commentary_march-2021_linked.pdf) | Structural steel design specification | BRG — Bearing (ARC-ABBR-020). | Defines bearing as a connection limit state involving local compressive yielding at contacting components and provides design provisions for bearing strength; supports the structural connection context. |
 | ARC-SRC-098 | UGL Regional Linx, *Structures Assessment*, Version 3.0, 24 January 2022, Section C4-8, “Bearings”. [Technical reference](https://www.uglregionallinx.com.au/api/getdocument?document=%7B6F4FFCD6-BB9C-44DC-8234-B742E02FB2C1%7D) | Rail infrastructure structural assessment guidance | BRG — Bearing (ARC-ABBR-020). | Describes bearings as structural support devices that provide support for and resist applied loads, including vertical and lateral loads; corroborates the support and load-transfer function of a bearing. |
+| ARC-SRC-099 | Singapore Civil Defence Force (SCDF), *Fire Code 2023*, Clause 1.4.15, “Basement Storey”. [Official definition](https://www.scdf.gov.sg/fire-safety-services-listing/fire-code-2023/table-of-content/chapter-1-general/clause-1.4-definitions/) | Singapore fire-safety code | BSMT — Basement (ARC-ABBR-021). | Defines a basement storey by reference to at least half the storey height being below ground level and the perimeter walls adjoining ground for at least half their length; supports the jurisdiction-specific qualification in the context note. |
+| ARC-SRC-100 | Urban Redevelopment Authority (URA), Singapore, *Basements*, Development Control Handbook, last updated 6 June 2026. [Official planning guidance](https://www.ura.gov.sg/guidelines/development-control/development-control-handbooks/non-residential/b1/basements/) | Singapore planning and development-control guidance | BSMT — Basement (ARC-ABBR-021). | Describes a basement storey as potentially partially or wholly below existing ground level and applies additional protrusion controls; corroborates the general description while showing that planning classification depends on jurisdiction and purpose. |
 
 ### Verification Status Summary
 
