@@ -340,11 +340,11 @@ The entries below are compiled from actual architectural/construction drawing sc
 
 - **Full Form:** Column
 - **Myanmar Technical Meaning:** တိုင် / ဒေါင်လိုက် ဝန်အားခံဖွဲ့စည်းပုံအစိတ်အပိုင်း
-- **Discipline / Context:** Architecture; Structural Engineering; building plans and structural drawings.
-- **Technical Definition:** A primarily vertical structural member that transfers loads from beams, slabs or other supported elements to foundations or lower structural members.
-- **Context Note:** The abbreviation identifies the element only; material, section, reinforcement and design capacity are specified in structural documents.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001; ARC-SRC-002.
+- **Discipline / Context:** Architecture; Structural Engineering; building plans, structural layouts and construction details.
+- **Technical Definition:** A usually vertical or predominantly vertical structural member used primarily to support axial compressive load. A column may also resist bending moment, shear and torsion, particularly when it forms part of a moment frame or lateral-force-resisting system.
+- **Context Note:** Columns may be constructed from reinforced concrete, structural steel, timber, masonry or composite materials. The abbreviation identifies the element only; material, cross-section, reinforcement, connections, design actions and capacity must be taken from the structural documents.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-002; ARC-SRC-114; ARC-SRC-115.
 
 ### ARC-ABBR-031 — CONC
 
@@ -477,6 +477,8 @@ The following records support the entries in this batch. These are project-docum
 | ARC-SRC-111 | Luttrell Architecture, *Bali Hai Addition — Permit Set*, General Renovation Floor Plan Notes, dimensioning convention. [Project drawing PDF](https://www.floridabuilding.org/fbc/commission/FBC_1019/Acc_Adv_Council/413/413_1_ADDITION_DOC_BaliHai-PermitSet_190806.pdf) | Architectural construction-document dimensioning notes | CLR — Clear / Clearance (ARC-ABBR-028). | States that dimensions designated CLR or MIN are measured from face of finished surface unless noted otherwise; directly supports the finished-surface reference convention. |
 | ARC-SRC-112 | National Institute of Building Sciences (NIBS), *United States National CAD Standard, Version 4.0*, Uniform Drawing System, Section 04.24, dimensioning conventions. [Standard PDF](https://web.itu.edu.tr/~yamanhak/ders/mcs/U_S_N_C_S-v4.pdf) | National construction-documentation standard | CLR — Clear / Clearance (ARC-ABBR-028). | Explains that critical clear dimensions represent the actual clearance between finished surfaces after construction and that the actual dimension must not be less than the stated clear dimension. |
 | ARC-SRC-113 | Singapore Civil Defence Force (SCDF), *Fire Code 2023*, Clause 2.2.9, “Measurement of Width”. [Official code reference](https://www.scdf.gov.sg/fire-safety-services-listing/fire-code-2023/table-of-content/chapter-2-means-of-escape/clause-2.2-determinations-of-exit-requirements) | Singapore fire-safety code | CLR — Clear / Clearance (ARC-ABBR-028). | Specifies that regulated clear widths for exit staircases are measured between defined finished surfaces or inner sides of balustrades, with allowances for projections; supports the need to identify the exact measurement boundaries. |
+| ARC-SRC-114 | American Concrete Institute (ACI), *ACI CT-25: ACI Concrete Terminology*, 2025, entry “column”. [Official ACI PDF](https://www.concrete.org/portals/0/files/pdf/ACI_Concrete_Terminology.pdf) | ACI structural concrete terminology publication | COL — Column (ARC-ABBR-030). | Defines a column as a member with a height-to-least-lateral-dimension ratio exceeding 3, used primarily to support axial compressive load; supports the structural function of a column in concrete construction. |
+| ARC-SRC-115 | American Institute of Steel Construction (AISC), *ANSI/AISC 360-16: Specification for Structural Steel Buildings*, Glossary, entry “Column”. [Official AISC PDF](https://www.aisc.org/globalassets/aisc/publications/standards/a360-16-spec-and-commentary_march-2021_linked.pdf) | Structural steel design specification and glossary | COL — Column (ARC-ABBR-030). | Defines a column as a nominally vertical structural member whose primary function is resisting axial compressive force; corroborates the general structural definition beyond reinforced concrete. |
 
 ### Verification Status Summary
 
