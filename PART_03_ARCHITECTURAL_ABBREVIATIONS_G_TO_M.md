@@ -766,6 +766,15 @@ The entries below are compiled from architectural drawing schedules and recognis
 |---|---|---|---|---|
 | ARC-SRC-041 | City of Fort Lauderdale, *Kriste Auto Plaza (New Automotive Repair)*, Fortis Lamas Architects, Sheet A0.0 — Project Data / Index of Drawings, Construction Documents, 27 February 2014. [Permit Plan Set](https://ftlweb04app.azurewebsites.us/documents/drc/2014comments/042214/R14012_web.pdf) | Municipal development-review architectural drawing set | K = Thousand (1,000). | Confirms the abbreviation in the project's architectural drawing schedule. The entry is distinct from K = Kip and K = Key Operated in other technical contexts. |
 
+### Additional Technical Reference Sources
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-039 | Pima Community College, *PCC West Lab Building F Renovation — 100% Construction Documents*, 8 January 2020. [PDF](https://pima.edu/administration/contracts-purchasing/docs/21-10039-constuction-documents.pdf) | Public institutional construction drawing set | H(T) = Height. | Directly lists H(T) as Height in its architectural abbreviation schedule. |
+| ARC-SRC-043 | Federal Highway Administration, *Bridge Inspector’s Reference Manual*, FHWA NHI 03-001, 2002. [PDF](https://rosap.ntl.bts.gov/view/dot/54492/dot_54492_DS1.pdf) | Federal technical manual | Kip as a structural engineering force unit. | Defines a kip as 1,000 pounds; interpreted as pound-force (lbf) in structural force notation. |
+| ARC-SRC-044 | National Institute of Standards and Technology (NIST), *Guide to the SI, Appendix B.9*. [Reference](https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors) | National metrology reference | Conversion of kip to SI force units. | Gives 1 kip = 4.448222 kN (4,448.222 N). |
+| ARC-SRC-045 | Los Alamos National Laboratory, *Drafting Manual: Symbols*. [Reference](https://engstandards.lanl.gov/DM_symbols.html) | National laboratory drafting standard | Key-operated switch and generator symbols. | Provides drawing-symbol support for key-operated control and generator designations; project legend remains controlling. |
+
 ### Verification Status Summary
 
 - **VERIFIED:** The abbreviation, full form, technical meaning and technical definition have been checked against appropriate reliable technical references and are supported for inclusion as verified information.
