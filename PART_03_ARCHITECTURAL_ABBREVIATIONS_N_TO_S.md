@@ -349,13 +349,13 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-036; ARC-SRC-121; ARC-SRC-122.
 
 ### ARC-ABBR-179 — REINF
-- **Full Form:** Reinforce / Reinforced / Reinforcement
+- **Full Form:** Reinforcement
 - **Myanmar Technical Meaning:** အားဖြည့်ခြင်း / အားဖြည့်ထားသော / အားဖြည့်ပစ္စည်း
 - **Discipline / Context:** Architecture; concrete, masonry and structural construction notes.
-- **Technical Definition:** A notation referring to the provision or presence of additional material, commonly steel reinforcement, to improve the strength or performance of a construction element.
-- **Context Note:** The exact grammatical form and reinforcement detail must be read from the drawing note. Bar size, spacing, grade and placement require structural documentation.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-036.
+- **Technical Definition:** Material or element(s) incorporated into a structural member or assembly to improve or provide its required mechanical performance. In reinforced-concrete construction, reinforcement is steel embedded in concrete, including reinforcing bars, welded wire reinforcement and other code-compliant reinforcing steel; prestressed reinforcement is also included where applicable.
+- **Context Note:** REINF is a general designation and does not identify the reinforcement form or material. Confirm whether it refers to reinforcing bars, welded wire reinforcement, fibres, prestressing steel or another system, and verify grade, size, spacing, placement, cover, development length, laps, hooks, anchorage, corrosion protection and applicable structural code from the drawings and specifications.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-036; ARC-SRC-123; ARC-SRC-124.
 
 ### ARC-ABBR-180 — REQD
 - **Full Form:** Required
@@ -682,6 +682,9 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 | ARC-SRC-120 | Wiley, *An Introduction to Drawing for Interior Design*, Chapter “Reflected Ceiling Plans”. [Publisher-hosted textbook excerpt](https://catalogimages.wiley.com/images/db/pdf/9781119312529.excerpt.pdf) | Architectural and interior-design drawing textbook | RCP — Reflected Ceiling Plan (ARC-ABBR-177). | Explains that RCPs communicate ceiling materials, light-fixture locations, sprinklers, diffusers, grilles and ceiling heights, and are drawn as though a mirror on the floor reflects the ceiling; directly supports the technical definition and typical content. |
 | ARC-SRC-121 | International Code Council (ICC), *2024 International Plumbing Code*, Chapter 2, Definitions, entry “Roof Drain”. [Official code reference](https://www.iccafe.org/wp-content/uploads/sites/3/2025/07/ICC-IPC-2024-2024-International-Plumbing-Code-IPC.pdf) | Model plumbing code | RD — Roof Drain (ARC-ABBR-179). | Defines a roof drain as a drain installed to receive water collecting on the roof surface and discharge it into a leader or conductor; directly supports the technical definition.
 | ARC-SRC-122 | American Society of Mechanical Engineers (ASME) / Canadian Standards Association (CSA), *ASME A112.6.4-2022/CSA B79.4:22 — Roof, Deck, and Balcony Drains*, Scope. [Official ASME standard page](https://www.asme.org/codes-standards/find-codes-standards/roof-deck-and-balcony-drains) | Consensus plumbing drainage product standard | RD — Roof Drain (ARC-ABBR-179). | Specifies design and performance requirements for general-purpose, gutter/cornice, parapet/promenade, balcony and deck drains; supports the product-performance context and the need to select a drain type appropriate to the roof condition. |
+
+| ARC-SRC-123 | American Concrete Institute (ACI), *ACI 318-19 — Building Code Requirements for Structural Concrete*, Chapter 2, Definitions, entry “Reinforcement”. [Code text reference](https://www.ocf.berkeley.edu/~chiep/wp-content/uploads/2024/01/CE-123-ACI-318-19.pdf) | Structural concrete design code | REINF — Reinforcement (ARC-ABBR-179). | Defines reinforcement as steel element(s) embedded in concrete and includes prestressed reinforcement in external tendons; directly supports the technical definition. |
+| ARC-SRC-124 | ASTM International, *ASTM A615/A615M-24 — Standard Specification for Deformed and Plain Carbon-Steel Bars for Concrete Reinforcement*, Scope. [Official ASTM standard page](https://store.astm.org/a0615_a0615m-24.html) | Consensus reinforcing-steel product standard | REINF — Reinforcement (ARC-ABBR-179). | Specifies deformed and plain carbon-steel bars for concrete reinforcement, including dimensional, yield-strength, tensile, elongation and deformation requirements; supports the reinforcing-bar example and the need to specify material grade and properties. |
 
 ### Verification Status Summary
 
