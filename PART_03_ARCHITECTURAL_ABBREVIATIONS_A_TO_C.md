@@ -147,10 +147,10 @@ The entries below are compiled from actual architectural/construction drawing sc
 - **Full Form:** Bottom Of
 - **Myanmar Technical Meaning:** …၏ အောက်ခြေအဆင့် / အောက်ဘက်
 - **Discipline / Context:** Architecture; structural and construction drawings; level and component annotations.
-- **Technical Definition:** A positional notation identifying the bottom face, edge or level of the element named after the abbreviation.
-- **Context Note:** Examples include B/O beam or B/O slab. The referenced element and the project’s level datum must be clear.
+- **Technical Definition:** A positional notation identifying the bottom face, underside or lower elevation of the element named after the abbreviation. It is used to communicate the location of an element’s lower boundary or reference level.
+- **Context Note:** Examples include B/O beam or B/O slab. Confirm the referenced element, dimension point and project level datum. B/O is context-sensitive and may also mean “By Others” in other project drawing sets; check the specific drawing legend and note.
 - **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001; ARC-SRC-002.
+- **Source Record:** ARC-SRC-001; ARC-SRC-002; ARC-SRC-084.
 
 ### ARC-ABBR-014 — BD
 
@@ -449,6 +449,7 @@ The following records support the entries in this batch. These are project-docum
 | ARC-SRC-081 | ASTM International, *ASTM B580-25: Standard Specification for Anodic Oxide Coatings on Aluminum*. [Standard page](https://store.astm.org/b0580-25.html) | Consensus material and coating standard | ANOD — Anodised (ARC-ABBR-011). | Covers electrolytically deposited porous oxide coatings on aluminium and aluminium-alloy parts, including appearance, abrasion resistance, electrical properties and corrosion protection; corroborates the anodic oxide coating process and functional characteristics. |
 | ARC-SRC-082 | Texas Facilities Commission, *2018 Architectural/Engineering Guidelines*, “Abbreviations — Design Disciplines”, p. 4. [PDF](https://www.tfc.texas.gov/divisions/facilities/prog/construct/formsindex/01%20-%202018%20A-E%20GUIDELINES.pdf) | Government facilities design guideline | ARCH — Architecture (ARC-ABBR-012). | Lists ARCH as the abbreviation for the Architecture design discipline, supporting its use as a discipline/document designation. |
 | ARC-SRC-083 | Quality Assurance Agency for Higher Education (QAA), *Subject Benchmark Statement: Architecture*, Section 1, “Nature and Extent of Architecture”. [PDF](https://www.qaa.ac.uk/docs/qaa/subject-benchmark-statements/subject-benchmark-statement-architecture.pdf) | UK higher-education subject benchmark statement | ARCH — Architectural / Architecture (ARC-ABBR-012). | Describes architecture as a discipline concerned with the design and production of spaces, buildings, cities and landscapes; supports the scope described in the technical definition. |
+| ARC-SRC-084 | City of Cambridge, Massachusetts, *Standards, General Notes & Abbreviations*, project drawing set, abbreviation schedule. [PDF](https://www.cambridgema.gov/-/media/files/inspectionalservicesdepartment/bzadocuments/33gorestbza106913documents1.pdf) | Municipal project drawing abbreviation schedule | B/O — Bottom Of (ARC-ABBR-013); alternative drawing usage. | The schedule distinguishes BO = “Bottom Of” from B/O = “By Others”, demonstrating that the slash form is project-context-sensitive and must be checked against the drawing's own legend. |
 
 ### Verification Status Summary
 
