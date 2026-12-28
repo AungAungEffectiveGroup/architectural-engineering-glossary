@@ -68,7 +68,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Myanmar Technical Meaning:** ဖန်မျှင်ဖြင့် အားဖြည့်ထားသော ကွန်ကရစ်ပစ္စည်း
 - **Discipline / Context:** Architecture; façade, cladding, decorative panels and precast components.
 - **Technical Definition:** A cement-based composite in which glass fibres are incorporated as reinforcement to improve tensile and flexural performance and enable relatively thin architectural components.
-- **Context Note:** Product composition, fibre type, performance and testing requirements depend on the applicable product specification. Some sources use the spelling “Glass Fiber Reinforced Concrete”.
+- **Context Note:** Product composition, fibre type, performance and testing requirements depend on the applicable product specification. Some North American sources use the spelling “Glass Fiber Reinforced Concrete”; this book follows the project's British English convention.
 - **Verification Status:** PARTIALLY VERIFIED
 - **Source Record:** ARC-SRC-004; ARC-SRC-005.
 
