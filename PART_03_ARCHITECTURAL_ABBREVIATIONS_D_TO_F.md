@@ -161,11 +161,11 @@
 ### ARC-ABBR-053 — ELEV
 - **Full Form:** Elevator
 - **Myanmar Technical Meaning:** ဓာတ်လှေကား
-- **Discipline / Context:** Architecture; vertical transportation; building plans and schedules.
-- **Technical Definition:** A powered vertical transportation installation that moves people and/or goods between building levels.
-- **Context Note:** ELEV may also be used as a shortened form of Elevation in some drawing sets. These meanings must be distinguished by context; this entry records the Elevator meaning shown in the cited schedule.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001.
+- **Discipline / Context:** Architecture; vertical transportation; building plans, lift layouts, sections and equipment schedules.
+- **Technical Definition:** A machine-powered vertical transportation installation with a car, cage or platform that moves substantially vertically within or along a guided system to raise or lower people, goods or both between building levels.
+- **Context Note:** The complete lift installation includes more than the car; it may include the hoistway, guide rails, machinery, controls, doors, safety devices and associated equipment. ELEV may also be used as a shortened form of “Elevation” in some drawing sets; distinguish the meanings by the drawing title, equipment schedule, level notation and project legend. This entry records the Elevator meaning.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-155; ARC-SRC-156.
 
 ### ARC-ABBR-054 — EP
 - **Full Form:** Electrical Panel
@@ -422,6 +422,8 @@
 | ARC-SRC-152 | Singapore Land Authority / Singapore Government, *Standard and Specifications for Utility Survey in Singapore*, Version 1.2, Glossary, “Elevation” and “Datum”. [Official government PDF](https://isomer-user-content.by.gov.sg/73/41ac4407-fc7f-4cb2-9ac1-3dbb90b4d78c/Standard_and_Specifications_for_Utility_Survey_in_Singapore_Version_1.2.pdf) | Singapore government surveying standard | EL — Elevation (ARC-ABBR-051). | Defines elevation as the height of something above a given or implied place, often above datum, and defines datum as the reference from which measurements are made; corroborates the level-reference meaning. |
 | ARC-SRC-153 | International Electrotechnical Commission (IEC), *IEC 60364-1:2025 — Low-Voltage Electrical Installations: Fundamental Principles, Assessment of General Characteristics and Definitions*. [Official IEC publication](https://webstore.iec.ch/en/publication/63699) | International electrotechnical installation standard | ELEC — Electrical (ARC-ABBR-052). | Defines the scope and fundamental safety requirements for low-voltage electrical installations and the IEC 60364 series rules for their design, erection and verification; supports the building electrical-systems context. |
 | ARC-SRC-154 | National Electrical Contractors Association (NECA), *NECA 100 — Standard for Symbols for Electrical Construction Drawings*, Section 13.0, “Abbreviations”. [Standard reference](https://studylib.net/doc/26032251/neca100) | Electrical construction drawing standard | ELEC — Electrical (ARC-ABBR-052). | Lists ELEC as “Electric(al)” in the abbreviations for electrical construction drawings; corroborates the discipline and drawing-label usage. |
+| ARC-SRC-155 | Singapore, *Building Control Act 1989*, Section 2, Interpretation, definition of “lift”. [Singapore Statutes Online](https://sso.agc.gov.sg/Act/BCA1989?WholeDoc=1) | Singapore primary legislation | ELEV — Elevator (ARC-ABBR-053). | Defines a lift as a machine-powered installation designed to raise or lower people, or people and things, using a car, cage or platform whose movement is substantially vertical and restricted by guides; supports the technical definition. |
+| ARC-SRC-156 | International Organization for Standardization (ISO), *ISO 8100-1:2026 — Lifts for the Transport of Persons and Goods: Safety Rules for the Construction and Installation of Passenger and Goods Passenger Lifts*. [Official ISO publication](https://www.iso.org/standard/80553.html) | International lift safety standard | ELEV — Elevator (ARC-ABBR-053). | Specifies requirements for permanently installed lifts serving specific building levels, with an enclosed car moving along guide rails; supports the building-level vertical-transportation context and installation-system scope. |
 
 ### Verification Status Summary
 
