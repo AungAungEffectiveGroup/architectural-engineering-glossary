@@ -121,12 +121,12 @@ The entries below are compiled from actual architectural/construction drawing sc
 ### ARC-ABBR-011 — ANOD
 
 - **Full Form:** Anodised
-- **Myanmar Technical Meaning:** Anodising လုပ်ငန်းစဉ်ဖြင့် မျက်နှာပြင်အောက်ဆိုဒ်အလွှာ ဖွဲ့စည်းထားသော
-- **Discipline / Context:** Architecture; aluminium doors, windows, façade and finish schedules.
-- **Technical Definition:** Describes an aluminium surface treated by an electrolytic anodising process to produce a controlled oxide layer, typically to improve corrosion resistance and/or provide a decorative finish.
-- **Context Note:** The required coating class, thickness, colour and performance must be specified separately.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001; ARC-SRC-002.
+- **Myanmar Technical Meaning:** Anodising လုပ်ငန်းစဉ်ဖြင့် မျက်နှာပြင်ပေါ်တွင် အောက်ဆိုဒ်အလွှာ ဖွဲ့စည်းထားသော
+- **Discipline / Context:** Architecture; aluminium doors, windows, façade, curtain-wall and finish schedules.
+- **Technical Definition:** Describes aluminium or an aluminium-alloy components whose surface has been treated by an electrolytic anodising process to form an integral anodic oxide coating. Depending on the specified coating and application, the finish provides defined decorative and protective characteristics, which may include improved corrosion and abrasion resistance.
+- **Context Note:** Anodised is a surface-treatment description, not a complete finish specification. Confirm the aluminium alloy and temper, surface preparation, anodic coating type or class, thickness, colour, sealing and applicable performance requirements. Do not assume all anodised finishes provide identical protection or appearance.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-002; ARC-SRC-080; ARC-SRC-081.
 
 ### ARC-ABBR-012 — ARCH
 
@@ -445,6 +445,8 @@ The following records support the entries in this batch. These are project-docum
 | ARC-SRC-077 | City of Warrensville Heights, Ohio, *Codified Ordinances*, Chapter 1121, Section 1121.21, “Grade”. [Code reference](https://codelibrary.amlegal.com/codes/warrnesvillehts/latest/warrensvillehts_oh/0-0-0-30620) | Municipal planning and zoning code definition | AFG — Above Finished Grade (ARC-ABBR-008). | Defines finished grade as the elevation of the finished ground surface adjoining the building after final grading and normal settlement; distinguishes it from natural grade and describes grade as a reference plane. Used as a jurisdiction-specific technical reference, not a universal definition. |
 | ARC-SRC-078 | European Aluminium, *How to Order Aluminium According to European Standards*, June 2019, Section 1.1, “Terms and Conditions”. [Technical guide](https://european-aluminium.eu/wp-content/uploads/2022/10/how-to-order-aluminium-according-to-european-standards_june-2019.pdf) | European aluminium industry technical guidance based on EN 12258 terminology | ALUM — Aluminium (ARC-ABBR-010). | Defines aluminium as unalloyed aluminium or aluminium alloy and distinguishes the definitions of unalloyed aluminium and aluminium alloy; supports the material-family definition. |
 | ARC-SRC-079 | ASTM International, *ASTM B221-21: Standard Specification for Aluminum and Aluminum-Alloy Extruded Bars, Rods, Wire, Profiles, and Tubes*. [Standard page](https://store.astm.org/standards/b221) | Consensus material product standard | ALUM — Aluminium (ARC-ABBR-010). | Covers extruded aluminium and aluminium-alloy profiles and related product forms, with alloy and temper requirements; supports the architectural use of aluminium alloy profiles and the need to specify alloy/temper separately. |
+| ARC-SRC-080 | International Organization for Standardization (ISO), *ISO 7599:2018 — Anodizing of aluminium and its alloys: Method for specifying decorative and protective anodic oxidation coatings on aluminium*. [Standard page](https://www.iso.org/standard/70156.html) | International Standard | ANOD — Anodised (ARC-ABBR-011). | Specifies decorative and protective anodic oxidation coatings on aluminium and aluminium-based alloys, including coating characteristics, test methods and performance requirements; supports the anodised-surface definition and the need to specify coating properties. |
+| ARC-SRC-081 | ASTM International, *ASTM B580-25: Standard Specification for Anodic Oxide Coatings on Aluminum*. [Standard page](https://store.astm.org/b0580-25.html) | Consensus material and coating standard | ANOD — Anodised (ARC-ABBR-011). | Covers electrolytically deposited porous oxide coatings on aluminium and aluminium-alloy parts, including appearance, abrasion resistance, electrical properties and corrosion protection; corroborates the anodic oxide coating process and functional characteristics. |
 
 ### Verification Status Summary
 
