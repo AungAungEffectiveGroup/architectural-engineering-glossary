@@ -69,10 +69,10 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Full Form:** Overall
 - **Myanmar Technical Meaning:** အစိတ်အပိုင်းအားလုံး ပါဝင်သော စုစုပေါင်းအတိုင်းအတာ
 - **Discipline / Context:** Architecture; dimensions, elevations, schedules and setting-out drawings.
-- **Technical Definition:** A dimension or description representing the complete extent of an object or assembly, including its constituent parts.
-- **Context Note:** Confirm the endpoints and components included in the overall dimension.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-009; ARC-SRC-036.
+- **Technical Definition:** A dimension or description representing the total extent of an object, space or assembly between its outermost specified reference points. On architectural drawings, an overall dimension commonly gives the complete external length, width or height, with subsidiary dimensions locating the component parts or intermediate features.
+- **Context Note:** Confirm the endpoints and components included in the overall dimension, including whether finishes, projections, trims, tolerances or ancillary elements are included. Do not assume that an overall dimension is the sum of all adjacent dimensions if gaps, overlaps or separate reference points are present.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-009; ARC-SRC-036; ARC-SRC-076.
 
 ### ARC-ABBR-151 — OC
 - **Full Form:** On Centre
@@ -635,6 +635,7 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 | ARC-SRC-073 | International Organization for Standardization (ISO), *ISO 4427-1:2019 — Plastics Piping Systems for Water Supply and for Drainage and Sewerage under Pressure: Polyethylene (PE), Part 1: General*, Clause 3.1.1, “Nominal size DN/OD”. [Official ISO Online Browsing Platform](https://www.iso.org/obp/ui?_escaped_fragment_=iso%3Astd%3Aiso%3A4427%3A-1%3Aed-2%3Av1%3Aen) | International piping product standard | NOM — Nominal (ARC-ABBR-148). | Defines nominal size as a numerical designation related to outside diameter and notes that it is a convenient round number approximately equal to the manufacturing dimension; supports the product-standard-dependent meaning of nominal size. |
 | ARC-SRC-074 | International Organization for Standardization (ISO), *ISO 128-1:2020 — Technical Product Documentation (TPD): General Principles of Representation, Part 1: Introduction and Fundamental Requirements*, Clause 5. [Standard reference](https://cdn.standards.iteh.ai/samples/65246/e9f9e9d5609645a7ba390973a9116967/SIST-EN-ISO-128-1-2020.pdf) | International technical drawing standard | NTS — Not To Scale (ARC-ABBR-149). | Requires drawing representations to be proportional where drawn to scale, but expressly states that object dimensions shall not be determined or scaled directly from the drawing; supports the warning against scaling dimensions from NTS content.
 | ARC-SRC-075 | National Aeronautics and Space Administration (NASA), *KSC-GP-435, Volume II, Revision C — Engineering Drawing Standards Manual*, Section 2.3.3, “Not to Scale”. [Official NASA standards PDF](https://standards.nasa.gov/sites/default/files/standards/KSC/C/0/gp-435_vol_ii_rev_c.pdf) | Government engineering drawing standard | NTS — Not To Scale (ARC-ABBR-149). | Specifies how NTS is applied to an individual dimension, view, section, detail or an entire drawing, including the required placement of the notation; supports the entry's interpretation of notation scope. |
+| ARC-SRC-076 | Wiley, *An Introduction to Drawing for Interior Design*, Chapter “Dimensions”, construction drawing dimensioning conventions. [Publisher-hosted book excerpt](https://catalogimages.wiley.com/images/db/pdf/9781119622703.excerpt.pdf) | Architectural drawing and dimensioning textbook | OA — Overall (ARC-ABBR-150). | Explains that overall distances are placed farthest from the construction while specific dimensions are placed close to the relevant object; supports the use of OA for a complete external extent dimension. |
 
 ### Verification Status Summary
 
