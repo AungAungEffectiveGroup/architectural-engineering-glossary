@@ -379,10 +379,10 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Full Form:** Right Hand
 - **Myanmar Technical Meaning:** ညာဘက်ဖွင့် / ညာဘက်ဦးတည်သည့်
 - **Discipline / Context:** Architecture; door, window, hardware and handed component schedules.
-- **Technical Definition:** A designation identifying the right-hand orientation or operation of a handed component, such as a door.
-- **Context Note:** Door handing conventions can vary by standard and viewing side. Follow the project's door-handing convention and hardware schedule.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-010; ARC-SRC-039.
+- **Technical Definition:** A handing designation identifying a door or hardware assembly as right-hand according to the specified viewing side and the position of its hinges or handing mechanism. In common commercial door-hardware practice, the reference side is defined first; when viewed from that side, hinges on the right indicate RH, while swing direction is separately identified as standard or reverse where the system uses LH/RH/LHR/RHR.
+- **Context Note:** Door handing conventions are not universal: manufacturers and regional standards may define the reference side differently, and RH alone may not state whether the door swings toward or away from the observer. Confirm the reference side, hinge location, active leaf and swing direction from the door schedule, hardware set and manufacturer's handing diagram. Do not infer handing from the room side or handle position alone.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-010; ARC-SRC-039; ARC-SRC-129; ARC-SRC-130.
 
 ### ARC-ABBR-183 — RM
 - **Full Form:** Room
@@ -691,6 +691,9 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 
 | ARC-SRC-127 | International Organization for Standardization (ISO), *ISO 7200:2004 — Technical Product Documentation: Data Fields in Title Blocks and Document Headers*, Clause 5.1.4, “Revision Index”. [Official ISO standard page](https://www.iso.org/standard/35446.html) | International technical-documentation standard | REV — Revision (ARC-ABBR-181). | Defines the revision index as identifying the revision status of a document and explains that different released versions are numbered consecutively, for example by letters or figures; directly supports the technical definition.
 | ARC-SRC-128 | UK BIM Framework, *Guidance Part 2: Processes for Project Delivery*, Third Edition, January 2020, Section 2.5.3, “Revision Control of Published Information Containers”. [Official framework guidance PDF](https://ukbimframework.org/wp-content/uploads/2020/02/ISO-19650-Guidance-Part-2_Processes_for_Project_Delivery_ThirdEdition.pdf) | BIM information-management guidance aligned with ISO 19650 | REV — Revision (ARC-ABBR-181). | Explains revision control of published information containers, distinguishes preliminary from published/contractual information and illustrates the relationship between revision identifiers and issue authorisation; supports the context note on revision and status. |
+
+| ARC-SRC-129 | Allegion, *Door Handing Quick Reference Sheet*, Handing Chart. [Manufacturer technical guide PDF](https://us.allegion.com/content/dam/allegion-us-2/web-files/allegion/information-documents/Door_Handing_Quick_Reference_Sheet_105169.pdf) | Architectural door-hardware manufacturer technical guide | RH — Right Hand (ARC-ABBR-182). | Provides RH, LH, LHR and RHR handing diagrams viewed from the defined reference side and identifies the hinge-side distinction; supports the common commercial hardware convention.
+| ARC-SRC-130 | Allegion / Schlage, *Residential Quick Reference & Pricing Guide*, “Door Handing”, March 2024. [Manufacturer technical guide PDF](https://us.allegion.com/content/dam/allegion-us-2/portal/secured/price-books/SCH_QRG_MR4073_March2024.pdf) | Architectural door-hardware manufacturer technical guide | RH — Right Hand (ARC-ABBR-182). | States that handing is determined from the exterior of the room entrance and identifies RH where the hinge is on the right; corroborates the reference-side convention while illustrating why the project or manufacturer diagram must be followed. |
 
 ### Verification Status Summary
 
