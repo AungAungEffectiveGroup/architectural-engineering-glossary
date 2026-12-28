@@ -87,10 +87,10 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Full Form:** Outside Diameter
 - **Myanmar Technical Meaning:** ပိုက် သို့မဟုတ် အဝိုင်းပုံအစိတ်အပိုင်း၏ အပြင်အချင်း
 - **Discipline / Context:** Architecture; plumbing coordination, pipework and component dimensions.
-- **Technical Definition:** The diameter measured across the outer boundary of a hollow cylindrical component.
-- **Context Note:** Distinguish OD from inside diameter (ID) and nominal pipe size. The nominal size may not equal the actual outside diameter.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-032; ARC-SRC-036.
+- **Technical Definition:** The diameter measured across the outside surface of a circular or cylindrical component, passing through its centre. For a pipe, OD is the measured outside diameter through the pipe cross-section and is distinct from the inside diameter and any nominal size designation.
+- **Context Note:** Distinguish OD from inside diameter (ID), nominal pipe size (NPS/DN) and nominal outside diameter. Depending on the piping standard and size series, the nominal size may not equal the actual outside diameter. Confirm the applicable product standard, tolerance and measurement method; for non-circular profiles, do not apply a diameter notation without a defined measurement convention.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-032; ARC-SRC-036; ARC-SRC-079; ARC-SRC-080.
 
 ### ARC-ABBR-153 — OH
 - **Full Form:** Opposite Hand
@@ -638,6 +638,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 | ARC-SRC-076 | Wiley, *An Introduction to Drawing for Interior Design*, Chapter “Dimensions”, construction drawing dimensioning conventions. [Publisher-hosted book excerpt](https://catalogimages.wiley.com/images/db/pdf/9781119622703.excerpt.pdf) | Architectural drawing and dimensioning textbook | OA — Overall (ARC-ABBR-150). | Explains that overall distances are placed farthest from the construction while specific dimensions are placed close to the relevant object; supports the use of OA for a complete external extent dimension. |
 | ARC-SRC-077 | International Code Council (ICC), *2024 International Residential Code*, Section R602.3.1, “Stud size, height and spacing”. [Official ICC code text](https://codes-conv.iccsafe.org/content/IRC2024V1.1/chapter-6-wall-construction) | Model residential building code | OC — On Centre (ARC-ABBR-151). | Uses “on center” to specify maximum spacing between wall studs, confirming the construction-layout convention for repeated framing members.
 | ARC-SRC-078 | APA — The Engineered Wood Association, *Advanced Framing*, “Advanced Framing vs. Conventional Framing”. [Official APA guidance](https://www.apawood.org/applications-systems/fully-sheathed-wall-systems/advanced-framing) | Engineered-wood and wood-framing technical guidance | OC — On Centre (ARC-ABBR-151). | Describes conventional framing studs spaced 16 inches on centre and advanced framing studs spaced 24 inches on centre; supports the practical use of OC as a repeated-member spacing convention. |
+| ARC-SRC-079 | International Organization for Standardization (ISO), *ISO 4427-1:2019 — Plastics Piping Systems for Water Supply and for Drainage and Sewerage under Pressure: Polyethylene (PE), Part 1: General*, Clause 3.1.3, “Outside diameter at any point”. [Official ISO Online Browsing Platform](https://www.iso.org/obp/ui?_escaped_fragment_=iso%3Astd%3Aiso%3A4427%3A-1%3Aed-2%3Av1%3Aen) | International piping product standard | OD — Outside Diameter (ARC-ABBR-152). | Defines outside diameter at any point as the measured outside diameter through the pipe cross-section, and separately defines nominal size and nominal outside diameter; directly supports the definition and distinction from nominal pipe size.
+| ARC-SRC-080 | American Society of Mechanical Engineers (ASME), *ASME B36.10-2022 — Welded and Seamless Wrought Steel Pipe*, Sections 1–2, “Scope” and “Size”. [Standard reference PDF](https://haihaogroup.com/wp-content/uploads/2025/04/ASME-B36.10M-Standard.pdf) | Piping dimensional standard | OD — Outside Diameter (ARC-ABBR-152). | Establishes standardised pipe outside diameters and explains that NPS is a dimensionless size designation which does not equal the actual outside diameter for many pipe sizes; supports the context warning. |
 
 ### Verification Status Summary
 
