@@ -200,10 +200,10 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Full Form:** Panel
 - **Myanmar Technical Meaning:** ပြားပုံစံဖြင့် ထုတ်လုပ်ထားသော အဆောက်အအုံ သို့မဟုတ် အလှဆင်အစိတ်အပိုင်း
 - **Discipline / Context:** Architecture; wall, ceiling, façade, joinery and finish schedules.
-- **Technical Definition:** A flat or shaped component forming part of a larger assembly, enclosure or surface.
-- **Context Note:** PNL is a generic designation. The panel material, construction, dimensions and performance must be identified separately.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-009; ARC-SRC-036.
+- **Technical Definition:** A flat or shaped component forming part of a larger building assembly, enclosure or surface. Depending on its use, a panel may serve as a wall, ceiling, floor, roof, façade, door or partition element and may provide structural, protective, insulating, acoustic or decorative functions.
+- **Context Note:** PNL is a generic designation and does not identify the panel's material, construction, thickness, support system, load-bearing role, fire performance, thermal/acoustic performance or exposure rating. Confirm the panel type, product standard, dimensions, connections and required performance from the drawings, schedules and specification.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-009; ARC-SRC-036; ARC-SRC-100; ARC-SRC-101.
 
 ### ARC-ABBR-164 — PNT
 - **Full Form:** Paint
@@ -659,6 +659,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 | ARC-SRC-097 | International Code Council (ICC), *2024 International Plumbing Code*, Overview and Table of Contents. [Official ICC code portal](https://codes.iccsafe.org/content/IPC2024V2.0) | Model plumbing code | PLBG — Plumbing (ARC-ABBR-161). | Identifies the code's regulated subjects as plumbing fixtures, water heaters, water supply and distribution, sanitary drainage, special wastes, venting, storm drainage and other systems; supports the scope qualification and the need to check jurisdictional adoption. |
 | ARC-SRC-098 | APA — The Engineered Wood Association, *Plywood*, product and technical guidance. [Official APA plywood reference](https://www.apawood.org/engineered-wood-products/plywood-osb/plywood/) | Engineered-wood industry technical guidance | PLYWD — Plywood (ARC-ABBR-162). | Describes plywood as thin layers of cross-laminated wood veneer bonded under heat and pressure, and explains the effects of veneer grade, panel construction, bond classification and intended use; directly supports the technical definition and context note.
 | ARC-SRC-099 | International Organization for Standardization (ISO), *ISO 12465:2007 — Plywood: Specifications*, Clauses 4.1–5, veneer quality, adhesive bonding and panel lay-up. [Official ISO standard page](https://www.iso.org/standard/40333.html) | International plywood product standard | PLYWD — Plywood (ARC-ABBR-162). | Establishes requirements for veneer quality, glue bond, panel lay-up, dimensions, tolerances and conditions of use; the standard specifies adjacent ply grain orientation at 90° to at least one adjacent ply, supporting the construction description and product-specification context. |
+| ARC-SRC-100 | International Organization for Standardization (ISO), *ISO 24204:2025 — Offshore Architectural Supports*, Clause 3.12, “Wall Panel”. [Standard text](https://cdn.standards.iteh.ai/sist-preview/86361/0456aa9a6e39494c935562d75b8536bc/ISO-24204-2025.pdf) | International architectural support and wall-panel standard | PNL — Panel (ARC-ABBR-163). | Defines a wall panel as a single piece of material, usually flat and rectangular, serving as the visible and exposed wall covering, and notes its functional and decorative roles; supports the generic component description.
+| ARC-SRC-101 | ASTM International, *Environmental Product Declaration — Wall Panel Products*, Product Description and System Description. [ASTM publication PDF](https://www.astm.org/v3/assets/blt5eb0a2cb04534832/blt0aebe4fce55a76bf/69a6f7248b8817fe24f290c8/EPD_Cladding_wall_panel_products_v1.1_230226.pdf) | Building-products technical documentation | PNL — Panel (ARC-ABBR-163). | Describes wall panel products as cladding solutions for steel-frame, reinforced-concrete and mass-timber construction, and explains their connection to the base building structure and façade functions; supports the use of PNL as a generic panel designation requiring system-specific details. |
 
 ### Verification Status Summary
 
