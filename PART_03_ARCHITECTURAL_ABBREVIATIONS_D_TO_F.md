@@ -12,12 +12,12 @@
 
 ### ARC-ABBR-037 — DD
 - **Full Form:** Double Swing Door
-- **Myanmar Technical Meaning:** နှစ်ဖက်စလုံးသို့ ဖွင့်နိုင်သော တံခါး
-- **Discipline / Context:** Architecture; door schedules and architectural drawings.
-- **Technical Definition:** A door assembly designed to swing in either of two opposing directions, subject to its hardware and frame arrangement.
-- **Context Note:** Confirm the actual swing arrangement and hardware from the door schedule and detail.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001; ARC-SRC-032.
+- **Myanmar Technical Meaning:** အဝင်ဘက်နှင့် အထွက်ဘက် နှစ်ဖက်စလုံးသို့ လွှဲဖွင့်နိုင်သော တံခါး
+- **Discipline / Context:** Architecture; door schedules, door hardware and architectural drawings.
+- **Technical Definition:** A single-leaf or paired door arrangement designed so that the door leaf or leaves can swing in both directions through the opening. This operation is also known as double-acting.
+- **Context Note:** Do not confuse a double-swing or double-acting door with a double-leaf door in which two leaves swing in only one direction, or with a double-egress pair in which the leaves swing in opposite directions. Confirm the leaf configuration, swing direction, frame, hinges or pivots, closing devices and hardware from the door schedule and detail.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-032; ARC-SRC-128; ARC-SRC-129.
 
 ### ARC-ABBR-038 — DEG
 - **Full Form:** Degree / Degrees
@@ -395,6 +395,8 @@
 | ARC-SRC-058 | American Concrete Institute (ACI), *ACI Concrete Terminology (ACI CT-25)*, 2025. [PDF](https://www.concrete.org/Portals/0/Files/PDF/ACI_Concrete_Terminology.pdf) | Professional technical terminology publication | Expansion joint definition in concrete structures and pavements. | Defines expansion joints as separations that accommodate dimensional movement between adjacent sections. |
 | ARC-SRC-059 | National Institute of Standards and Technology (NIST), *U.S. Survey Foot: Revised Unit Conversion Factors*. [Reference](https://www.nist.gov/pml/us-surveyfoot/revised-unit-conversion-factors) | National metrology reference | International foot definition and conversion. | Confirms the international foot is exactly 0.3048 metres; 1 foot = 12 inches. |
 | ARC-SRC-060 | New York City, *2022 Plumbing Code*, Chapter 2 — Definitions. [Reference](https://www.nyc.gov/assets/buildings/apps/pdf_viewer/viewer.html?file=2022PC_Chapter2_DefinitionsWBwm.pdf&section=conscode_2022) | Municipal plumbing code | Drinking fountain definition as a plumbing fixture. | Defines a drinking fountain as a fixture connected to potable water and sanitary drainage, providing a flowing stream for direct drinking. |
+| ARC-SRC-128 | buildingSMART International, *Industry Foundation Classes (IFC) 4 — IfcDoorTypeOperationEnum*, values DOUBLE_SWING_LEFT and DOUBLE_SWING_RIGHT. [IFC schema documentation](https://standards.buildingsmart.org/IFC/RELEASE/IFC4_2/FINAL/HTML/schema/ifcsharedbldgelements/lexical/ifcdoortypeoperationenum.htm) | Open international building-information modelling schema documentation | DD — Double Swing Door (ARC-ABBR-037). | Defines a double-swing door as a door panel that swings in both directions and identifies it as double acting; distinguishes it from other double-door operating types. |
+| ARC-SRC-129 | Builders Hardware Manufacturers Association (BHMA), *ANSI/BHMA A156.17-2019 — Self Closing Hinges & Pivots*, Clause 2.4, “Double Acting”. [ANSI preview](https://webstore.ansi.org/preview-pages/BHMA/preview_ANSI%2BBHMA%2BA156.17-2019.pdf) | American National hardware standard | DD — Double Swing Door (ARC-ABBR-037). | Defines double acting as a door arranged to swing in either direction; supports the door-operation definition and the role of suitable hinges or pivots. |
 
 ### Verification Status Summary
 
