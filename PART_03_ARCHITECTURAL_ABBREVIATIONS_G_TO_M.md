@@ -105,11 +105,11 @@ The entries below are compiled from architectural drawing schedules and recognis
 ### ARC-ABBR-083 — GR
 - **Full Form:** Grade / Grading
 - **Myanmar Technical Meaning:** မြေပြင်အမြင့်အဆင့် / မြေမျက်နှာပြင် အမြင့်အနိမ့် ချိန်ညှိဖော်ဆောင်ခြင်း
-- **Discipline / Context:** Architecture; site plans, landscape and external works drawings.
-- **Technical Definition:** A designation referring either to the elevation of a ground surface or to the process of shaping and adjusting ground levels.
-- **Context Note:** Distinguish existing grade, proposed grade and finished grade. The drawing legend and level datum govern interpretation.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-005; ARC-SRC-006; ARC-SRC-036.
+- **Discipline / Context:** Architecture; site plans, landscape, civil engineering, external works and building sections.
+- **Technical Definition:** Depending on context, GR refers either to (1) the vertical location or elevation of the ground surface at a specified point, or (2) grading, meaning the process of altering the ground surface by excavation, filling or a combination of both to achieve the required site levels, slopes and drainage.
+- **Context Note:** Distinguish existing or natural grade, rough grade, proposed grade and finished grade. Existing grade describes the ground surface before the proposed site works; rough grade is an intermediate stage that approximately conforms to the approved plan; finished grade is the final ground surface after grading and associated site works. Confirm the level datum, spot levels, contours and approved grading plan before interpreting or setting out the work.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-005; ARC-SRC-006; ARC-SRC-036; ARC-SRC-223; ARC-SRC-224; ARC-SRC-225.
 
 ### ARC-ABBR-084 — GWB
 - **Full Form:** Gypsum Wallboard
@@ -841,6 +841,14 @@ The entries below are compiled from architectural drawing schedules and recognis
 | ARC-SRC-220 | The Masonry Society (TMS), *TMS 402/602-22 — Building Code Requirements and Specification for Masonry Structures*, Chapter 13, “Glass Unit Masonry”. [Official TMS standard page](https://masonrysociety.org/product/tms-402-602-22/) | Masonry design and construction standard | GL BLK — Glass Block (ARC-ABBR-082). | Provides requirements for glass unit masonry as non-loadbearing wall elements and addresses units, panel design, movement and installation; supports the non-loadbearing and construction context. |
 | ARC-SRC-221 | International Organization for Standardization (ISO), *ISO 21690:2021 — Glass in Building: Glass Blocks: Specification and Test Methods*. [BSI standard page](https://knowledge.bsigroup.com/products/glass-in-building-glass-blocks-specification-and-test-methods-1) | International glass product standard | GL BLK — Glass Block (ARC-ABBR-082). | Specifies the properties and test methods for glass blocks used in non-loadbearing walls and horizontally spanning panels; supports the product definition and performance-specification context. |
 | ARC-SRC-222 | Ching, Francis D.K., *Building Construction Illustrated*, 4th ed., Section 5.29, “Glass Block”. [Reference PDF](https://www.egyptarch.gov.eg/sites/default/files/pdf/Books/Building_Construction_Illustrated_%28fourth_edition%29_by_D.K_Ching.pdf) | Recognised architectural construction reference | GL BLK — Glass Block (ARC-ABBR-082). | Describes hollow glass blocks formed by fusing two halves, their use in translucent interior and exterior wall panels, and typical mortar, support and expansion-joint requirements; supports the technical definition and context note. |
+
+### Additional Technical Reference Sources
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-223 | Los Angeles County Department of Public Works, *Grading Guidelines*, Definitions, “Grade”, “Grade, Existing”, “Grade, Finished” and “Grading”. [Official county guidance](https://ladpw.org/bsd/lib/publications/General%20Information/Grading%20Guidelines.pdf) | Government grading and site-development guidance | GR — Grade / Grading (ARC-ABBR-083). | Defines grade as the vertical location of the ground surface; distinguishes existing grade and finished grade; defines grading as excavation or fill or a combination of both. |
+| ARC-SRC-224 | City of Richmond, California, *Stormwater Management and Low Impact Development Manual*, Appendix, Definitions. [Official municipal document](https://www.ci.richmond.ca.us/DocumentCenter/View/43109/Appendices-to-2017-SSMP) | Municipal site-development and stormwater guidance | GR — Grade / Grading (ARC-ABBR-083). | Defines grade as the vertical location of the ground surface and distinguishes existing/natural grade, rough grade and finished grade; supports the stage-based distinctions in the context note. |
+| ARC-SRC-225 | El Dorado County, California, *Grading Design Manual*, Section 2, Definitions, “Existing Grade”, “Finished Grade” and “Grade”. [Official county manual](https://www.eldoradocounty.ca.gov/files/assets/county/v/1/documents/services/roads-amp-transportation/dism-vol-iii-reso-047-2007.pdf) | Government civil engineering and grading manual | GR — Grade / Grading (ARC-ABBR-083). | Defines existing grade as the ground-surface elevation before excavation or filling, finished grade as the approved final ground topography, and grade as the vertical location of the ground surface; supports the technical definition and context note. |
 
 ### Verification Status Summary
 
