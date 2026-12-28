@@ -49,8 +49,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; material dimensions, timber, masonry and product schedules.
 - **Technical Definition:** A stated or designated size used for identification that may differ from the actual measured dimension.
 - **Context Note:** Nominal dimensions must not be assumed to equal actual dimensions. Refer to the relevant product standard and manufacturer data.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-008; ARC-SRC-009; ARC-SRC-010.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-008; ARC-SRC-009; ARC-SRC-010; ARC-SRC-036; ARC-SRC-039.
 
 ### ARC-ABBR-149 — NTS
 - **Full Form:** Not To Scale
@@ -184,8 +184,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; Building Services coordination; plumbing drawings and room layouts.
 - **Technical Definition:** The building-services discipline concerned with water supply, sanitary drainage, venting and associated plumbing fixtures and pipework.
 - **Context Note:** The exact scope may differ by project and jurisdiction. Refer to the plumbing drawings and specifications.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-039.
 
 ### ARC-ABBR-162 — PLYWD
 - **Full Form:** Plywood
@@ -220,8 +220,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; floor, wall and finish schedules.
 - **Technical Definition:** A ceramic material fired at high temperature to produce a dense, hard body; the term is commonly used for porcelain tiles and related products.
 - **Context Note:** Confirm the applicable product classification, water absorption, slip resistance, dimensions and finish from the manufacturer data.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-009.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-009; ARC-SRC-039.
 
 ### ARC-ABBR-166 — PR
 - **Full Form:** Pair
@@ -296,8 +296,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; schedules, bills of quantities and material take-offs.
 - **Technical Definition:** A numerical amount or count of items, materials or work units.
 - **Context Note:** The unit of measurement must be stated or understood from the schedule; quantity alone does not define whether the value is a count, length, area or volume.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-008; ARC-SRC-009.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-008; ARC-SRC-009; ARC-SRC-039.
 
 ---
 
@@ -336,8 +336,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; interior design; ceiling and building-services coordination.
 - **Technical Definition:** A drawing that represents the ceiling layout as if reflected onto a horizontal plane, showing ceiling features and typically coordinated fixtures and services.
 - **Context Note:** The exact information shown varies by project. Coordinate lighting, diffusers, detectors, access panels and ceiling features with the relevant disciplines.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-010; ARC-SRC-011.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-010; ARC-SRC-011; ARC-SRC-040.
 
 ### ARC-ABBR-178 — RD
 - **Full Form:** Roof Drain
@@ -381,8 +381,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; door, window, hardware and handed component schedules.
 - **Technical Definition:** A designation identifying the right-hand orientation or operation of a handed component, such as a door.
 - **Context Note:** Door handing conventions can vary by standard and viewing side. Follow the project's door-handing convention and hardware schedule.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-010.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-010; ARC-SRC-039.
 
 ### ARC-ABBR-183 — RM
 - **Full Form:** Room
@@ -485,8 +485,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; drawing registers, sheet references and document control.
 - **Technical Definition:** An individual drawing or document sheet within a coordinated drawing set.
 - **Context Note:** Use the complete sheet number and revision when referencing a drawing.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-010.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-010; ARC-SRC-039.
 
 ### ARC-ABBR-193 — SIM
 - **Full Form:** Similar
@@ -575,8 +575,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; specifications, building systems and drawing notes.
 - **Technical Definition:** A group of related components arranged to perform a defined function as an integrated whole.
 - **Context Note:** SYS is a generic designation. Identify the particular system from the surrounding description or specification.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-039.
 
 ---
 
@@ -611,6 +611,14 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 |---|---|---|---|---|
 | ARC-SRC-032 | City of North Vancouver / Inspired Architecture Inc., *East 1st Residential Townhouses — Drawing List Abbreviation*, Drawing A0002, Project 20236, issued for Development Permit, 27 July 2022. [Architectural Drawings](https://www.cnv.org/-/media/City-of-North-Vancouver/Documents/Major-Development/452-East-1st-Street/DPA2022-00024-452-E-1st-St-Architectural-Drawings-Revised-September-9th%2C2022.PDF) | Municipal development-permit architectural drawing set | NIC, NTS, OC, OD, OH = Overhead Door, OPNG, OPP, PL = Property Line, PREFAB, STD, STOR, STRUCT and SUSP. | Independent architectural drawing-schedule evidence; project-specific usage applies. |
 | ARC-SRC-036 | U.S. Department of Energy / Thomas Jefferson National Accelerator Facility, *12 GeV Upgrade Conceptual Design — Hall D Complex*, HSMM Architects, Engineers and Planners, Sheet A1 Architectural Abbreviations, 28 February 2006. [Drawing Set](https://www.jlab.org/Hall-D/VERY_OLD/civil/drawings/design35/HALL-D_Concept_Dwg_Feb06.pdf) | Federal research-facility project drawing set | N, NIC, NO, NTS, OA, OC, OD, OH = Opposite Hand, OPNG, OPP, PL = Plate / Property Line, PLAM, PLAS, PLYWD, PNL, PNT, PR, PSF, PSI, PTN, QT, R = Radius / Riser, RA, RD, REINF, REQD, REV, RM, RO, S, SA, SC, SCHED, SD = Smoke Detector / Storm Drain, SECT, SIM, SPEC, SQ and SUSP. | Supports the recorded forms in a multidisciplinary project drawing abbreviation schedule; meanings are context-specific. |
+
+### Additional Technical Reference Sources
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-039 | Columbus Metropolitan Housing Authority (CMHA) / Moody Nolan, *Canal’s Edge Renovations*, Sheet G001 — Drawing Index, Bid / Permit Set, Project 25036, 31 October 2025; Addendum No. 1 dated 18 November 2025. [Drawing Addendum](https://cmhanet.com/media/documents/2025/Addendum_1_CanalEdge.pdf) | Housing-authority project architectural drawing set | NOM, PLBG, PORC, QTY, RH, SHT and SYS. | Confirms the abbreviations and expansions in the project's drawing schedule. |
+
+| ARC-SRC-040 | City of Des Moines / MA Architecture, *Harriet Street Solar Field*, Drawing G001 — Abbreviations & Symbols, Activity ID 10-2022-019, 26 September 2022. [Bid Set](https://cms2.revize.com/revize/desmoines/document_center/ENGINEERING%20BIDS%202022/102022019/102022019%20Plans.pdf) | Municipal project drawing set | RCP = Reflected Ceiling Plan. | Confirms the abbreviation in the project's architectural/engineering drawing schedule. |
 
 ### Verification Status Summary
 
