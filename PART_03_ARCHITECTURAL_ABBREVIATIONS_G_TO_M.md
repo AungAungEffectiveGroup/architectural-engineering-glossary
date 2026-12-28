@@ -60,8 +60,20 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; drawing notes, specifications and schedules.
 - **Technical Definition:** A shortened label indicating information or requirements of a general rather than a specific type.
 - **Context Note:** GEN may have a different expansion in a particular schedule or equipment context. Read the complete note or drawing legend.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-037.
+
+
+### ARC-ABBR-247 — GEN
+
+- **Full Form:** Generator
+- **Myanmar Technical Meaning:** လျှပ်စစ်ဓာတ်အားထုတ်စက် / Generator
+- **Discipline / Context:** Electrical Engineering; Mechanical Engineering; power generation and equipment schedules.
+- **Technical Definition:** A machine that converts mechanical energy into electrical energy, commonly driven by an engine or turbine.
+- **Context Note:** GEN may also mean General in architectural notes. Interpret from the equipment, electrical or general-notes context.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-036.
+
 
 ### ARC-ABBR-080 — GFRC
 - **Full Form:** Glass Fibre Reinforced Concrete
@@ -96,8 +108,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; site plans, landscape and external works drawings.
 - **Technical Definition:** A designation referring either to the elevation of a ground surface or to the process of shaping and adjusting ground levels.
 - **Context Note:** Distinguish existing grade, proposed grade and finished grade. The drawing legend and level datum govern interpretation.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-005; ARC-SRC-006.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-005; ARC-SRC-006; ARC-SRC-036.
 
 ### ARC-ABBR-084 — GWB
 - **Full Form:** Gypsum Wallboard
@@ -122,13 +134,25 @@ The entries below are compiled from architectural drawing schedules and recognis
 ## H
 
 ### ARC-ABBR-086 — H
-- **Full Form:** Height / High
-- **Myanmar Technical Meaning:** အမြင့် / မြင့်သော
+- **Full Form:** High
+- **Myanmar Technical Meaning:** မြင့်သော / အမြင့်ရှိသော
 - **Discipline / Context:** Architecture; dimensions, elevations and drawing annotations.
 - **Technical Definition:** A shorthand designation referring to a vertical dimension or a high position, depending on its use in the annotation.
 - **Context Note:** Interpret from the dimension label or note. Do not treat H as a universal abbreviation for one meaning.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-035; ARC-SRC-036.
+
+
+### ARC-ABBR-250 — H
+
+- **Full Form:** Height
+- **Myanmar Technical Meaning:** အမြင့် / ဒေါင်လိုက်အတိုင်းအတာ
+- **Discipline / Context:** Architecture; dimensions, elevations and building details.
+- **Technical Definition:** The vertical dimension of an object, component, space or building element measured between specified reference points.
+- **Context Note:** H may also mean High. Use the drawing context to distinguish the dimension from a positional description.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-038.
+
 
 ### ARC-ABBR-087 — HB
 - **Full Form:** Hose Bibb
@@ -172,8 +196,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; dimensions, elevations, schedules and setting-out drawings.
 - **Technical Definition:** The vertical measurement of an object, space or building element between defined reference points.
 - **Context Note:** Identify the upper and lower measurement references, datum and whether the dimension is structural or finished.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-036; ARC-SRC-038.
 
 ### ARC-ABBR-092 — HM
 - **Full Form:** Hollow Metal
@@ -217,8 +241,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; stair, ramp and guardrail details.
 - **Technical Definition:** A rail intended to be grasped by the hand to provide guidance, support or stability while using a stair, ramp or similar circulation element.
 - **Context Note:** Handrail height, continuity, extensions, profile, clearances and support requirements must comply with applicable accessibility and building regulations.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-005.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-005; ARC-SRC-037.
 
 ### ARC-ABBR-097 — HT
 - **Full Form:** Height
@@ -366,6 +390,29 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Context Note:** K is highly context-dependent and may represent other technical meanings. Use this expansion only where the drawing legend or schedule confirms it.
 - **Verification Status:** PARTIALLY VERIFIED
 - **Source Record:** ARC-SRC-005.
+
+
+### ARC-ABBR-248 — K
+
+- **Full Form:** Kip
+- **Myanmar Technical Meaning:** Kip (အင်အားယူနစ်၊ 1,000 pounds-force နှင့် ညီမျှသည်)
+- **Discipline / Context:** Structural Engineering; structural calculations and drawing notes using US customary units.
+- **Technical Definition:** A unit of force equal to 1,000 pounds-force (lbf), commonly used in structural engineering.
+- **Context Note:** K may also mean Thousand or Key Operated in other contexts. Confirm the unit and drawing discipline.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-036.
+
+
+### ARC-ABBR-249 — K
+
+- **Full Form:** Key Operated
+- **Myanmar Technical Meaning:** သော့ဖြင့် လည်ပတ်ထိန်းချုပ်သော / သော့ဖြင့် ဖွင့်ပိတ်သော
+- **Discipline / Context:** Electrical Engineering; control switches and equipment schedules.
+- **Technical Definition:** Describes a switch or control device that is operated by means of a key rather than a standard manual actuator.
+- **Context Note:** K may also mean Kip or Thousand. Confirm the equipment schedule and control-device context.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-036.
+
 
 ### ARC-ABBR-112 — KIT
 - **Full Form:** Kitchen
@@ -651,8 +698,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; fixture, equipment and accessory details.
 - **Technical Definition:** The arrangement or method by which a component is supported and fixed in its intended position.
 - **Context Note:** MTG may have other meanings in general documentation. Interpret from the associated component and drawing note.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-036.
 
 ### ARC-ABBR-143 — MTL
 - **Full Form:** Metal
@@ -669,8 +716,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; window, curtain wall and façade systems.
 - **Technical Definition:** A vertical framing member that divides adjacent window or glazing units and may provide structural support and load transfer within the assembly.
 - **Context Note:** Do not confuse a mullion with a transom, which is generally a horizontal framing member. Structural role and profile depend on the façade system design.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-036.
 
 ---
 
@@ -704,6 +751,14 @@ The entries below are compiled from architectural drawing schedules and recognis
 | ARC-SRC-033 | Michigan Department of Natural Resources, *Ontonagon County Shooting Range — Architectural Plans*, drawing abbreviation schedule, 2020. [Architectural Plans](https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Ranges/Archive/Ontonagon/Ontonagon_Architectural_Plans.pdf?rev=6f5d78869b4549fd96ed3521c79b1f48) | State-government project drawing set | HP, HTG, INV, JST, KIT, KO, LAB, LLH, LLV, LP, LT and LTG. | Confirms the recorded abbreviated forms and full forms in a government project drawing schedule. |
 | ARC-SRC-034 | University of Central Arkansas, *Schichtl Hall HVAC Upgrades — 100% Construction Documents*, drawing abbreviation schedule, 17 January 2023. [Construction Documents](https://uca.edu/procurement/files/2023/02/UCA-Schichtl-Hall-HVAC-Upgrades-100-CDs-01-17-23.pdf) | University construction-document set | HP, HTG, INV, JST, KIT, KO, LAB, LF, LL, LLH, LLV, LP and LT. | Independent project drawing schedule corroboration; meanings remain discipline- and drawing-context dependent. |
 | ARC-SRC-035 | City of Palo Alto, *3000 El Camino Real — Plan Set*, Sheet G0.02, Project Abbreviations and General Notes. [Plan Set](https://www.paloalto.gov/files/assets/public/v/2/planning-amp-development-services/new-development-projects/3000-el-camino/c4_3000-el-camino-real_plan.pdf) | Municipal project drawing set | H = High; HP = High Point; HT = Height; HTG = Heating; INV = Invert; J-BOX = Junction Box; JST = Joist; KIT = Kitchen; KO = Knockout; LAB = Laboratory; LL = Live Load; LLH / LLV = Long Leg Horizontal / Vertical; LP = Low Point; LT = Light; LTG = Lighting. | Official project abbreviation schedule; used as evidence of project usage, not universal standardisation. |
+
+### Additional Technical Reference Sources
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-036 | U.S. Department of Energy / Thomas Jefferson National Accelerator Facility, *12 GeV Upgrade Conceptual Design — Hall D Complex*, HSMM Architects, Engineers and Planners, Sheet A1 Architectural Abbreviations, 28 February 2006. [Drawing Set](https://www.jlab.org/Hall-D/VERY_OLD/civil/drawings/design35/HALL-D_Concept_Dwg_Feb06.pdf) | Federal research-facility project drawing set | GEN = Generator; GR = Grade; H = High; HGT = Height; K = Key Operated / Kip; MTG = Mounting; MUL = Mullion. | Supports the recorded forms in a multidisciplinary project drawing abbreviation schedule; meanings are context-specific. |
+| ARC-SRC-037 | New York State Department of Transportation, *City of Hornell — Hornell Environmental Remediation Project*, Stantec, drawing abbreviation schedule, 2015. [Contract Plans](https://www.dot.ny.gov/portal/pls/portal/MEXIS_APP.BC_CONST_NOTICE_ADMIN.VIEWFILE?p_file_id=8569&p_is_digital=Y) | State transportation agency project drawing set | GEN = General; HR = Handrail / Hour; HGT = Height; HP = High Point; HTG = Heating; INV = Invert; JT = Joint; KIT = Kitchen; LAB = Laboratory; LAM = Laminate; LAV = Lavatory; LF = Linear Foot; LLH / LLV = Long Leg Horizontal / Vertical; LP = Low Point; LT = Light. | Official NYSDOT project drawing schedule; entries are evidence of recorded project notation, not universal standardisation. |
+| ARC-SRC-038 | State of Hawaii, Department of Transportation — Airports, *T-Hangar Roof Replacement at Lihue Airport*, Project CK1421-33, Sheet G-102, Construction Documents, 12 July 2024. [Construction Documents](https://hiepro.ehawaii.gov/resources/150140/T-Hanger%20A.pdf) | State-government architectural and engineering construction-document set | H / HGT / HT = Height. | Confirms the height abbreviation family in the project's architectural abbreviation schedule. |
 
 ### Verification Status Summary
 
