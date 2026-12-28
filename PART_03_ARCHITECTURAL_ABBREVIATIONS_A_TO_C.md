@@ -35,8 +35,8 @@ The entries below are compiled from actual architectural/construction drawing sc
 - **Discipline / Context:** Architecture; Engineering; project documentation and professional coordination.
 - **Technical Definition:** A combined reference to the architect and/or engineer responsible for the relevant design, documentation, review or professional service. The exact responsibility depends on the contract and project organisation.
 - **Context Note:** The slash may indicate a combined role or either of the two professional parties. It does not, by itself, define contractual responsibility.
-- **Verification Status:** VERIFIED
-- **Source Record:** ARC-SRC-003; ARC-SRC-069.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-003.
 
 ### ARC-ABBR-003 — AB
 
@@ -45,8 +45,8 @@ The entries below are compiled from actual architectural/construction drawing sc
 - **Discipline / Context:** Architecture; Structural and construction drawings.
 - **Technical Definition:** A metal bolt or stud, typically headed or threaded, that is cast into concrete, grouted into place or post-installed in hardened concrete to anchor a structural or non-structural component. In structural-steel foundation connections, the more precise term may be “anchor rod”; configuration and material requirements are defined by the applicable standards and project documents.
 - **Context Note:** Confirm the bolt type, size, embedment and installation requirements from the relevant structural details and specifications; the abbreviation alone does not provide these design parameters.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-003.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-003; ARC-SRC-069.
 
 ### ARC-ABBR-004 — ACC
 
