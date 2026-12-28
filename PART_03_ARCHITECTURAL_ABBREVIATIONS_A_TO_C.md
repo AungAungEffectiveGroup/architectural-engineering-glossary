@@ -23,10 +23,10 @@ The entries below are compiled from actual architectural/construction drawing sc
 - **Full Form:** Air Conditioning
 - **Myanmar Technical Meaning:** လေအေးပေးစနစ်
 - **Discipline / Context:** Architecture; Building Services coordination; architectural/construction drawing notes.
-- **Technical Definition:** A building service or system used to condition indoor air, principally by controlling its temperature and, depending on the system, humidity, cleanliness and circulation.
+- **Technical Definition:** The process of treating air to meet the requirements of a conditioned space by controlling its temperature, humidity, cleanliness and distribution. An air-conditioning system is an assembly of equipment that performs this air treatment.
 - **Context Note:** A/C may refer to the air-conditioning system or equipment in a drawing. Do not confuse it with AC meaning *Alternating Current* in Electrical Engineering or other project-specific meanings.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-003.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-003; ARC-SRC-068.
 
 ### ARC-ABBR-002 — A/E
 
@@ -433,6 +433,7 @@ The following records support the entries in this batch. These are project-docum
 |---|---|---|---|---|
 | ARC-SRC-042 | U.S. Geological Survey (USGS), *Benchmarking Benchmarks*, 11 November 2024. [Reference](https://www.usgs.gov/observatories/yvo/news/benchmarking-benchmarks) | Government surveying/geodetic reference | Benchmark definition and use as a known elevation/position reference. | Supports the technical definition of BM = Bench Mark in surveying and construction setting-out. |
 | ARC-SRC-046 | City of San Diego, *CASO University/805 — Plan Abbreviations & Symbols*, Attachment 7. [PDF](https://www.sandiego.gov/sites/default/files/2026-04/item-2-verizon-caso-university-staff-report-pc-26-011.pdf) | Public project drawing set | CL = Chain Link. | Project-specific abbreviation schedule confirms CL = Chain Link; the technical definition and product characteristics remain subject to a technical-source check. |
+| ARC-SRC-068 | ASHRAE, *ASHRAE Terminology*, entries “air conditioning” and “air-conditioning system”. [Terminology Database](https://terminology.ashrae.org/?searchType=contains&term=air+condition) | Professional technical terminology database maintained by ASHRAE Technical Committee 1.6 | A/C — Air Conditioning (ARC-ABBR-001). | Defines air conditioning as treatment of air to control temperature, humidity, cleanliness and distribution; supports the technical definition and VERIFIED status of this entry. |
 
 ### Verification Status Summary
 
