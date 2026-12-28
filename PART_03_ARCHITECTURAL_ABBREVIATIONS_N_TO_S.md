@@ -1,0 +1,587 @@
+# PART 3 — ARCHITECTURAL ABBREVIATIONS & ACRONYMS
+
+**Project:** ARCHITECTURE & ENGINEERING TERMS AND GLOSSARY  
+**Content Batch:** Architectural Abbreviations — N to S  
+**Batch Version:** 0.1  
+**Editorial Status:** DRAFT — Drawing-schedule usage checked; technical and Myanmar review pending  
+**Entry ID Prefix:** ARC-ABBR
+
+---
+
+## Reader Notice
+
+Architectural drawing abbreviations are project- and context-dependent. Always check the drawing legend, abbreviation schedule, general notes and specifications. Where one abbreviated form has distinct established meanings, separate context-specific entries are provided. An entry appearing in a drawing schedule is evidence of that project's usage, not proof of universal standardisation.
+
+---
+
+## N
+
+### ARC-ABBR-145 — N
+- **Full Form:** North
+- **Myanmar Technical Meaning:** မြောက်ဘက် / မြောက်အရပ်
+- **Discipline / Context:** Architecture; site plans, floor plans and orientation symbols.
+- **Technical Definition:** A directional designation identifying the north direction used to orient a drawing or site.
+- **Context Note:** Use the north arrow and project survey information to distinguish true north, grid north and magnetic north where relevant.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009.
+
+### ARC-ABBR-146 — NIC
+- **Full Form:** Not In Contract
+- **Myanmar Technical Meaning:** သက်ဆိုင်ရာ Contract ၏ လုပ်ငန်းအကျုံးဝင်မှုအတွင်း မပါဝင်သော
+- **Discipline / Context:** Architecture; construction drawings, tender documents and scope demarcation.
+- **Technical Definition:** A designation identifying an item or work that is shown or referenced but is excluded from the scope of the particular construction contract.
+- **Context Note:** NIC does not automatically mean that the item will not be provided; it may be supplied or carried out by another party. Confirm contract scope and responsibility.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009.
+
+### ARC-ABBR-147 — NO
+- **Full Form:** Number
+- **Myanmar Technical Meaning:** နံပါတ် / အမှတ်စဉ်
+- **Discipline / Context:** Architecture; drawing references, schedules, room and detail identification.
+- **Technical Definition:** A notation identifying a numerical designation assigned to an item, location, drawing or sequence.
+- **Context Note:** Preserve the number and its associated identifier exactly as shown in the relevant schedule or drawing.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009.
+
+### ARC-ABBR-148 — NOM
+- **Full Form:** Nominal
+- **Myanmar Technical Meaning:** အမည်ခံအရွယ်အစား / သတ်မှတ်အမည်ခံတန်ဖိုး
+- **Discipline / Context:** Architecture; material dimensions, timber, masonry and product schedules.
+- **Technical Definition:** A stated or designated size used for identification that may differ from the actual measured dimension.
+- **Context Note:** Nominal dimensions must not be assumed to equal actual dimensions. Refer to the relevant product standard and manufacturer data.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-008; ARC-SRC-009; ARC-SRC-010.
+
+### ARC-ABBR-149 — NTS
+- **Full Form:** Not To Scale
+- **Myanmar Technical Meaning:** ပုံတွင် ဖော်ပြထားသော အရွယ်အစားအချိုးအစားအတိုင်း တိကျစွာ မရေးဆွဲထားသော
+- **Discipline / Context:** Architecture; drawings, diagrams and details.
+- **Technical Definition:** A notation indicating that a drawing or illustration is not intended to represent dimensions proportionally at a measurable drawing scale.
+- **Context Note:** Do not take dimensions by scaling an NTS drawing. Use written dimensions or obtain clarification from the responsible designer.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009.
+
+---
+
+## O
+
+### ARC-ABBR-150 — OA
+- **Full Form:** Overall
+- **Myanmar Technical Meaning:** အစိတ်အပိုင်းအားလုံး ပါဝင်သော စုစုပေါင်းအတိုင်းအတာ
+- **Discipline / Context:** Architecture; dimensions, elevations, schedules and setting-out drawings.
+- **Technical Definition:** A dimension or description representing the complete extent of an object or assembly, including its constituent parts.
+- **Context Note:** Confirm the endpoints and components included in the overall dimension.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-009.
+
+### ARC-ABBR-151 — OC
+- **Full Form:** On Centre
+- **Myanmar Technical Meaning:** အလယ်ဗဟိုမျဉ်းမှ အလယ်ဗဟိုမျဉ်းအထိ တိုင်းတာသော အကွာအဝေး
+- **Discipline / Context:** Architecture; framing, stud, joist, fixing and setting-out dimensions.
+- **Technical Definition:** A spacing measurement taken from the centreline of one repeated element to the centreline of the adjacent element.
+- **Context Note:** Confirm the unit and the elements being spaced. OC spacing is not the clear gap between the elements.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009.
+
+### ARC-ABBR-152 — OD
+- **Full Form:** Outside Diameter
+- **Myanmar Technical Meaning:** ပိုက် သို့မဟုတ် အဝိုင်းပုံအစိတ်အပိုင်း၏ အပြင်အချင်း
+- **Discipline / Context:** Architecture; plumbing coordination, pipework and component dimensions.
+- **Technical Definition:** The diameter measured across the outer boundary of a hollow cylindrical component.
+- **Context Note:** Distinguish OD from inside diameter (ID) and nominal pipe size. The nominal size may not equal the actual outside diameter.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009.
+
+### ARC-ABBR-153 — OH
+- **Full Form:** Opposite Hand
+- **Myanmar Technical Meaning:** ဆန့်ကျင်ဘက် လက်ဦးတည်ချက် / ပြောင်းပြန်ဖွင့်သည့် အနေအထား
+- **Discipline / Context:** Architecture; door, window, hardware and handed component schedules.
+- **Technical Definition:** A designation identifying a component manufactured or installed in the opposite handing or orientation to the referenced standard arrangement.
+- **Context Note:** Confirm the project's handing convention and viewing direction. OH may have other meanings in other contexts.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-010.
+
+### ARC-ABBR-154 — OPNG
+- **Full Form:** Opening
+- **Myanmar Technical Meaning:** တံခါး၊ ပြတင်းပေါက် သို့မဟုတ် ဝန်ဆောင်မှုလိုင်းများ ဖြတ်သန်းရန် ချန်ထားသော အပေါက်
+- **Discipline / Context:** Architecture; wall, floor, roof and façade drawings.
+- **Technical Definition:** A void or aperture formed or provided within a building element to accommodate access, glazing, doors, windows or service penetrations.
+- **Context Note:** Confirm whether the dimension refers to a structural opening, rough opening or finished clear opening.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009.
+
+### ARC-ABBR-155 — OPP
+- **Full Form:** Opposite
+- **Myanmar Technical Meaning:** ဆန့်ကျင်ဘက် / တစ်ဖက်ခြမ်း
+- **Discipline / Context:** Architecture; plans, elevations, details and component orientation.
+- **Technical Definition:** A notation indicating the corresponding element, orientation or condition on the opposing side or in the reverse direction.
+- **Context Note:** The reference side must be identifiable from the drawing. OPP is not automatically equivalent to OH (Opposite Hand).
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009.
+
+---
+
+## P
+
+### ARC-ABBR-156 — OSB
+- **Full Form:** Oriented Strand Board
+- **Myanmar Technical Meaning:** သစ်သားမျှင်ပြားများကို ဦးတည်ချက်အလိုက် စီပြီး ကော်ဖြင့် ဖိကပ်ထုတ်လုပ်ထားသော ပြား
+- **Discipline / Context:** Architecture; timber framing, sheathing and panel schedules.
+- **Technical Definition:** An engineered wood panel made by bonding layers of wood strands arranged in specified orientations under heat and pressure.
+- **Context Note:** Structural grade, thickness, exposure classification and installation requirements must follow the product specification and design.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-009.
+
+### ARC-ABBR-157 — PL
+- **Full Form:** Plate
+- **Myanmar Technical Meaning:** ပြားပုံစံ သတ္တုပစ္စည်း / Plate
+- **Discipline / Context:** Architecture; metalwork, structural details and component schedules.
+- **Technical Definition:** A flat, relatively thin material component, commonly metal, used as a plate, connection element or part of an assembly.
+- **Context Note:** PL can also mean Property Line in site drawings. These are separate meanings; confirm the drawing context and do not merge them.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009.
+
+### ARC-ABBR-158 — PL
+- **Full Form:** Property Line
+- **Myanmar Technical Meaning:** မြေကွက်ပိုင်ဆိုင်မှု နယ်နိမိတ်မျဉ်း
+- **Discipline / Context:** Architecture; site plans, surveys and planning drawings.
+- **Technical Definition:** A line representing the legal boundary of a parcel or property as established by the relevant land or survey records.
+- **Context Note:** Property boundaries must be confirmed against the current legal survey and applicable land records; a design drawing is not a substitute for a boundary survey.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008.
+
+### ARC-ABBR-159 — PLAM
+- **Full Form:** Plastic Laminate
+- **Myanmar Technical Meaning:** ပလတ်စတစ်အခြေခံ အလွှာပေါင်းစပ်အလှဆင်ပြား
+- **Discipline / Context:** Architecture; joinery, cabinetry, countertops and interior finish schedules.
+- **Technical Definition:** A decorative laminate sheet made by bonding resin-impregnated layers under heat and pressure, commonly applied to a substrate.
+- **Context Note:** Identify the laminate grade, thickness, finish, substrate and edge treatment from the project specification.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009.
+
+### ARC-ABBR-160 — PLAS
+- **Full Form:** Plaster
+- **Myanmar Technical Meaning:** နံရံ သို့မဟုတ် မျက်နှာကြက် မျက်နှာပြင်ညီညာစေရန် လိမ်းသုတ်အသုံးပြုသော Plaster အလွှာ
+- **Discipline / Context:** Architecture; wall and ceiling finish schedules and construction details.
+- **Technical Definition:** A workable coating material applied to a surface and allowed to set or dry to form a continuous finish layer.
+- **Context Note:** PLAS may be used for plaster in one drawing schedule and plastic in another. Verify the project legend and material specification.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-009.
+
+### ARC-ABBR-161 — PLBG
+- **Full Form:** Plumbing
+- **Myanmar Technical Meaning:** ရေပေးဝေရေး၊ ရေဆင်းစနစ်နှင့် သက်ဆိုင်သော ပိုက်လိုင်းနှင့် ရေသုံးပစ္စည်းလုပ်ငန်း
+- **Discipline / Context:** Architecture; Building Services coordination; plumbing drawings and room layouts.
+- **Technical Definition:** The building-services discipline concerned with water supply, sanitary drainage, venting and associated plumbing fixtures and pipework.
+- **Context Note:** The exact scope may differ by project and jurisdiction. Refer to the plumbing drawings and specifications.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009.
+
+### ARC-ABBR-162 — PLYWD
+- **Full Form:** Plywood
+- **Myanmar Technical Meaning:** သစ်သားလွှာပါးများကို အလွှာတစ်လွှာနှင့်တစ်လွှာ အမျှင်ဦးတည်ချက် ဖြတ်လျက် ကော်ဖြင့် ဖိကပ်ထားသော ပြား
+- **Discipline / Context:** Architecture; joinery, cabinetry, partitions and timber construction.
+- **Technical Definition:** An engineered wood panel made by bonding an odd or specified number of veneer layers with adjacent grain directions generally at right angles.
+- **Context Note:** Grade, thickness, bond classification, moisture resistance and intended use must be specified.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009.
+
+### ARC-ABBR-163 — PNL
+- **Full Form:** Panel
+- **Myanmar Technical Meaning:** ပြားပုံစံဖြင့် ထုတ်လုပ်ထားသော အဆောက်အအုံ သို့မဟုတ် အလှဆင်အစိတ်အပိုင်း
+- **Discipline / Context:** Architecture; wall, ceiling, façade, joinery and finish schedules.
+- **Technical Definition:** A flat or shaped component forming part of a larger assembly, enclosure or surface.
+- **Context Note:** PNL is a generic designation. The panel material, construction, dimensions and performance must be identified separately.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-009.
+
+### ARC-ABBR-164 — PNT
+- **Full Form:** Paint
+- **Myanmar Technical Meaning:** မျက်နှာပြင်ကို အရောင်တင်ရန်နှင့် ကာကွယ်ရန် အသုံးပြုသော ဆေးသုတ်ပစ္စည်း
+- **Discipline / Context:** Architecture; finish schedules, room finish plans and material specifications.
+- **Technical Definition:** A liquid or paste coating applied to a surface that forms a protective and/or decorative film after drying or curing.
+- **Context Note:** Paint system, substrate preparation, primer, number of coats, colour and finish must be defined in the specification.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008.
+
+### ARC-ABBR-165 — PORC
+- **Full Form:** Porcelain
+- **Myanmar Technical Meaning:** အပူချိန်မြင့်မြင့်ဖြင့် ဖုတ်လုပ်ထားသော သိပ်သည်းပြီး ရေစုပ်ယူမှုနည်းသော ကြွေထည်ပစ္စည်း
+- **Discipline / Context:** Architecture; floor, wall and finish schedules.
+- **Technical Definition:** A ceramic material fired at high temperature to produce a dense, hard body; the term is commonly used for porcelain tiles and related products.
+- **Context Note:** Confirm the applicable product classification, water absorption, slip resistance, dimensions and finish from the manufacturer data.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-009.
+
+### ARC-ABBR-166 — PR
+- **Full Form:** Pair
+- **Myanmar Technical Meaning:** အတွဲ / နှစ်ခုပါသော အစု
+- **Discipline / Context:** Architecture; door, window, hardware and fixture schedules.
+- **Technical Definition:** A quantity designation indicating two associated items intended to be used together.
+- **Context Note:** Confirm which components form the pair and whether handing or orientation differs between the two items.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009.
+
+### ARC-ABBR-167 — PREFAB
+- **Full Form:** Prefabricated
+- **Myanmar Technical Meaning:** လုပ်ငန်းခွင်ပြင်ပ သို့မဟုတ် သီးခြားထုတ်လုပ်ရေးနေရာတွင် ကြိုတင်ထုတ်လုပ်ထားသော
+- **Discipline / Context:** Architecture; building components, façade, modular construction and construction details.
+- **Technical Definition:** Describes a component or assembly manufactured or assembled before being transported to the site for installation.
+- **Context Note:** Prefabrication does not by itself define the degree of factory completion, transport limits or site-connection method.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008.
+
+### ARC-ABBR-168 — PSF
+- **Full Form:** Pounds per Square Foot
+- **Myanmar Technical Meaning:** တစ်စတုရန်းပေလျှင် ပေါင် (ဧရိယာတစ်ယူနစ်အပေါ်ရှိ ဝန်အား သို့မဟုတ် ဖိအားကို ဖော်ပြသော ယူနစ်)
+- **Discipline / Context:** Architecture; Structural Engineering coordination; loading notes and material data.
+- **Technical Definition:** An imperial unit expressing force or weight per unit area, commonly used for distributed loads or surface loading.
+- **Context Note:** Confirm whether the value represents a load, pressure or product rating. Do not confuse PSF with PSI (pounds per square inch).
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008.
+
+### ARC-ABBR-169 — PSI
+- **Full Form:** Pounds per Square Inch
+- **Myanmar Technical Meaning:** တစ်စတုရန်းလက်မလျှင် ပေါင် (ဖိအားယူနစ်)
+- **Discipline / Context:** Architecture; material specifications, concrete and product performance data.
+- **Technical Definition:** An imperial unit of pressure equal to one pound-force per square inch.
+- **Context Note:** Identify the parameter being specified, such as pressure or material strength. Use the relevant standard when converting or comparing values.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008.
+
+### ARC-ABBR-170 — PTN
+- **Full Form:** Partition
+- **Myanmar Technical Meaning:** အတွင်းပိုင်းနေရာများကို ခွဲခြားသတ်မှတ်ပေးသော နံရံ သို့မဟုတ် အကာအရံ
+- **Discipline / Context:** Architecture; floor plans, wall types and interior construction details.
+- **Technical Definition:** An internal dividing construction element used to separate spaces; it may be non-loadbearing or, where specifically designed, loadbearing.
+- **Context Note:** Do not assume all partitions are non-structural. Fire, acoustic, moisture and structural requirements depend on the wall type.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008.
+
+### ARC-ABBR-171 — PVC
+- **Full Form:** Polyvinyl Chloride
+- **Myanmar Technical Meaning:** Polyvinyl Chloride ဟုခေါ်သော ပလတ်စတစ်ပေါ်လီမာပစ္စည်း
+- **Discipline / Context:** Architecture; building products, finishes, pipework and component schedules.
+- **Technical Definition:** A thermoplastic polymer used in a range of building products, including pipes, profiles, flooring and cable-related products.
+- **Context Note:** PVC product formulations and performance differ by application. Identify whether the product is rigid, flexible, plasticised or another specified type.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-009.
+
+---
+
+## Q
+
+### ARC-ABBR-172 — QT
+- **Full Form:** Quarry Tile
+- **Myanmar Technical Meaning:** သဘာဝရွှံ့စေးအခြေခံပစ္စည်းကို ဖိပုံသွင်း၍ ဖုတ်လုပ်ထားသော ကြမ်းခင်းကြွေပြား
+- **Discipline / Context:** Architecture; floor finish schedules and wet-area details.
+- **Technical Definition:** An unglazed or generally through-body ceramic tile manufactured from natural clay or shale and fired to form a durable flooring product.
+- **Context Note:** Slip resistance, absorption, thickness and suitability for the intended environment must be confirmed from the product data.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008.
+
+### ARC-ABBR-173 — QTY
+- **Full Form:** Quantity
+- **Myanmar Technical Meaning:** အရေအတွက် / ပမာဏ
+- **Discipline / Context:** Architecture; schedules, bills of quantities and material take-offs.
+- **Technical Definition:** A numerical amount or count of items, materials or work units.
+- **Context Note:** The unit of measurement must be stated or understood from the schedule; quantity alone does not define whether the value is a count, length, area or volume.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-008; ARC-SRC-009.
+
+---
+
+## R
+
+### ARC-ABBR-174 — R
+- **Full Form:** Radius
+- **Myanmar Technical Meaning:** စက်ဝိုင်း သို့မဟုတ် ကွေးညွတ်မျဉ်း၏ ဗဟိုမှ အနားသို့ တိုင်းတာသော အချင်းဝက်
+- **Discipline / Context:** Architecture; curved walls, openings, ramps, landscape and setting-out dimensions.
+- **Technical Definition:** The distance from the centre of a circle or circular arc to its circumference or curve.
+- **Context Note:** Confirm the unit and centre point from the dimension or setting-out information. R may also mean Riser in stair details; these are separate meanings.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008.
+
+### ARC-ABBR-175 — R
+- **Full Form:** Riser
+- **Myanmar Technical Meaning:** လှေကားတစ်ဆင့်၏ အပေါ်ခြေနင်းနှစ်ခုကြားရှိ ဒေါင်လိုက်အမြင့်
+- **Discipline / Context:** Architecture; stair plans, sections and stair schedules.
+- **Technical Definition:** The vertical portion or vertical height between successive stair treads.
+- **Context Note:** Stair riser height and uniformity are regulated by applicable building codes. Do not confuse R in a stair detail with Radius.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009.
+
+### ARC-ABBR-176 — RA
+- **Full Form:** Return Air
+- **Myanmar Technical Meaning:** အခန်းအတွင်းမှ HVAC စနစ်သို့ ပြန်လည်စုပ်ယူပို့ဆောင်သော လေ
+- **Discipline / Context:** Architecture; Mechanical / HVAC coordination; reflected ceiling and services drawings.
+- **Technical Definition:** Air drawn from a conditioned space and conveyed back to an air-handling or conditioning system for recirculation or treatment.
+- **Context Note:** Return-air paths, transfer openings, grilles and fire/smoke requirements must be coordinated with mechanical and life-safety design.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-008; ARC-SRC-009.
+
+### ARC-ABBR-177 — RCP
+- **Full Form:** Reflected Ceiling Plan
+- **Myanmar Technical Meaning:** မျက်နှာကြက်အောက်ဘက်မှ မြင်ရသည့် အစီအစဉ်အဖြစ် မီးအလင်း၊ မျက်နှာကြက်နှင့် အခြားတပ်ဆင်ပစ္စည်းများကို ဖော်ပြသော Plan Drawing
+- **Discipline / Context:** Architecture; interior design; ceiling and building-services coordination.
+- **Technical Definition:** A drawing that represents the ceiling layout as if reflected onto a horizontal plane, showing ceiling features and typically coordinated fixtures and services.
+- **Context Note:** The exact information shown varies by project. Coordinate lighting, diffusers, detectors, access panels and ceiling features with the relevant disciplines.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-010; ARC-SRC-011.
+
+### ARC-ABBR-178 — RD
+- **Full Form:** Roof Drain
+- **Myanmar Technical Meaning:** အမိုးမျက်နှာပြင်ပေါ်ရှိ မိုးရေကို စုဆောင်း၍ ရေထုတ်စနစ်သို့ ပို့ပေးသော ရေထွက်ပေါက်
+- **Discipline / Context:** Architecture; roof plans, drainage and plumbing coordination.
+- **Technical Definition:** A drainage inlet installed at a roof or roof-deck low point to collect rainwater and convey it to a rainwater drainage system.
+- **Context Note:** Drain capacity, outlet arrangement, overflow provision and waterproofing interface must be coordinated with the drainage design.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009.
+
+### ARC-ABBR-179 — REINF
+- **Full Form:** Reinforce / Reinforced / Reinforcement
+- **Myanmar Technical Meaning:** အားဖြည့်ခြင်း / အားဖြည့်ထားသော / အားဖြည့်ပစ္စည်း
+- **Discipline / Context:** Architecture; concrete, masonry and structural construction notes.
+- **Technical Definition:** A notation referring to the provision or presence of additional material, commonly steel reinforcement, to improve the strength or performance of a construction element.
+- **Context Note:** The exact grammatical form and reinforcement detail must be read from the drawing note. Bar size, spacing, grade and placement require structural documentation.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009.
+
+### ARC-ABBR-180 — REQD
+- **Full Form:** Required
+- **Myanmar Technical Meaning:** လိုအပ်သော / မဖြစ်မနေ ဆောင်ရွက်ရမည့်
+- **Discipline / Context:** Architecture; specifications, drawing notes and schedules.
+- **Technical Definition:** A notation indicating that a stated item, condition or action is mandatory within the specified context.
+- **Context Note:** Identify the requirement source, responsible party and applicable specification or contract clause where relevant.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009.
+
+### ARC-ABBR-181 — REV
+- **Full Form:** Revision
+- **Myanmar Technical Meaning:** ပြင်ဆင်ချက် / စာရွက်စာတမ်း သို့မဟုတ် Drawing ကို ပြန်လည်ပြင်ဆင်ထားသော အကြိမ်
+- **Discipline / Context:** Architecture; drawing title blocks, document control and revision registers.
+- **Technical Definition:** An identified issue or change made to a drawing or document after an earlier version.
+- **Context Note:** Check the revision number, date, description and issue status. Do not rely on an outdated drawing revision for construction.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009.
+
+### ARC-ABBR-182 — RH
+- **Full Form:** Right Hand
+- **Myanmar Technical Meaning:** ညာဘက်ဖွင့် / ညာဘက်ဦးတည်သည့်
+- **Discipline / Context:** Architecture; door, window, hardware and handed component schedules.
+- **Technical Definition:** A designation identifying the right-hand orientation or operation of a handed component, such as a door.
+- **Context Note:** Door handing conventions can vary by standard and viewing side. Follow the project's door-handing convention and hardware schedule.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-010.
+
+### ARC-ABBR-183 — RM
+- **Full Form:** Room
+- **Myanmar Technical Meaning:** အခန်း
+- **Discipline / Context:** Architecture; floor plans, room names and room finish schedules.
+- **Technical Definition:** An enclosed or designated internal space within a building intended for a particular use or function.
+- **Context Note:** Room numbers, names, areas and uses should be cross-checked against the room schedule.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009.
+
+### ARC-ABBR-184 — RO
+- **Full Form:** Rough Opening
+- **Myanmar Technical Meaning:** တံခါး၊ ပြတင်းပေါက် သို့မဟုတ် Frame မတပ်ဆင်မီ နံရံ သို့မဟုတ် ဖွဲ့စည်းပုံတွင် ချန်ထားသော အကြမ်းအပေါက်
+- **Discipline / Context:** Architecture; door, window, framing and installation details.
+- **Technical Definition:** The framed or formed opening provided to receive a door, window or other installed unit before the frame and finishing works are completed.
+- **Context Note:** Rough-opening dimensions are not necessarily equal to the frame or finished clear-opening dimensions. Follow the manufacturer's installation requirements.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009.
+
+---
+
+## S
+
+### ARC-ABBR-185 — S
+- **Full Form:** South
+- **Myanmar Technical Meaning:** တောင်ဘက် / တောင်အရပ်
+- **Discipline / Context:** Architecture; site plans, floor plans and orientation symbols.
+- **Technical Definition:** A directional designation identifying the south direction used to orient a drawing or site.
+- **Context Note:** Read with the north arrow and project survey information.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009.
+
+### ARC-ABBR-186 — SA
+- **Full Form:** Supply Air
+- **Myanmar Technical Meaning:** HVAC စနစ်မှ အခန်းအတွင်းသို့ ပို့လွှတ်ပေးသော လေ
+- **Discipline / Context:** Architecture; Mechanical / HVAC coordination; reflected ceiling and services drawings.
+- **Technical Definition:** Conditioned or treated air delivered from an air-handling or ventilation system into a space.
+- **Context Note:** Supply-air flow rate, temperature, diffuser location and system balancing are defined by mechanical design documents.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-008; ARC-SRC-009.
+
+### ARC-ABBR-187 — SC
+- **Full Form:** Solid Core
+- **Myanmar Technical Meaning:** အတွင်းပိုင်းတွင် အခေါင်းမဟုတ်ဘဲ အပြည့်ဖြည့်ထားသော Core ပါရှိသည့် တံခါး
+- **Discipline / Context:** Architecture; door and joinery schedules.
+- **Technical Definition:** Describes a door leaf constructed with a solid or substantially filled core rather than a hollow-core construction.
+- **Context Note:** Core composition and performance vary. Confirm fire, acoustic, security and weight requirements from the door specification.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-008; ARC-SRC-009.
+
+### ARC-ABBR-188 — SCHED
+- **Full Form:** Schedule
+- **Myanmar Technical Meaning:** သတ်မှတ်ချက်များနှင့် အချက်အလက်များကို စုစည်းဖော်ပြထားသော စာရင်းဇယား
+- **Discipline / Context:** Architecture; door, window, room, finish and equipment documentation.
+- **Technical Definition:** A structured tabular document listing related items and their associated identifiers, dimensions, materials, types or requirements.
+- **Context Note:** Always check the schedule reference and revision against the corresponding drawings.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009.
+
+### ARC-ABBR-189 — SD
+- **Full Form:** Smoke Detector
+- **Myanmar Technical Meaning:** မီးခိုးရှိမှုကို သိရှိ၍ Fire Alarm စနစ်သို့ အချက်ပြပေးသော ကိရိယာ
+- **Discipline / Context:** Architecture; fire protection coordination; reflected ceiling and life-safety drawings.
+- **Technical Definition:** A fire-detection device that senses smoke particles or associated smoke characteristics and initiates an alarm signal or system response.
+- **Context Note:** SD may also mean Storm Drain in site or civil drawings. These are distinct meanings and must be interpreted by discipline and location.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-008; ARC-SRC-009.
+
+### ARC-ABBR-190 — SD
+- **Full Form:** Storm Drain
+- **Myanmar Technical Meaning:** မိုးရေစီးဆင်းမှုကို စုဆောင်းထုတ်လွှတ်ပေးသော ရေမြောင်းစနစ်
+- **Discipline / Context:** Architecture; site, civil and drainage drawings.
+- **Technical Definition:** A drainage system or conveyance intended to collect and transport stormwater runoff from roofs, paved areas or land surfaces.
+- **Context Note:** SD may also mean Smoke Detector on building life-safety drawings. Confirm the drawing discipline and connected system before interpreting.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-008; ARC-SRC-009.
+
+### ARC-ABBR-191 — SECT
+- **Full Form:** Section
+- **Myanmar Technical Meaning:** အဆောက်အအုံ သို့မဟုတ် အစိတ်အပိုင်းကို ဖြတ်တောက်ကြည့်ရှုထားသော ပုံ
+- **Discipline / Context:** Architecture; drawing references, building sections and construction details.
+- **Technical Definition:** A drawing view showing the internal arrangement of an object or building as if it were cut through along a defined plane.
+- **Context Note:** Read the section marker, cutting-plane direction and reference drawing number to locate the corresponding view.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008.
+
+### ARC-ABBR-192 — SHT
+- **Full Form:** Sheet
+- **Myanmar Technical Meaning:** Drawing စာရွက် / စာရွက်အမှတ်
+- **Discipline / Context:** Architecture; drawing registers, sheet references and document control.
+- **Technical Definition:** An individual drawing or document sheet within a coordinated drawing set.
+- **Context Note:** Use the complete sheet number and revision when referencing a drawing.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-010.
+
+### ARC-ABBR-193 — SIM
+- **Full Form:** Similar
+- **Myanmar Technical Meaning:** ဆင်တူသော / အလားတူ
+- **Discipline / Context:** Architecture; construction details, plans and drawing notes.
+- **Technical Definition:** A notation indicating that the referenced condition or detail is similar to another illustrated condition, subject to any stated differences.
+- **Context Note:** Similar does not mean identical in every dimension or condition. Check the referenced detail and project-specific differences.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009.
+
+### ARC-ABBR-194 — SPEC
+- **Full Form:** Specification
+- **Myanmar Technical Meaning:** ပစ္စည်း၊ လုပ်ငန်းနှင့် တပ်ဆင်မှုအတွက် လိုအပ်ချက်များကို အသေးစိတ်သတ်မှတ်ထားသော စာတမ်း
+- **Discipline / Context:** Architecture; contract documents, technical specifications and drawing notes.
+- **Technical Definition:** A document or written requirement defining materials, products, workmanship, performance and execution criteria for a project.
+- **Context Note:** Confirm the specification section, revision and contractual status. A drawing note may refer to a particular specification section.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009.
+
+### ARC-ABBR-195 — SQ
+- **Full Form:** Square
+- **Myanmar Technical Meaning:** စတုရန်းပုံ / ဧရိယာ သို့မဟုတ် ပုံသဏ္ဌာန်ကို ဖော်ပြသော Square
+- **Discipline / Context:** Architecture; dimensions, geometric descriptions and quantity schedules.
+- **Technical Definition:** A term indicating a square shape or, when used with a unit, a measure of area such as square foot.
+- **Context Note:** SQ alone does not identify the area unit. Distinguish SQ FT, SQ M and other specified units.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009.
+
+### ARC-ABBR-196 — SS
+- **Full Form:** Stainless Steel
+- **Myanmar Technical Meaning:** သံချေးတက်မှုကို ခံနိုင်ရည်ရှိစေရန် Chromium ပါဝင်သော သံမဏိအမျိုးအစား
+- **Discipline / Context:** Architecture; hardware, fixtures, metalwork and finish schedules.
+- **Technical Definition:** A group of corrosion-resistant steels containing chromium as a principal alloying element, with properties depending on grade and composition.
+- **Context Note:** SS does not identify the grade. Specify the required grade, finish and corrosion-resistance requirements for the environment.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009.
+
+### ARC-ABBR-197 — STD
+- **Full Form:** Standard
+- **Myanmar Technical Meaning:** စံသတ်မှတ်ချက် / စံနှုန်းနှင့် ကိုက်ညီသော
+- **Discipline / Context:** Architecture; specifications, schedules and construction notes.
+- **Technical Definition:** A designation referring to an established specification, requirement or accepted standard condition.
+- **Context Note:** STD alone does not identify which standard applies. The standard number, issuing body and edition must be stated where technical compliance is intended.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009.
+
+### ARC-ABBR-198 — STL
+- **Full Form:** Steel
+- **Myanmar Technical Meaning:** သံမဏိ
+- **Discipline / Context:** Architecture; structural, metalwork, door and material schedules.
+- **Technical Definition:** An iron-based alloy containing carbon and potentially other alloying elements, used in building components and structural applications.
+- **Context Note:** STL does not identify the steel grade, strength, coating or finish. Refer to the structural drawings and material specification.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009.
+
+### ARC-ABBR-199 — STOR
+- **Full Form:** Storage
+- **Myanmar Technical Meaning:** ပစ္စည်းများကို သိမ်းဆည်းထားရန် သတ်မှတ်ထားသော အခန်း သို့မဟုတ် နေရာ
+- **Discipline / Context:** Architecture; room names, floor plans and room schedules.
+- **Technical Definition:** A designated room or area intended for the storage of materials, equipment or other items.
+- **Context Note:** Storage requirements may affect ventilation, fire protection, access and loading depending on the stored contents.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009.
+
+### ARC-ABBR-200 — STRUCT
+- **Full Form:** Structural / Structure
+- **Myanmar Technical Meaning:** ဖွဲ့စည်းပုံဆိုင်ရာ / အဆောက်အအုံ၏ ဝန်အားခံဖွဲ့စည်းပုံ
+- **Discipline / Context:** Architecture; Structural Engineering coordination; drawing discipline and document references.
+- **Technical Definition:** A designation identifying structural design information or the load-resisting framework of a building or other constructed facility.
+- **Context Note:** STRUCT may refer to the discipline, the structural system or a structural drawing set. Interpret from the title or note.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009.
+
+### ARC-ABBR-201 — SUSP
+- **Full Form:** Suspended / Suspension
+- **Myanmar Technical Meaning:** အပေါ်ဖွဲ့စည်းပုံမှ ချိတ်ဆွဲထောက်ပံ့ထားသော / ချိတ်ဆွဲတပ်ဆင်မှု
+- **Discipline / Context:** Architecture; suspended ceilings, services and interior construction details.
+- **Technical Definition:** Describes a component or assembly supported from an overhead structure by hangers, rods, wires or another suspension system.
+- **Context Note:** Confirm the suspended item and its support arrangement. Ceiling suspension requirements must be coordinated with structural and services design.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009.
+
+### ARC-ABBR-202 — SYS
+- **Full Form:** System
+- **Myanmar Technical Meaning:** သီးခြားအစိတ်အပိုင်းများ အပြန်အလှန် ဆက်စပ်လုပ်ဆောင်သော စနစ်
+- **Discipline / Context:** Architecture; specifications, building systems and drawing notes.
+- **Technical Definition:** A group of related components arranged to perform a defined function as an integrated whole.
+- **Context Note:** SYS is a generic designation. Identify the particular system from the surrounding description or specification.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008.
+
+---
+
+## Internal Research and Verification Register
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-007 | Reading Terminal Market, *Architectural General Notes, Symbols, Legends & Abbreviations*, issued drawing set (2023). [PDF](https://readingterminalmarket.org/wp-content/uploads/2023/02/2023-0227-Final-Drawings_resized2.pdf) | Architectural project drawing set | N–S abbreviated forms and expansions. | Supports recorded usage in the project's drawing schedule; not a universal standard. |
+| ARC-SRC-008 | City of Puyallup, *Drawing Symbols*, permit drawing document. [PDF](https://permits.puyallupwa.gov/Portal/Permit/GetFile?docId=196678) | Municipal permit drawing set | N–S abbreviated forms and expansions, including context-specific alternatives. | Supports recorded usage in the submitted drawing set; confirm project context. |
+| ARC-SRC-009 | City of Dublin, Ohio, *Combined Drawings*, architectural drawing abbreviation schedule. [PDF](https://dublinohiousa.gov/dev/dev/wp-content/uploads/2020/12/Combined-Drawings-2.pdf) | Public-sector project drawing set | N–S abbreviated forms and expansions. | Supports recorded usage in a project drawing schedule; not a universal standard. |
+| ARC-SRC-010 | New York State Department of Public Service, *General Architectural Notes*, design drawing document. [Document](https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=f0e7708a-0000-c345-966d-2c71bc29d01c&DocTitle=EX_05_Design_Drawings_14_App_5-A_A000_Rev_1) | Public-sector design drawing document | Selected N–S entries and alternative meanings. | Supports recorded usage in a project drawing document; interpretation remains context-dependent. |
+| ARC-SRC-011 | Archtoolbox, *Architectural Abbreviations*. [Reference](https://www.archtoolbox.com/architectural-abbreviations/) | Recognised architectural reference resource | RCP and selected architectural abbreviations. | Secondary reference; used as corroboration, not as a substitute for project-specific drawing information. |
+
+### Verification Status Summary
+
+- **VERIFIED:** Appropriate reliable technical sources have been checked and the content is approved for inclusion as verified information.
+- **PARTIALLY VERIFIED:** The abbreviated form and/or expansion is evidenced in drawing schedules, but the technical interpretation, product-specific meaning or contextual application requires further review.
+- **UNVERIFIED:** Evidence is insufficient. The information must not be presented as verified content.
+
+No entry in this batch is promoted to VERIFIED solely because its expansion appears in a drawing schedule. Technical definitions are explanatory editorial drafts and require final technical-source validation before publication.
+
+### Translation Review Status
+
+All Myanmar Technical Meanings and definitions in this batch are AI-prepared drafts. **Final Myanmar translation review and approval remain the responsibility of the Project Owner / designated Translation Reviewer.** No Myanmar translation in this file is marked as finally approved.
+
+---
+
+**End of Content Batch — Architectural Abbreviations N to S**
