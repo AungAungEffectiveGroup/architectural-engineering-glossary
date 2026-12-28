@@ -114,11 +114,11 @@ The entries below are compiled from architectural drawing schedules and recognis
 ### ARC-ABBR-084 — GWB
 - **Full Form:** Gypsum Wallboard
 - **Myanmar Technical Meaning:** Gypsum ဖြင့် ပြုလုပ်ထားသော နံရံနှင့် မျက်နှာကြက်အတွက် အသုံးပြုသည့် ပြား
-- **Discipline / Context:** Architecture; partitions, ceilings and internal lining systems.
-- **Technical Definition:** A factory-manufactured panel consisting primarily of a gypsum core enclosed in paper or another facing material, used for wall and ceiling lining.
-- **Context Note:** Board type, thickness, edge profile, moisture resistance and fire performance vary. Follow the wall or ceiling type and product specification.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006; ARC-SRC-032; ARC-SRC-027.
+- **Discipline / Context:** Architecture; internal partitions, ceilings, wall linings and dry-construction systems.
+- **Technical Definition:** A factory-manufactured sheet panel consisting primarily of a gypsum core enclosed by paper or another facing material. Gypsum wallboard is fixed to framing or another suitable substrate to form interior wall and ceiling linings and may be used in partition and other building assemblies.
+- **Context Note:** GWB is commonly referred to as gypsum board, drywall or plasterboard, although product terminology varies by market. Board type, core formulation, facing, thickness, width, length, edge profile, fire-resistance classification, moisture resistance, impact resistance and acoustic performance vary by product. Specify the board type and installation system, including framing, fasteners, joint treatment and required assembly performance. Do not assume that ordinary gypsum wallboard provides a fire-rated or moisture-resistant assembly by itself.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006; ARC-SRC-032; ARC-SRC-027; ARC-SRC-226; ARC-SRC-227.
 
 ### ARC-ABBR-085 — GYP
 - **Full Form:** Gypsum
@@ -849,6 +849,13 @@ The entries below are compiled from architectural drawing schedules and recognis
 | ARC-SRC-223 | Los Angeles County Department of Public Works, *Grading Guidelines*, Definitions, “Grade”, “Grade, Existing”, “Grade, Finished” and “Grading”. [Official county guidance](https://ladpw.org/bsd/lib/publications/General%20Information/Grading%20Guidelines.pdf) | Government grading and site-development guidance | GR — Grade / Grading (ARC-ABBR-083). | Defines grade as the vertical location of the ground surface; distinguishes existing grade and finished grade; defines grading as excavation or fill or a combination of both. |
 | ARC-SRC-224 | City of Richmond, California, *Stormwater Management and Low Impact Development Manual*, Appendix, Definitions. [Official municipal document](https://www.ci.richmond.ca.us/DocumentCenter/View/43109/Appendices-to-2017-SSMP) | Municipal site-development and stormwater guidance | GR — Grade / Grading (ARC-ABBR-083). | Defines grade as the vertical location of the ground surface and distinguishes existing/natural grade, rough grade and finished grade; supports the stage-based distinctions in the context note. |
 | ARC-SRC-225 | El Dorado County, California, *Grading Design Manual*, Section 2, Definitions, “Existing Grade”, “Finished Grade” and “Grade”. [Official county manual](https://www.eldoradocounty.ca.gov/files/assets/county/v/1/documents/services/roads-amp-transportation/dism-vol-iii-reso-047-2007.pdf) | Government civil engineering and grading manual | GR — Grade / Grading (ARC-ABBR-083). | Defines existing grade as the ground-surface elevation before excavation or filling, finished grade as the approved final ground topography, and grade as the vertical location of the ground surface; supports the technical definition and context note. |
+
+### Additional Technical Reference Sources
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-226 | ASTM International, *ASTM C1396/C1396M-24 — Standard Specification for Gypsum Board*, 2024. [Official ASTM standard page](https://store.astm.org/c1396_c1396m-24.html) | Consensus building-material product standard | GWB — Gypsum Wallboard (ARC-ABBR-084). | Specifies gypsum board products for walls, ceilings, partitions and related building applications, including different board types and performance characteristics; supports the product definition and specification context. |
+| ARC-SRC-227 | ASTM International, *ASTM C840-23 — Standard Specification for Application and Finishing of Gypsum Board*, 2023. [Official ASTM standard page](https://store.astm.org/c0840-23.html) | Consensus installation standard | GWB — Gypsum Wallboard (ARC-ABBR-084). | Establishes requirements for application and finishing of gypsum board, including framing support, fasteners, joint treatment and finishing; supports the installation-system context. |
 
 ### Verification Status Summary
 
