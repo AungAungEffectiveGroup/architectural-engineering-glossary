@@ -446,10 +446,10 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Full Form:** Smoke Detector
 - **Myanmar Technical Meaning:** မီးခိုးရှိမှုကို သိရှိ၍ Fire Alarm စနစ်သို့ အချက်ပြပေးသော ကိရိယာ
 - **Discipline / Context:** Architecture; fire protection coordination; reflected ceiling and life-safety drawings.
-- **Technical Definition:** A fire-detection device that senses smoke particles or associated smoke characteristics and initiates an alarm signal or system response.
-- **Context Note:** SD may also mean Storm Drain in site or civil drawings. These are distinct meanings and must be interpreted by discipline and location.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-008; ARC-SRC-009; ARC-SRC-036.
+- **Technical Definition:** A fire-detection initiating device that detects visible or invisible particles of combustion and provides a signal to a compatible fire alarm control unit or other designated control equipment. Depending on the detector type and system design, the signal may initiate an alarm, supervisory or control response.
+- **Context Note:** A smoke detector is not necessarily a self-contained smoke alarm: a system smoke detector is generally connected to a fire alarm control unit, whereas a smoke alarm incorporates the detector, control equipment and audible alarm in one unit and is not connected to a fire alarm system. Confirm detector type (spot, beam, duct, aspirating, etc.), listing, location, spacing and system interface against the fire-alarm design and applicable code. SD may also mean Storm Drain in site or civil drawings; these are distinct meanings and must be interpreted by discipline and location.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-008; ARC-SRC-009; ARC-SRC-036; ARC-SRC-138; ARC-SRC-139; ARC-SRC-140.
 
 ### ARC-ABBR-190 — SD
 - **Full Form:** Storm Drain
@@ -702,6 +702,10 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 
 | ARC-SRC-136 | National Aeronautics and Space Administration (NASA), *KSC-GP-435, Volume II, Revision C — Engineering Drawing Standards Manual*, Section 6.3.7, “Schedules”. [Official NASA standards PDF](https://standards.nasa.gov/sites/default/files/standards/KSC/C/0/gp-435_vol_ii_rev_c.pdf) | Government engineering drawing standard | SCHED — Schedule (ARC-ABBR-188). | Requires detailed descriptions of doors, windows and room finishes to be listed in tabular form for identification and material takeoff, and specifies the information contained in a door schedule; supports the technical definition and drawing-coordination role.
 | ARC-SRC-137 | Construction Specifications Institute (CSI) / National Institute of Building Sciences (NIBS), *United States National CAD Standard, Version 3.1*, Uniform Drawing System, Sheet Type 6, “Schedules and Diagrams”. [NCS reference PDF](https://www.slcl.ca/arch123/US%20National%20CAD%20Standards.pdf) | National construction-documentation standard | SCHED — Schedule (ARC-ABBR-188). | Defines schedules as a consistent format for representing a related group of items, keyed to drawings and arranged in tabular form; distinguishes schedules from graphic diagrams and supports the entry's format and coordination context. |
+
+| ARC-SRC-138 | National Fire Protection Association (NFPA), *NFPA 72:2025 — National Fire Alarm and Signaling Code*, Clause 3.3.79.23, “Smoke Detector”. [Standard text](https://law.resource.org/pub/us/cfr/ibr/inc/nfpa/nfpa.72.2025.pdf) | National fire-alarm and signaling code | SD — Smoke Detector (ARC-ABBR-189). | Defines a smoke detector as a device that detects visible or invisible particles of combustion; directly supports the technical definition.
+| ARC-SRC-139 | UL Standards & Engagement, *UL 268, Edition 8 — Smoke Detectors for Fire Alarm Systems*, Scope, Clauses 1.1–1.3. [Official UL standard page](https://www.shopulstandards.com/ProductDetail.aspx?productId=UL268_8_X_20250428) | Fire-alarm detector product safety standard | SD — Smoke Detector (ARC-ABBR-189). | Specifies requirements for smoke detectors and accessories and describes detectors as electrical assemblies with a smoke particulate sensor and provision for power and signaling connections to a compatible control unit; supports the system-connected detector context.
+| ARC-SRC-140 | New York City Fire Department (FDNY), *Certificate of Fitness Study Material — Smoke Detectors*, Definitions, “Smoke Alarm” and “Smoke Detector”. [Official FDNY study material](https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf) | Fire-safety authority training reference | SD — Smoke Detector (ARC-ABBR-189). | Distinguishes a smoke alarm, which incorporates detection and audible alarm functions and is not connected to a fire alarm system, from a smoke detector connected to a fire alarm system; directly supports the context note. |
 
 ### Verification Status Summary
 
