@@ -166,11 +166,11 @@ The entries below are compiled from architectural drawing schedules and recognis
 ### ARC-ABBR-088 — HC
 - **Full Form:** Hollow Core
 - **Myanmar Technical Meaning:** အတွင်းပိုင်းတွင် အပေါက်လွတ်များ ပါဝင်သော
-- **Discipline / Context:** Architecture; doors, precast units and construction schedules.
-- **Technical Definition:** Describes a component manufactured with one or more internal voids, commonly used to reduce weight or material while retaining the required form and performance.
-- **Context Note:** In architectural schedules HC often identifies a hollow-core door; in structural documentation it may refer to a hollow-core precast slab. Confirm the component.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-032; ARC-SRC-027.
+- **Discipline / Context:** Architecture; door schedules, precast concrete floor systems and construction details.
+- **Technical Definition:** Describes a product or structural component manufactured with one or more internal voids within its core. In a hollow-core door, the internal construction commonly uses a lightweight cellular or honeycomb core between the door facings, supported by perimeter framing and local blocking. In a hollow-core precast slab, the concrete section contains continuous longitudinal voids formed during manufacture, with the remaining concrete webs transferring structural loads.
+- **Context Note:** HC identifies a type of internal construction, not a universal product or performance class. Confirm whether the abbreviation refers to a door leaf, a precast concrete slab or another hollow-core component. Hollow-core doors and hollow-core slabs have entirely different materials, structural functions, design criteria and installation requirements; do not apply the performance characteristics of one to the other.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-032; ARC-SRC-027; ARC-SRC-236; ARC-SRC-237; ARC-SRC-238.
 
 ### ARC-ABBR-089 — HDWR
 - **Full Form:** Hardware
@@ -872,6 +872,14 @@ The entries below are compiled from architectural drawing schedules and recognis
 | ARC-SRC-233 | ASME, *ASME A112.18.1/CSA B125.1-2024 — Plumbing Supply Fittings*, Scope and hose-bibb provisions. [Official ASME standard page](https://www.asme.org/codes-standards/find-codes-standards/a112-18-1-csa-b125-1-plumbing-supply-fittings) | Plumbing supply fitting standard | HB — Hose Bibb (ARC-ABBR-087). | Covers plumbing supply fittings, including hose-bibb/sediment-faucet types, and specifies their material, connections and performance; supports the fitting and water-supply outlet definition. |
 | ARC-SRC-234 | American Society of Sanitary Engineering (ASSE), *ASSE/ANSI 1011-2023 — Performance Requirements for Hose Connection Vacuum Breakers*. [Official ASSE standard listing](https://asse-plumbing.org/standards/product-standards/) | Plumbing backflow-prevention standard | HB — Hose Bibb (ARC-ABBR-087). | Specifies hose-connection vacuum breakers designed for installation downstream of hose bibbs, hydrants or faucets fitted with hose threads; supports the hose-threaded outlet and backflow-protection context. |
 | ARC-SRC-235 | University of Maryland, Facilities Management, *On-Call General Contractor Specifications — Division 22: Plumbing Piping*, Section 22 11 19, Clause 2.7, “Hose Bibbs”, April 2023. [University construction specification](https://facilities.umd.edu/info-resources/call-general-contractor-specs/division-22-plumbing-piping) | Institutional construction specification | HB — Hose Bibb (ARC-ABBR-087). | Specifies hose bibbs with garden-hose-thread outlets, valve body, inlet connections, pressure rating, operating key and optional/required vacuum breaker; supports the technical and installation context. |
+
+### Additional Technical Reference Sources
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-236 | Building and Construction Authority (BCA), Singapore, *Good Industry Practices — Honeycomb Timber Door and Integrated Architrave Frame*, Section 10.1, “Background”. [Official BCA technical guidance](https://www1.bca.gov.sg/docs/default-source/docs-corp-buildsg/quality/design2ch7-combined.pdf) | Singapore government construction quality guidance | HC — Hollow Core (ARC-ABBR-088). | Describes a hollow-core door as a framed door containing a paper honeycomb core between its face skins, with perimeter and lock-block support; supports the door construction definition. |
+| ARC-SRC-237 | British Woodworking Federation (BWF), *Guide No. 14 — Timber Door Cores: Definitions*, Section 2, “Hollow Core”. [Industry technical guide](https://www.bwf.org.uk/wp-content/uploads/assets/14%20door%20cores.pdf) | Timber door industry technical guidance | HC — Hollow Core (ARC-ABBR-088). | Defines a hollow-core door core as mainly visible voids supported by a cellular or multicell structure, with perimeter support and lock blocks; supports the hollow-core door description. |
+| ARC-SRC-238 | British Standards Institution (BSI), *BS EN 1168:2005+A3:2011 — Precast Concrete Products: Hollow Core Slabs*, Clause 3.1.1, “Hollow Core Slab”. [Official BSI standard page](https://knowledge.bsigroup.com/products/precast-concrete-products-hollow-core-slabs) | European precast concrete product standard | HC — Hollow Core (ARC-ABBR-088). | Defines a hollow-core slab as a monolithic prestressed or reinforced element with upper and lower flanges connected by webs, forming continuous longitudinal voids; supports the structural slab description. |
 
 ### Verification Status Summary
 
