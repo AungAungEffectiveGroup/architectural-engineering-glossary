@@ -115,8 +115,8 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Discipline / Context:** Architecture; elevations, sections, setting-out and construction details.
 - **Technical Definition:** A positional notation identifying the upper surface or elevation of the element named after the abbreviation.
 - **Context Note:** Examples include T/O wall and T/O slab. The element and project datum must be clear.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-013; ARC-SRC-014.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-013; ARC-SRC-014; ARC-SRC-030.
 
 ### ARC-ABBR-211 — TOS
 - **Full Form:** Top of Steel
@@ -430,6 +430,12 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 | Source ID | Reference | Source Type | Relevant Use | Verification Note |
 |---|---|---|---|---|
 | ARC-SRC-029 | Arizona Water Company, *Stanfield Wells No. 1 and No. 3 Arsenic and Nitrate Treatment Improvements*, Sheet G-003, Standard Abbreviations, 90% Submittal, 9 March 2026. [Drawing Set](https://www.azwater.com/news/docs/3-7386_Stanfield_NRF-ARF/3-7386_ST_ARF_NRF_Drawings.pdf) | Utility-owner project drawing set prepared by civil, structural and electrical engineering consultants | TBD, TEMP, THRU, UON, WF, WH, XFMR, YD and ZN. | Confirms the listed abbreviations in the project's standard abbreviation schedule. The schedule is project reference material and does not establish universal usage. |
+
+### Additional Technical Reference Source
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-030 | City of Surrey / WSP, *Chuck Bailey Recreation Centre Expansion – Phase 1*, Structural Drawing Abbreviations, drawing set. [Structural Drawings](https://www.surrey.ca/sites/default/files/media/tender_docs/Structural.pdf) | Municipal project structural drawing set | T/O = Top Of. | Confirms the expansion in the structural drawing abbreviation schedule; the datum or referenced element must still be identified from the drawing context. |
 
 ### Verification Status Summary
 
