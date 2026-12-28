@@ -129,8 +129,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; timber framing, sheathing and panel schedules.
 - **Technical Definition:** An engineered wood panel made by bonding layers of wood strands arranged in specified orientations under heat and pressure.
 - **Context Note:** Structural grade, thickness, exposure classification and installation requirements must follow the product specification and design.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-009.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-009; ARC-SRC-021
 
 ### ARC-ABBR-157 — PL
 - **Full Form:** Plate
@@ -264,8 +264,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Discipline / Context:** Architecture; building products, finishes, pipework and component schedules.
 - **Technical Definition:** A thermoplastic polymer used in a range of building products, including pipes, profiles, flooring and cable-related products.
 - **Context Note:** PVC product formulations and performance differ by application. Identify whether the product is rigid, flexible, plasticised or another specified type.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-009.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-009; ARC-SRC-022
 
 ---
 
@@ -499,10 +499,10 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Full Form:** Stainless Steel
 - **Myanmar Technical Meaning:** သံချေးတက်မှုကို ခံနိုင်ရည်ရှိစေရန် Chromium ပါဝင်သော သံမဏိအမျိုးအစား
 - **Discipline / Context:** Architecture; hardware, fixtures, metalwork and finish schedules.
-- **Technical Definition:** A group of corrosion-resistant steels containing chromium as a principal alloying element, with properties depending on grade and composition.
+- **Technical Definition:** A group of corrosion-resistant steels containing at least 10.5% chromium by mass as a defining alloying element; other alloying elements and the specific grade determine its properties and performance.
 - **Context Note:** SS does not identify the grade. Specify the required grade, finish and corrosion-resistance requirements for the environment.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-023
 
 ### ARC-ABBR-197 — STD
 - **Full Form:** Standard
@@ -517,10 +517,10 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Full Form:** Steel
 - **Myanmar Technical Meaning:** သံမဏိ
 - **Discipline / Context:** Architecture; structural, metalwork, door and material schedules.
-- **Technical Definition:** An iron-based alloy containing carbon and potentially other alloying elements, used in building components and structural applications.
+- **Technical Definition:** An iron-based alloy containing less than 2% carbon, together with small amounts of other elements; its composition and processing determine the properties of the particular steel grade.
 - **Context Note:** STL does not identify the steel grade, strength, coating or finish. Refer to the structural drawings and material specification.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-024
 
 ### ARC-ABBR-199 — STOR
 - **Full Form:** Storage
@@ -570,7 +570,11 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 | ARC-SRC-010 | New York State Department of Public Service, *General Architectural Notes*, design drawing document. [Document](https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=f0e7708a-0000-c345-966d-2c71bc29d01c&DocTitle=EX_05_Design_Drawings_14_App_5-A_A000_Rev_1) | Public-sector design drawing document | Selected N–S entries and alternative meanings. | Supports recorded usage in a project drawing document; interpretation remains context-dependent. |
 | ARC-SRC-011 | Archtoolbox, *Architectural Abbreviations*. [Reference](https://www.archtoolbox.com/architectural-abbreviations/) | Recognised architectural reference resource | RCP and selected architectural abbreviations. | Secondary reference; used as corroboration, not as a substitute for project-specific drawing information. |
 
-### Verification Status Summary
+### Additional Technical Reference Sources
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-021 | APA — The Engineered Wood Association, *Oriented Strand Board (OSB)*. [Reference](https://www.apawood.org/engineered-wood-products/plywood-osb/osb-oriented-strand-board) | Engineered wood industry technical reference | OSB composition and manufacturing description. | Used to validate the technical definition of OSB. |\n| ARC-SRC-022 | British Plastics Federation, *Polyvinyl Chloride (PVC)*. [Reference](https://www.bpf.co.uk/plastipedia/polymers/PVC) | UK plastics industry technical reference | PVC terminology and building-product applications. | Used to validate the general description of PVC. |\n| ARC-SRC-023 | World Stainless, *What Is Stainless Steel?* [Reference](https://worldstainless.org/about-stainless/properties/stainless-steel-standards/) | International stainless-steel industry technical reference | Stainless steel composition and chromium threshold. | Used to validate the defining chromium content of stainless steel. |\n| ARC-SRC-024 | World Steel Association, *What Is Steel?* [Reference](https://worldsteel.org/about-steel/what-is-steel/) | International steel industry technical reference | Steel composition and carbon content. | Used to validate the general definition of steel. |\n\n### Verification Status Summary
 
 - **VERIFIED:** Appropriate reliable technical sources have been checked and the content is approved for inclusion as verified information.
 - **PARTIALLY VERIFIED:** The abbreviated form and/or expansion is evidenced in drawing schedules, but the technical interpretation, product-specific meaning or contextual application requires further review.
