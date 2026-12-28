@@ -258,8 +258,8 @@
 - **Discipline / Context:** Architecture; Civil and Structural Engineering; foundation plans and details.
 - **Technical Definition:** The part of a structure that transfers loads from the superstructure to the supporting soil or rock.
 - **Context Note:** Foundation type, founding level, dimensions and design requirements must be taken from the structural and geotechnical documents.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-017.
 
 ### ARC-ABBR-064 — FE
 - **Full Form:** Fire Extinguisher
@@ -367,6 +367,12 @@
 | Source ID | Reference | Source Type | Relevant Use | Verification Note |
 |---|---|---|---|---|
 | ARC-SRC-001 | NORR Architects & Engineers Limited, *65 Dundas East — Drawing List, Notes, Graphic Standards, Abbreviations and Code Matrix*, City of Toronto project submission, issued 25 August 2022. [PDF](https://www.toronto.ca/wp-content/uploads/2024/02/8be9-Appendix-1-ONBL22-0112-65-Dundas-StCOA-Set220826.pdf) | Actual architectural drawing abbreviation schedule | D–F entries in this batch. | Supports the recorded abbreviated forms and expansions in the project's architectural drawing schedule. Document status in the submission is preliminary / not for construction; used as evidence of drawing notation, not as a universal standard. |
+
+### Additional Technical Reference Source
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-017 | American Concrete Institute (ACI), *ACI Concrete Terminology (ACI CT-25)*, 2025. [PDF](https://www.concrete.org/Portals/0/Files/PDF/ACI_Concrete_Terminology.pdf) | Professional technical terminology publication | Definition of foundation and footing. | Used to validate the technical definition of FDN = Foundation. |
 
 ### Verification Status Summary
 
