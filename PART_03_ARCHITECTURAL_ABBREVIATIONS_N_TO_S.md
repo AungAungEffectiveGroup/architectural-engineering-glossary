@@ -528,10 +528,10 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Full Form:** Standard
 - **Myanmar Technical Meaning:** စံသတ်မှတ်ချက် / စံနှုန်းနှင့် ကိုက်ညီသော
 - **Discipline / Context:** Architecture; specifications, schedules and construction notes.
-- **Technical Definition:** A designation referring to an established specification, requirement or accepted standard condition.
-- **Context Note:** STD alone does not identify which standard applies. The standard number, issuing body and edition must be stated where technical compliance is intended.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-032.
+- **Technical Definition:** A designation referring either to an established standard document that provides rules, guidelines or characteristics for common and repeated use, or to a standard/typical arrangement or condition identified by the project. In technical documentation, the precise meaning depends on whether STD is used as a document reference or as a descriptive schedule label.
+- **Context Note:** STD alone does not identify which standard or typical condition applies. Where technical compliance is intended, state the issuing body, standard number, title/part, edition or date and any applicable amendments. A reference to a standard does not by itself establish that the standard is legally mandatory or that a product/work complies with it; check the contract, applicable regulations and evidence of conformity.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-032; ARC-SRC-153; ARC-SRC-154.
 
 ### ARC-ABBR-198 — STL
 - **Full Form:** Steel
@@ -725,6 +725,9 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 
 | ARC-SRC-151 | National Institute of Standards and Technology (NIST), *Handbook 133: Checking the Net Contents of Packaged Goods, 2026 Edition*, Appendix E, “General Tables of Units of Measurement”, Units of Area. [Official NIST 2026 appendix PDF](https://www.nist.gov/system/files/documents/2025/12/23/2026_NIST_HB133_AppendixE-20251222.pdf) | National metrology institute reference | SQ — Square (ARC-ABBR-195). | Lists square foot, square metre and other area units with exact or specified conversion factors, supporting the distinction between a square shape and a unit of area.
 | ARC-SRC-152 | National Roofing Contractors Association (NRCA), *Roofing Guidelines Glossary*, entry “Square”. [Official NRCA glossary](https://www.nrca.net/roofingguidelines/glossary/detail/663) | Roofing industry technical glossary | SQ — Square (ARC-ABBR-195). | Defines a roofing square as a unit of roof-area measurement equivalent to 100 square feet and as the quantity of material needed to cover that area; supports the trade-specific context note. |
+
+| ARC-SRC-153 | International Organization for Standardization (ISO) / International Electrotechnical Commission (IEC), *ISO/IEC Guide 2:2004 — Standardization and Related Activities: General Vocabulary*, Clause 3.2, “Standard”. [Official ISO standard page](https://www.iso.org/standard/39976.html) | International standardization terminology guide | STD — Standard (ARC-ABBR-197). | Defines a standard as a document established by consensus and approved by a recognised body, providing rules, guidelines or characteristics for common and repeated use; the standard was reviewed and confirmed by ISO in 2024 and remains current.
+| ARC-SRC-154 | National Institute of Standards and Technology (NIST), *Computer Security Resource Center Glossary*, entry “Standard”. [Official NIST glossary](https://csrc.nist.gov/glossary/term/standard) | National metrology and technical terminology reference | STD — Standard (ARC-ABBR-197). | Describes a standard as a document providing requirements, specifications, guidelines or characteristics that can be used consistently to ensure materials, products, processes and services are fit for purpose; corroborates the technical-document meaning. |
 
 ### Verification Status Summary
 
