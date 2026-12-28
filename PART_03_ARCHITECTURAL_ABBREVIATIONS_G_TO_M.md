@@ -232,8 +232,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; fire-resistance ratings, time-based specifications and construction notes.
 - **Technical Definition:** A unit of time equal to 60 minutes, used in architectural and construction documentation to express a duration or rating period.
 - **Context Note:** In a fire-resistance rating, the stated number of hours indicates a duration under the applicable test or classification criteria. Do not interpret HR as Handrail in this context.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-032; ARC-SRC-027.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-027; ARC-SRC-064
 
 ### ARC-ABBR-096 — HR
 - **Full Form:** Handrail
@@ -299,8 +299,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; imperial dimensions and material schedules.
 - **Technical Definition:** A unit of length equal to one-twelfth of a foot and exactly 25.4 millimetres.
 - **Context Note:** Confirm the drawing unit system before interpreting dimensions. Do not confuse IN as a unit with “in” used as a preposition in general notes.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-027.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-027; ARC-SRC-064
 
 ### ARC-ABBR-103 — INCL
 - **Full Form:** Include / Including
@@ -478,8 +478,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; quantity take-offs, material measurement and cost schedules.
 - **Technical Definition:** A unit-based quantity expressing length in feet, without implying area or volume.
 - **Context Note:** One linear foot is 304.8 millimetres. Do not confuse LF with square feet (SF) or cubic feet (CF).
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-034.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-034; ARC-SRC-064
 
 ### ARC-ABBR-119 — LH
 - **Full Form:** Left Hand
@@ -774,6 +774,12 @@ The entries below are compiled from architectural drawing schedules and recognis
 | ARC-SRC-043 | Federal Highway Administration, *Bridge Inspector’s Reference Manual*, FHWA NHI 03-001, 2002. [PDF](https://rosap.ntl.bts.gov/view/dot/54492/dot_54492_DS1.pdf) | Federal technical manual | Kip as a structural engineering force unit. | Defines a kip as 1,000 pounds; interpreted as pound-force (lbf) in structural force notation. |
 | ARC-SRC-044 | National Institute of Standards and Technology (NIST), *Guide to the SI, Appendix B.9*. [Reference](https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors) | National metrology reference | Conversion of kip to SI force units. | Gives 1 kip = 4.448222 kN (4,448.222 N). |
 | ARC-SRC-045 | Los Alamos National Laboratory, *Drafting Manual: Symbols*. [Reference](https://engstandards.lanl.gov/DM_symbols.html) | National laboratory drafting standard | Key-operated switch and generator symbols. | Provides drawing-symbol support for key-operated control and generator designations; project legend remains controlling. |
+
+### Additional Technical Reference Source
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-064 | National Institute of Standards and Technology (NIST), *Handbook 44 — Specifications, Tolerances, and Other Technical Requirements for Weighing and Measuring Devices*, Appendix C, 2026. [PDF](https://nvlpubs.nist.gov/nistpubs/hb/2026/NIST.HB.44-2026.pdf) | National metrology reference | Hour, inch and foot units and exact conversions. | Lists 1 hour = 60 minutes, 1 inch = 25.4 mm, and 1 foot = 12 inches = 0.3048 m. |
 
 ### Verification Status Summary
 
