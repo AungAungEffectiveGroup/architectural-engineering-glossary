@@ -261,10 +261,10 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Full Form:** Without
 - **Myanmar Technical Meaning:** မပါဘဲ / မပါဝင်သော
 - **Discipline / Context:** Architecture; drawing notes, specifications and schedules.
-- **Technical Definition:** A notation indicating that the stated item or condition is excluded or absent from the described arrangement.
-- **Context Note:** Confirm the exact item excluded and whether the exclusion affects another component or work package.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014; ARC-SRC-027.
+- **Technical Definition:** A conventional drawing and written-document abbreviation for “without”, indicating that the stated item, material, component or condition is excluded from or not provided as part of the described arrangement.
+- **Context Note:** Read the complete note to identify exactly what is excluded and whether the exclusion affects associated work, interfaces, supply, installation or responsibility. In specifications, schedules and contract documents, replace or clarify the abbreviation where its use could create ambiguity about scope.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014; ARC-SRC-027; ARC-SRC-205.
 
 ### ARC-ABBR-225 — WC
 - **Full Form:** Water Closet
