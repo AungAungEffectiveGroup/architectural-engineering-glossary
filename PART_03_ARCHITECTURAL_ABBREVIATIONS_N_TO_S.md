@@ -38,10 +38,10 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Full Form:** Number
 - **Myanmar Technical Meaning:** နံပါတ် / အမှတ်စဉ်
 - **Discipline / Context:** Architecture; drawing references, schedules, room and detail identification.
-- **Technical Definition:** A notation identifying a numerical designation assigned to an item, location, drawing or sequence.
-- **Context Note:** Preserve the number and its associated identifier exactly as shown in the relevant schedule or drawing.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-036.
+- **Technical Definition:** A written abbreviation for “number”, used before a numeral to identify or distinguish an item, location, drawing, room, detail, sequence or other numbered reference.
+- **Context Note:** Preserve the number and its associated identifier exactly as shown in the relevant schedule or drawing. Distinguish NO (Number) from N (North) by punctuation, capitalisation, surrounding text and drawing context; in ordinary text the abbreviation is commonly written “No.” or “no.”, with style varying by English convention.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-036; ARC-SRC-071.
 
 ### ARC-ABBR-148 — NOM
 - **Full Form:** Nominal
@@ -630,6 +630,7 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 | ARC-SRC-068 | U.S. Geological Survey (USGS), *What do the different north arrows on a USGS topographic map mean?* [Official USGS guidance](https://www.usgs.gov/faqs/what-do-different-north-arrows-a-usgs-topographic-map-mean) | Government mapping and survey reference | N — North (ARC-ABBR-145). | Defines and distinguishes true, grid and magnetic north and explains their relationship on map north-arrow diagrams; supports the entry's directional meaning and survey-reference qualification. |
 | ARC-SRC-069 | American Institute of Architects (AIA), *Construction Contract Glossary*, entry “Scope of Work”. [AIA Contract Documents glossary](https://learn.aiacontracts.com/glossary/) | Construction contract terminology guidance | NIC — Not In Contract (ARC-ABBR-146). | Explains that a party's scope of work defines that party's project role and obligations and establishes boundaries for work for which the party is not responsible; supports the contract-package exclusion meaning.
 | ARC-SRC-070 | American Institute of Architects (AIA), *A201–2017: General Conditions of the Contract for Construction*, Sections 1.1.1 and 1.1.3. [AIA contract sample](https://assets.aiacontracts.com/ctrzdweb02/zdpdfs/preview_a201sp-2007.pdf) | Standard form construction contract | NIC — Not In Contract (ARC-ABBR-146). | Defines the Contract Documents as the agreement, conditions, drawings, specifications, addenda and listed modifications, and defines the Work as the construction and services required by those documents; supports the requirement to confirm NIC exclusions against the executed contract documents. |
+| ARC-SRC-071 | Oxford University Press, *Oxford Advanced Learner’s Dictionary*, entry “No.” (abbreviation). [Oxford dictionary](https://www.oxfordlearnersdictionaries.com/definition/english/no_5) | Authoritative English-language dictionary | NO — Number (ARC-ABBR-147). | Lists No. as an abbreviation for number and provides “Room No. 145” as an example; also records that North American English uses No. for north/northern, supporting the need to distinguish the two meanings by context. |
 
 ### Verification Status Summary
 
