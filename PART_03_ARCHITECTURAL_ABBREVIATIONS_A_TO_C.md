@@ -370,11 +370,11 @@ The entries below are compiled from actual architectural/construction drawing sc
 
 - **Full Form:** Carpet
 - **Myanmar Technical Meaning:** ကော်ဇောခင်းပစ္စည်း
-- **Discipline / Context:** Architecture; interior design; floor finish schedules.
-- **Technical Definition:** A textile floor covering, supplied in rolls, tiles or other formats, used as a floor finish.
-- **Context Note:** Carpet type, backing, pile, installation method, fire performance and acoustic requirements must be specified separately.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001; ARC-SRC-002.
+- **Discipline / Context:** Architecture; interior design; floor finish schedules and specifications.
+- **Technical Definition:** A textile floor covering in which textile fibres or yarns form the use-surface, commonly as cut pile, loop pile or a combination, attached to or supported by a backing or substrate. Carpet is manufactured in forms such as broadloom rolls and modular carpet tiles.
+- **Context Note:** Carpet construction, fibre composition, pile type, backing system, cushion, dimensional stability, installation method, durability, fire performance and acoustic properties vary by product and intended use. Confirm the specified product and applicable performance requirements; do not treat broadloom carpet and carpet tiles as identical installation systems.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-002; ARC-SRC-119; ARC-SRC-120.
 
 ### ARC-ABBR-034 — CT
 
@@ -482,6 +482,8 @@ The following records support the entries in this batch. These are project-docum
 | ARC-SRC-116 | American Concrete Institute (ACI), *ACI CT-25: ACI Concrete Terminology*, 2025, entries “continuous beam” and “continuous slab or beam”. [Official ACI PDF](https://www.concrete.org/portals/0/files/pdf/ACI_Concrete_Terminology.pdf) | ACI technical terminology publication | CONT — Continuous (ARC-ABBR-032). | Defines a continuous slab or beam as one that extends as a unit over three or more supports in a given direction; supports the structural meaning of continuity in members. |
 | ARC-SRC-117 | Concrete Reinforcing Steel Institute (CRSI), *Reinforced Concrete Terminology*, entries “Continuous Beam” and “Continuously Reinforced Concrete Pavement”. [Technical glossary](https://www.crsi.org/reinforcing-basics/reinforced-concrete-terminology/) | Reinforced-concrete industry technical glossary | CONT — Continuous (ARC-ABBR-032). | Defines a continuous beam as one extending over three or more supports and describes continuously reinforced pavement as having uninterrupted longitudinal reinforcement; supports continuity in structural members and reinforcement. |
 | ARC-SRC-118 | Red Rocks Community College, *Structural Drawing Notes*, abbreviation schedule. [Project drawing PDF](https://www.rrcc.edu/sites/default/files/RRCCAddendum03.pdf) | Structural construction drawing notes | CONT — Continuous / Continue (ARC-ABBR-032). | The drawing abbreviation schedule lists CONT as “Continue or Continuous”, corroborating the need to distinguish the two meanings by drawing context. |
+| ARC-SRC-119 | Canadian Carpet Institute (CCI), *Carpet Facts*, “What is Carpet?”. [Industry technical guidance](https://canadiancarpet.org/purchasing_carpet/carpet_facts.php) | Carpet industry technical guidance | CPT — Carpet (ARC-ABBR-033). | Describes carpet as a textile soft floor covering produced by orienting fibres into a substrate; identifies cut-pile and loop-pile surfaces and backing systems, supporting the material and construction definition. |
+| ARC-SRC-120 | US National Institutes of Health (NIH), Office of Research Facilities, *Carpet Fundamentals*, Technical Bulletin, Issue 60, January 2017. [Government technical bulletin](https://orf.od.nih.gov/TechnicalResources/Documents/Technical%20Bulletins/17TB/Carpet%20Fundamentals%20January%202017%20-%20Technical%20Bulletin_508.pdf) | Government facilities technical bulletin | CPT — Carpet (ARC-ABBR-033). | Describes commercial carpet types as broadloom and carpet tiles and explains their construction, backing, cushioning and installation differences; supports the product-format and specification context. |
 
 ### Verification Status Summary
 
