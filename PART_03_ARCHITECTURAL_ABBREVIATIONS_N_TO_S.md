@@ -20,10 +20,10 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Full Form:** North
 - **Myanmar Technical Meaning:** မြောက်ဘက် / မြောက်အရပ်
 - **Discipline / Context:** Architecture; site plans, floor plans and orientation symbols.
-- **Technical Definition:** A directional designation identifying the north direction used to orient a drawing or site.
-- **Context Note:** Use the north arrow and project survey information to distinguish true north, grid north and magnetic north where relevant.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-036.
+- **Technical Definition:** A cardinal directional designation identifying the northward reference used to orient a drawing, map or site. Depending on the survey and drawing convention, the reference may be geographic (true/geodetic), grid, magnetic or an explicitly defined project/plan north.
+- **Context Note:** Read the north arrow and survey control information to establish which north reference is intended. Geographic, grid and magnetic north are not necessarily coincident; magnetic north varies with location and time, while grid north depends on the map projection. Do not assume that the top of the sheet is north or that a north arrow always indicates true north.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-036; ARC-SRC-068.
 
 ### ARC-ABBR-146 — NIC
 - **Full Form:** Not In Contract
@@ -627,6 +627,7 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 | ARC-SRC-065 | National Institute of Standards and Technology (NIST), *Pressure and Gas Flow Unit Conversions*. [Reference](https://www.nist.gov/pml/owm/metric-si/unit-conversion/pressure-and-gas-flow-unit-conversions) | National metrology reference | PSI as a pressure unit and conversion to pascals. | Lists 1 psi = 6,894.757 Pa and distinguishes pressure units from other quantities. |
 | ARC-SRC-066 | Occupational Safety and Health Administration (OSHA), *29 CFR 1910.21 — Scope and Definitions*. [Reference](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.21) | Federal workplace safety regulation | Stair riser definition. | Defines a riser as the upright or inclined member at the back of a stair tread and near the front edge of the next higher tread. |
 | ARC-SRC-067 | ASHRAE, *ASHRAE Terminology — Return Air and Supply Air*. [Reference](https://terminology.ashrae.org/?term=heating) | Professional engineering terminology glossary | Return-air and supply-air definitions in HVAC systems. | Defines return air as air removed from a space for recirculation or exhaust and supply air as air delivered to a space by ventilation or conditioning equipment. |
+| ARC-SRC-068 | U.S. Geological Survey (USGS), *What do the different north arrows on a USGS topographic map mean?* [Official USGS guidance](https://www.usgs.gov/faqs/what-do-different-north-arrows-a-usgs-topographic-map-mean) | Government mapping and survey reference | N — North (ARC-ABBR-145). | Defines and distinguishes true, grid and magnetic north and explains their relationship on map north-arrow diagrams; supports the entry's directional meaning and survey-reference qualification. |
 
 ### Verification Status Summary
 
