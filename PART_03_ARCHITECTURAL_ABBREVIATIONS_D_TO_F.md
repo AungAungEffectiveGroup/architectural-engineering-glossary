@@ -309,11 +309,11 @@
 ### ARC-ABBR-069 — F/O
 - **Full Form:** Face Of
 - **Myanmar Technical Meaning:** …၏ မျက်နှာပြင် / …၏ မျက်နှာဘက်အစွန်း
-- **Discipline / Context:** Architecture; Structural Engineering; dimensioning and setting-out.
-- **Technical Definition:** A positional reference identifying the face of the named building element from which a dimension, alignment or location is measured.
-- **Context Note:** The element following F/O must be identified, such as face of wall or face of finish. Do not assume the reference is the structural face if the drawing indicates a finished face.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001; ARC-SRC-032.
+- **Discipline / Context:** Architecture; Structural Engineering; dimensioning, setting-out and construction details.
+- **Technical Definition:** A positional dimensioning reference that identifies the face of the named building element or assembly to which a dimension, alignment or location is measured. The reference may be the face of concrete, masonry, a stud or partition assembly, or a finished surface, depending on the accompanying designation and project convention.
+- **Context Note:** F/O alone does not identify which face or material layer is intended. The element following the abbreviation must be identified, such as F/O wall, F/O concrete, F/O stud or F/O finish. Unless specifically noted as a face-of-finish or clear dimension, a face-of dimension may refer to the underlying construction face rather than the applied finish. Confirm the reference from the dimensioning notes, partition schedule and detail.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-032; ARC-SRC-192; ARC-SRC-193.
 
 ### ARC-ABBR-070 — FOC
 - **Full Form:** Face of Concrete
@@ -459,6 +459,8 @@
 | ARC-SRC-189 | US Occupational Safety and Health Administration (OSHA), *29 CFR 1910.158 — Standpipe and Hose Systems*, paragraph (c)(1), “Reels and Cabinets”. [Official regulation](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.158) | US federal occupational safety regulation | FHC — Fire Hose Cabinet (ARC-ABBR-067). | Requires hose reels or cabinets to be designed to facilitate prompt use of hose valves, hose and associated equipment during a fire or other emergency; supports the access and operational purpose. |
 | ARC-SRC-190 | International Organization for Standardization (ISO), *ISO 6707-1:2020 — Buildings and Civil Engineering Works: Vocabulary: General Terms*, Clause 3.3.2.10, “Floor”. [Standard reference](https://standards.iteh.ai/catalog/standards/iso/5342c075-9c0e-4199-8e63-49c92895e64b/iso-6707-1-2020) | International construction terminology standard | FLR — Floor (ARC-ABBR-068). | Defines a floor as a horizontal construction that provides the lowest surface in any space in a building; supports the physical floor/assembly meaning. |
 | ARC-SRC-191 | International Organization for Standardization (ISO), *ISO 4157-1:1998 — Construction Drawings: Designation Systems: Part 1, Buildings and Parts of Buildings*, Clause 7.2, “Storeys”. [Standard reference](https://ecommerce.sist.si/catalog/standards/sist/a6fa0c37-21dd-4e7a-83ce-aadf40583f74/sist-en-iso-4157-1-2002) | International construction drawing standard | FLR — Floor (ARC-ABBR-068). | Defines a storey as the space between two consecutive floor planes or between a floor plane and a roof; supports the distinction between a floor and a storey in architectural documentation. |
+| ARC-SRC-192 | Ohio Department of Natural Resources, *Glass City Metropark — Architectural Dimensioning Conventions*, Volume 2, Sheet A0.1, General Notes, Sections C–E. [Government project drawing PDF](https://dam.assets.ohio.gov/image/upload/ohiodnr.gov/documents/coastal/technical-resources/Glass%20City%20Metropark%20Vol%202%2012-23-2020.pdf) | Government architectural construction-document dimensioning notes | F/O — Face Of (ARC-ABBR-069). | Specifies that face-of dimensions are measured to the face of concrete or masonry, the face of a partition assembly or the indicated work point, and distinguishes these from face-of-finish or clear dimensions; directly supports the technical definition and context note. |
+| ARC-SRC-193 | City of North Vancouver, *452 East 1st Street — Architectural Drawings*, Drawing List and Abbreviation Schedule, 9 September 2022. [Municipal project drawing PDF](https://www.cnv.org/-/media/City-of-North-Vancouver/Documents/Major-Development/452-East-1st-Street/DPA2022-00024-452-E-1st-St-Architectural-Drawings-Revised-September-9th%2C2022.PDF) | Municipal architectural drawing abbreviation schedule | F/O — Face Of (ARC-ABBR-069). | Lists F/O as “Face Of” in the architectural drawing abbreviation schedule; independently confirms the expansion used in the project-document context. |
 
 ### Verification Status Summary
 
