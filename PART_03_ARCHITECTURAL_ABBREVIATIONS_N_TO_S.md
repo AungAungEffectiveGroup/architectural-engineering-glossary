@@ -370,10 +370,10 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Full Form:** Revision
 - **Myanmar Technical Meaning:** ပြင်ဆင်ချက် / စာရွက်စာတမ်း သို့မဟုတ် Drawing ကို ပြန်လည်ပြင်ဆင်ထားသော အကြိမ်
 - **Discipline / Context:** Architecture; drawing title blocks, document control and revision registers.
-- **Technical Definition:** An identified issue or change made to a drawing or document after an earlier version.
-- **Context Note:** Check the revision number, date, description and issue status. Do not rely on an outdated drawing revision for construction.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-036.
+- **Technical Definition:** A controlled identifier assigned to a drawing or document to distinguish a formally issued state from earlier issued states and to track changes made to the information. A revision index may use letters, numbers or an agreed combination and is normally recorded in the document title block, revision table or information-management metadata.
+- **Context Note:** Check the revision identifier, date, change description, author/checker/approver information and purpose/status of issue. Revision, version, suitability/status code and issue purpose are separate information-management fields and must not be treated as interchangeable. Revision numbering and issue conventions are project-specific; use the current authorised/published information container and verify superseded drawings before construction.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-036; ARC-SRC-127; ARC-SRC-128.
 
 ### ARC-ABBR-182 — RH
 - **Full Form:** Right Hand
@@ -688,6 +688,9 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 
 | ARC-SRC-125 | Oxford University Press, *Oxford Advanced Learner’s Dictionary*, entry “Require”. [Oxford dictionary](https://www.oxfordlearnersdictionaries.com/definition/english/require) | Authoritative English-language dictionary | REQD — Required (ARC-ABBR-180). | Defines require as needing something or making something necessary according to a law, rule or standard; supports the general meaning of “required” in specification and project documentation. |
 | ARC-SRC-126 | International Organization for Standardization (ISO) / International Electrotechnical Commission (IEC), *ISO/IEC Directives, Part 2: Principles and Rules for the Structure and Drafting of ISO and IEC Documents*, Clause 7.2.2.1, “Requirements”. [Official ISO directives](https://www.iso.org/sites/directives/current/part2/index.xhtml) | International standards drafting rules | REQD — Required (ARC-ABBR-180). | Specifies that the verbal form “shall” is used to express a requirement in standards, supporting the context note that mandatory obligations should be interpreted from the governing specification, code or contract rather than from the abbreviation alone. |
+
+| ARC-SRC-127 | International Organization for Standardization (ISO), *ISO 7200:2004 — Technical Product Documentation: Data Fields in Title Blocks and Document Headers*, Clause 5.1.4, “Revision Index”. [Official ISO standard page](https://www.iso.org/standard/35446.html) | International technical-documentation standard | REV — Revision (ARC-ABBR-181). | Defines the revision index as identifying the revision status of a document and explains that different released versions are numbered consecutively, for example by letters or figures; directly supports the technical definition.
+| ARC-SRC-128 | UK BIM Framework, *Guidance Part 2: Processes for Project Delivery*, Third Edition, January 2020, Section 2.5.3, “Revision Control of Published Information Containers”. [Official framework guidance PDF](https://ukbimframework.org/wp-content/uploads/2020/02/ISO-19650-Guidance-Part-2_Processes_for_Project_Delivery_ThirdEdition.pdf) | BIM information-management guidance aligned with ISO 19650 | REV — Revision (ARC-ABBR-181). | Explains revision control of published information containers, distinguishes preliminary from published/contractual information and illustrates the relationship between revision identifiers and issue authorisation; supports the context note on revision and status. |
 
 ### Verification Status Summary
 
