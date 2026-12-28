@@ -307,9 +307,9 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Full Form:** Radius
 - **Myanmar Technical Meaning:** စက်ဝိုင်း သို့မဟုတ် ကွေးညွတ်မျဉ်း၏ ဗဟိုမှ အနားသို့ တိုင်းတာသော အချင်းဝက်
 - **Discipline / Context:** Architecture; curved walls, openings, ramps, landscape and setting-out dimensions.
-- **Technical Definition:** The distance from the centre of a circle or circular arc to its circumference or curve.
-- **Context Note:** Confirm the unit and centre point from the dimension or setting-out information. R may also mean Riser in stair details; these are separate meanings.
-- **Verification Status:** PARTIALLY VERIFIED
+- **Technical Definition:** The distance from the centre of a circle or circular arc to its circumference or curve. In technical drawings, the letter symbol R placed before a dimension identifies the radius of the circular feature.
+- **Context Note:** Confirm the unit, centre point and arc/feature being dimensioned. ISO 129-1 uses the symbol R before a radius value; do not confuse it with the diameter symbol (Ø). R may also mean Riser in stair details; these are separate meanings and must be distinguished by the drawing context.
+- **Verification Status:** VERIFIED
 - **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-036.
 
 ### ARC-ABBR-175 — R
@@ -676,6 +676,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 | ARC-SRC-114 | Tile Council of North America (TCNA), *ANSI A137.1-2021 — American National Standard Specifications for Ceramic Tile*, product categories and definitions, including quarry tile. [Official TCNA standard page](https://tcnatile.com/products/publications/ansi-a137-1-2021-american-national-standard-specifications-for-ceramic-tile/) | North American ceramic tile product standard | QT — Quarry Tile (ARC-ABBR-172). | Identifies quarry tile as a defined ceramic-tile category and establishes product specifications and testing criteria for ceramic tile types, supporting the need to specify the exact tile classification and performance properties. |
 | ARC-SRC-115 | Royal Institution of Chartered Surveyors (RICS), *NRM 2: Detailed Measurement for Building Works*, October 2022, Section 3.2.1, “Quantities”. [Official RICS standard PDF](https://www.rics.org/content/dam/ricsglobal/documents/standards/NRM2_Oct2022.pdf) | Professional construction measurement standard | QTY — Quantity (ARC-ABBR-173). | Sets rules for quantifying building components and items, including net measurement, inclusions, rounding and void deductions; supports the definition of quantity as a measured amount of work and the need to state the measurement basis.
 | ARC-SRC-116 | Royal Institution of Chartered Surveyors (RICS), *NRM 2: Detailed Measurement for Building Works*, October 2022, Appendix A.6, “Unit of Measurement”. [Official RICS standard PDF](https://www.rics.org/content/dam/ricsglobal/documents/standards/NRM2_Oct2022.pdf) | Professional construction measurement standard | QTY — Quantity (ARC-ABBR-173). | Requires the unit of measurement to be entered against each bill-of-quantities item and explains that units are stipulated by the applicable measurement rules; directly supports the context note. |
+| ARC-SRC-117 | International Organization for Standardization (ISO), *ISO 129-1:2018 — Technical Product Documentation (TPD): Presentation of Dimensions and Tolerances, Part 1*, Clause 7.3, “Radii”. [International Standard text](https://cdn.standards.iteh.ai/samples/64007/426c238f9dbe454eb17901d1d32bfc90/ISO-129-1-2018.pdf) | International technical drawing and dimensioning standard | R — Radius (ARC-ABBR-174). | Specifies that the letter symbol R indicates a circular-arc radius and shall precede the dimensional value; supports the definition and drawing notation.
+| ARC-SRC-118 | Occupational Safety and Health Administration (OSHA), *29 CFR §1910.21 — Definitions*, entry “Riser”. [Official eCFR regulation](https://www.ecfr.gov/current/title-29/section-1910.21) | US occupational safety regulation | R — Radius (ARC-ABBR-174). | Defines a stair riser as the vertical or near-vertical part of a stair that connects one step to another; supports the context note that R may have a separate stair-related meaning. |
 
 ### Verification Status Summary
 
