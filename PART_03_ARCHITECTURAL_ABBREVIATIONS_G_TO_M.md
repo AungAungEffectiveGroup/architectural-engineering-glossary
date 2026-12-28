@@ -305,11 +305,11 @@ The entries below are compiled from architectural drawing schedules and recognis
 ### ARC-ABBR-103 — INCL
 - **Full Form:** Include / Including
 - **Myanmar Technical Meaning:** ပါဝင်သည် / အပါအဝင်
-- **Discipline / Context:** Architecture; specifications, schedules and drawing notes.
-- **Technical Definition:** A notation indicating that the stated item or requirement is included within the described scope or quantity.
-- **Context Note:** The precise scope of inclusion must be read with the complete note, specification or contract requirement.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-027.
+- **Discipline / Context:** Architecture; specifications, schedules, drawing notes, scope descriptions and bills of quantities.
+- **Technical Definition:** A notation indicating that the item, component, service or requirement identified in the accompanying description is included within the stated work, assembly, quantity, package or scope.
+- **Context Note:** INCL identifies inclusion but does not, by itself, define the extent of the included work, the responsible party, supply-and-install obligations, exclusions or whether an item is included in a particular contract price. Read the complete note, item description, specification, pricing preamble and contract documents. Distinguish INCL = Include/Including from other possible uses such as “Inclined” in a geometry or structural context; the cited architectural schedules support the Include/Including meaning.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-027; ARC-SRC-265.
 
 ### ARC-ABBR-104 — INSUL
 - **Full Form:** Insulation
@@ -954,6 +954,12 @@ The entries below are compiled from architectural drawing schedules and recognis
 |---|---|---|---|---|
 | ARC-SRC-261 | American Society of Mechanical Engineers (ASME), *ASME B36.10M-2022 — Welded and Seamless Wrought Steel Pipe*, Tables 1 and 2. [Official ASME standard page](https://www.asme.org/codes-standards/find-codes-standards/b36-10m-welded-seamless-wrought-steel-pipe) | International pipe dimensional standard | ID — Inside Diameter (ARC-ABBR-101). | Specifies pipe outside diameters and wall thicknesses by nominal pipe size and schedule, from which the actual inside diameter is determined; supports the distinction between nominal size and measured ID. |
 | ARC-SRC-262 | International Organization for Standardization (ISO), *ISO 4200:1991 — Plain End Steel Tubes, Welded and Seamless: General Tables of Dimensions and Masses per Unit Length*, Tables 1–3. [Official ISO standard page](https://www.iso.org/standard/10206.html) | International pipe and tube dimensional standard | ID — Inside Diameter (ARC-ABBR-101). | Specifies outside diameters and wall thicknesses for steel tubes and pipes, establishing that actual bore size depends on those dimensions; supports the inside-diameter context. |
+
+### Additional Technical Reference Sources
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-265 | American Institute of Architects (AIA), *AIA Document A201-2017 — General Conditions of the Contract for Construction*, Article 1, Section 1.1.3, “The Work”. [Official AIA contract document page](https://www.aiacontracts.com/contract-documents/25131-general-conditions-of-the-contract-for-construction) | Standard construction contract conditions | INCL — Include / Including (ARC-ABBR-103). | Defines “The Work” as construction and services required by the Contract Documents, including labour, materials, equipment and services provided or to be provided by the Contractor; supports the need to interpret inclusion within the complete contract scope rather than from the abbreviation alone. |
 
 ### Verification Status Summary
 
