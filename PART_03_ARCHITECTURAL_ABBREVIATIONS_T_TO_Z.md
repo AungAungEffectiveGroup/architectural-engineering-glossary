@@ -162,10 +162,10 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Full Form:** Unless Otherwise Noted
 - **Myanmar Technical Meaning:** အခြားသီးခြားဖော်ပြချက် မရှိပါက / အခြားသတ်မှတ်ချက် မပေးထားလျှင်
 - **Discipline / Context:** Architecture; general drawing notes, dimensions and specifications.
-- **Technical Definition:** A qualification indicating that a stated rule or condition applies except where a different requirement is specifically identified.
-- **Context Note:** Check the drawing set for explicit exceptions and project-specific notes.
+- **Technical Definition:** A qualification indicating that a stated requirement, dimension, material, method or condition applies as the default unless a specific exception or different instruction is shown or noted elsewhere in the project documents.
+- **Context Note:** UON establishes a default condition, not an absolute rule. A specific note, detail, schedule or specification requirement may override the general instruction where it clearly applies to the item or location. Read the exception in context and check document coordination and precedence provisions. UON is commonly used with the same intent as UNO (Unless Noted Otherwise).
 - **Verification Status:** VERIFIED
-- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-029.
+- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-029; ARC-SRC-189; ARC-SRC-190.
 
 ### ARC-ABBR-216 — UNO
 - **Full Form:** Unless Noted Otherwise
