@@ -280,10 +280,10 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Full Form:** Wall Covering
 - **Myanmar Technical Meaning:** နံရံမျက်နှာပြင်ပေါ်တွင် ကပ်တပ်အသုံးပြုသော အလှဆင် သို့မဟုတ် အကာအကွယ်ပစ္စည်း
 - **Discipline / Context:** Architecture; interior finish schedules and wall finish details.
-- **Technical Definition:** A material or finish applied to a wall surface for decorative, protective or functional purposes.
-- **Context Note:** WC may also mean Water Closet in other architectural schedules. Toronto's cited drawing schedule uses WC for Wall Covering and W/C for Water Closet.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-026; ARC-SRC-049
+- **Technical Definition:** A flexible sheet, web or other finish material designed to cover a wall or ceiling surface for decorative or functional purposes, or both. Wall coverings may be manufactured from paper, vinyl, fabric or other suitable materials and may be supplied in rolls or other product forms for adhesive or specified mechanical installation.
+- **Context Note:** WC is highly context-dependent and may also mean Water Closet in architectural and plumbing documentation. Confirm the drawing discipline, room/finish schedule and project abbreviation legend. Specify the wall-covering material, product type, substrate preparation, installation method and performance requirements in the relevant finish schedule/specification; the abbreviation alone does not define these properties.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-026; ARC-SRC-049; ARC-SRC-206; ARC-SRC-207
 
 ### ARC-ABBR-226 — WD
 - **Full Form:** Wood
@@ -535,6 +535,9 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 | ARC-SRC-204 | International Organization for Standardization (ISO), *ISO 129-1:2018 — Technical Product Documentation: Presentation of Dimensions and Tolerances, Part 1: General Principles*, Clauses 3.1.2 and 3.2.4. [Official ISO standard page](https://www.iso.org/standard/64007.html) | International technical drawing and dimensioning standard | W — Width (ARC-ABBR-242). | Defines dimension lines as indicating the size or extent of a feature and defines a linear dimension as the linear size of a feature or distance between features; supports the interpretation of W as a drawing dimension whose precise endpoints are established by the drawing. |
 
 | ARC-SRC-205 | Construction Specifications Institute (CSI) / National Institute of Building Sciences (NIBS), *United States National CAD Standard, Version 3.1*, Uniform Drawing System, “Terms and Abbreviations”, entry W/. [NCS reference PDF](https://www.slcl.ca/arch123/US%20National%20CAD%20Standards.pdf) | National construction-documentation standard | W/ — With (ARC-ABBR-223). | Lists W/ as the abbreviation for “with” in its construction-documentation terms and abbreviations reference; directly validates the expansion in architectural drawings and related documentation. |
+
+| ARC-SRC-206 | ASTM International, *ASTM F1141/F1141M-20 — Standard Specification for Wall Covering*, Clause 3.1.1, “Wall covering”. [ASTM standard reference](https://standards.iteh.ai/catalog/standards/astm/d8bb416f-1554-4d46-a0ea-7649a860aaf2/astm-f1141-f1141m-20) | Consensus wall-covering product standard | WC — Wall Covering (ARC-ABBR-243). | Defines wall covering as a flexible product designed to cover walls and ceilings for decorative or functional purposes, or both; directly supports the technical definition.
+| ARC-SRC-207 | European Committee for Standardization (CEN), *EN 235:2020 — Wallcoverings: Vocabulary and Symbols*, Clause 3.1.1, “Wallcovering”. [Standard reference](https://www.standards.iteh.ai/catalog/standards/cen/cc3d4cfe-f0bc-489f-bfb8-23688f171b3d/en-235-2020) | European wall-covering terminology standard | WC — Wall Covering (ARC-ABBR-243). | Defines wallcovering as flexible webs supplied in strips in roll form for hanging on walls or ceilings by means of an adhesive, and defines related product categories; corroborates the product and installation context. |
 
 ### Verification Status Summary
 
