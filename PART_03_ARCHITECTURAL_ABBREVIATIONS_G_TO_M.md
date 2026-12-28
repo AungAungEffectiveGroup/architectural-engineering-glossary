@@ -184,11 +184,11 @@ The entries below are compiled from architectural drawing schedules and recognis
 ### ARC-ABBR-090 — HDWD
 - **Full Form:** Hardwood
 - **Myanmar Technical Meaning:** သစ်မာ
-- **Discipline / Context:** Architecture; timber, joinery, flooring and finish schedules.
-- **Technical Definition:** Timber obtained from a broad-leaved tree species; the term describes botanical group rather than guaranteeing a particular hardness or durability.
-- **Context Note:** Species, grade, moisture content, treatment and finish must be specified. Hardwood is not necessarily harder than every softwood.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-032; ARC-SRC-027.
+- **Discipline / Context:** Architecture; timber, joinery, flooring, doors, furniture and finish schedules.
+- **Technical Definition:** Wood obtained from trees in the botanical group known as angiosperms, generally broad-leaved flowering trees. Hardwood is a botanical classification rather than a direct measure of the physical hardness, density or durability of the timber.
+- **Context Note:** Some hardwood species are relatively soft, while some softwood species are harder than certain hardwoods. Specify the actual timber species or recognised commercial species group, grade, dimensions, moisture content, treatment, durability class and finish. Do not select or assess timber solely by the term “hardwood”.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-032; ARC-SRC-027; ARC-SRC-242; ARC-SRC-243.
 
 ### ARC-ABBR-091 — HGT
 - **Full Form:** Height
@@ -888,6 +888,13 @@ The entries below are compiled from architectural drawing schedules and recognis
 | ARC-SRC-239 | Builders Hardware Manufacturers Association (BHMA), *Frequently Asked Questions*, “Exactly What Is Builders Hardware?”. [Official BHMA resource](https://buildershardware.com/Resources/Frequently-Asked-Questions) | Builders' hardware industry technical guidance | HDWR — Hardware (ARC-ABBR-089). | Defines builders' hardware as products mounted on moving parts of buildings (doors, windows, drawers) to move, fasten or protect them and lists locks, latches, hinges, closers, exit devices and cabinet hardware; directly supports the technical definition. |
 | ARC-SRC-240 | Builders Hardware Manufacturers Association (BHMA), *ANSI/BHMA Standards — Standards Sections and Product Categories*. [Official BHMA standards directory](https://buildershardware.com/ANSI-BHMA-Standards/Standards-Sections) | Architectural hardware performance standards directory | HDWR — Hardware (ARC-ABBR-089). | Identifies product categories and the corresponding ANSI/BHMA A156 standards for hinges, cabinet hardware, door controls, sliding/folding door hardware, locks, exit devices and architectural door trim; supports the scope and performance-specification context. |
 | ARC-SRC-241 | Florida International University, *Finish Hardware Specifications*, Section 08 71 00, “Finish Hardware”, 9 May 2012. [University construction specification](https://facilities.fiu.edu/Planning/Documents/BT904UniversityCityProsperityProject/DBandRFP/FIUBuildStandards/b._FIU_Hardware_Standards.pdf) | Institutional construction specification | HDWR — Hardware (ARC-ABBR-089). | Lists hinges, lock and latch sets, deadlocks, cylinders, bolts, exit devices, push/pull units, closers, access-control devices and protective plates as finish hardware; supports the architectural schedule context. |
+
+### Additional Technical Reference Sources
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-242 | US Department of Agriculture (USDA), Forest Products Laboratory, *Wood Handbook: Wood as an Engineering Material*, General Technical Report FPL-GTR-282, Chapter 2, “Structure and Function of Wood”, 2021. [Official USDA publication](https://www.fpl.fs.usda.gov/documnts/fplgtr/fplgtr282/fpl_gtr282.pdf) | Government wood science and engineering reference | HDWD — Hardwood (ARC-ABBR-090). | Explains that hardwoods are botanically angiosperms and that the terms hardwood and softwood do not necessarily correspond to the actual hardness of the wood; supports the definition and context note. |
+| ARC-SRC-243 | ASTM International, *ASTM D1165-23 — Standard Nomenclature of Commercial Hardwoods and Softwoods*, 2023. [Official ASTM standard page](https://store.astm.org/d1165-23.html) | Consensus wood terminology standard | HDWD — Hardwood (ARC-ABBR-090). | Establishes common and botanical names for commercial hardwood and softwood species and groups; supports the species-based classification and need to identify the actual timber species. |
 
 ### Verification Status Summary
 
