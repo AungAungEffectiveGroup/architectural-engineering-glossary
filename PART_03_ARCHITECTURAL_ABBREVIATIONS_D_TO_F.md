@@ -112,11 +112,11 @@
 ### ARC-ABBR-048 — DWG
 - **Full Form:** Drawing
 - **Myanmar Technical Meaning:** နည်းပညာပုံ / ဒီဇိုင်းပုံ
-- **Discipline / Context:** Architecture; Engineering; project documentation and drawing references.
-- **Technical Definition:** A graphical technical document that communicates design, dimensions, arrangement, construction information or other project requirements.
-- **Context Note:** DWG may also be used as a file extension associated with drawing files. In a drawing schedule or note, interpret it according to its context.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001.
+- **Discipline / Context:** Architecture; Engineering; project documentation, drawing registers and drawing references.
+- **Technical Definition:** A technical information document in which design, dimensions, geometry, arrangements, construction details or other project information are presented graphically in accordance with agreed drawing rules, usually to a stated scale.
+- **Context Note:** In a drawing register or note, DWG normally means “Drawing”. The file extension “.dwg” identifies the native drawing-file format used by AutoCAD-based products; it is a file-format designation, not the general name for every drawing document. Drawings may also be issued in formats such as PDF or DGN. Confirm the intended meaning from the document field and context.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-146; ARC-SRC-147.
 
 ---
 
@@ -413,6 +413,8 @@
 | ARC-SRC-143 | EuroWindoor, *Guidance Sheet CE.02: Distinction Between Pedestrian and Industrial, Commercial and Garage Doors*, 2014, Section A.1.3. [Technical guidance](https://www.eurowindoor.eu/wp-content/uploads/2023/02/CE02_1412_EN.pdf) | European fenestration and door industry technical guidance | DR — Door (ARC-ABBR-046). | Cites EN 12519 for pedestrian doors as building components closing wall openings to allow access, and EN 12433-1 for industrial/commercial/garage doors; supports the access and opening-closure function. |
 | ARC-SRC-144 | International Electrotechnical Commission (IEC), *IEC 60436:2015+A1:2020 — Electric Dishwashers for Household Use: Methods for Measuring the Performance*, Clause 3.1.1, “Dishwasher”. [Official IEC publication](https://webstore.iec.ch/en/publication/67116) | International electrotechnical standard | DW — Dishwasher (ARC-ABBR-047). | Defines a dishwasher as a machine that cleans, rinses and dries tableware by chemical, mechanical, thermal and electric means; distinguishes freestanding, built-in and integrated dishwasher types. |
 | ARC-SRC-145 | US Department of Energy (DOE), *Consumer Dishwashers*, definition under 10 CFR 430.2. [Official DOE guidance](https://www.energy.gov/cmei/buildings/consumer-dishwashers) | US federal appliance regulation and technical guidance | DW — Dishwasher (ARC-ABBR-047). | Defines a dishwasher as a cabinet-like appliance that uses water and detergent to wash, rinse and dry dishware, glassware, eating utensils and most cooking utensils, and discharges to the plumbing drainage system. |
+| ARC-SRC-146 | International Organization for Standardization (ISO), *ISO 10209:2022 — Technical Product Documentation: Vocabulary*, Clause 3.10.72, “Drawing”. [Official ISO Online Browsing Platform](https://www.iso.org/obp/ui?_escaped_fragment_=iso%3Astd%3Aiso%3A10209%3Aed-2%3Av1%3Aen) | International Standard terminology for technical product documentation | DWG — Drawing (ARC-ABBR-048). | Defines a drawing as technical information presented graphically on an information carrier in accordance with agreed rules and usually to scale; directly supports the technical definition. |
+| ARC-SRC-147 | Autodesk, *About Drawing (DWG) File Changes*, AutoCAD 2026 Help. [Official Autodesk documentation](https://help.autodesk.com/cloudhelp/2026/ENU/AutoCAD-Customization/files/GUID-D029509F-A2A0-4A7E-BDD5-FE95E7235C5C.htm) | CAD software vendor technical documentation | DWG — Drawing / .dwg file format (ARC-ABBR-048). | Identifies DWG as the native drawing file format used to store 2D and 3D designs in AutoCAD-based products and explains version compatibility; supports the distinction between a drawing and its file format. |
 
 ### Verification Status Summary
 
