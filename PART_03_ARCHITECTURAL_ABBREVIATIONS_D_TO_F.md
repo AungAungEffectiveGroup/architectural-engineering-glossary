@@ -21,12 +21,12 @@
 
 ### ARC-ABBR-038 — DEG
 - **Full Form:** Degree / Degrees
-- **Myanmar Technical Meaning:** ဒီဂရီ (ထောင့် သို့မဟုတ် အပူချိန်တိုင်းတာမှု ယူနစ်)
-- **Discipline / Context:** Architecture; geometry, setting-out and technical notes.
-- **Technical Definition:** A unit used to express angular measurement; in other contexts it may indicate a temperature scale when accompanied by the relevant symbol or notation.
-- **Context Note:** Determine whether the value refers to an angle or temperature from the drawing and unit notation.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001.
+- **Myanmar Technical Meaning:** ဒီဂရီ (ထောင့်တိုင်းတာမှု သို့မဟုတ် အပူချိန်ဖော်ပြမှုတွင် အသုံးပြုသော ယူနစ်အမည်)
+- **Discipline / Context:** Architecture; geometry, setting-out, slopes, angular dimensions and technical notes.
+- **Technical Definition:** A unit name commonly used to express plane angles; one degree is equal to 1/360 of a full turn, or π/180 radians. The word “degree” is also used in the name of the temperature unit degree Celsius (°C).
+- **Context Note:** In architectural geometry and setting-out notes, DEG normally indicates an angle. For temperature, use the full unit notation such as °C or °F to avoid ambiguity. The degree symbol (°) is not the SI unit for plane angle; the radian (rad) is the coherent SI unit.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-130; ARC-SRC-131.
 
 ### ARC-ABBR-039 — DEMO
 - **Full Form:** Demolition
@@ -395,6 +395,8 @@
 | ARC-SRC-058 | American Concrete Institute (ACI), *ACI Concrete Terminology (ACI CT-25)*, 2025. [PDF](https://www.concrete.org/Portals/0/Files/PDF/ACI_Concrete_Terminology.pdf) | Professional technical terminology publication | Expansion joint definition in concrete structures and pavements. | Defines expansion joints as separations that accommodate dimensional movement between adjacent sections. |
 | ARC-SRC-059 | National Institute of Standards and Technology (NIST), *U.S. Survey Foot: Revised Unit Conversion Factors*. [Reference](https://www.nist.gov/pml/us-surveyfoot/revised-unit-conversion-factors) | National metrology reference | International foot definition and conversion. | Confirms the international foot is exactly 0.3048 metres; 1 foot = 12 inches. |
 | ARC-SRC-060 | New York City, *2022 Plumbing Code*, Chapter 2 — Definitions. [Reference](https://www.nyc.gov/assets/buildings/apps/pdf_viewer/viewer.html?file=2022PC_Chapter2_DefinitionsWBwm.pdf&section=conscode_2022) | Municipal plumbing code | Drinking fountain definition as a plumbing fixture. | Defines a drinking fountain as a fixture connected to potable water and sanitary drainage, providing a flowing stream for direct drinking. |
+| ARC-SRC-130 | Bureau International des Poids et Mesures (BIPM), *The International System of Units (SI Brochure)*, 9th ed., Version 3.02, Section 5.3 and Chapter 2. [Official SI Brochure](https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf/2d2b50bf-f2b4-9661-f402-5f9d66e4b507) | International metrology reference | DEG — Degree / Degrees (ARC-ABBR-038). | Defines the degree Celsius unit and its symbol °C; explains that the radian is the coherent SI unit for plane angle and the degree is a non-SI unit accepted for use with SI. |
+| ARC-SRC-131 | National Institute of Standards and Technology (NIST), *Special Publication 330: The International System of Units (SI)*, Section 5.4.8, “Plane angles, solid angles and phase angles”. [Official reference](https://www.nist.gov/pml/special-publication-330/sp-330-section-5) | US national metrology publication | DEG — Degree / Degrees (ARC-ABBR-038). | Explains the plane-angle definition and conversion relationship 360° = 2π rad; supports the angular meaning and unit conversion. |
 | ARC-SRC-128 | buildingSMART International, *Industry Foundation Classes (IFC) 4 — IfcDoorTypeOperationEnum*, values DOUBLE_SWING_LEFT and DOUBLE_SWING_RIGHT. [IFC schema documentation](https://standards.buildingsmart.org/IFC/RELEASE/IFC4_2/FINAL/HTML/schema/ifcsharedbldgelements/lexical/ifcdoortypeoperationenum.htm) | Open international building-information modelling schema documentation | DD — Double Swing Door (ARC-ABBR-037). | Defines a double-swing door as a door panel that swings in both directions and identifies it as double acting; distinguishes it from other double-door operating types. |
 | ARC-SRC-129 | Builders Hardware Manufacturers Association (BHMA), *ANSI/BHMA A156.17-2019 — Self Closing Hinges & Pivots*, Clause 2.4, “Double Acting”. [ANSI preview](https://webstore.ansi.org/preview-pages/BHMA/preview_ANSI%2BBHMA%2BA156.17-2019.pdf) | American National hardware standard | DD — Double Swing Door (ARC-ABBR-037). | Defines double acting as a door arranged to swing in either direction; supports the door-operation definition and the role of suitable hinges or pivots. |
 
