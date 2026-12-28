@@ -92,11 +92,11 @@ The entries below are compiled from actual architectural/construction drawing sc
 
 - **Full Form:** Above Finished Grade
 - **Myanmar Technical Meaning:** မြေပြင်အချောသတ်အဆင့်အထက်
-- **Discipline / Context:** Architecture; site and landscape coordination; building elevations.
-- **Technical Definition:** A vertical dimension or level reference measured upward from the finished ground surface at the relevant location.
-- **Context Note:** Distinguish finished grade from existing grade and from finished floor level. The project datum and site grading information govern the actual measurement.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-003.
+- **Discipline / Context:** Architecture; site and landscape coordination; building elevations and exterior setting-out.
+- **Technical Definition:** A vertical dimension or position measured upward from the finished ground surface at the specified location. Finished grade is the ground surface after the approved grading and site works have been completed; its elevation may vary across a sloping site.
+- **Context Note:** Identify the exact measurement location and the finished-grade level shown on the approved site or grading drawings. Distinguish finished grade from existing or natural grade, and do not confuse it with finished floor level. The governing project datum and jurisdictional definition of grade must be followed.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-003; ARC-SRC-075; ARC-SRC-077.
 
 ### ARC-ABBR-009 — AHU
 
@@ -442,6 +442,7 @@ The following records support the entries in this batch. These are project-docum
 | ARC-SRC-074 | Utah Department of Transportation, *Engineering Standard Drawing: Area Drain*. [Standard drawing](https://www.uii.utah.gov/pmn/files/889029.pdf) | Government engineering standard drawing | AD — Area Drain (ARC-ABBR-006). | Shows an area-drain inlet box collecting drainage from an adjacent paved area and conveying it through an area-drain pipe to a catch basin; corroborates the physical arrangement and function. |
 | ARC-SRC-075 | Whitney, Terry A., *Architectural Drafting: Commercial Applications — Teacher Guide*, Mid-America Vocational Curriculum Consortium, 1992, Unit 7, Student Supplement 2, “Guidelines for Dimensioning Elevation Drawings”. [ERIC full text](https://files.eric.ed.gov/fulltext/ED337611.pdf) | Architectural drafting technical training publication | AFF — Above Finished Floor (ARC-ABBR-007). | Explains that vertical dimensions are taken from an established datum line and that the finished first-floor elevation is commonly used as the datum; supports the floor-based vertical measurement context. |
 | ARC-SRC-076 | Organica Studio + Inc., *Kitchenette Design, 8141 Martin Grove Rd, Vaughan, Ontario — Architectural / Interior Drawings*, issued for tender, 9 December 2024, drawing A0.1, General Notes. [PDF](https://anacond.ca/wp-content/uploads/2025/01/Q25-006-Drawings.pdf) | Issued-for-tender architectural drawing and project dimensioning notes | AFF — Above Finished Floor (ARC-ABBR-007). | Abbreviation schedule explicitly expands AFF as “Above Finish Floor”; general note states vertical dimensions are measured from floor elevation to the face of finished material at the dimension point unless noted “-AFF-”, supporting AFF as a finished-floor-based dimension reference. |
+| ARC-SRC-077 | City of Warrensville Heights, Ohio, *Codified Ordinances*, Chapter 1121, Section 1121.21, “Grade”. [Code reference](https://codelibrary.amlegal.com/codes/warrnesvillehts/latest/warrensvillehts_oh/0-0-0-30620) | Municipal planning and zoning code definition | AFG — Above Finished Grade (ARC-ABBR-008). | Defines finished grade as the elevation of the finished ground surface adjoining the building after final grading and normal settlement; distinguishes it from natural grade and describes grade as a reference plane. Used as a jurisdiction-specific technical reference, not a universal definition. |
 
 ### Verification Status Summary
 
