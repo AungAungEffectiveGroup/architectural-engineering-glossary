@@ -483,10 +483,10 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Full Form:** Sheet
 - **Myanmar Technical Meaning:** Drawing စာရွက် / စာရွက်အမှတ်
 - **Discipline / Context:** Architecture; drawing registers, sheet references and document control.
-- **Technical Definition:** An individual drawing or document sheet within a coordinated drawing set.
-- **Context Note:** Use the complete sheet number and revision when referencing a drawing.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-010; ARC-SRC-039.
+- **Technical Definition:** An individual physical or electronic document sheet within a coordinated drawing set. A sheet is the document page or drawing-file unit on which one or more plans, elevations, sections, details, schedules or diagrams are presented; it is identified by a unique sheet identifier within the project drawing set.
+- **Context Note:** Distinguish the sheet from an individual graphic drawing or view placed on that sheet; one sheet may contain several drawing types or views. Use the complete sheet identifier, title, discipline, revision and issue/status information when referencing or retrieving a drawing document.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-010; ARC-SRC-039; ARC-SRC-146; ARC-SRC-147.
 
 ### ARC-ABBR-193 — SIM
 - **Full Form:** Similar
@@ -714,6 +714,9 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 
 | ARC-SRC-144 | International Organization for Standardization (ISO), *ISO 128-3:2022 — Technical Product Documentation: General Principles of Representation, Part 3: Views, Sections and Cuts*, Clauses 3.1–3.2 and 6. [Official ISO standard page](https://www.iso.org/standard/83356.html) | International technical drawing standard | SECT — Section (ARC-ABBR-191). | Defines a section as a representation showing the outlines of an object lying in one or more cutting planes, and specifies how cutting planes and viewing directions are identified; directly supports the technical definition and drawing convention.
 | ARC-SRC-145 | *The Professional Practice of Architectural Working Drawings*, 3rd ed., Chapter 12, “Building Sections”. [Technical textbook PDF](https://www.uceb.eu/DATA/CivBook/13.%20The%20Professional%20Practice%20of%20Architectural%20Working%20Drawings.pdf) | Architectural working-drawing textbook | SECT — Section (ARC-ABBR-191). | Explains that a building section cuts a vertical slice through a structure or part of a structure and shows relevant architectural and structural information such as foundations, floors, walls, beams, columns and elevations; supports the architectural application. |
+
+| ARC-SRC-146 | Construction Specifications Institute (CSI) / National Institute of Building Sciences (NIBS), *United States National CAD Standard, Version 3.1*, Uniform Drawing System, Sheet Organization, “Sheet Identification Block”. [NCS reference PDF](https://www.slcl.ca/arch123/US%20National%20CAD%20Standards.pdf) | National construction-documentation standard | SHT — Sheet (ARC-ABBR-192). | Defines the sheet identification block and explains that a sheet identifier includes discipline, sheet type and sequence number; it also distinguishes sheet organisation from drawing content, supporting the document-set meaning.
+| ARC-SRC-147 | International Organization for Standardization (ISO), *ISO 7200:2004 — Technical Product Documentation: Data Fields in Title Blocks and Document Headers*, Clause 5.1.6, “Segment/Sheet Number”. [Official ISO standard page](https://www.iso.org/standard/35446.html) | International technical-documentation standard | SHT — Sheet (ARC-ABBR-192). | Identifies the segment/sheet number as a title-block field and defines its function in document identification; supports the use of sheet identifiers in controlled technical documentation. |
 
 ### Verification Status Summary
 
