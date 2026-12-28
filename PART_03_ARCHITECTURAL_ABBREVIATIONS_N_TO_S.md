@@ -455,10 +455,10 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Full Form:** Storm Drain
 - **Myanmar Technical Meaning:** မိုးရေစီးဆင်းမှုကို စုဆောင်းထုတ်လွှတ်ပေးသော ရေမြောင်းစနစ်
 - **Discipline / Context:** Architecture; site, civil and drainage drawings.
-- **Technical Definition:** A drainage system or conveyance intended to collect and transport stormwater runoff from roofs, paved areas or land surfaces.
-- **Context Note:** SD may also mean Smoke Detector on building life-safety drawings. Confirm the drawing discipline and connected system before interpreting.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-008; ARC-SRC-009; ARC-SRC-036.
+- **Technical Definition:** A drainage conveyance or system designed to collect and transport stormwater runoff from roofs, paved areas, roads or other land surfaces to an outlet, receiving water or downstream stormwater facility. A storm drain may comprise inlets, pipes, culverts, open channels, access structures and associated appurtenances.
+- **Context Note:** A storm drain is intended for stormwater and surface runoff, not sanitary sewage, unless the local drainage system is expressly designed as a combined sewer. Confirm whether SD identifies an individual drain, a storm-drain pipe/conduit or the wider stormwater drainage system from the drawing legend and connected network. SD may also mean Smoke Detector on building life-safety drawings; confirm the drawing discipline and connected system before interpreting.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-008; ARC-SRC-009; ARC-SRC-036; ARC-SRC-141; ARC-SRC-142.
 
 ### ARC-ABBR-238 — SD
 
@@ -706,6 +706,9 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 | ARC-SRC-138 | National Fire Protection Association (NFPA), *NFPA 72:2025 — National Fire Alarm and Signaling Code*, Clause 3.3.79.23, “Smoke Detector”. [Standard text](https://law.resource.org/pub/us/cfr/ibr/inc/nfpa/nfpa.72.2025.pdf) | National fire-alarm and signaling code | SD — Smoke Detector (ARC-ABBR-189). | Defines a smoke detector as a device that detects visible or invisible particles of combustion; directly supports the technical definition.
 | ARC-SRC-139 | UL Standards & Engagement, *UL 268, Edition 8 — Smoke Detectors for Fire Alarm Systems*, Scope, Clauses 1.1–1.3. [Official UL standard page](https://www.shopulstandards.com/ProductDetail.aspx?productId=UL268_8_X_20250428) | Fire-alarm detector product safety standard | SD — Smoke Detector (ARC-ABBR-189). | Specifies requirements for smoke detectors and accessories and describes detectors as electrical assemblies with a smoke particulate sensor and provision for power and signaling connections to a compatible control unit; supports the system-connected detector context.
 | ARC-SRC-140 | New York City Fire Department (FDNY), *Certificate of Fitness Study Material — Smoke Detectors*, Definitions, “Smoke Alarm” and “Smoke Detector”. [Official FDNY study material](https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf) | Fire-safety authority training reference | SD — Smoke Detector (ARC-ABBR-189). | Distinguishes a smoke alarm, which incorporates detection and audible alarm functions and is not connected to a fire alarm system, from a smoke detector connected to a fire alarm system; directly supports the context note. |
+
+| ARC-SRC-141 | Singapore, *Sewerage, Drainage and Coastal Protection Act 1999*, Section 2, definitions of “stormwater” and “stormwater drainage system”. [Official Singapore Statutes Online](https://sso.agc.gov.sg/Act/SDCPA1999) | National drainage and coastal-protection legislation | SD — Storm Drain (ARC-ABBR-190). | Defines stormwater as rainwater and surface water excluding sewage, and defines a stormwater drainage system as drains for conveyance or storage of stormwater with associated structures and appurtenances; supports the stormwater/sanitary distinction and system scope.
+| ARC-SRC-142 | Georgia Department of Transportation, *Drainage Design Policy Manual*, Chapter 5, Section 5.1.1, “Definition”. [Official GDOT technical manual PDF](https://www.dot.ga.gov/PartnerSmart/DesignManuals/Drainage/Drainage%20Design%20Policy%20Manual.pdf) | Government highway drainage design manual | SD — Storm Drain (ARC-ABBR-190). | Defines a storm drain as the portion of a roadway drainage system that receives runoff from inlets and conveys it through pipes to an outlet, noting that it may be a closed conduit, open channel or combination; directly supports the technical definition. |
 
 ### Verification Status Summary
 
