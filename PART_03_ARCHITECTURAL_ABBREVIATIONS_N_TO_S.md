@@ -564,10 +564,10 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Full Form:** Suspended / Suspension
 - **Myanmar Technical Meaning:** အပေါ်ဖွဲ့စည်းပုံမှ ချိတ်ဆွဲထောက်ပံ့ထားသော / ချိတ်ဆွဲတပ်ဆင်မှု
 - **Discipline / Context:** Architecture; suspended ceilings, services and interior construction details.
-- **Technical Definition:** Describes a component or assembly supported from an overhead structure by hangers, rods, wires or another suspension system.
-- **Context Note:** Confirm the suspended item and its support arrangement. Ceiling suspension requirements must be coordinated with structural and services design.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-036.
+- **Technical Definition:** Describes a component or assembly that is supported or hung from an overhead structure or another supporting element by hangers, rods, wires, brackets, channels or a designed suspension system. In building interiors, the term commonly refers to suspended ceilings and the associated support grid or framing.
+- **Context Note:** Confirm the suspended item, suspension type, support substrate, hanger spacing, design loads, bracing, deflection limits and connection details. Suspended ceilings and other overhead systems must be coordinated with structural framing, lighting, mechanical services, fire protection and access requirements. Do not assume that a suspended ceiling grid is designed to support unrelated building services or equipment unless specifically designed for those loads.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-036; ARC-SRC-159; ARC-SRC-160.
 
 ### ARC-ABBR-202 — SYS
 - **Full Form:** System
@@ -734,6 +734,9 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 
 | ARC-SRC-157 | International Code Council (ICC), *2024 International Building Code*, Section 1604.4, “Analysis”. [Official ICC code text](https://codes.iccsafe.org/content/IBC2024V2.0/chapter-16-structural-design) | Model structural design code | STRUCT — Structural / Structure (ARC-ABBR-200). | Requires a rational structural analysis resulting in a complete load path capable of transferring loads from their point of origin to the load-resisting elements, and addresses distribution of lateral forces to the lateral-force-resisting system; supports the load-transfer definition.
 | ARC-SRC-158 | American Concrete Institute (ACI), *ACI CODE-318-25 — Building Code Requirements for Structural Concrete*, Section 4.4.1, “Structural System”. [Official ACI code page](https://www.concrete.org/store/productdetail.aspx?ItemID=318U25) | Structural concrete design code | STRUCT — Structural / Structure (ARC-ABBR-200). | Requires the structural system to include, as applicable, floor and roof construction, beams and joists, columns, walls, diaphragms and foundations; the commentary describes a structural system as members, joints and connections performing specific roles; supports the system definition. |
+
+| ARC-SRC-159 | ASTM International, *ASTM C635/C635M-22 — Standard Specification for the Manufacture, Performance, and Testing of Metal Suspension Systems for Acoustical Tile and Lay-in Panel Ceilings*, Scope. [Official ASTM standard page](https://store.astm.org/c0635_c0635m-22.html) | Consensus ceiling-suspension product standard | SUSP — Suspended / Suspension (ARC-ABBR-201). | Specifies the manufacture, performance and testing of metal suspension systems for acoustical tile and lay-in panel ceilings; supports the use of a dedicated suspension grid and its performance requirements.
+| ARC-SRC-160 | ASTM International, *ASTM C636/C636M-19(2025) — Standard Practice for Installation of Metal Ceiling Suspension Systems for Acoustical Tile and Lay-in Panels*, Scope. [Official ASTM standard page](https://store.astm.org/c0636_c0636m-19r25.html) | Consensus installation practice for suspended ceiling systems | SUSP — Suspended / Suspension (ARC-ABBR-201). | Establishes installation requirements for metal ceiling suspension systems, including suspension and support arrangements; supports the context note that ceiling suspension must be coordinated and installed to the applicable design and standard. |
 
 ### Verification Status Summary
 
