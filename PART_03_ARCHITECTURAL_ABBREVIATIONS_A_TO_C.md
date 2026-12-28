@@ -310,11 +310,11 @@ The entries below are compiled from actual architectural/construction drawing sc
 
 - **Full Form:** Ceiling
 - **Myanmar Technical Meaning:** မျက်နှာကြက်
-- **Discipline / Context:** Architecture; reflected ceiling plans; interior finish and room schedules.
-- **Technical Definition:** A drawing designation identifying a ceiling, ceiling finish, ceiling height or ceiling-related component, depending on the associated note or schedule.
-- **Context Note:** CLG alone does not identify the ceiling construction, level, material or fire/acoustic performance.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001; ARC-SRC-002.
+- **Discipline / Context:** Architecture; reflected ceiling plans; interior finish, room and building-section drawings.
+- **Technical Definition:** The overhead part of a building that encloses a room, circulation space or protected shaft. It may be the exposed underside of a structural floor or roof, or a separate ceiling surface formed by a suspended, furred or directly fixed ceiling system.
+- **Context Note:** CLG may identify the ceiling itself, a ceiling finish, ceiling level or a ceiling-related component, depending on the drawing note or schedule. The abbreviation alone does not define the construction, material, suspension system, fire or acoustic performance. Distinguish ceiling height from headroom below beams, ducts, services or other projections; apply the governing code and project details.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-002; ARC-SRC-108; ARC-SRC-109; ARC-SRC-110.
 
 ### ARC-ABBR-028 — CLR
 
@@ -471,6 +471,9 @@ The following records support the entries in this batch. These are project-docum
 | ARC-SRC-105 | American Concrete Institute (ACI), *ACI CT-25: ACI Concrete Terminology*, 2025, entry “cast-in-place concrete”. [Official ACI PDF](https://www.concrete.org/portals/0/files/pdf/ACI_Concrete_Terminology.pdf) | ACI technical terminology publication | CIP — Cast In Place (ARC-ABBR-024). | Defines cast-in-place concrete as concrete deposited and allowed to harden where it is required in the completed structure, as opposed to precast concrete; directly supports the technical definition. |
 | ARC-SRC-106 | International Organization for Standardization (ISO), *ISO 10209:2022 — Technical product documentation: Vocabulary*, Clause 3.4.1, “Centre line”. [Standard reference](https://standards.iteh.ai/catalog/standards/iso/7d10d09b-e734-4d5e-a014-540050430881/iso-10209-2022) | International Standard terminology for technical drawings | CL — Centre Line (ARC-ABBR-026). | Defines a centre line as a line or set of two perpendicular lines used to represent a median feature, such as an axis or centre plane; directly supports the technical definition. |
 | ARC-SRC-107 | US Army Engineer Research and Development Center (ERDC), *A/E/C Graphics Standard*, Release 2.0, August 2015, Section 4.3, “Linework”. [Official USACE PDF](https://www.swt.usace.army.mil/Portals/41/docs/business/Engineering/CAD%20Standards/ERDC_ITL%20TR-12-1%20_A_E_C%20Graphics%20Standard_%20Release%202.0.pdf) | Government architectural/engineering construction drawing standard | CL — Centre Line (ARC-ABBR-026). | Identifies the centre line as a specific drawing line type and describes its use to indicate the travel of a centre; supports its graphic and drafting use in A/E/C drawings. |
+| ARC-SRC-108 | Singapore Civil Defence Force (SCDF), *Fire Code 2023*, Clause 1.4.19, “Ceiling”. [Official definition](https://www.scdf.gov.sg/fire-safety-services-listing/fire-code-2023/table-of-content/chapter-1-general/clause-1.4-definitions/) | Singapore fire-safety code | CLG — Ceiling (ARC-ABBR-027). | Defines a ceiling as the part of a building that encloses and is exposed overhead in a room, circulation space or protected shaft; includes a soffit or rooflight surface within the ceiling surface. |
+| ARC-SRC-109 | ASTM International, *ASTM C754-20: Standard Specification for Installation of Steel Framing Members to Receive Screw-Attached Gypsum Panel Products*. [Standard page](https://store.astm.org/c0754-20.html) | Consensus installation standard | CLG — Ceiling (ARC-ABBR-027). | Covers suspended and furred ceiling installations, including framing, runners, hangers and grid suspension systems; supports the distinction between a structural soffit and a separately formed ceiling system. |
+| ARC-SRC-110 | Building and Construction Authority (BCA), Singapore, *Understanding the Approved Document*, Section C.3.3, “Ceiling Height”. [Official technical guidance](https://www1.bca.gov.sg/docs/default-source/docs-corp-regulatory/building-control/understanding-the-approved-document-v2-0.pdf) | Singapore building-control technical guidance | CLG — Ceiling (ARC-ABBR-027). | Explains ceiling-height measurement from finished floor level to the underside of the slab, false ceiling or suspended ceiling, whichever is lower; distinguishes ceiling height from headroom to overhead obstructions. |
 
 ### Verification Status Summary
 
