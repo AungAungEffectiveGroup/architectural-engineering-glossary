@@ -372,11 +372,11 @@ The entries below are compiled from architectural drawing schedules and recognis
 ### ARC-ABBR-110 — JT
 - **Full Form:** Joint
 - **Myanmar Technical Meaning:** အစိတ်အပိုင်းနှစ်ခု သို့မဟုတ် ပစ္စည်းနှစ်ခု ဆက်စပ်ထားသော အဆက်နေရာ
-- **Discipline / Context:** Architecture; construction, masonry, concrete, flooring and finish details.
-- **Technical Definition:** A designed or formed interface between adjoining materials or components, which may provide connection, separation, movement accommodation or sealing.
-- **Context Note:** JT is a general designation. Identify the joint type—such as construction, control, expansion or sealant joint—from the detail and specification.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006; ARC-SRC-027.
+- **Discipline / Context:** Architecture; concrete, masonry, flooring, façade, roofing and building-envelope details.
+- **Technical Definition:** A deliberately formed or designed interface between two adjoining or intersecting components, materials or construction elements. Depending on its purpose, a joint may connect elements, transfer loads, permit or control movement, separate components, accommodate construction tolerances, or provide a sealed barrier against air, water or other substances.
+- **Context Note:** JT is a general designation and does not identify the joint's function or construction. Determine the joint type—such as construction, contraction/control, expansion, isolation, movement, structural or sealant joint—from the detail and specification. Joint width, depth, backing, sealant, reinforcement, waterstop, cover, movement capacity and fire/acoustic requirements depend on the specific joint design.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006; ARC-SRC-027; ARC-SRC-283; ARC-SRC-284; ARC-SRC-285.
 
 ---
 
@@ -1006,6 +1006,14 @@ The entries below are compiled from architectural drawing schedules and recognis
 | ARC-SRC-280 | Steel Joist Institute (SJI), *SJI 100-2025 — Standard Specifications for K-Series, LH-Series and DLH-Series Open Web Steel Joists and Joist Girders*, Clause 1.2, “Definition”. [Official SJI standards page](https://steeljoist.org/professional-resources/standards-and-specifications/) | American National Standard for steel joists | JST — Joist (ARC-ABBR-109). | Defines open-web steel joists as load-carrying members suitable for direct support of floor and roof slabs or decks; supports the structural role of joists. |
 | ARC-SRC-281 | American Wood Council (AWC), *2024 Wood Frame Construction Manual*, Chapter 3, Sections 3.3.1.1 and 3.3.1.2, “Floor Joists” and “Bearing”. [Official AWC publication](https://awc.org/wp-content/uploads/2026/10/AWC_WFCM2024_20261007_AWCWebsite_Chapter-3-Prescriptive-Design.pdf) | Wood-frame structural design standard | JST — Joist (ARC-ABBR-109). | Specifies floor joists as framing members with defined spans and spacing and requires them to bear on beams, girders, ledgers, loadbearing walls or hangers; supports the timber joist and load-transfer context. |
 | ARC-SRC-282 | Steel Joist Institute (SJI), *Technical Digest 9 — Handling and Erection of Joists*, 4th ed., Chapter 1, “Products”. [Official SJI technical digest](https://steeljoist.org/professional-resources/technical-digests/) | Steel joist industry technical guidance | JST — Joist (ARC-ABBR-109). | Describes joists as secondary structural members carrying gravity loads from floors or roofs and transferring them through end supports to beams or joist girders; supports the joist-versus-primary-member distinction. |
+
+### Additional Technical Reference Sources
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-283 | International Organization for Standardization (ISO), *ISO 6707-1:2020 — Buildings and Civil Engineering Works: Vocabulary: General Terms*, Clause 3.3.4, “Joint”. [Official ISO standard page](https://www.iso.org/standard/68449.html) | International construction terminology standard | JT — Joint (ARC-ABBR-110). | Defines a joint as the location or part where two or more components are joined or connected; supports the general interface definition. |
+| ARC-SRC-284 | American Concrete Institute (ACI), *ACI CT-25: ACI Concrete Terminology*, 2025, entries “Construction Joint”, “Contraction Joint”, “Expansion Joint” and “Isolation Joint”. [Official ACI terminology publication](https://www.concrete.org/portals/0/files/pdf/ACI_Concrete_Terminology.pdf) | ACI concrete construction terminology | JT — Joint (ARC-ABBR-110). | Defines distinct concrete joint types according to their purpose, including construction sequencing, contraction control, expansion accommodation and isolation; supports the need to identify the joint type from the detail. |
+| ARC-SRC-285 | ASTM International, *ASTM C1193-25 — Standard Guide for Use of Joint Sealants*, 2025. [Official ASTM standard page](https://store.astm.org/c1193-25.html) | Consensus building joint-sealant standard | JT — Joint (ARC-ABBR-110). | Provides guidance for the design and use of sealant joints in building construction, including joint movement, dimensions, backing and sealant selection; supports the joint-sealing and movement-accommodation context. |
 
 ### Verification Status Summary
 
