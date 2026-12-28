@@ -57,11 +57,11 @@ The entries below are compiled from architectural drawing schedules and recognis
 ### ARC-ABBR-079 — GEN
 - **Full Form:** General
 - **Myanmar Technical Meaning:** အထွေထွေ / ယေဘုယျ
-- **Discipline / Context:** Architecture; drawing notes, specifications and schedules.
-- **Technical Definition:** A shortened label indicating information or requirements of a general rather than a specific type.
-- **Context Note:** GEN may have a different expansion in a particular schedule or equipment context. Read the complete note or drawing legend.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-037.
+- **Discipline / Context:** Architecture; drawing notes, specifications, drawing registers and schedules.
+- **Technical Definition:** A shortened designation indicating information, notes, requirements or documentation that apply broadly rather than to one specific item or isolated location. In construction drawing sets, GEN may identify general sheets, general notes or information intended to apply to all work or to a defined group of drawings.
+- **Context Note:** The scope of a general note depends on its stated application: it may apply project-wide, to one discipline or only to specified sheets. GEN does not mean that a note automatically overrides a specific detail, specification or contract requirement. Read the complete note, drawing index, discipline heading and contract documents. GEN may have a different expansion in a particular schedule or equipment context; use the project legend.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-037; ARC-SRC-212; ARC-SRC-213.
 
 
 ### ARC-ABBR-247 — GEN
@@ -810,6 +810,13 @@ The entries below are compiled from architectural drawing schedules and recognis
 |---|---|---|---|---|
 | ARC-SRC-210 | American Institute of Architects (AIA) Contract Documents, *Construction Contract Glossary*, entry “General Contractor”. [Official AIA glossary](https://learn.aiacontracts.com/glossary/) | Professional construction-contract terminology | GC — General Contractor (ARC-ABBR-078). | Defines a general contractor as the person or firm contracting with the owner to build the project, including hiring, scheduling and managing subcontractors; directly supports the technical definition. |
 | ARC-SRC-211 | Building and Construction Authority (BCA), Singapore, *Public Sector Standard Conditions of Contract for Construction Works 2020*, Clauses 4.1 and 30.1, “Contractor’s General Responsibilities” and “Assignment and Subcontracting”. [Official government contract conditions](https://isomer-user-content.by.gov.sg/338/5349d125-0337-4dc3-a36d-623e599f2865/1-psscoc-for-construction-works-2020.pdf) | Singapore government standard construction contract conditions | GC — General Contractor (ARC-ABBR-078). | Sets out the contractor's responsibilities for executing and completing the works, providing labour, plant and materials, controlling site operations, and coordinating subcontractors; supports the contractual and project-delivery context. |
+
+### Additional Technical Reference Sources
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-212 | US Army Engineer Research and Development Center (ERDC), *A/E/C Graphics Standard: Release 2.0*, ERDC/ITL TR-12-1, Section 5.1.1, “General Notes”. [Official government technical report](https://www.wbdg.org/FFC/AECCAD/ERDCITL_TR-12-1_r2.pdf) | Government architectural/engineering drawing standard | GEN — General (ARC-ABBR-079). | Defines general notes as notes with universal application to contract work on all drawings or to all work on specific drawings; distinguishes project-wide and discipline-specific general notes. |
+| ARC-SRC-213 | National Institute of Building Sciences (NIBS), *United States National CAD Standard, Version 4.0*, Uniform Drawing System, Section 07.1, “General Notes”. [Standard reference](https://web.itu.edu.tr/~yamanhak/ders/mcs/U_S_N_C_S-v4.pdf) | National construction-documentation standard | GEN — General (ARC-ABBR-079). | Describes general notes as applying to the entire work and discipline-specific general notes as applying to the relevant discipline's drawings; supports the scope distinction in the context note. |
 
 ### Verification Status Summary
 
