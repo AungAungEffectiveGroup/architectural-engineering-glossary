@@ -142,12 +142,12 @@
 
 ### ARC-ABBR-051 — EL
 - **Full Form:** Elevation
-- **Myanmar Technical Meaning:** အမြင့်အဆင့် / Elevation ပုံမြင်ကွင်း
-- **Discipline / Context:** Architecture; building elevations; level and height annotations.
-- **Technical Definition:** Depending on context, EL identifies a vertical level or height relative to a stated datum, or an orthographic view of a building face.
-- **Context Note:** Distinguish a level value from an elevation drawing view by examining the label, units and drawing reference.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001.
+- **Myanmar Technical Meaning:** အမြင့်အဆင့် / ဒေါင်လိုက်မျက်နှာပြင်ပုံမြင်ကွင်း
+- **Discipline / Context:** Architecture; building elevations; site levels, floor levels and height annotations.
+- **Technical Definition:** In architectural documentation, EL may identify either (1) an elevation view, meaning a view of a building, building element or component projected onto a vertical plane, or (2) the vertical level or height of a point relative to a defined datum.
+- **Context Note:** Distinguish an elevation drawing view from a level value by examining the drawing title, symbol, numerical value, units and datum reference. A level value is incomplete unless its reference datum and units are understood; positive and negative signs normally indicate positions above or below the stated datum, subject to the project convention.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-150; ARC-SRC-151; ARC-SRC-152.
 
 ### ARC-ABBR-052 — ELEC
 - **Full Form:** Electrical
@@ -417,6 +417,9 @@
 | ARC-SRC-147 | Autodesk, *About Drawing (DWG) File Changes*, AutoCAD 2026 Help. [Official Autodesk documentation](https://help.autodesk.com/cloudhelp/2026/ENU/AutoCAD-Customization/files/GUID-D029509F-A2A0-4A7E-BDD5-FE95E7235C5C.htm) | CAD software vendor technical documentation | DWG — Drawing / .dwg file format (ARC-ABBR-048). | Identifies DWG as the native drawing file format used to store 2D and 3D designs in AutoCAD-based products and explains version compatibility; supports the distinction between a drawing and its file format. |
 | ARC-SRC-148 | Florida Department of Transportation (FDOT), *Basis of Estimates Manual*, 2022 Edition, Section 2.2.1, “Unit of Measurement Abbreviations”. [Official FDOT PDF](https://fdotwww.blob.core.windows.net/sitefinity/docs/default-source/fpo/fpc/publications/boe/2022-boe-manual.pdf) | Government construction estimating and measurement manual | EA — Each (ARC-ABBR-049). | Lists EA as the unit-of-measure abbreviation for Each in the measurement of construction pay items; supports its use in quantity schedules and estimates. |
 | ARC-SRC-149 | US General Services Administration (GSA), *Construction Specifications — Measurement and Payment Definitions*, Section 01 22 00, Unit Prices, Clause 5, “Each (EA)”. [Government specification reference](https://govtribe.com/file/government-file/attachment-1-specifications-sfadsite-ac-replacement-dot-pdf) | Federal construction specification | EA — Each (ARC-ABBR-049). | Defines Each (EA) as one complete unit, which may consist of one or more parts; supports the context note that the measured unit depends on the contract item description. |
+| ARC-SRC-150 | International Organization for Standardization (ISO), *ISO 10209:2022 — Technical Product Documentation: Vocabulary*, Clause 3.2.15, “Elevation”. [Official ISO Online Browsing Platform](https://www.iso.org/obp/ui?_escaped_fragment_=iso%3Astd%3Aiso%3A10209%3Aed-2%3Av1%3Aen) | International Standard terminology for technical drawings | EL — Elevation (ARC-ABBR-051). | Defines an elevation as a view on a vertical plane; directly supports the drawing-view meaning. |
+| ARC-SRC-151 | International Organization for Standardization (ISO), *ISO 7078:2020 — Buildings and Civil Engineering Works: Procedures for Setting Out, Measurement and Surveying: Vocabulary*, Clauses 3.1.23–3.1.24. [Official ISO Online Browsing Platform](https://www.iso.org/obp/ui?_escaped_fragment_=iso%3Astd%3Aiso%3A7078%3Aed-2%3Av1%3Aen) | International Standard surveying and setting-out terminology | EL — Elevation (ARC-ABBR-051). | Defines level as the value of a point's vertical dimension above or below a defined reference and height as the vertical dimension above a horizontal reference level; supports the datum-based level meaning. |
+| ARC-SRC-152 | Singapore Land Authority / Singapore Government, *Standard and Specifications for Utility Survey in Singapore*, Version 1.2, Glossary, “Elevation” and “Datum”. [Official government PDF](https://isomer-user-content.by.gov.sg/73/41ac4407-fc7f-4cb2-9ac1-3dbb90b4d78c/Standard_and_Specifications_for_Utility_Survey_in_Singapore_Version_1.2.pdf) | Singapore government surveying standard | EL — Elevation (ARC-ABBR-051). | Defines elevation as the height of something above a given or implied place, often above datum, and defines datum as the reference from which measurements are made; corroborates the level-reference meaning. |
 
 ### Verification Status Summary
 
