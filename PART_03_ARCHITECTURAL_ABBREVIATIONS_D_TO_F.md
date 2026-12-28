@@ -58,11 +58,11 @@
 ### ARC-ABBR-042 — DIM
 - **Full Form:** Dimension
 - **Myanmar Technical Meaning:** အတိုင်းအတာ
-- **Discipline / Context:** Architecture; drawing annotation and setting-out.
-- **Technical Definition:** A numerical or graphical indication of the size, distance, position or geometric relationship of an object or building element.
-- **Context Note:** Dimensions must be interpreted using the drawing scale, units, dimensioning conventions and project notes. Written dimensions normally take precedence over scaled measurement where the project documents so require.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001.
+- **Discipline / Context:** Architecture; technical drawing annotation, setting-out, measurement and construction documentation.
+- **Technical Definition:** A stated size of a feature or distance between two features, expressed by a numerical value and the associated dimensioning information on a technical drawing. Dimensions may define linear or angular size, location, spacing, diameter, radius or other geometric requirements.
+- **Context Note:** Interpret dimensions using the stated units, datum, dimensioning convention, tolerances and project notes. A written dimension is not the same as a measurement taken by scaling the drawing; follow the project instructions where drawings are marked “Do Not Scale” or where written dimensions are stated to govern.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-136; ARC-SRC-137.
 
 ### ARC-ABBR-043 — DL
 - **Full Form:** Dead Load
@@ -403,6 +403,8 @@
 | ARC-SRC-133 | UK Health and Safety Executive (HSE), *Structural Stability During Alteration, Demolition and Dismantling*. [Official guidance](https://www.hse.gov.uk/construction/safetytopics/buildings.htm) | Government construction safety guidance | DEMO — Demolition (ARC-ABBR-039). | Requires competent survey and assessment, planned demolition or dismantling arrangements, attention to structural stability, temporary supports, services and protection of workers and the public; supports the technical context note. |
 | ARC-SRC-134 | International Organization for Standardization (ISO), *ISO 129-1:2018 — Technical Product Documentation: Presentation of Dimensions and Tolerances*, Clause 7.2, “Diameters”. [Standard extract](https://www.uc3m.es/pruebasacceso/media/pruebasacceso/doc/archivo/doc_dtaapd-norma-une/dibujo-tecnico-ap.arpldis-norma.pdf) | International technical drawing standard | DIA — Diameter (ARC-ABBR-041). | Specifies the diameter symbol ⌀ for identifying circular cross-sections and diameter dimensions on technical drawings; supports the drafting convention. |
 | ARC-SRC-135 | National Institute of Standards and Technology (NIST), *SP 1336: The Metric Estimation Game*, July 2025, “Vocabulary: Basic Definitions”. [Official NIST publication](https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=960321) | National metrology and measurement education publication | DIA — Diameter (ARC-ABBR-041). | Defines diameter as a straight-line segment between two points on a circle that passes through its centre and notes that it is twice the radius; supports the geometric definition. |
+| ARC-SRC-136 | International Organization for Standardization (ISO), *ISO 10209:2022 — Technical Product Documentation: Vocabulary*, Clause 3.3.6, “Dimension”. [Official ISO Online Browsing Platform](https://www.iso.org/obp/ui?_escaped_fragment_=iso%3Astd%3Aiso%3A10209%3Aed-2%3Av1%3Aen) | International Standard terminology for technical documentation | DIM — Dimension (ARC-ABBR-042). | Defines a dimension as the distance between two features or the size of a feature of size; directly supports the technical definition. |
+| ARC-SRC-137 | International Organization for Standardization (ISO), *ISO 129-1:2018 — Technical Product Documentation: Presentation of Dimensions and Tolerances*. [Standard reference](https://www.iteh.asia/catalog/standards/iso/064b1072-265a-4281-ad72-4cc0b8f9e3ce/iso-129-1-2018) | International technical drawing standard | DIM — Dimension (ARC-ABBR-042). | Establishes principles for presenting dimensions, dimension lines, graphical symbols and tolerances on technical drawings; supports the drawing-annotation and interpretation requirements. |
 
 ### Verification Status Summary
 
