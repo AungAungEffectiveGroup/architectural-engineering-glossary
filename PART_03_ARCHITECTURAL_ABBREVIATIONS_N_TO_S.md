@@ -209,10 +209,10 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Full Form:** Paint
 - **Myanmar Technical Meaning:** မျက်နှာပြင်ကို အရောင်တင်ရန်နှင့် ကာကွယ်ရန် အသုံးပြုသော ဆေးသုတ်ပစ္စည်း
 - **Discipline / Context:** Architecture; finish schedules, room finish plans and material specifications.
-- **Technical Definition:** A liquid or paste coating applied to a surface that forms a protective and/or decorative film after drying or curing.
-- **Context Note:** Paint system, substrate preparation, primer, number of coats, colour and finish must be defined in the specification.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-036.
+- **Technical Definition:** A pigmented coating material, supplied in liquid, paste or powder form, which when applied to a substrate forms an opaque film with protective, decorative or specific technical properties and dries or cures to a solid, adherent coating.
+- **Context Note:** Paint is one type of coating; clear varnishes and other transparent finishes are not necessarily paints. Specify the coating system, substrate preparation, primer, number and thickness of coats, colour, gloss/finish, performance class, exposure conditions and application method. Confirm compatibility and required surface preparation from the project specification and product data.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-036; ARC-SRC-102; ARC-SRC-103.
 
 ### ARC-ABBR-165 — PORC
 - **Full Form:** Porcelain
@@ -661,6 +661,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 | ARC-SRC-099 | International Organization for Standardization (ISO), *ISO 12465:2007 — Plywood: Specifications*, Clauses 4.1–5, veneer quality, adhesive bonding and panel lay-up. [Official ISO standard page](https://www.iso.org/standard/40333.html) | International plywood product standard | PLYWD — Plywood (ARC-ABBR-162). | Establishes requirements for veneer quality, glue bond, panel lay-up, dimensions, tolerances and conditions of use; the standard specifies adjacent ply grain orientation at 90° to at least one adjacent ply, supporting the construction description and product-specification context. |
 | ARC-SRC-100 | International Organization for Standardization (ISO), *ISO 24204:2025 — Offshore Architectural Supports*, Clause 3.12, “Wall Panel”. [Standard text](https://cdn.standards.iteh.ai/sist-preview/86361/0456aa9a6e39494c935562d75b8536bc/ISO-24204-2025.pdf) | International architectural support and wall-panel standard | PNL — Panel (ARC-ABBR-163). | Defines a wall panel as a single piece of material, usually flat and rectangular, serving as the visible and exposed wall covering, and notes its functional and decorative roles; supports the generic component description.
 | ARC-SRC-101 | ASTM International, *Environmental Product Declaration — Wall Panel Products*, Product Description and System Description. [ASTM publication PDF](https://www.astm.org/v3/assets/blt5eb0a2cb04534832/blt0aebe4fce55a76bf/69a6f7248b8817fe24f290c8/EPD_Cladding_wall_panel_products_v1.1_230226.pdf) | Building-products technical documentation | PNL — Panel (ARC-ABBR-163). | Describes wall panel products as cladding solutions for steel-frame, reinforced-concrete and mass-timber construction, and explains their connection to the base building structure and façade functions; supports the use of PNL as a generic panel designation requiring system-specific details. |
+| ARC-SRC-102 | European Commission, *Commission Decision 2014/312/EU*, Annex, Definitions, entry “Paint”. [Official EUR-Lex decision](https://eur-lex.europa.eu/eli/dec/2014/312/oj) | European Union coating-product terminology and environmental criteria | PNT — Paint (ARC-ABBR-164). | Defines paint as a pigmented coating material supplied in liquid, paste or powder form that forms an opaque film with protective, decorative or specific technical properties and dries to a solid adherent coating; directly supports the technical definition.
+| ARC-SRC-103 | ASTM International, *ASTM D16-24 — Standard Terminology for Paint, Related Coatings, Materials, and Applications*. [Official ASTM standard page](https://store.astm.org/standards/d16) | Consensus coating-industry terminology standard | PNT — Paint (ARC-ABBR-164). | Establishes the technical terminology framework for paint and related coatings, materials and applications; supports the need to distinguish paint from other coating types and to use defined coating-system terminology in specifications. |
 
 ### Verification Status Summary
 
