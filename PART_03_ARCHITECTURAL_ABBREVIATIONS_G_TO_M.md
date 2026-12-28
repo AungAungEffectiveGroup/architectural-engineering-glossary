@@ -287,11 +287,11 @@ The entries below are compiled from architectural drawing schedules and recognis
 ### ARC-ABBR-101 — ID
 - **Full Form:** Inside Diameter
 - **Myanmar Technical Meaning:** ပိုက် သို့မဟုတ် အဝိုင်းပုံအစိတ်အပိုင်း၏ အတွင်းအချင်း
-- **Discipline / Context:** Architecture; plumbing coordination, material and component dimensions.
-- **Technical Definition:** The diameter measured across the internal boundary of a hollow cylindrical component.
-- **Context Note:** Distinguish inside diameter from outside diameter (OD) and nominal pipe size. The nominal size is not necessarily equal to the measured inside diameter.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006; ARC-SRC-032; ARC-SRC-027.
+- **Discipline / Context:** Architecture; plumbing coordination; pipework, ductwork, hollow components and material dimensions.
+- **Technical Definition:** The diameter measured across the internal boundary of a hollow cylindrical or circular component. For a uniform circular pipe, the inside diameter is the outside diameter minus twice the wall thickness.
+- **Context Note:** Distinguish inside diameter from outside diameter (OD) and nominal pipe size or nominal diameter (DN/NPS). A nominal pipe size is a designation and is not necessarily equal to the measured inside diameter; the actual ID depends on the outside diameter, wall thickness or pipe schedule, and applicable product standard. In architectural documentation, ID may also mean “Interior Design”; interpret it from the drawing discipline and dimension context.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006; ARC-SRC-032; ARC-SRC-027; ARC-SRC-261; ARC-SRC-262.
 
 ### ARC-ABBR-102 — IN
 - **Full Form:** Inch / Inches
@@ -947,6 +947,13 @@ The entries below are compiled from architectural drawing schedules and recognis
 | ARC-SRC-258 | American Society of Heating, Refrigerating and Air-Conditioning Engineers (ASHRAE), *ASHRAE Terminology*, entries “Hot-Water Heating System” and “Hot-Water Supply Boiler”. [Official ASHRAE terminology database](https://terminology.ashrae.org/?letter=H) | Professional engineering terminology database | HW — Hot Water (ARC-ABBR-100). | Defines a hot-water heating system as a hydronic system using hot water as the heat-conveying medium and identifies hot-water supply boilers as equipment furnishing hot water for external use; supports the two building-services contexts. |
 | ARC-SRC-259 | American Society of Heating, Refrigerating and Air-Conditioning Engineers (ASHRAE), *2023 ASHRAE Handbook — HVAC Applications*, Chapter 51, “Service Water Heating”, Section 1, “System Elements”. [Official ASHRAE handbook chapter](https://handbook.ashrae.org/Handbooks/A23/SI/A23_Ch51/a23_ch51_si.aspx) | Professional HVAC and plumbing engineering handbook | HW — Hot Water (ARC-ABBR-100). | Describes service hot-water systems as comprising heat sources, heat-transfer equipment, distribution systems and end-use fixtures, and explains their delivery to plumbing fixtures and equipment; supports the domestic/service hot-water context. |
 | ARC-SRC-260 | Chartered Institution of Building Services Engineers (CIBSE), *Guide B1: Heating*, Section 1.12, “Domestic Hot Water Systems”, 2016. [Technical guide reference](https://www.cibse.org/knowledge-research/knowledge-portal/guide-b1-heating-ventilating-air-conditioning-and-refrigeration-2016) | Professional building-services engineering guide | HW — Hot Water (ARC-ABBR-100). | Describes domestic hot water as water supplied to sanitary fittings and equipment and distinguishes it from the hydronic heating system; supports the context note. |
+
+### Additional Technical Reference Sources
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-261 | American Society of Mechanical Engineers (ASME), *ASME B36.10M-2022 — Welded and Seamless Wrought Steel Pipe*, Tables 1 and 2. [Official ASME standard page](https://www.asme.org/codes-standards/find-codes-standards/b36-10m-welded-seamless-wrought-steel-pipe) | International pipe dimensional standard | ID — Inside Diameter (ARC-ABBR-101). | Specifies pipe outside diameters and wall thicknesses by nominal pipe size and schedule, from which the actual inside diameter is determined; supports the distinction between nominal size and measured ID. |
+| ARC-SRC-262 | International Organization for Standardization (ISO), *ISO 4200:1991 — Plain End Steel Tubes, Welded and Seamless: General Tables of Dimensions and Masses per Unit Length*, Tables 1–3. [Official ISO standard page](https://www.iso.org/standard/10206.html) | International pipe and tube dimensional standard | ID — Inside Diameter (ARC-ABBR-101). | Specifies outside diameters and wall thicknesses for steel tubes and pipes, establishing that actual bore size depends on those dimensions; supports the inside-diameter context. |
 
 ### Verification Status Summary
 
