@@ -24,8 +24,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; metalwork, sheet-metal and material schedules.
 - **Technical Definition:** A designation used to express a material size or thickness according to a specified gauge system.
 - **Context Note:** Gauge-to-thickness relationships differ by material and gauge standard. Do not convert GA to a thickness without identifying the applicable system and material.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-027.
 
 ### ARC-ABBR-076 — GALV
 - **Full Form:** Galvanised
@@ -33,8 +33,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; metalwork, steel components, fasteners and finish schedules.
 - **Technical Definition:** Describes iron or steel protected by a zinc coating, commonly applied by hot-dip galvanising or another specified galvanising process.
 - **Context Note:** The abbreviation does not identify the coating process, coating thickness or applicable performance class. Refer to the material specification.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006; ARC-SRC-027.
 
 ### ARC-ABBR-077 — GB
 - **Full Form:** Grab Bar
@@ -42,8 +42,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; accessible toilets, bathrooms and public facilities.
 - **Technical Definition:** A fixed support bar designed to provide a secure handhold and assist users with balance, transfer or movement.
 - **Context Note:** Location, height, clearance, fixing and load capacity must comply with the applicable accessibility requirements and project specifications.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-032; ARC-SRC-027.
 
 ### ARC-ABBR-078 — GC
 - **Full Form:** General Contractor
@@ -51,8 +51,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; construction documentation, tender and project administration.
 - **Technical Definition:** The contractor responsible for coordinating and carrying out the overall construction work under the construction contract, including management of subcontractors where applicable.
 - **Context Note:** Contractual duties and risk allocation are determined by the contract, not by the abbreviation alone.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-032; ARC-SRC-027.
 
 ### ARC-ABBR-079 — GEN
 - **Full Form:** General
@@ -69,8 +69,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; façade, cladding, decorative panels and precast components.
 - **Technical Definition:** A cement-based composite in which glass fibres are incorporated as reinforcement to improve tensile and flexural performance and enable relatively thin architectural components.
 - **Context Note:** Product composition, fibre type, performance and testing requirements depend on the applicable product specification. Some North American sources use the spelling “Glass Fiber Reinforced Concrete”; this book follows the project's British English convention.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-027.
 
 ### ARC-ABBR-081 — GL
 - **Full Form:** Glass / Glazing
@@ -78,8 +78,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; doors, windows, façade and glazing schedules.
 - **Technical Definition:** A drawing or schedule designation referring to glass material or a glazing component.
 - **Context Note:** GL may identify the material generally; it does not specify glass type, thickness, safety classification, coating or performance. Check the glazing schedule.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006; ARC-SRC-032; ARC-SRC-027.
 
 ### ARC-ABBR-082 — GL BLK
 - **Full Form:** Glass Block
@@ -87,8 +87,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; wall, partition and daylighting details.
 - **Technical Definition:** A hollow or solid glass masonry unit used to form a translucent wall or partition while allowing diffuse daylight transmission.
 - **Context Note:** Structural capacity, fire performance, dimensions and installation system must be confirmed from the specified product and detail.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-005.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-005; ARC-SRC-027.
 
 ### ARC-ABBR-083 — GR
 - **Full Form:** Grade / Grading
@@ -105,8 +105,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; partitions, ceilings and internal lining systems.
 - **Technical Definition:** A factory-manufactured panel consisting primarily of a gypsum core enclosed in paper or another facing material, used for wall and ceiling lining.
 - **Context Note:** Board type, thickness, edge profile, moisture resistance and fire performance vary. Follow the wall or ceiling type and product specification.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006; ARC-SRC-032; ARC-SRC-027.
 
 ### ARC-ABBR-085 — GYP
 - **Full Form:** Gypsum
@@ -114,8 +114,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; plaster, board, ceiling and finishing specifications.
 - **Technical Definition:** A designation for gypsum material or a gypsum-based building product used in construction finishes and lining systems.
 - **Context Note:** GYP alone does not identify whether the specified product is plaster, board, block or another gypsum-based material.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-032; ARC-SRC-027.
 
 ---
 
@@ -136,8 +136,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; external elevations, site and plumbing coordination drawings.
 - **Technical Definition:** A water outlet fitting, commonly installed on an external wall, to which a hose can be connected.
 - **Context Note:** Exact fitting type, frost protection, backflow protection and location depend on local requirements and the plumbing specification.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006; ARC-SRC-032; ARC-SRC-027.
 
 ### ARC-ABBR-088 — HC
 - **Full Form:** Hollow Core
@@ -145,8 +145,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; doors, precast units and construction schedules.
 - **Technical Definition:** Describes a component manufactured with one or more internal voids, commonly used to reduce weight or material while retaining the required form and performance.
 - **Context Note:** In architectural schedules HC often identifies a hollow-core door; in structural documentation it may refer to a hollow-core precast slab. Confirm the component.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-032; ARC-SRC-027.
 
 ### ARC-ABBR-089 — HDWR
 - **Full Form:** Hardware
@@ -154,8 +154,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; door, window, joinery and ironmongery schedules.
 - **Technical Definition:** A collective designation for functional fittings and accessories such as hinges, locks, handles, closers, bolts and related components.
 - **Context Note:** The abbreviation does not define the hardware set or performance grade. Refer to the door/window hardware schedule and specification.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006; ARC-SRC-032; ARC-SRC-027.
 
 ### ARC-ABBR-090 — HDWD
 - **Full Form:** Hardwood
@@ -163,8 +163,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; timber, joinery, flooring and finish schedules.
 - **Technical Definition:** Timber obtained from a broad-leaved tree species; the term describes botanical group rather than guaranteeing a particular hardness or durability.
 - **Context Note:** Species, grade, moisture content, treatment and finish must be specified. Hardwood is not necessarily harder than every softwood.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-032; ARC-SRC-027.
 
 ### ARC-ABBR-091 — HGT
 - **Full Form:** Height
@@ -181,8 +181,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; door, frame and window schedules.
 - **Technical Definition:** Describes a metal door, frame or related component formed from shaped sheet metal, commonly with a hollow internal construction.
 - **Context Note:** HM commonly refers to hollow-metal doors or frames. Material gauge, core, finish and fire rating must be stated separately.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006; ARC-SRC-032; ARC-SRC-027.
 
 ### ARC-ABBR-093 — HORIZ
 - **Full Form:** Horizontal
@@ -190,8 +190,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; construction details, dimensions and installation notes.
 - **Technical Definition:** Describes a direction, orientation or element parallel to the horizontal reference plane.
 - **Context Note:** The actual orientation may depend on the drawing view and project datum.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-032; ARC-SRC-027.
 
 ### ARC-ABBR-094 — HP
 - **Full Form:** High Point
@@ -208,8 +208,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; fire-resistance ratings, time-based specifications and construction notes.
 - **Technical Definition:** A unit of time equal to 60 minutes, used in architectural and construction documentation to express a duration or rating period.
 - **Context Note:** In a fire-resistance rating, the stated number of hours indicates a duration under the applicable test or classification criteria. Do not interpret HR as Handrail in this context.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-032; ARC-SRC-027.
 
 ### ARC-ABBR-096 — HR
 - **Full Form:** Handrail
@@ -226,8 +226,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; dimensions and drawing annotations.
 - **Technical Definition:** A shortened notation identifying the vertical dimension of an element or space.
 - **Context Note:** HT and HGT are both used in drawing schedules. Retain the exact form used in the project documents.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-005; ARC-SRC-006.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-005; ARC-SRC-006; ARC-SRC-032; ARC-SRC-027.
 
 ### ARC-ABBR-098 — HTG
 - **Full Form:** Heating
@@ -253,8 +253,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; plumbing and building services coordination drawings.
 - **Technical Definition:** Water supplied or distributed at an elevated temperature for domestic, building-service or process use.
 - **Context Note:** Do not confuse HW with a particular heating-water circuit unless the mechanical/plumbing context confirms that meaning.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-032; ARC-SRC-027.
 
 ---
 
@@ -266,8 +266,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; plumbing coordination, material and component dimensions.
 - **Technical Definition:** The diameter measured across the internal boundary of a hollow cylindrical component.
 - **Context Note:** Distinguish inside diameter from outside diameter (OD) and nominal pipe size. The nominal size is not necessarily equal to the measured inside diameter.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006; ARC-SRC-032; ARC-SRC-027.
 
 ### ARC-ABBR-102 — IN
 - **Full Form:** Inch / Inches
@@ -275,8 +275,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; imperial dimensions and material schedules.
 - **Technical Definition:** A unit of length equal to one-twelfth of a foot and exactly 25.4 millimetres.
 - **Context Note:** Confirm the drawing unit system before interpreting dimensions. Do not confuse IN as a unit with “in” used as a preposition in general notes.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-027.
 
 ### ARC-ABBR-103 — INCL
 - **Full Form:** Include / Including
@@ -284,8 +284,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; specifications, schedules and drawing notes.
 - **Technical Definition:** A notation indicating that the stated item or requirement is included within the described scope or quantity.
 - **Context Note:** The precise scope of inclusion must be read with the complete note, specification or contract requirement.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-027.
 
 ### ARC-ABBR-104 — INSUL
 - **Full Form:** Insulation
@@ -293,8 +293,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; wall, roof, floor and building-envelope details; building services coordination.
 - **Technical Definition:** A material or layer intended to reduce the transfer of heat, sound or another specified form of energy through a building element or service.
 - **Context Note:** Identify whether thermal, acoustic, fire or another type of insulation is intended. Material and performance requirements must be specified.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006; ARC-SRC-027.
 
 ### ARC-ABBR-105 — INT
 - **Full Form:** Interior
@@ -302,8 +302,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; room, finish, elevation and drawing designations.
 - **Technical Definition:** A designation identifying the internal space, surface, finish or architectural work within a building.
 - **Context Note:** INT may be used to distinguish interior from exterior work or views. Confirm the drawing title and finish schedule.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006; ARC-SRC-032; ARC-SRC-027.
 
 ### ARC-ABBR-106 — INV
 - **Full Form:** Invert
@@ -324,8 +324,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; room names, room schedules and floor plans.
 - **Technical Definition:** A designation identifying a janitor or a space intended for cleaning and maintenance staff or their supplies.
 - **Context Note:** JAN may label a janitor's room or closet rather than a staff position. Interpret from the room schedule and plan.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006; ARC-SRC-027.
 
 ### ARC-ABBR-108 — JBOX
 - **Full Form:** Junction Box
@@ -351,8 +351,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; construction, masonry, concrete, flooring and finish details.
 - **Technical Definition:** A designed or formed interface between adjoining materials or components, which may provide connection, separation, movement accommodation or sealing.
 - **Context Note:** JT is a general designation. Identify the joint type—such as construction, control, expansion or sealant joint—from the detail and specification.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006; ARC-SRC-027.
 
 ---
 
@@ -395,8 +395,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; dimensions, schedules and setting-out drawings.
 - **Technical Definition:** The linear measurement of an element or distance along its designated longitudinal direction.
 - **Context Note:** L may also be used for other meanings in a specific drawing. Confirm the dimension label and units.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-027.
 
 ### ARC-ABBR-115 — LAB
 - **Full Form:** Laboratory
@@ -413,8 +413,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; joinery, furniture, doors and finish schedules.
 - **Technical Definition:** Describes a material or finish formed by bonding layers together, or a surface finished with a laminated sheet or layer.
 - **Context Note:** Identify the laminate type, thickness, substrate, finish and performance from the product specification. The abbreviation alone does not define the product.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006; ARC-SRC-027.
 
 ### ARC-ABBR-117 — LAV
 - **Full Form:** Lavatory
@@ -422,8 +422,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; sanitary fixture schedules, toilet layouts and plumbing coordination.
 - **Technical Definition:** A plumbing fixture used for washing hands and face, commonly installed in a bathroom or washroom.
 - **Context Note:** In some contexts “lavatory” may refer to a toilet room rather than the basin itself. Confirm the drawing label and fixture schedule.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006; ARC-SRC-032; ARC-SRC-027.
 
 ### ARC-ABBR-118 — LF
 - **Full Form:** Linear Foot / Linear Feet
@@ -440,8 +440,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; door, window, hardware and handing schedules.
 - **Technical Definition:** A designation identifying the left-hand orientation or operation of a handed component, such as a door.
 - **Context Note:** Door handing conventions can vary by standard and by whether the door is viewed from the pull or push side. Follow the project's door-handing convention and hardware schedule.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-027.
 
 ### ARC-ABBR-120 — LL
 - **Full Form:** Live Load
@@ -449,8 +449,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; Structural Engineering coordination; floor loading and structural notes.
 - **Technical Definition:** A load arising from occupancy, furniture, movable equipment or other use-related actions, generally excluding the self-weight of permanent construction.
 - **Context Note:** The applicable code defines load categories, values and combinations. Do not infer design loads from the abbreviation alone.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-032; ARC-SRC-027.
 
 ### ARC-ABBR-121 — LLH
 - **Full Form:** Long Leg Horizontal
@@ -503,8 +503,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; façade, ventilation opening, door and window details.
 - **Technical Definition:** An assembly of angled or arranged blades designed to permit or control airflow and/or light while limiting direct view, rain entry or solar exposure as required.
 - **Context Note:** Preserve the spelling used by the source drawing or product name. Free area, weather performance, acoustic performance and blade arrangement depend on the selected system.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-005; ARC-SRC-006.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-005; ARC-SRC-006; ARC-SRC-032; ARC-SRC-027.
 
 ---
 
@@ -525,8 +525,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; material schedules, specifications and drawing notes.
 - **Technical Definition:** A general designation identifying the substance or product from which a building element or component is made.
 - **Context Note:** MATL is a generic label and does not identify a particular material or its performance requirements.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-005; ARC-SRC-006.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-005; ARC-SRC-006; ARC-SRC-032; ARC-SRC-027.
 
 ### ARC-ABBR-129 — MAX
 - **Full Form:** Maximum
@@ -534,8 +534,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; dimensions, tolerances, schedules and specifications.
 - **Technical Definition:** The greatest permitted, specified or considered value within the stated parameter or condition.
 - **Context Note:** The relevant parameter, unit and acceptance criterion must be identified.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006; ARC-SRC-032; ARC-SRC-027.
 
 ### ARC-ABBR-130 — MDF
 - **Full Form:** Medium Density Fibreboard
@@ -552,8 +552,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; plywood and panel product schedules; exterior and painted panel applications.
 - **Technical Definition:** A panel surface treatment consisting of a resin-impregnated fibre overlay bonded to a wood-based panel, commonly used to provide a smoother and more uniform surface.
 - **Context Note:** MDO is not the same as MDF. Confirm the panel substrate, overlay specification, exposure rating and intended application.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-027.
 
 ### ARC-ABBR-132 — MECH
 - **Full Form:** Mechanical
@@ -561,8 +561,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; drawing discipline designation and building-services coordination.
 - **Technical Definition:** A discipline or document designation identifying mechanical engineering systems or related design information.
 - **Context Note:** In building projects MECH commonly identifies mechanical services drawings, but it may refer to mechanical work more broadly.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006; ARC-SRC-032; ARC-SRC-027.
 
 ### ARC-ABBR-133 — MEMB
 - **Full Form:** Membrane
@@ -570,8 +570,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; roofing, waterproofing, damp-proofing and building-envelope details.
 - **Technical Definition:** A continuous or jointed thin layer of material designed to provide a specified barrier or separation function, such as waterproofing, vapour control or air control.
 - **Context Note:** Identify the membrane function and product type. Waterproofing, vapour-control and air-barrier membranes are not interchangeable.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006; ARC-SRC-027.
 
 ### ARC-ABBR-134 — MEZZ
 - **Full Form:** Mezzanine
@@ -579,8 +579,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; floor plans, sections and building level designations.
 - **Technical Definition:** An intermediate floor or platform located between the main floors of a building, often occupying only part of the floor area below.
 - **Context Note:** Whether a mezzanine qualifies as a mezzanine under building regulations depends on jurisdiction-specific definitions, area limits and other criteria.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006; ARC-SRC-032; ARC-SRC-027.
 
 ### ARC-ABBR-135 — MFR
 - **Full Form:** Manufacturer
@@ -588,8 +588,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; material, product and equipment schedules; specifications.
 - **Technical Definition:** The organisation or entity that produces or assembles the specified product or component.
 - **Context Note:** MFR may appear in a schedule field identifying the product manufacturer. It does not, by itself, constitute approval of a product or supplier.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006; ARC-SRC-032; ARC-SRC-027.
 
 ### ARC-ABBR-136 — MH
 - **Full Form:** Manhole
@@ -597,8 +597,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; site, drainage and utility coordination drawings.
 - **Technical Definition:** An access chamber constructed over or around an underground utility or drainage system to permit inspection, maintenance or connection.
 - **Context Note:** Chamber dimensions, cover rating, access and safety requirements depend on the service, location and applicable standards.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006; ARC-SRC-032; ARC-SRC-027.
 
 ### ARC-ABBR-137 — MIN
 - **Full Form:** Minimum
@@ -606,8 +606,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; dimensions, tolerances, clearances and specifications.
 - **Technical Definition:** The least permitted, specified or considered value for a stated parameter or condition.
 - **Context Note:** The relevant parameter, unit and acceptance criterion must be identified.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006; ARC-SRC-032; ARC-SRC-027.
 
 ### ARC-ABBR-138 — MISC
 - **Full Form:** Miscellaneous
@@ -615,8 +615,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; drawing notes, schedules, specifications and cost classifications.
 - **Technical Definition:** A general category used for items that do not fall within the specifically listed categories.
 - **Context Note:** MISC should not replace a clear technical description where the item can be identified more precisely.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006; ARC-SRC-032; ARC-SRC-027.
 
 ### ARC-ABBR-139 — MIR
 - **Full Form:** Mirror
@@ -624,8 +624,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; bathroom, interior finish and joinery schedules.
 - **Technical Definition:** A reflective glass or other specified reflective surface installed to provide an image reflection.
 - **Context Note:** Mirror type, thickness, backing, safety treatment, edge finish and fixing method must be specified separately.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-005; ARC-SRC-006.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-005; ARC-SRC-006; ARC-SRC-027.
 
 ### ARC-ABBR-140 — MO
 - **Full Form:** Masonry Opening
@@ -633,8 +633,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; door, window and masonry wall details.
 - **Technical Definition:** The opening dimension formed or allowed in masonry construction to receive a door, window or other component, including the required installation allowance where specified.
 - **Context Note:** Masonry opening dimensions are not necessarily equal to the nominal door or window frame dimensions. Check the manufacturer's installation requirements and project details.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006; ARC-SRC-027.
 
 ### ARC-ABBR-141 — MTD
 - **Full Form:** Mounted
@@ -642,8 +642,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; equipment, accessory and fixture schedules.
 - **Technical Definition:** Describes an item that is fixed or installed onto a supporting surface, structure or mounting arrangement.
 - **Context Note:** The mounting method, height, support and fixing requirements must be confirmed from the relevant detail or specification.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-032; ARC-SRC-027.
 
 ### ARC-ABBR-142 — MTG
 - **Full Form:** Mounting
@@ -660,8 +660,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; material, finish, door, façade and metalwork schedules.
 - **Technical Definition:** A general material designation identifying a component as being made from metal.
 - **Context Note:** MTL does not identify the metal type, alloy, grade, thickness, corrosion protection or finish. These must be specified separately.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006; ARC-SRC-032; ARC-SRC-027.
 
 ### ARC-ABBR-144 — MUL
 - **Full Form:** Mullion
@@ -689,6 +689,13 @@ The entries below are compiled from architectural drawing schedules and recognis
 | ARC-SRC-018 | ASHRAE, *ASHRAE Terminology — A Comprehensive Glossary of Terms for the Built Environment*. [Reference](https://terminology.ashrae.org/) | Professional engineering terminology glossary | HVAC and air-conditioning terminology. | Used to validate the technical description of HVAC. |
 | ARC-SRC-019 | Composite Panel Association (CPA), *Medium Density Fiberboard (MDF)*. [Reference](https://www.compositepanel.org/products/medium-density-fiberboard/) | Industry technical product reference | MDF composition and manufacturing description. | The source uses North American “fiberboard”; the project follows British “fibreboard”. |
 | ARC-SRC-020 | Concrete Masonry & Hardscapes Association (CMHA), *Glossary of Concrete Masonry Terms (TEK 01-04)*. [Reference](https://www.cmha.org/resource/tek-01-04/) | Industry technical glossary | Masonry definition and terminology. | Used to validate the general technical definition of masonry. |
+
+### Additional Technical Reference Sources
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-027 | Loudoun County, *Lakeside 3 – DIT Renovation*, Architectural Site / General Architectural Information, Sheet A0.1, Project C02788, 27 March 2026. [Drawing Set](https://www.loudoun.gov/DocumentCenter/View/220611/Attachment-4---Drawings-PDF?bidId=) | Official county project drawing set | GA, GALV, GFRC, GL, GL-BLK, GYP, HB, HC, HDWD, HDWR, HM, HORIZ, HT, ID, IN, INCL, INSUL, INT, JAN, JT, L, LAM, LAV, LH, LVR, MATL, MAX, MDO, MECH, MEMB, MFR, MIN, MIR, MISC, MO, MTD and MTL. | Confirms these abbreviations and full forms in this specific architectural drawing schedule. It is evidence of project usage, not a universal standard. |
+| ARC-SRC-032 | City of North Vancouver / Inspired Architecture Inc., *East 1st Residential Townhouses — Drawing List Abbreviation*, Drawing A0002, Project 20236, issued for Development Permit, 27 July 2022. [Architectural Drawings](https://www.cnv.org/-/media/City-of-North-Vancouver/Documents/Major-Development/452-East-1st-Street/DPA2022-00024-452-E-1st-St-Architectural-Drawings-Revised-September-9th%2C2022.PDF) | Municipal development-permit architectural drawing set | GB, GC, GL, GWB, GYP, HB, HC, HDWD, HDWR, HM, HORIZ, HR, HT, HVAC, HW, ID, INT, LAV, LL, LVR, MATL, MAX, MECH, MEZZ, MFR, MH, MIN, MISC, MTD and MTL. | Independent architectural drawing-schedule evidence for the recorded abbreviations and full forms; project-specific usage applies. |
 
 ### Verification Status Summary
 
