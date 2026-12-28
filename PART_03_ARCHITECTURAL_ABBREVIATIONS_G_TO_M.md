@@ -362,12 +362,12 @@ The entries below are compiled from architectural drawing schedules and recognis
 
 ### ARC-ABBR-109 — JST
 - **Full Form:** Joist
-- **Myanmar Technical Meaning:** ကြမ်းခင်း သို့မဟုတ် မျက်နှာကြက်ဖွဲ့စည်းပုံကို ထောက်ပံ့သော အလျားလိုက် တန်းငယ်
-- **Discipline / Context:** Architecture; timber and light-gauge framing; structural coordination drawings.
-- **Technical Definition:** A relatively closely spaced horizontal structural member that supports floor, roof or ceiling construction and transfers loads to beams, walls or other supports.
-- **Context Note:** Joist material, spacing, span and structural capacity must be taken from the structural drawings and specifications.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006; ARC-SRC-033; ARC-SRC-034; ARC-SRC-035.
+- **Myanmar Technical Meaning:** ကြမ်းခင်း သို့မဟုတ် အမိုးဖွဲ့စည်းပုံကို ထောက်ပံ့သော အလျားလိုက် ဖွဲ့စည်းပုံတန်းငယ်
+- **Discipline / Context:** Architecture; Structural Engineering; timber, steel and precast floor or roof framing; structural coordination drawings.
+- **Technical Definition:** A secondary structural member, generally arranged in a series and at relatively close spacing, that directly supports a floor or roof deck or other supported construction and transfers the applied loads to beams, girders, walls or other primary supports. Joists may be made from solid timber, engineered wood, steel or other structural materials and may be horizontal or sloped to suit the supported construction.
+- **Context Note:** A joist is commonly a repeated secondary member, while a beam or girder generally supports joists or other structural members. The term does not identify the joist material, section type, spacing, span, loading, bracing or design capacity. Take these requirements from the structural drawings, joist schedule, manufacturer's design information and project specifications.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006; ARC-SRC-033; ARC-SRC-034; ARC-SRC-035; ARC-SRC-280; ARC-SRC-281; ARC-SRC-282.
 
 ### ARC-ABBR-110 — JT
 - **Full Form:** Joint
@@ -998,6 +998,14 @@ The entries below are compiled from architectural drawing schedules and recognis
 | ARC-SRC-277 | International Electrotechnical Commission (IEC), *IEC 60670-22:2024 — Boxes and Enclosures for Electrical Accessories for Household and Similar Fixed Electrical Installations: Part 22, Particular Requirements for Connecting Boxes and Enclosures*, Clause 3.101. [Official IEC standard page](https://webstore.iec.ch/en/publication/75747) | International electrical enclosure standard | JBOX — Junction Box (ARC-ABBR-108). | Defines a connecting box (junction box) as a box allowing the connection of conductors and distinguishes junction-connecting boxes from tapping-connecting boxes; directly supports the technical definition. |
 | ARC-SRC-278 | International Electrotechnical Commission (IEC), *IEC 60670-1:2024 — Boxes and Enclosures for Electrical Accessories for Household and Similar Fixed Electrical Installations: Part 1, General Requirements*. [Official IEC standard page](https://webstore.iec.ch/en/publication/75751) | International electrical enclosure standard | JBOX — Junction Box (ARC-ABBR-108). | Establishes general requirements for boxes and enclosures used in fixed electrical installations, including classification, marking and testing for protection against external influences; supports the enclosure and protection context. |
 | ARC-SRC-279 | National Fire Protection Association (NFPA), *NFPA 70: National Electrical Code*, 2023 edition, Article 314, “Outlet, Device, Pull, and Junction Boxes”. [Code reference](https://www.nfpa.org/product/nfpa-70-national-electrical-code/p0070code) | Electrical installation code | JBOX — Junction Box (ARC-ABBR-108). | Covers the installation and use of outlet, device, pull and junction boxes and associated fittings, including box sizing, conductor fill, covers and installation requirements; supports the code-dependent context. |
+
+### Additional Technical Reference Sources
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-280 | Steel Joist Institute (SJI), *SJI 100-2025 — Standard Specifications for K-Series, LH-Series and DLH-Series Open Web Steel Joists and Joist Girders*, Clause 1.2, “Definition”. [Official SJI standards page](https://steeljoist.org/professional-resources/standards-and-specifications/) | American National Standard for steel joists | JST — Joist (ARC-ABBR-109). | Defines open-web steel joists as load-carrying members suitable for direct support of floor and roof slabs or decks; supports the structural role of joists. |
+| ARC-SRC-281 | American Wood Council (AWC), *2024 Wood Frame Construction Manual*, Chapter 3, Sections 3.3.1.1 and 3.3.1.2, “Floor Joists” and “Bearing”. [Official AWC publication](https://awc.org/wp-content/uploads/2026/10/AWC_WFCM2024_20261007_AWCWebsite_Chapter-3-Prescriptive-Design.pdf) | Wood-frame structural design standard | JST — Joist (ARC-ABBR-109). | Specifies floor joists as framing members with defined spans and spacing and requires them to bear on beams, girders, ledgers, loadbearing walls or hangers; supports the timber joist and load-transfer context. |
+| ARC-SRC-282 | Steel Joist Institute (SJI), *Technical Digest 9 — Handling and Erection of Joists*, 4th ed., Chapter 1, “Products”. [Official SJI technical digest](https://steeljoist.org/professional-resources/technical-digests/) | Steel joist industry technical guidance | JST — Joist (ARC-ABBR-109). | Describes joists as secondary structural members carrying gravity loads from floors or roofs and transferring them through end supports to beams or joist girders; supports the joist-versus-primary-member distinction. |
 
 ### Verification Status Summary
 
