@@ -28,10 +28,10 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Source Record:** ARC-SRC-004; ARC-SRC-005.
 
 ### ARC-ABBR-076 — GALV
-- **Full Form:** Galvanized
+- **Full Form:** Galvanised
 - **Myanmar Technical Meaning:** သံချေးတက်ခြင်းကို ကာကွယ်ရန် သွပ်အလွှာဖြင့် ဖုံးအုပ်ထားသော
 - **Discipline / Context:** Architecture; metalwork, steel components, fasteners and finish schedules.
-- **Technical Definition:** Describes iron or steel protected by a zinc coating, commonly applied by hot-dip galvanizing or another specified galvanizing process.
+- **Technical Definition:** Describes iron or steel protected by a zinc coating, commonly applied by hot-dip galvanising or another specified galvanising process.
 - **Context Note:** The abbreviation does not identify the coating process, coating thickness or applicable performance class. Refer to the material specification.
 - **Verification Status:** PARTIALLY VERIFIED
 - **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006.
@@ -244,8 +244,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; Mechanical / Building Services Engineering; building coordination drawings.
 - **Technical Definition:** The group of building systems used to provide heating, ventilation and air conditioning to achieve required indoor environmental conditions.
 - **Context Note:** HVAC is a building-services discipline/system designation. The actual system arrangement and performance are defined by mechanical design documents.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006; ARC-SRC-018
 
 ### ARC-ABBR-100 — HW
 - **Full Form:** Hot Water
@@ -498,7 +498,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Source Record:** ARC-SRC-004.
 
 ### ARC-ABBR-126 — LVR
-- **Full Form:** Louver (British English: Louvre)
+- **Full Form:** Louvre (American English: Louver)
 - **Myanmar Technical Meaning:** လေဝင်လေထွက် သို့မဟုတ် အလင်းရောင် ဖြတ်သန်းနိုင်စေရန် အရွက်ပြားများကို စီထားသော အကာ
 - **Discipline / Context:** Architecture; façade, ventilation opening, door and window details.
 - **Technical Definition:** An assembly of angled or arranged blades designed to permit or control airflow and/or light while limiting direct view, rain entry or solar exposure as required.
@@ -516,8 +516,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; wall types, construction details and material schedules.
 - **Technical Definition:** Construction formed by assembling individual units such as brick, stone or concrete masonry units, usually bonded with mortar or another specified jointing system.
 - **Context Note:** Unit type, strength, bond, mortar and reinforcement requirements must be taken from the wall type and specification.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006; ARC-SRC-020
 
 ### ARC-ABBR-128 — MATL
 - **Full Form:** Material
@@ -543,8 +543,8 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; joinery, cabinetry, furniture and interior finish schedules.
 - **Technical Definition:** An engineered wood panel manufactured by bonding wood fibres with adhesive under heat and pressure to form a uniform medium-density board.
 - **Context Note:** MDF grades differ in moisture resistance, fire performance, emissions and intended use. Specify the required grade and finish.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006; ARC-SRC-019
 
 ### ARC-ABBR-131 — MDO
 - **Full Form:** Medium Density Overlay
@@ -682,7 +682,11 @@ The entries below are compiled from architectural drawing schedules and recognis
 | ARC-SRC-005 | University of British Columbia, *Architectural Abbreviations, Symbols and General Notes*, ANSO architectural development permit drawing set (September 2024). [PDF](https://planning.ubc.ca/sites/default/files/2024-09/UBC%20ANSO%20-%20Architectural%20-%20Issued%20for%20DP.pdf) | University project drawing set | G–M abbreviated forms and expansions. | Supports recorded architectural drawing usage; project-specific context applies. |
 | ARC-SRC-006 | Town of Surfside, *Architectural Drawings — Symbols, Abbreviations and Index of Drawings*, Planning and Zoning agenda packet (30 January 2020). [PDF](https://www.townofsurfsidefl.gov/docs/default-source/default-document-library/town-clerk-documents/planning-and-zoning-agendas/2020-planning-and-zoning-agenda/01-30-2020-planning-and-zoning-meeting-agenda-packet.pdf) | Municipal project drawing set | G–M abbreviated forms and expansions. | Supports recorded usage in a submitted architectural drawing set; not a universal standard. |
 
-### Verification Status Summary
+### Additional Technical Reference Sources
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-018 | ASHRAE, *ASHRAE Terminology — A Comprehensive Glossary of Terms for the Built Environment*. [Reference](https://terminology.ashrae.org/) | Professional engineering terminology glossary | HVAC and air-conditioning terminology. | Used to validate the technical description of HVAC. |\n| ARC-SRC-019 | Composite Panel Association (CPA), *Medium Density Fiberboard (MDF)*. [Reference](https://www.compositepanel.org/products/medium-density-fiberboard/) | Industry technical product reference | MDF composition and manufacturing description. | The source uses North American “fiberboard”; the project follows British “fibreboard”. |\n| ARC-SRC-020 | Concrete Masonry & Hardscapes Association (CMHA), *Glossary of Concrete Masonry Terms (TEK 01-04)*. [Reference](https://www.cmha.org/resource/tek-01-04/) | Industry technical glossary | Masonry definition and terminology. | Used to validate the general technical definition of masonry. |\n\n### Verification Status Summary
 
 - **VERIFIED:** Appropriate reliable technical sources have been checked and the content is approved for inclusion as verified information.
 - **PARTIALLY VERIFIED:** The abbreviated form and/or expansion is evidenced in drawing schedules, but the technical interpretation, product-specific meaning or contextual application requires further review.
