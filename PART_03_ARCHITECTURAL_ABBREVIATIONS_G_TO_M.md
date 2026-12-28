@@ -203,15 +203,24 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Source Record:** ARC-SRC-005; ARC-SRC-006.
 
 ### ARC-ABBR-095 — HR
-- **Full Form:** Hour / Handrail
-- **Myanmar Technical Meaning:** နာရီ (အချိန်ယူနစ်) / လက်ကိုင်တန်း
-- **Discipline / Context:** Architecture; fire-resistance notes, stair and ramp details.
-- **Technical Definition:** HR may denote a time duration in a rating or specification, or a handrail in a stair, ramp or guardrail detail.
-- **Context Note:** These are distinct meanings. Use the context and create a separate discipline-specific entry when the abbreviation is used as a technical term in a particular context.
+- **Full Form:** Hour
+- **Myanmar Technical Meaning:** နာရီ (အချိန်တိုင်းတာမှု ယူနစ်)
+- **Discipline / Context:** Architecture; fire-resistance ratings, time-based specifications and construction notes.
+- **Technical Definition:** A unit of time equal to 60 minutes, used in architectural and construction documentation to express a duration or rating period.
+- **Context Note:** In a fire-resistance rating, the stated number of hours indicates a duration under the applicable test or classification criteria. Do not interpret HR as Handrail in this context.
 - **Verification Status:** PARTIALLY VERIFIED
 - **Source Record:** ARC-SRC-004; ARC-SRC-005.
 
-### ARC-ABBR-096 — HT
+### ARC-ABBR-096 — HR
+- **Full Form:** Handrail
+- **Myanmar Technical Meaning:** လှေကား၊ ချဉ်းကပ်လမ်း သို့မဟုတ် Ramp တစ်လျှောက် အသုံးပြုသူက ကိုင်တွယ်နိုင်ရန် တပ်ဆင်ထားသော လက်ကိုင်တန်း
+- **Discipline / Context:** Architecture; stair, ramp and guardrail details.
+- **Technical Definition:** A rail intended to be grasped by the hand to provide guidance, support or stability while using a stair, ramp or similar circulation element.
+- **Context Note:** Handrail height, continuity, extensions, profile, clearances and support requirements must comply with applicable accessibility and building regulations.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-005.
+
+### ARC-ABBR-097 — HT
 - **Full Form:** Height
 - **Myanmar Technical Meaning:** အမြင့်
 - **Discipline / Context:** Architecture; dimensions and drawing annotations.
@@ -220,7 +229,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Verification Status:** PARTIALLY VERIFIED
 - **Source Record:** ARC-SRC-005; ARC-SRC-006.
 
-### ARC-ABBR-097 — HTG
+### ARC-ABBR-098 — HTG
 - **Full Form:** Heating
 - **Myanmar Technical Meaning:** အပူပေးခြင်း / အပူပေးစနစ်
 - **Discipline / Context:** Architecture; Mechanical and Building Services coordination; equipment and room schedules.
@@ -229,7 +238,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Verification Status:** PARTIALLY VERIFIED
 - **Source Record:** ARC-SRC-004; ARC-SRC-005.
 
-### ARC-ABBR-098 — HVAC
+### ARC-ABBR-099 — HVAC
 - **Full Form:** Heating, Ventilation and Air Conditioning
 - **Myanmar Technical Meaning:** အပူပေးခြင်း၊ လေဝင်လေထွက်နှင့် လေအေးပေးခြင်းဆိုင်ရာ အဆောက်အအုံဝန်ဆောင်မှုစနစ်
 - **Discipline / Context:** Architecture; Mechanical / Building Services Engineering; building coordination drawings.
@@ -238,7 +247,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Verification Status:** PARTIALLY VERIFIED
 - **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006.
 
-### ARC-ABBR-099 — HW
+### ARC-ABBR-100 — HW
 - **Full Form:** Hot Water
 - **Myanmar Technical Meaning:** ရေပူ
 - **Discipline / Context:** Architecture; plumbing and building services coordination drawings.
@@ -251,7 +260,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 
 ## I
 
-### ARC-ABBR-100 — ID
+### ARC-ABBR-101 — ID
 - **Full Form:** Inside Diameter
 - **Myanmar Technical Meaning:** ပိုက် သို့မဟုတ် အဝိုင်းပုံအစိတ်အပိုင်း၏ အတွင်းအချင်း
 - **Discipline / Context:** Architecture; plumbing coordination, material and component dimensions.
@@ -260,7 +269,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Verification Status:** PARTIALLY VERIFIED
 - **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006.
 
-### ARC-ABBR-101 — IN
+### ARC-ABBR-102 — IN
 - **Full Form:** Inch / Inches
 - **Myanmar Technical Meaning:** လက်မ (အလျားတိုင်းတာမှု ယူနစ်)
 - **Discipline / Context:** Architecture; imperial dimensions and material schedules.
@@ -269,7 +278,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Verification Status:** PARTIALLY VERIFIED
 - **Source Record:** ARC-SRC-004; ARC-SRC-005.
 
-### ARC-ABBR-102 — INCL
+### ARC-ABBR-103 — INCL
 - **Full Form:** Include / Including
 - **Myanmar Technical Meaning:** ပါဝင်သည် / အပါအဝင်
 - **Discipline / Context:** Architecture; specifications, schedules and drawing notes.
@@ -278,7 +287,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Verification Status:** PARTIALLY VERIFIED
 - **Source Record:** ARC-SRC-004; ARC-SRC-005.
 
-### ARC-ABBR-103 — INSUL
+### ARC-ABBR-104 — INSUL
 - **Full Form:** Insulation
 - **Myanmar Technical Meaning:** အပူ၊ အသံ သို့မဟုတ် အခြားသက်ရောက်မှုများ ကူးပြောင်းမှုကို လျှော့ချရန် အသုံးပြုသော လျှပ်ကာ / အကာပစ္စည်း
 - **Discipline / Context:** Architecture; wall, roof, floor and building-envelope details; building services coordination.
@@ -287,7 +296,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Verification Status:** PARTIALLY VERIFIED
 - **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006.
 
-### ARC-ABBR-104 — INT
+### ARC-ABBR-105 — INT
 - **Full Form:** Interior
 - **Myanmar Technical Meaning:** အဆောက်အအုံအတွင်းပိုင်း
 - **Discipline / Context:** Architecture; room, finish, elevation and drawing designations.
@@ -296,7 +305,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Verification Status:** PARTIALLY VERIFIED
 - **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006.
 
-### ARC-ABBR-105 — INV
+### ARC-ABBR-106 — INV
 - **Full Form:** Invert
 - **Myanmar Technical Meaning:** ပိုက် သို့မဟုတ် ရေမြောင်း၏ အတွင်းအောက်ခြေ အမြင့်အဆင့်
 - **Discipline / Context:** Architecture; civil/site and drainage coordination drawings.
@@ -309,7 +318,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 
 ## J
 
-### ARC-ABBR-106 — JAN
+### ARC-ABBR-107 — JAN
 - **Full Form:** Janitor
 - **Myanmar Technical Meaning:** သန့်ရှင်းရေးနှင့် အဆောက်အအုံထိန်းသိမ်းရေး ဝန်ထမ်း
 - **Discipline / Context:** Architecture; room names, room schedules and floor plans.
@@ -318,7 +327,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Verification Status:** PARTIALLY VERIFIED
 - **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006.
 
-### ARC-ABBR-107 — JBOX
+### ARC-ABBR-108 — JBOX
 - **Full Form:** Junction Box
 - **Myanmar Technical Meaning:** လျှပ်စစ်ဝါယာကြိုးများ ဆက်သွယ်ရန် သို့မဟုတ် ခွဲထုတ်ရန် အသုံးပြုသော Junction Box
 - **Discipline / Context:** Architecture; Electrical Engineering coordination; lighting and power layouts.
@@ -327,7 +336,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Verification Status:** PARTIALLY VERIFIED
 - **Source Record:** ARC-SRC-004; ARC-SRC-005.
 
-### ARC-ABBR-108 — JST
+### ARC-ABBR-109 — JST
 - **Full Form:** Joist
 - **Myanmar Technical Meaning:** ကြမ်းခင်း သို့မဟုတ် မျက်နှာကြက်ဖွဲ့စည်းပုံကို ထောက်ပံ့သော အလျားလိုက် တန်းငယ်
 - **Discipline / Context:** Architecture; timber and light-gauge framing; structural coordination drawings.
@@ -336,7 +345,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Verification Status:** PARTIALLY VERIFIED
 - **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006.
 
-### ARC-ABBR-109 — JT
+### ARC-ABBR-110 — JT
 - **Full Form:** Joint
 - **Myanmar Technical Meaning:** အစိတ်အပိုင်းနှစ်ခု သို့မဟုတ် ပစ္စည်းနှစ်ခု ဆက်စပ်ထားသော အဆက်နေရာ
 - **Discipline / Context:** Architecture; construction, masonry, concrete, flooring and finish details.
@@ -349,7 +358,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 
 ## K
 
-### ARC-ABBR-110 — K
+### ARC-ABBR-111 — K
 - **Full Form:** Thousand (1,000)
 - **Myanmar Technical Meaning:** တစ်ထောင် (၁,၀၀၀)
 - **Discipline / Context:** Architecture; drawing dimensions, quantities, schedules and cost information where explicitly defined.
@@ -358,7 +367,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Verification Status:** PARTIALLY VERIFIED
 - **Source Record:** ARC-SRC-005.
 
-### ARC-ABBR-111 — KIT
+### ARC-ABBR-112 — KIT
 - **Full Form:** Kitchen
 - **Myanmar Technical Meaning:** မီးဖိုချောင်
 - **Discipline / Context:** Architecture; room names, floor plans and room schedules.
@@ -367,7 +376,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Verification Status:** PARTIALLY VERIFIED
 - **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006.
 
-### ARC-ABBR-112 — KO
+### ARC-ABBR-113 — KO
 - **Full Form:** Knockout
 - **Myanmar Technical Meaning:** နောက်ပိုင်းတွင် ဖောက်ထုတ်နိုင်ရန် ကြိုတင်သတ်မှတ်ထားသော ဖယ်ရှားနိုင်သည့် အပိုင်း
 - **Discipline / Context:** Architecture; concrete, masonry, metalwork and service-opening details.
@@ -380,7 +389,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 
 ## L
 
-### ARC-ABBR-113 — L
+### ARC-ABBR-114 — L
 - **Full Form:** Length
 - **Myanmar Technical Meaning:** အလျား
 - **Discipline / Context:** Architecture; dimensions, schedules and setting-out drawings.
@@ -389,7 +398,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Verification Status:** PARTIALLY VERIFIED
 - **Source Record:** ARC-SRC-004; ARC-SRC-005.
 
-### ARC-ABBR-114 — LAB
+### ARC-ABBR-115 — LAB
 - **Full Form:** Laboratory
 - **Myanmar Technical Meaning:** စမ်းသပ်ခန်း / ဓာတ်ခွဲခန်း
 - **Discipline / Context:** Architecture; room names, space planning and room schedules.
@@ -398,7 +407,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Verification Status:** PARTIALLY VERIFIED
 - **Source Record:** ARC-SRC-004; ARC-SRC-005.
 
-### ARC-ABBR-115 — LAM
+### ARC-ABBR-116 — LAM
 - **Full Form:** Laminate / Laminated
 - **Myanmar Technical Meaning:** အလွှာများကို ပေါင်းစပ်ဖိကပ်ထားသော ပစ္စည်း / Laminate အလွှာဖြင့် ဖုံးအုပ်ထားသော
 - **Discipline / Context:** Architecture; joinery, furniture, doors and finish schedules.
@@ -407,7 +416,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Verification Status:** PARTIALLY VERIFIED
 - **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006.
 
-### ARC-ABBR-116 — LAV
+### ARC-ABBR-117 — LAV
 - **Full Form:** Lavatory
 - **Myanmar Technical Meaning:** လက်ဆေးကန် / လက်ဆေးရန် တပ်ဆင်ထားသော ရေသုံးပစ္စည်း
 - **Discipline / Context:** Architecture; sanitary fixture schedules, toilet layouts and plumbing coordination.
@@ -416,7 +425,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Verification Status:** PARTIALLY VERIFIED
 - **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006.
 
-### ARC-ABBR-117 — LF
+### ARC-ABBR-118 — LF
 - **Full Form:** Linear Foot / Linear Feet
 - **Myanmar Technical Meaning:** ပေဖြင့် တိုင်းတာသော အလျားအတိုင်းအတာ
 - **Discipline / Context:** Architecture; quantity take-offs, material measurement and cost schedules.
@@ -425,7 +434,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Verification Status:** PARTIALLY VERIFIED
 - **Source Record:** ARC-SRC-004; ARC-SRC-005.
 
-### ARC-ABBR-118 — LH
+### ARC-ABBR-119 — LH
 - **Full Form:** Left Hand
 - **Myanmar Technical Meaning:** ဘယ်ဘက်ဖွင့် / ဘယ်ဘက်ဦးတည်သည့်
 - **Discipline / Context:** Architecture; door, window, hardware and handing schedules.
@@ -434,7 +443,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Verification Status:** PARTIALLY VERIFIED
 - **Source Record:** ARC-SRC-004; ARC-SRC-005.
 
-### ARC-ABBR-119 — LL
+### ARC-ABBR-120 — LL
 - **Full Form:** Live Load
 - **Myanmar Technical Meaning:** အသုံးပြုမှုကြောင့် ဖြစ်ပေါ်လာသော ရွေ့လျားဝန် / ယာယီဝန်
 - **Discipline / Context:** Architecture; Structural Engineering coordination; floor loading and structural notes.
@@ -443,7 +452,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Verification Status:** PARTIALLY VERIFIED
 - **Source Record:** ARC-SRC-004; ARC-SRC-005.
 
-### ARC-ABBR-120 — LLH
+### ARC-ABBR-121 — LLH
 - **Full Form:** Long Leg Horizontal
 - **Myanmar Technical Meaning:** ထောင့်သံ၏ ခြေတံရှည်ကို အလျားလိုက်ထားသော အနေအထား
 - **Discipline / Context:** Architecture; steel angle and metalwork details; structural coordination.
@@ -452,7 +461,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Verification Status:** PARTIALLY VERIFIED
 - **Source Record:** ARC-SRC-004; ARC-SRC-005.
 
-### ARC-ABBR-121 — LLV
+### ARC-ABBR-122 — LLV
 - **Full Form:** Long Leg Vertical
 - **Myanmar Technical Meaning:** ထောင့်သံ၏ ခြေတံရှည်ကို ဒေါင်လိုက်ထားသော အနေအထား
 - **Discipline / Context:** Architecture; steel angle and metalwork details; structural coordination.
@@ -461,7 +470,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Verification Status:** PARTIALLY VERIFIED
 - **Source Record:** ARC-SRC-004; ARC-SRC-005.
 
-### ARC-ABBR-122 — LP
+### ARC-ABBR-123 — LP
 - **Full Form:** Low Point
 - **Myanmar Technical Meaning:** အနိမ့်ဆုံးအမှတ် / အနိမ့်ဆုံးအဆင့်
 - **Discipline / Context:** Architecture; roof plans, site grading, drainage and floor-fall details.
@@ -470,7 +479,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Verification Status:** PARTIALLY VERIFIED
 - **Source Record:** ARC-SRC-005.
 
-### ARC-ABBR-123 — LT
+### ARC-ABBR-124 — LT
 - **Full Form:** Light
 - **Myanmar Technical Meaning:** မီးအလင်းပေးပစ္စည်း / မီးအလင်း
 - **Discipline / Context:** Architecture; reflected ceiling plans, lighting layouts and fixture schedules.
@@ -479,7 +488,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Verification Status:** PARTIALLY VERIFIED
 - **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006.
 
-### ARC-ABBR-124 — LTG
+### ARC-ABBR-125 — LTG
 - **Full Form:** Lighting
 - **Myanmar Technical Meaning:** မီးအလင်းပေးစနစ် / အလင်းရောင်စီမံပေးခြင်း
 - **Discipline / Context:** Architecture; reflected ceiling plans, lighting design and building-services coordination.
@@ -488,7 +497,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Verification Status:** PARTIALLY VERIFIED
 - **Source Record:** ARC-SRC-004.
 
-### ARC-ABBR-125 — LVR
+### ARC-ABBR-126 — LVR
 - **Full Form:** Louver (British English: Louvre)
 - **Myanmar Technical Meaning:** လေဝင်လေထွက် သို့မဟုတ် အလင်းရောင် ဖြတ်သန်းနိုင်စေရန် အရွက်ပြားများကို စီထားသော အကာ
 - **Discipline / Context:** Architecture; façade, ventilation opening, door and window details.
@@ -501,7 +510,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 
 ## M
 
-### ARC-ABBR-126 — MAS
+### ARC-ABBR-127 — MAS
 - **Full Form:** Masonry
 - **Myanmar Technical Meaning:** အုတ်၊ ကျောက် သို့မဟုတ် Block များကို Mortar ဖြင့် ဆက်စပ်တည်ဆောက်သော အဆောက်အအုံလုပ်ငန်း
 - **Discipline / Context:** Architecture; wall types, construction details and material schedules.
@@ -510,7 +519,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Verification Status:** PARTIALLY VERIFIED
 - **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006.
 
-### ARC-ABBR-127 — MATL
+### ARC-ABBR-128 — MATL
 - **Full Form:** Material
 - **Myanmar Technical Meaning:** ဆောက်လုပ်ရေး သို့မဟုတ် အစိတ်အပိုင်းတစ်ခု ပြုလုပ်ရာတွင် အသုံးပြုသော ပစ္စည်း
 - **Discipline / Context:** Architecture; material schedules, specifications and drawing notes.
@@ -519,7 +528,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Verification Status:** PARTIALLY VERIFIED
 - **Source Record:** ARC-SRC-005; ARC-SRC-006.
 
-### ARC-ABBR-128 — MAX
+### ARC-ABBR-129 — MAX
 - **Full Form:** Maximum
 - **Myanmar Technical Meaning:** အများဆုံး / အမြင့်ဆုံး သတ်မှတ်တန်ဖိုး
 - **Discipline / Context:** Architecture; dimensions, tolerances, schedules and specifications.
@@ -528,7 +537,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Verification Status:** PARTIALLY VERIFIED
 - **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006.
 
-### ARC-ABBR-129 — MDF
+### ARC-ABBR-130 — MDF
 - **Full Form:** Medium Density Fibreboard
 - **Myanmar Technical Meaning:** အလယ်အလတ်သိပ်သည်းဆရှိသော သစ်မျှင်ပြား
 - **Discipline / Context:** Architecture; joinery, cabinetry, furniture and interior finish schedules.
@@ -537,7 +546,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Verification Status:** PARTIALLY VERIFIED
 - **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006.
 
-### ARC-ABBR-130 — MDO
+### ARC-ABBR-131 — MDO
 - **Full Form:** Medium Density Overlay
 - **Myanmar Technical Meaning:** မျက်နှာပြင်ပေါ်တွင် အလယ်အလတ်သိပ်သည်းဆရှိသော Overlay အလွှာ ဖုံးအုပ်ထားသည့် ပြားပစ္စည်း
 - **Discipline / Context:** Architecture; plywood and panel product schedules; exterior and painted panel applications.
@@ -546,7 +555,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Verification Status:** PARTIALLY VERIFIED
 - **Source Record:** ARC-SRC-004; ARC-SRC-005.
 
-### ARC-ABBR-131 — MECH
+### ARC-ABBR-132 — MECH
 - **Full Form:** Mechanical
 - **Myanmar Technical Meaning:** စက်မှုနှင့် စက်ပိုင်းဆိုင်ရာ / Mechanical Engineering ဆိုင်ရာ
 - **Discipline / Context:** Architecture; drawing discipline designation and building-services coordination.
@@ -555,7 +564,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Verification Status:** PARTIALLY VERIFIED
 - **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006.
 
-### ARC-ABBR-132 — MEMB
+### ARC-ABBR-133 — MEMB
 - **Full Form:** Membrane
 - **Myanmar Technical Meaning:** ရေ၊ အငွေ့ သို့မဟုတ် အခြားအရာများ ဖြတ်သန်းမှုကို ထိန်းချုပ်ရန် အသုံးပြုသော ပါးလွှာသည့် အလွှာပစ္စည်း
 - **Discipline / Context:** Architecture; roofing, waterproofing, damp-proofing and building-envelope details.
@@ -564,7 +573,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Verification Status:** PARTIALLY VERIFIED
 - **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006.
 
-### ARC-ABBR-133 — MEZZ
+### ARC-ABBR-134 — MEZZ
 - **Full Form:** Mezzanine
 - **Myanmar Technical Meaning:** အထပ်နှစ်ထပ်ကြားတွင် တစ်စိတ်တစ်ပိုင်း ထည့်သွင်းတည်ဆောက်ထားသော ကြားထပ်
 - **Discipline / Context:** Architecture; floor plans, sections and building level designations.
@@ -573,7 +582,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Verification Status:** PARTIALLY VERIFIED
 - **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006.
 
-### ARC-ABBR-134 — MFR
+### ARC-ABBR-135 — MFR
 - **Full Form:** Manufacturer
 - **Myanmar Technical Meaning:** ပစ္စည်း သို့မဟုတ် ထုတ်ကုန်ကို ထုတ်လုပ်သော ကုမ္ပဏီ / ထုတ်လုပ်သူ
 - **Discipline / Context:** Architecture; material, product and equipment schedules; specifications.
@@ -582,7 +591,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Verification Status:** PARTIALLY VERIFIED
 - **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006.
 
-### ARC-ABBR-135 — MH
+### ARC-ABBR-136 — MH
 - **Full Form:** Manhole
 - **Myanmar Technical Meaning:** မြေအောက် ရေမြောင်း သို့မဟုတ် ဝန်ဆောင်မှုလိုင်းများကို စစ်ဆေးထိန်းသိမ်းရန် လူဝင်ရောက်နိုင်သော စစ်ဆေးရေးပေါက်
 - **Discipline / Context:** Architecture; site, drainage and utility coordination drawings.
@@ -591,7 +600,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Verification Status:** PARTIALLY VERIFIED
 - **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006.
 
-### ARC-ABBR-136 — MIN
+### ARC-ABBR-137 — MIN
 - **Full Form:** Minimum
 - **Myanmar Technical Meaning:** အနည်းဆုံး / အနိမ့်ဆုံး သတ်မှတ်တန်ဖိုး
 - **Discipline / Context:** Architecture; dimensions, tolerances, clearances and specifications.
@@ -600,7 +609,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Verification Status:** PARTIALLY VERIFIED
 - **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006.
 
-### ARC-ABBR-137 — MISC
+### ARC-ABBR-138 — MISC
 - **Full Form:** Miscellaneous
 - **Myanmar Technical Meaning:** အထွေထွေ / အခြားအမျိုးအစားများ
 - **Discipline / Context:** Architecture; drawing notes, schedules, specifications and cost classifications.
@@ -609,7 +618,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Verification Status:** PARTIALLY VERIFIED
 - **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006.
 
-### ARC-ABBR-138 — MIR
+### ARC-ABBR-139 — MIR
 - **Full Form:** Mirror
 - **Myanmar Technical Meaning:** မှန်ပြင် / ပုံရိပ်ပြန်လည်ထင်ဟပ်စေသော မှန်
 - **Discipline / Context:** Architecture; bathroom, interior finish and joinery schedules.
@@ -618,7 +627,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Verification Status:** PARTIALLY VERIFIED
 - **Source Record:** ARC-SRC-005; ARC-SRC-006.
 
-### ARC-ABBR-139 — MO
+### ARC-ABBR-140 — MO
 - **Full Form:** Masonry Opening
 - **Myanmar Technical Meaning:** အုတ်နံရံ သို့မဟုတ် Masonry နံရံတွင် တံခါး၊ ပြတင်းပေါက် စသည်တို့ တပ်ဆင်ရန် ချန်ထားသော အပေါက်အရွယ်အစား
 - **Discipline / Context:** Architecture; door, window and masonry wall details.
@@ -627,7 +636,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Verification Status:** PARTIALLY VERIFIED
 - **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006.
 
-### ARC-ABBR-140 — MTD
+### ARC-ABBR-141 — MTD
 - **Full Form:** Mounted
 - **Myanmar Technical Meaning:** သတ်မှတ်ထားသော မျက်နှာပြင် သို့မဟုတ် အထောက်အပံ့ပေါ်တွင် တပ်ဆင်ထားသော
 - **Discipline / Context:** Architecture; equipment, accessory and fixture schedules.
@@ -636,7 +645,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Verification Status:** PARTIALLY VERIFIED
 - **Source Record:** ARC-SRC-004; ARC-SRC-005.
 
-### ARC-ABBR-141 — MTG
+### ARC-ABBR-142 — MTG
 - **Full Form:** Mounting
 - **Myanmar Technical Meaning:** ပစ္စည်းတစ်ခုကို အထောက်အပံ့ သို့မဟုတ် မျက်နှာပြင်ပေါ်တွင် တပ်ဆင်ခြင်း
 - **Discipline / Context:** Architecture; fixture, equipment and accessory details.
@@ -645,7 +654,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Verification Status:** PARTIALLY VERIFIED
 - **Source Record:** ARC-SRC-004.
 
-### ARC-ABBR-142 — MTL
+### ARC-ABBR-143 — MTL
 - **Full Form:** Metal
 - **Myanmar Technical Meaning:** သတ္တုပစ္စည်း
 - **Discipline / Context:** Architecture; material, finish, door, façade and metalwork schedules.
@@ -654,7 +663,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Verification Status:** PARTIALLY VERIFIED
 - **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006.
 
-### ARC-ABBR-143 — MUL
+### ARC-ABBR-144 — MUL
 - **Full Form:** Mullion
 - **Myanmar Technical Meaning:** ပြတင်းပေါက် သို့မဟုတ် Curtain Wall အတွင်း အကန့်များကို ခွဲခြားထောက်ပံ့ပေးသော ဒေါင်လိုက်ဘောင်တန်း
 - **Discipline / Context:** Architecture; window, curtain wall and façade systems.
