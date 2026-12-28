@@ -30,20 +30,20 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Full Form:** Top
 - **Myanmar Technical Meaning:** အစိတ်အပိုင်းတစ်ခု၏ အပေါ်ဘက် သို့မဟုတ် အပေါ်ဆုံးမျက်နှာပြင်
 - **Discipline / Context:** Architecture; drawing annotations, construction details and level references.
-- **Technical Definition:** A positional designation identifying the upper side or surface of the element indicated by the drawing note.
-- **Context Note:** Do not confuse standalone T with T/O (Top Of). Confirm the exact element and level datum.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-025.
+- **Technical Definition:** A positional designation identifying the upper side or surface of the element indicated by the drawing note. In construction setting-out and level annotations, “top” refers to the specified upper face or elevation of the named element, such as the top surface of a slab, footing, wall, beam or steel member.
+- **Context Note:** Do not confuse standalone T with T/O (Top Of) or a complete top-of-level designation. Confirm the exact element, whether the reference is to structural material or finished surface, and the project level datum; the top of concrete, top of steel and finished floor level are not necessarily the same elevation.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-025; ARC-SRC-164.
 
 ### ARC-ABBR-240 — T
 
 - **Full Form:** Toilet
 - **Myanmar Technical Meaning:** အိမ်သာအသုံးပြုရန် သတ်မှတ်ထားသော အခန်း သို့မဟုတ် Sanitary Fixture
 - **Discipline / Context:** Architecture; room labels, sanitary layouts and fixture schedules.
-- **Technical Definition:** A drawing designation referring to a toilet room or toilet fixture, as defined by the drawing schedule.
-- **Context Note:** The intended meaning may refer to a room or a fixture; confirm from the drawing location and schedule.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-025.
+- **Technical Definition:** A drawing designation that may refer to a toilet facility/room or to a toilet fixture (water closet), depending on the drawing schedule and location of the annotation. In plumbing-code terminology, a toilet is a water closet, while a toilet facility is a room or space containing at least one water closet and one lavatory.
+- **Context Note:** Distinguish a toilet room/facility from the water-closet fixture itself. Confirm the intended meaning from the room label, sanitary layout, fixture schedule and project legend. A toilet facility may include other fixtures and accessibility/privacy provisions required by the applicable code.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-025; ARC-SRC-165; ARC-SRC-166.
 
 ### ARC-ABBR-204 — T&G
 - **Full Form:** Tongue and Groove
@@ -474,6 +474,10 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 | ARC-SRC-061 | Georgia Department of Community Affairs, *International Plumbing Code (IPC), 2018 Edition with Georgia State Amendments*, Rule 110-11-1-.26. [Reference](https://www.law.cornell.edu/regulations/georgia/Ga-Comp-R-Regs-R-110-11-1-.26) | State plumbing code amendment | Water closet definition. | Defines a water closet as a fixture with a water-containing receptor that receives liquid and solid waste and conveys it through an integral trap into a drainage system. |
 | ARC-SRC-062 | International Electrotechnical Commission (IEC), *IEC 60076-1:2011 — Power Transformers — Part 1: General*. [Reference](https://standards.theiteh.com/catalog/standards/iec/67f4e201-43c2-4552-9d29-f64e201/iec-60076-1-2011) | International Electrotechnical Standard | Power transformer definition and operating principle. | Defines a power transformer as a static apparatus with two or more windings that transforms AC voltage/current systems by electromagnetic induction, usually to different values at the same frequency. |
 | ARC-SRC-063 | ASHRAE, *ASHRAE Terminology — Water Heater*. [Reference](https://terminology.ashrae.org/?letter=W) | Professional engineering terminology glossary | Water heater definition and scope. | Defines a water heater as a closed vessel in which water is heated and withdrawn for use, including heat-generation apparatus and necessary controls. |
+
+| ARC-SRC-164 | University of the Free State, Department of Architecture, *CONS Draughting Manual*, Chapter 7, Sections 7.6.2–7.6.3, “Levels on Sections and Elevations” and “Vertical Dimensions”. [University drafting guide](https://www.ufs.ac.za/docs/librariesprovider20/architecture-documents/cons-draughting-manual-26-07-2017.pdf) | University architectural drafting manual | T — Top (ARC-ABBR-239). | Explains that horizontal structural planes such as the top surface of a concrete slab are identified by levels on drawings and that structural/top-of levels are distinct from finished floor levels; supports the positional meaning and datum qualification.
+| ARC-SRC-165 | International Code Council (ICC), *2024 International Plumbing Code*, Chapter 2, Definitions, entries “Toilet”, “Toilet Facility” and “Water Closet”. [Official ICC code text](https://codes.iccsafe.org/content/IPC2024V2.0/chapter-2-definitions) | Model plumbing code | T — Toilet (ARC-ABBR-240). | Defines a toilet as a water closet and a toilet facility as a room or space containing at least one water closet and one lavatory; directly supports the distinction between the fixture and room/facility meanings.
+| ARC-SRC-166 | Georgia Department of Community Affairs, *2024 International Plumbing Code with Georgia Amendments*, Rule 110-11-1-.26, amendments defining “Toilet” and “Water Closet”. [Official state code amendment](https://www.law.cornell.edu/regulations/georgia/Ga-Comp-R-Regs-R-110-11-1-.26) | State plumbing code amendment | T — Toilet (ARC-ABBR-240). | Defines “toilet” as a water closet and defines the water closet as a plumbing fixture receiving liquid and solid body waste and conveying it to a drainage system; corroborates the fixture meaning and supports the context note. |
 
 ### Verification Status Summary
 
