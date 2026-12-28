@@ -83,10 +83,10 @@ The entries below are compiled from actual architectural/construction drawing sc
 - **Full Form:** Above Finished Floor
 - **Myanmar Technical Meaning:** အချောသတ်ပြီးသော ကြမ်းခင်းမျက်နှာပြင်အထက်
 - **Discipline / Context:** Architecture; interior fit-out; building services installation and setting-out drawings.
-- **Technical Definition:** A vertical dimension or level reference measured upward from the finished floor surface.
-- **Context Note:** AFF is a datum reference, not a floor-level value by itself. The relevant finished floor and measurement point must be identified. Some drawing schedules use the expanded wording “Above Finished Floor” or “Above Finished Floors”.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001; ARC-SRC-002; ARC-SRC-003.
+- **Technical Definition:** A vertical dimension or position measured upward from the top surface of the completed floor finish to the specified point or component. It identifies the finished floor surface as the measurement reference, rather than the structural slab or an unfinished floor surface.
+- **Context Note:** AFF is a measurement reference, not a floor-level value by itself. Confirm the applicable finished floor surface, dimension endpoint and project datum from the drawing notes and details. Where floor build-up or finish thickness affects the measurement, do not substitute the structural slab level for the finished floor surface.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-002; ARC-SRC-003; ARC-SRC-075; ARC-SRC-076.
 
 ### ARC-ABBR-008 — AFG
 
@@ -440,6 +440,8 @@ The following records support the entries in this batch. These are project-docum
 | ARC-SRC-072 | U.S. Department of Justice, *2010 ADA Standards for Accessible Design*, Section 106.5, Defined Terms. [Official standard](https://www.ada.gov/regs2010/2010ADAStandards/) | Government accessibility standard | ACC — Accessible (ARC-ABBR-004). | Defines “Accessible” as a site, building, facility or portion thereof that complies with the applicable part; supports the corrected definition. Scope is explicitly tied to the 2010 ADA Standards and must not be treated as universal code wording. |
 | ARC-SRC-073 | Ching, Francis D.K., *Building Construction Illustrated*, 4th ed., site drainage section. [Reference PDF](https://www.egyptarch.gov.eg/sites/default/files/pdf/Books/Building_Construction_Illustrated_%28fourth_edition%29_by_D.K_Ching.pdf) | Recognised architectural construction reference | AD — Area Drain (ARC-ABBR-006). | Describes area drains as collecting surface water from basement floors or paved areas; supports the functional definition. |
 | ARC-SRC-074 | Utah Department of Transportation, *Engineering Standard Drawing: Area Drain*. [Standard drawing](https://www.uii.utah.gov/pmn/files/889029.pdf) | Government engineering standard drawing | AD — Area Drain (ARC-ABBR-006). | Shows an area-drain inlet box collecting drainage from an adjacent paved area and conveying it through an area-drain pipe to a catch basin; corroborates the physical arrangement and function. |
+| ARC-SRC-075 | Whitney, Terry A., *Architectural Drafting: Commercial Applications — Teacher Guide*, Mid-America Vocational Curriculum Consortium, 1992, Unit 7, Student Supplement 2, “Guidelines for Dimensioning Elevation Drawings”. [ERIC full text](https://files.eric.ed.gov/fulltext/ED337611.pdf) | Architectural drafting technical training publication | AFF — Above Finished Floor (ARC-ABBR-007). | Explains that vertical dimensions are taken from an established datum line and that the finished first-floor elevation is commonly used as the datum; supports the floor-based vertical measurement context. |
+| ARC-SRC-076 | Organica Studio + Inc., *Kitchenette Design, 8141 Martin Grove Rd, Vaughan, Ontario — Architectural / Interior Drawings*, issued for tender, 9 December 2024, drawing A0.1, General Notes. [PDF](https://anacond.ca/wp-content/uploads/2025/01/Q25-006-Drawings.pdf) | Issued-for-tender architectural drawing and project dimensioning notes | AFF — Above Finished Floor (ARC-ABBR-007). | Abbreviation schedule explicitly expands AFF as “Above Finish Floor”; general note states vertical dimensions are measured from floor elevation to the face of finished material at the dimension point unless noted “-AFF-”, supporting AFF as a finished-floor-based dimension reference. |
 
 ### Verification Status Summary
 
