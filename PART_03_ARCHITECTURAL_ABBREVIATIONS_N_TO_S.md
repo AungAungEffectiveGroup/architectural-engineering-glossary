@@ -388,10 +388,10 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Full Form:** Room
 - **Myanmar Technical Meaning:** အခန်း
 - **Discipline / Context:** Architecture; floor plans, room names and room finish schedules.
-- **Technical Definition:** An enclosed or designated internal space within a building intended for a particular use or function.
-- **Context Note:** Room numbers, names, areas and uses should be cross-checked against the room schedule.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-036.
+- **Technical Definition:** An enclosed space within a storey of a building, generally distinguished from a circulation space. A room is a spatial unit identified for a particular use, function or accommodation and is commonly represented by its room name, number, area and associated finish or equipment information on architectural drawings and schedules.
+- **Context Note:** Definitions of “room” may differ between standards and regulations, particularly in the treatment of corridors, circulation spaces, cupboards, service spaces and large open areas. Room numbers, names, areas, occupancy/use classifications and finish requirements should be cross-checked against the approved room schedule and applicable code; RM alone does not establish the legal occupancy classification or permitted use.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-036; ARC-SRC-133; ARC-SRC-134.
 
 ### ARC-ABBR-184 — RO
 - **Full Form:** Rough Opening
@@ -694,6 +694,9 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 
 | ARC-SRC-129 | Allegion, *Door Handing Quick Reference Sheet*, Handing Chart. [Manufacturer technical guide PDF](https://us.allegion.com/content/dam/allegion-us-2/web-files/allegion/information-documents/Door_Handing_Quick_Reference_Sheet_105169.pdf) | Architectural door-hardware manufacturer technical guide | RH — Right Hand (ARC-ABBR-182). | Provides RH, LH, LHR and RHR handing diagrams viewed from the defined reference side and identifies the hinge-side distinction; supports the common commercial hardware convention.
 | ARC-SRC-130 | Allegion / Schlage, *Residential Quick Reference & Pricing Guide*, “Door Handing”, March 2024. [Manufacturer technical guide PDF](https://us.allegion.com/content/dam/allegion-us-2/portal/secured/price-books/SCH_QRG_MR4073_March2024.pdf) | Architectural door-hardware manufacturer technical guide | RH — Right Hand (ARC-ABBR-182). | States that handing is determined from the exterior of the room entrance and identifies RH where the hinge is on the right; corroborates the reference-side convention while illustrating why the project or manufacturer diagram must be followed. |
+
+| ARC-SRC-133 | International Organization for Standardization (ISO), *ISO 6707-1:2020 — Buildings and Civil Engineering Works: Vocabulary, Part 1: General Terms*, Clause 3.2.1.3, “Room”. [Official ISO standard page](https://www.iso.org/standard/77077.html) | International construction vocabulary standard | RM — Room (ARC-ABBR-183). | Defines a room as an enclosed space within a storey, other than a circulation space; directly supports the general technical definition.
+| ARC-SRC-134 | UK Government, *Approved Document B: Fire Safety, Volume 2 — Buildings Other Than Dwellings*, 2019 edition incorporating 2020 amendments, Appendix E, “Definitions”, entry “Room”. [Official government guidance PDF](https://assets.publishing.service.gov.uk/media/677fa347d119b345376655ea/Approved_Document_B__fire_safety__volume_2_-_Buildings_other_than_dwellings__2019_edition_incorporating_2020_amendments.pdf) | Government building-regulation guidance | RM — Room (ARC-ABBR-183). | Defines a room as an enclosed space within a building that is not used solely as a circulation space, and includes cupboards, warehouses and auditoria while excluding service cavities; illustrates jurisdiction-specific scope and supports the context note. |
 
 ### Verification Status Summary
 
