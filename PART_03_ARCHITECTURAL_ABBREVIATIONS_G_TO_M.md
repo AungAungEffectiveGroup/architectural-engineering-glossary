@@ -48,11 +48,11 @@ The entries below are compiled from architectural drawing schedules and recognis
 ### ARC-ABBR-078 — GC
 - **Full Form:** General Contractor
 - **Myanmar Technical Meaning:** ဆောက်လုပ်ရေးလုပ်ငန်းတစ်ခုလုံးကို အဓိကတာဝန်ယူ၍ စီမံဆောင်ရွက်သော အထွေထွေကန်ထရိုက်တာ
-- **Discipline / Context:** Architecture; construction documentation, tender and project administration.
-- **Technical Definition:** The contractor responsible for coordinating and carrying out the overall construction work under the construction contract, including management of subcontractors where applicable.
-- **Context Note:** Contractual duties and risk allocation are determined by the contract, not by the abbreviation alone.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-032; ARC-SRC-027.
+- **Discipline / Context:** Architecture; construction documentation, tendering, contract administration and project delivery.
+- **Technical Definition:** The individual or organisation that contracts directly with the owner or employer to carry out the construction project or the main construction works. The general contractor typically plans, manages and coordinates site operations, labour, materials, suppliers and subcontractors to deliver the contracted work.
+- **Context Note:** The term is commonly associated with traditional design–bid–build procurement, but project delivery arrangements vary. The general contractor's authority, design responsibility, scope, risk allocation, subcontracting obligations and responsibility for completion are determined by the owner–contractor agreement, general conditions and other contract documents. Do not assume that the abbreviation alone defines the contractual role.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-032; ARC-SRC-027; ARC-SRC-210; ARC-SRC-211.
 
 ### ARC-ABBR-079 — GEN
 - **Full Form:** General
@@ -803,6 +803,13 @@ The entries below are compiled from architectural drawing schedules and recognis
 |---|---|---|---|---|
 | ARC-SRC-208 | US Department of Justice, *2010 ADA Standards for Accessible Design*, Section 609, “Grab Bars”. [Official ADA standard](https://www.ada.gov/regs2010/2010ADAStandards/) | Federal accessibility standard | GB — Grab Bar (ARC-ABBR-077). | Specifies the gripping-surface dimensions, clearances, positioning, non-rotating fittings and structural strength requirements for grab bars in toilet and bathing facilities; supports the technical definition and context note. |
 | ARC-SRC-209 | Building and Construction Authority (BCA), Singapore, *Code on Accessibility in the Built Environment 2025*, Clauses 5.8.2 and 9.4. [Official BCA publication](https://file.go.gov.sg/bca-coa2025.pdf) | Singapore government accessibility code | GB — Grab Bar (ARC-ABBR-077). | Specifies the provision, placement, gripping dimensions, wall clearances and structural strength of grab bars in accessible washrooms, water-closet cubicles, changing rooms and other facilities; supports the accessibility and installation context. |
+
+### Additional Technical Reference Sources
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-210 | American Institute of Architects (AIA) Contract Documents, *Construction Contract Glossary*, entry “General Contractor”. [Official AIA glossary](https://learn.aiacontracts.com/glossary/) | Professional construction-contract terminology | GC — General Contractor (ARC-ABBR-078). | Defines a general contractor as the person or firm contracting with the owner to build the project, including hiring, scheduling and managing subcontractors; directly supports the technical definition. |
+| ARC-SRC-211 | Building and Construction Authority (BCA), Singapore, *Public Sector Standard Conditions of Contract for Construction Works 2020*, Clauses 4.1 and 30.1, “Contractor’s General Responsibilities” and “Assignment and Subcontracting”. [Official government contract conditions](https://isomer-user-content.by.gov.sg/338/5349d125-0337-4dc3-a36d-623e599f2865/1-psscoc-for-construction-works-2020.pdf) | Singapore government standard construction contract conditions | GC — General Contractor (ARC-ABBR-078). | Sets out the contractor's responsibilities for executing and completing the works, providing labour, plant and materials, controlling site operations, and coordinating subcontractors; supports the contractual and project-delivery context. |
 
 ### Verification Status Summary
 
