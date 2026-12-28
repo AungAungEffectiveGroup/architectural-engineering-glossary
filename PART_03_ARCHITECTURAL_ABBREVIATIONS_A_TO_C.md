@@ -210,8 +210,8 @@ The entries below are compiled from actual architectural/construction drawing sc
 - **Discipline / Context:** Surveying; Civil Engineering; Architecture; construction drawings and site setting-out.
 - **Technical Definition:** A fixed reference point of known elevation used as a vertical datum for surveying, levelling and construction setting-out.
 - **Context Note:** BM may also mean Beam in architectural or structural drawing schedules. Use separate meanings according to the drawing legend and context.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-003.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-003; ARC-SRC-042.
 
 ### ARC-ABBR-019 — BOT
 
@@ -426,6 +426,13 @@ The following records support the entries in this batch. These are project-docum
 |---|---|---|---|---|
 | ARC-SRC-015 | American Concrete Institute (ACI), *ACI Concrete Terminology (ACI CT-25)*, 2025. [PDF](https://www.concrete.org/Portals/0/Files/PDF/ACI_Concrete_Terminology.pdf) | Professional technical terminology publication | Control joint definition and concrete terminology. | Used to validate the technical meaning of CJ = Control Joint. |
 | ARC-SRC-016 | Concrete Masonry & Hardscapes Association (CMHA), *Glossary of Concrete Masonry Terms (TEK 01-04)*. [Reference](https://www.cmha.org/resource/tek-01-04/) | Industry technical glossary | Concrete, concrete block and concrete masonry unit terminology. | Used to validate CMU and the general technical definition of concrete. |
+
+### Additional Technical Reference Sources
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-042 | U.S. Geological Survey (USGS), *Benchmarking Benchmarks*, 11 November 2024. [Reference](https://www.usgs.gov/observatories/yvo/news/benchmarking-benchmarks) | Government surveying/geodetic reference | Benchmark definition and use as a known elevation/position reference. | Supports the technical definition of BM = Bench Mark in surveying and construction setting-out. |
+| ARC-SRC-046 | City of San Diego, *CASO University/805 — Plan Abbreviations & Symbols*, Attachment 7. [PDF](https://www.sandiego.gov/sites/default/files/2026-04/item-2-verizon-caso-university-staff-report-pc-26-011.pdf) | Public project drawing set | CL = Chain Link. | Project-specific abbreviation schedule directly lists CL as Chain Link. |
 
 ### Verification Status Summary
 
