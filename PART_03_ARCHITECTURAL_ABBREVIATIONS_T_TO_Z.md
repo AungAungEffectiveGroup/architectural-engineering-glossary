@@ -140,10 +140,10 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Full Form:** Television
 - **Myanmar Technical Meaning:** ရုပ်မြင်သံကြားစက် / ရုပ်မြင်သံကြားစနစ်
 - **Discipline / Context:** Architecture; room layouts, audiovisual and low-voltage coordination drawings.
-- **Technical Definition:** A designation identifying television equipment, outlets or associated audiovisual service provisions.
-- **Context Note:** Confirm whether the drawing identifies the display location, signal outlet, mounting provision or complete audiovisual system.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-027.
+- **Technical Definition:** A designation identifying television equipment, display locations, signal outlets or associated video-service provisions within a building. A TV outlet may form part of a structured telecommunications system and may use coaxial cable, balanced twisted-pair, optical fibre or another approved medium depending on the service and system design.
+- **Context Note:** Confirm whether the drawing identifies the display location, power/data outlet, TV signal outlet, mounting provision, cable pathway or complete audiovisual system. Modern television distribution may use broadcast, cable, satellite, IP or streaming services; a TV label does not specify the signal source, connector, cabling type or equipment. Coordinate mounting, power, data, signal, ventilation and access requirements.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-027; ARC-SRC-185; ARC-SRC-186.
 
 ### ARC-ABBR-214 — TYP
 - **Full Form:** Typical
@@ -505,6 +505,9 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 
 | ARC-SRC-183 | City of West University Place, Texas, *WWTP Improvements — Project Symbols and Abbreviations*, Structural and Construction Terms, “Top of Wall (TOW)”. [Official municipal project plans](https://westutx.gov/DocumentCenter/View/7805/West-University-Place-WWTP-Improvements---30-Design-Plans) | Municipal structural construction drawing abbreviation schedule | TOW — Top of Wall (ARC-ABBR-212). | Explicitly lists TOW as “Top of Wall” alongside TOC, TOS and other top-of-element elevation references; supports the abbreviation and its use in structural setting-out notes.
 | ARC-SRC-184 | Cherokee Nation, *Wilma P. Mankiller Health Center Expansion — Structural Steel Details*, Sheet S5.53, elevation and level callouts. [Public structural drawing PDF](https://www.cherokeebids.org/WebsiteAdmin/docs/2020/1/88452_20191101_WPMHC-Expansion_BID_PACKAGE_01_-_DRAWINGS.pdf) | Public project structural drawing set | TOW — Top of Wall (ARC-ABBR-212). | Shows TOW and related top-of-element elevation references in structural drawing notes and details, illustrating that the wall and its elevation datum must be identified from the drawing context. |
+
+| ARC-SRC-185 | Telecommunications Industry Association (TIA), *ANSI/TIA-570-E — Residential Telecommunications Infrastructure Standard*, scope and applications. [Official TIA announcement](https://tiaonline.org/standardannouncement/tia-publishes-new-standard-ansi-tia-570-e-residential-telecommunications-infrastructure-standard/) | Telecommunications infrastructure standard | TV — Television (ARC-ABBR-213). | States that residential telecommunications cabling supports voice, data, video, security, audio and control systems, and covers the related pathways, spaces and cabling; supports the use of TV as a video-service provision within structured building infrastructure.
+| ARC-SRC-186 | Leviton, *Basic Residential Installer Guide*, Section 6.3.2, “Video Cable for CATV, TV, DSS, and Video Monitoring”. [Manufacturer technical guide PDF](https://leviton.com/content/dam/leviton/network-solutions/product_documents/brochure/Leviton-Basic-Residential-Installer-Guide.pdf) | Telecommunications and structured-cabling manufacturer guidance | TV — Television (ARC-ABBR-213). | Identifies coaxial cabling and associated connectors as a common medium for distributing broadcast and cable television and satellite services to building outlets; supports the outlet and signal-cabling context. |
 
 ### Verification Status Summary
 
