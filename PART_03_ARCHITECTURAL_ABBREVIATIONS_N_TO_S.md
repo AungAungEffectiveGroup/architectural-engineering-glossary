@@ -227,10 +227,10 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Full Form:** Pair
 - **Myanmar Technical Meaning:** အတွဲ / နှစ်ခုပါသော အစု
 - **Discipline / Context:** Architecture; door, window, hardware and fixture schedules.
-- **Technical Definition:** A quantity designation indicating two associated items intended to be used together.
-- **Context Note:** Confirm which components form the pair and whether handing or orientation differs between the two items.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-036.
+- **Technical Definition:** A quantity designation indicating two items of the same type or two corresponding components intended to be used together or regarded as one associated set.
+- **Context Note:** Confirm which components form the pair and whether they are identical, mirrored, handed or designated as active and inactive components. A pair indicates two associated items but does not necessarily mean that both items are identical or independently operable.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-036; ARC-SRC-106.
 
 ### ARC-ABBR-167 — PREFAB
 - **Full Form:** Prefabricated
@@ -665,6 +665,7 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 | ARC-SRC-103 | ASTM International, *ASTM D16-24 — Standard Terminology for Paint, Related Coatings, Materials, and Applications*. [Official ASTM standard page](https://store.astm.org/standards/d16) | Consensus coating-industry terminology standard | PNT — Paint (ARC-ABBR-164). | Establishes the technical terminology framework for paint and related coatings, materials and applications; supports the need to distinguish paint from other coating types and to use defined coating-system terminology in specifications. |
 | ARC-SRC-104 | International Organization for Standardization (ISO), *ISO 13006:2018 — Ceramic Tiles: Definitions, Classification, Characteristics and Marking*, Clause 3.2, “Porcelain tile”, and Clause 4, Classification. [International Standard text](https://cdn.standards.iteh.ai/samples/63406/15e46e89b1ca44098a24ce182c51bcc0/ISO-13006-2018.pdf) | International ceramic tile product standard | PORC — Porcelain (ARC-ABBR-165). | Defines porcelain tile as fully vitrified tile with water absorption not exceeding 0.5 % by mass and classifies it in groups AIa and BIa; directly supports the technical definition.
 | ARC-SRC-105 | Tile Council of North America (TCNA), *2026 Tile Industry Technical Guide*, “Porcelain Tile Certification Agency” and ANSI A137.1 / ASTM C373 criteria. [TCNA technical guide](https://whytile.com/wp-content/uploads/2026/01/2026_TCNA_TI_web.pdf) | North American ceramic tile industry technical guidance | PORC — Porcelain (ARC-ABBR-165). | Confirms that porcelain tile is classified by water absorption of 0.5 % or less, tested in accordance with ASTM C373, and explains the importance of certification and accurate product labelling; supports the context note. |
+| ARC-SRC-106 | Oxford University Press, *Oxford Advanced Learner’s Dictionary*, entry “Pair” (noun), senses 1–2. [Oxford dictionary](https://www.oxfordlearnersdictionaries.com/us/definition/english/pair_1) | Authoritative English-language dictionary | PR — Pair (ARC-ABBR-166). | Defines a pair as two things of the same type, especially when used together, or an object consisting of two joined parts; supports the quantity designation and context qualification. |
 
 ### Verification Status Summary
 
