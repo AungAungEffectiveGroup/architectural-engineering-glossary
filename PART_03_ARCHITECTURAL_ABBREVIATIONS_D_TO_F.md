@@ -345,13 +345,13 @@
 - **Source Record:** ARC-SRC-003.
 
 ### ARC-ABBR-072 — FOS
-- **Full Form:** Face of Stud
+- **Full Form:** Face Of Stud
 - **Myanmar Technical Meaning:** Stud Frame ၏ မျက်နှာပြင်
-- **Discipline / Context:** Architecture; partition and light-framed wall details.
-- **Technical Definition:** A positional reference to the face of a wall stud or stud framing used for dimensioning or setting-out.
-- **Context Note:** FOS is not necessarily the finished wall face; board, lining and finish thicknesses may extend beyond the stud face.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001.
+- **Discipline / Context:** Architecture; timber and light-gauge metal framing; partition and wall dimensioning.
+- **Technical Definition:** A positional dimensioning reference to the outside surface of a wall stud or stud framing member. It identifies the framing face from which wall locations, openings or other building elements are set out.
+- **Context Note:** FOS is not necessarily the finished wall face. Gypsum board, sheathing, membranes, furring, tile or other lining and finish layers may extend beyond the stud face. Confirm which side of the stud is intended and whether dimensions are to the stud, structural substrate or finished surface. Follow the project dimensioning notes and partition schedule consistently.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-198; ARC-SRC-199; ARC-SRC-200.
 
 ### ARC-ABBR-073 — FRR
 - **Full Form:** Fire Resistance Rating
@@ -465,6 +465,9 @@
 | ARC-SRC-195 | University of California, Davis, *Research Building III — General Notes and Symbols*, Drawing G010, abbreviation schedule. [University construction drawing PDF](https://health.ucdavis.edu/media-resources/facilities/documents/pdfs/9559760/9559760-plans-researchbldg-III.pdf) | University architectural construction drawing abbreviation schedule | FOC — Face Of Concrete (ARC-ABBR-070). | Explicitly lists FOC as “Face of Concrete” in the architectural drawing abbreviation schedule; independently confirms the expansion. |
 | ARC-SRC-196 | National Glass Association (NGA), *Key Elements of Fenestration System Shop Drawings*, IN03-12, 2023, Section V, “Dimensional Control”. [Industry technical guidance](https://www.glass.org/sites/default/files/2023-01/IN03-12_2023_Key_Elements_Fenestration_System_Shop_Drawings.pdf) | Glazing and fenestration industry technical guidance | FOG — Face Of Glazing (ARC-ABBR-071). | Explains that glazing-system dimensional control may be referenced to the face of glass in structural-silicone-glazed systems or to the exterior face of cover caps/framing in captured systems; supports the distinction between glass and frame reference planes. |
 | ARC-SRC-197 | MechWorks, *Architectural Plan Legend and Notes*, Drawing A201, Architectural Plan Notes, 2024 project drawing set. [Construction drawing PDF](https://www.mechworksinc.com/frm_file/aWQ6MjIyNjd8ZmlsZW5hbWU6MjQtMjc1ODItMDJBLUVDVS1CSUQtRFdHUy5wZGY%3D) | Architectural construction drawing notes and abbreviation schedule | FOG — Face Of Glazing (ARC-ABBR-071). | Explicitly identifies FOG as Face of Glazing and specifies that dimensions are taken to the face of glazing rather than the face of the adjacent partition or framing; confirms project-drawing usage. |
+| ARC-SRC-198 | US Navy, Naval Education and Training Professional Development and Technology Center, *NAVEDTRA 14069A — Builder 3 & 2*, Chapter 11, “Dimensioning a Floor Plan”, Section 3.2.1.2. [Official US Navy training manual](https://media.defense.gov/2014/Jun/20/2002655924/-1/-1/1/140620-N-ZZ182-6565.pdf) | US Navy construction-industry training manual | FOS — Face Of Stud (ARC-ABBR-072). | Explains that exterior wall dimensions in wood-frame construction are taken to the outside face of studs and shows dimensioning to stud lines; supports the setting-out reference. |
+| ARC-SRC-199 | Construction Specifications Institute (CSI) / National Institute of Building Sciences (NIBS), *United States National CAD Standard, Version 3.1*, Uniform Drawing System, Section 04.23, “Face of Stud, Concrete or Masonry Unit Dimensioning”. [Standard reference](https://www.slcl.ca/arch123/US%20National%20CAD%20Standards.pdf) | National construction-documentation standard | FOS — Face Of Stud (ARC-ABBR-072). | Describes face-of-stud dimensioning as a recognised method for locating structural and non-structural walls and partitions, with dimensions taken to the exterior face of the wall framing; supports the technical definition. |
+| ARC-SRC-200 | American Institute of Architects (AIA), *The Lost Art of Dimensioning*, Best Practices, December 2025, Section 4, “Dimension to Face of...What?”. [AIA professional guidance](https://www.aia.org/sites/default/files/2025-12/AIA_BestPractices_Thelostartofdimensioning.pdf) | Professional architectural practice guidance | FOS — Face Of Stud (ARC-ABBR-072). | Explains that some architectural firms dimension gypsum-board partitions to the face of the stud, while distinguishing this reference from the face of gypsum board or applied finish; supports the context note. |
 
 ### Verification Status Summary
 
