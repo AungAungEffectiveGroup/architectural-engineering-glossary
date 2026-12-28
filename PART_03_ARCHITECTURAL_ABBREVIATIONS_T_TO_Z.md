@@ -270,10 +270,10 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Full Form:** Water Closet
 - **Myanmar Technical Meaning:** အိမ်သာအသုံးပြုရန် တပ်ဆင်ထားသော Toilet Fixture
 - **Discipline / Context:** Architecture; toilet layouts, sanitary fixture schedules and room plans.
-- **Technical Definition:** A plumbing fixture designed to receive and discharge human waste through a trapped outlet and sanitary drainage connection.
+- **Technical Definition:** A plumbing fixture with a water-containing receptor that receives liquid and solid body waste and, when flushed, conveys the waste through an integral trap seal to the sanitary drainage system.
 - **Context Note:** WC may identify the fixture or, in some drawings, the toilet room. Confirm from the room label and fixture schedule.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-013; ARC-SRC-014; ARC-SRC-027.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-013; ARC-SRC-014; ARC-SRC-027; ARC-SRC-061
 
 ### ARC-ABBR-243 — WC
 
@@ -316,10 +316,10 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Full Form:** Water Heater
 - **Myanmar Technical Meaning:** အသုံးပြုရန် ရေကို အပူပေးသည့် စက်
 - **Discipline / Context:** Architecture; plant/equipment schedules and plumbing/mechanical coordination.
-- **Technical Definition:** Equipment that heats water for domestic, building-service or other specified uses.
+- **Technical Definition:** A heating appliance or item of equipment that heats potable water and supplies it to the potable hot-water distribution system.
 - **Context Note:** Capacity, energy source, recovery rate, temperature control and safety provisions must be defined in the equipment schedule and services design.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-013; ARC-SRC-014; ARC-SRC-029.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-013; ARC-SRC-014; ARC-SRC-029; ARC-SRC-063
 
 ### ARC-ABBR-230 — WP
 - **Full Form:** Waterproofing
@@ -365,10 +365,10 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Full Form:** Transformer
 - **Myanmar Technical Meaning:** လျှပ်စစ်ဗို့အားကို အဆင့်မြှင့်ခြင်း သို့မဟုတ် လျှော့ချခြင်း ပြုလုပ်ပေးသော Transformer
 - **Discipline / Context:** Architecture; Electrical Engineering coordination; electrical room and equipment layouts.
-- **Technical Definition:** An electrical device that transfers energy between circuits by electromagnetic induction, commonly changing voltage and current levels.
+- **Technical Definition:** A static electrical apparatus with two or more windings that, by electromagnetic induction, transforms alternating voltage and current from one circuit system to another, usually at different values but at the same frequency.
 - **Context Note:** This is an electrical-services term appearing on coordinated architectural drawings. Rating, location, clearances and installation requirements are defined by electrical design documents.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-013; ARC-SRC-029.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-013; ARC-SRC-029; ARC-SRC-062
 
 ---
 
@@ -466,6 +466,14 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 | Source ID | Reference | Source Type | Relevant Use | Verification Note |
 |---|---|---|---|---|
 | ARC-SRC-056 | National Institute of Standards and Technology (NIST), *SI Units — Mass* and *Guide for the Use of the International System of Units (SI)*, Section 8.3 — Weight. [Mass reference](https://www.nist.gov/pml/owm/si-units-mass) · [SI Guide](https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-8) | National metrology references | Distinction between mass and weight; weight as gravitational force and SI unit. | Confirms weight is a force measured in newtons in science and technology, while everyday/commercial use may use the term as a synonym for mass. |
+
+### Additional Technical Reference Sources
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-061 | Georgia Department of Community Affairs, *International Plumbing Code (IPC), 2018 Edition with Georgia State Amendments*, Rule 110-11-1-.26. [Reference](https://www.law.cornell.edu/regulations/georgia/Ga-Comp-R-Regs-R-110-11-1-.26) | State plumbing code amendment | Water closet definition. | Defines a water closet as a fixture with a water-containing receptor that receives liquid and solid waste and conveys it through an integral trap into a drainage system. |
+| ARC-SRC-062 | International Electrotechnical Commission (IEC), *IEC 60076-1:2011 — Power Transformers — Part 1: General*. [Reference](https://standards.theiteh.com/catalog/standards/iec/67f4e201-43c2-4552-9d29-f64e201/iec-60076-1-2011) | International Electrotechnical Standard | Power transformer definition and operating principle. | Defines a power transformer as a static apparatus with two or more windings that transforms AC voltage/current systems by electromagnetic induction, usually to different values at the same frequency. |
+| ARC-SRC-063 | ASHRAE, *ASHRAE Terminology — Water Heater*. [Reference](https://terminology.ashrae.org/?letter=W) | Professional engineering terminology glossary | Water heater definition and scope. | Defines a water heater as a closed vessel in which water is heated and withdrawn for use, including heat-generation apparatus and necessary controls. |
 
 ### Verification Status Summary
 
