@@ -211,11 +211,11 @@ The entries below are compiled from architectural drawing schedules and recognis
 ### ARC-ABBR-093 — HORIZ
 - **Full Form:** Horizontal
 - **Myanmar Technical Meaning:** အလျားလိုက်
-- **Discipline / Context:** Architecture; construction details, dimensions and installation notes.
-- **Technical Definition:** Describes a direction, orientation or element parallel to the horizontal reference plane.
-- **Context Note:** The actual orientation may depend on the drawing view and project datum.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-032; ARC-SRC-027.
+- **Discipline / Context:** Architecture; construction details, dimensions, setting-out, alignment and installation notes.
+- **Technical Definition:** Describes a line, plane, direction or element that lies in or is parallel to a horizontal plane. In construction surveying, a horizontal plane is perpendicular to the local vertical direction, which is established by gravity and represented by a plumb line.
+- **Context Note:** Horizontal is a geometric orientation relative to the local vertical or gravity reference; it does not simply mean parallel to a sloping ground surface or a drawing sheet edge. Confirm the relevant view, datum and setting-out reference. Distinguish a horizontal line from a level surface, which follows the curvature of the Earth over large distances but may be treated as planar for ordinary building work.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-032; ARC-SRC-027; ARC-SRC-249; ARC-SRC-250.
 
 ### ARC-ABBR-094 — HP
 - **Full Form:** High Point
@@ -910,6 +910,13 @@ The entries below are compiled from architectural drawing schedules and recognis
 | ARC-SRC-246 | National Association of Architectural Metal Manufacturers (NAAMM), Hollow Metal Manufacturers Association (HMMA), *HMMA 801-24 — Glossary of Terms for Hollow Metal Doors and Frames*, 2025. [Official NAAMM publication](https://naamm.org/publications/glossary-of-terms-for-hollow-metal-doors-and-frames/) | Hollow metal industry terminology standard | HM — Hollow Metal (ARC-ABBR-092). | Provides industry definitions and terminology for hollow metal doors, frames and related products; supports the product-category context and component terminology. |
 | ARC-SRC-247 | Steel Door Institute (SDI), *ANSI/SDI A250.8-2023 — Specifications for Standard Steel Doors and Frames*, Sections 1 and 2. [Official SDI standard](https://steeldoor.org/ansi-250-8/) | American National Standard for steel doors and frames | HM — Hollow Metal (ARC-ABBR-092). | Covers materials, design, construction, performance levels, steel doors, frames and accessories; supports the product and specification requirements. |
 | ARC-SRC-248 | National Association of Architectural Metal Manufacturers (NAAMM), *Steel Doors and Frames 101*, “A Breakdown of Steel Doors and Frames”. [Industry technical guidance](https://naamm.org/news/steel-doors-and-frames-101/) | Hollow metal industry technical guidance | HM — Hollow Metal (ARC-ABBR-092). | Explains that hollow metal doors commonly consist of two steel skins with an internal core such as honeycomb, polystyrene or welded steel stiffeners, while frames are formed from sheet steel; supports the technical definition and context note. |
+
+### Additional Technical Reference Sources
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-249 | International Organization for Standardization (ISO), *ISO 7078:2020 — Buildings and Civil Engineering Works: Procedures for Setting Out, Measurement and Surveying: Vocabulary*, Clauses 3.1.23 and 3.6.33–3.6.34. [Official ISO standard page](https://www.iso.org/standard/75610.html) | International surveying and construction terminology standard | HORIZ — Horizontal (ARC-ABBR-093). | Defines the plumb line as the vertical reference established by a plumb bob or optical plumbing and describes inclination relative to horizontal and vertical planes; supports the gravity-based reference. |
+| ARC-SRC-250 | Wyoming Department of Transportation, *Survey Manual*, Section III, “Measurements and Errors”, “Horizontal and Vertical Planes”. [Official government survey manual](https://www.dot.state.wy.us/files/live/sites/wydot/files/shared/Highway_Development/Surveys/Survey%20Manual/Section%20III%20-%20Measurements%20and%20Errors.pdf) | Government surveying technical manual | HORIZ — Horizontal (ARC-ABBR-093). | Defines the horizontal plane as a level surface perpendicular to the vertical axis and the vertical axis as parallel to the direction of gravity; directly supports the technical definition. |
 
 ### Verification Status Summary
 
