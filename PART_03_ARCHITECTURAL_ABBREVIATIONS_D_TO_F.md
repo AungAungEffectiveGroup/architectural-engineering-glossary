@@ -227,12 +227,12 @@
 
 ### ARC-ABBR-060 — FAB
 - **Full Form:** Fabric
-- **Myanmar Technical Meaning:** အထည်သား / အမျှင်ဖြင့် ယက်လုပ်ထားသော ပစ္စည်း
-- **Discipline / Context:** Architecture; interior finishes and material schedules.
-- **Technical Definition:** A textile material used as an upholstery, furnishing, covering or other specified interior finish.
-- **Context Note:** Fabric composition, fire performance, abrasion resistance, colour and cleaning requirements are product-specific.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001.
+- **Myanmar Technical Meaning:** အထည်သား / အမျှင်ဖြင့် ဖွဲ့စည်းထားသော အထည်ပစ္စည်း
+- **Discipline / Context:** Architecture; interior finishes; upholstery, drapery, wallcovering and material schedules.
+- **Technical Definition:** A flexible planar textile structure made from yarns or fibres. Depending on its construction, fabric may be woven, knitted, nonwoven, coated or produced by another textile-forming process, and may be used for upholstery, curtains, blinds, wallcoverings, acoustic treatments and other interior applications.
+- **Context Note:** FAB identifies a fabric material but does not define its composition, construction, weight, backing, coating, colour, finish or performance. Specify and verify properties appropriate to the intended application, including abrasion, pilling, seam strength, colourfastness, cleanability and, where required, flame-propagation or fire-performance compliance. Performance requirements differ between upholstery, drapery, wallcovering and outdoor use.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-172; ARC-SRC-173; ARC-SRC-174.
 
 ### ARC-ABBR-061 — FC
 - **Full Form:** Flash Cove
@@ -439,6 +439,9 @@
 | ARC-SRC-169 | International Organization for Standardization (ISO), *ISO 6707-1:2020 — Buildings and Civil Engineering Works: Vocabulary: General Terms*, Clause 3.1.1.4, “External Works”. [Standard reference](https://standards.iteh.ai/catalog/standards/iso/5342c075-9c0e-4199-8e63-49c92895e64b/iso-6707-1-2020) | International construction terminology standard | EXT — Exterior (ARC-ABBR-058). | Defines external works as construction or landscape works on land associated with and adjacent to civil engineering works or a building; supports the distinction between exterior building surfaces and associated site/external works. |
 | ARC-SRC-170 | Australian Glass and Window Association (AGWA), *Window Terminology*, Version 2.2021, Section 1.2, “Window and Door Frame”. [Industry technical guide](https://www.agwa.com.au/common/Uploaded%20files/AGWA/Technical/Consumers/WindowTerminology.pdf) | Fenestration industry technical terminology guide | F — Frame (ARC-ABBR-059). | Defines the frame as the supporting structure common to windows and doors and identifies its head, jambs, mullions, transoms and sill/threshold; directly supports the frame assembly description. |
 | ARC-SRC-171 | Steel Door Institute (SDI), *ANSI/SDI 100 — Specifications for Standard Steel Doors and Frames*, current standard overview and frame installation guidance. [Official SDI standards and guidance](https://steeldoor.org/ansi/) | Door and frame industry standard | F — Frame (ARC-ABBR-059). | Covers steel door frames, their construction, accessories, anchors and installation in surrounding wall construction; supports the frame's role as a fixed assembly secured to the building opening. |
+| ARC-SRC-172 | ASTM International, *ASTM D123-23 — Standard Terminology Relating to Textiles*, entry “Fabric”. [Official ASTM standard page](https://store.astm.org/d0123-23.html) | Consensus textile terminology standard | FAB — Fabric (ARC-ABBR-060). | Defines fabric in textiles as a planar structure consisting of yarns or fibres; supports the general material definition. |
+| ARC-SRC-173 | Association for Contract Textiles (ACT), *Performance Guidelines*, Introduction and Guidelines by Fabric Construction and Application. [Industry technical guidance](https://contracttextiles.org/performance-guidelines/) | Contract textile industry performance guidance | FAB — Fabric (ARC-ABBR-060). | Distinguishes woven, knitted and coated fabrics and relates performance guidelines to construction type, intended application and indoor/outdoor use; supports the construction and specification context. |
+| ARC-SRC-174 | National Fire Protection Association (NFPA), *NFPA 701:2023 — Standard Methods of Fire Tests for Flame Propagation of Textiles and Films*. [Official standard page](https://www.nfpa.org/product/nfpa-701-standard/p0701code) | Consensus fire-test standard | FAB — Fabric (ARC-ABBR-060). | Establishes test methods for flame propagation of textiles and films, including curtains, draperies and other hanging textiles; supports the fire-performance specification note. |
 
 ### Verification Status Summary
 
