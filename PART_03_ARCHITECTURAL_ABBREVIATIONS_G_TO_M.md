@@ -201,12 +201,12 @@ The entries below are compiled from architectural drawing schedules and recognis
 
 ### ARC-ABBR-092 — HM
 - **Full Form:** Hollow Metal
-- **Myanmar Technical Meaning:** အတွင်းပိုင်း အခေါင်းပါသော သတ္တုဖြင့် ပြုလုပ်ထားသည့်
-- **Discipline / Context:** Architecture; door, frame and window schedules.
-- **Technical Definition:** Describes a metal door, frame or related component formed from shaped sheet metal, commonly with a hollow internal construction.
-- **Context Note:** HM commonly refers to hollow-metal doors or frames. Material gauge, core, finish and fire rating must be stated separately.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006; ARC-SRC-032; ARC-SRC-027.
+- **Myanmar Technical Meaning:** သတ္တုပြားများကို ပုံသွင်းဖွဲ့စည်းထားသော တံခါး၊ Frame သို့မဟုတ် အခြားသတ္တုအစိတ်အပိုင်း
+- **Discipline / Context:** Architecture; door and frame schedules, partitions, façade components and metalwork details.
+- **Technical Definition:** A category of building products fabricated from formed sheet metal, most commonly steel, with hollow or internally reinforced sections. Hollow metal doors generally comprise two formed steel face sheets joined around a perimeter frame and containing an internal core, stiffeners or reinforcing components. Hollow metal frames are fabricated from shaped sheet-steel sections to receive and support the door leaf.
+- **Context Note:** “Hollow metal” does not necessarily mean that a door leaf is completely empty; the internal construction may include honeycomb, mineral, polystyrene or other cores, or welded steel stiffeners. The term may also cover other cold-formed sheet-metal building components. Confirm the steel type, sheet thickness or gauge, core, reinforcements, hardware preparations, frame profile, corrosion protection, finish, fire or security rating and applicable product standard from the specification and approved shop drawings.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006; ARC-SRC-032; ARC-SRC-027; ARC-SRC-246; ARC-SRC-247; ARC-SRC-248.
 
 ### ARC-ABBR-093 — HORIZ
 - **Full Form:** Horizontal
@@ -902,6 +902,14 @@ The entries below are compiled from architectural drawing schedules and recognis
 |---|---|---|---|---|
 | ARC-SRC-244 | International Organization for Standardization (ISO), *ISO 7078:2020 — Buildings and Civil Engineering Works: Procedures for Setting Out, Measurement and Surveying: Vocabulary*, Clause 3.1.24, “Height”. [Official ISO standard page](https://www.iso.org/standard/75610.html) | International surveying and construction terminology standard | HGT — Height (ARC-ABBR-091). | Defines height as the vertical dimension above a horizontal reference level and gives the height of a building as an example; directly supports the technical definition. |
 | ARC-SRC-245 | Building and Construction Authority (BCA), Singapore, *Singapore VDC Guide*, Version 1, Section “Control Elements — Levels and Dimensions”. [Official BCA/CORNET PDF](https://corenet.gov.sg/media/2157461/sgvdcguidev1final.pdf) | Singapore government BIM and project-coordination guidance | HGT — Height (ARC-ABBR-091). | Describes the establishment and coordination of project levels and dimensions against defined reference datums in building models and construction documentation; supports the datum and coordination context. |
+
+### Additional Technical Reference Sources
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-246 | National Association of Architectural Metal Manufacturers (NAAMM), Hollow Metal Manufacturers Association (HMMA), *HMMA 801-24 — Glossary of Terms for Hollow Metal Doors and Frames*, 2025. [Official NAAMM publication](https://naamm.org/publications/glossary-of-terms-for-hollow-metal-doors-and-frames/) | Hollow metal industry terminology standard | HM — Hollow Metal (ARC-ABBR-092). | Provides industry definitions and terminology for hollow metal doors, frames and related products; supports the product-category context and component terminology. |
+| ARC-SRC-247 | Steel Door Institute (SDI), *ANSI/SDI A250.8-2023 — Specifications for Standard Steel Doors and Frames*, Sections 1 and 2. [Official SDI standard](https://steeldoor.org/ansi-250-8/) | American National Standard for steel doors and frames | HM — Hollow Metal (ARC-ABBR-092). | Covers materials, design, construction, performance levels, steel doors, frames and accessories; supports the product and specification requirements. |
+| ARC-SRC-248 | National Association of Architectural Metal Manufacturers (NAAMM), *Steel Doors and Frames 101*, “A Breakdown of Steel Doors and Frames”. [Industry technical guidance](https://naamm.org/news/steel-doors-and-frames-101/) | Hollow metal industry technical guidance | HM — Hollow Metal (ARC-ABBR-092). | Explains that hollow metal doors commonly consist of two steel skins with an internal core such as honeycomb, polystyrene or welded steel stiffeners, while frames are formed from sheet steel; supports the technical definition and context note. |
 
 ### Verification Status Summary
 
