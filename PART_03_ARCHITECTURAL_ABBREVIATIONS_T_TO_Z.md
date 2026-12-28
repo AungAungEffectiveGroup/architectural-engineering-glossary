@@ -1,0 +1,373 @@
+# PART 3 — ARCHITECTURAL ABBREVIATIONS & ACRONYMS
+
+**Project:** ARCHITECTURE & ENGINEERING TERMS AND GLOSSARY  
+**Content Batch:** Architectural Abbreviations — T to Z  
+**Batch Version:** 0.1  
+**Editorial Status:** DRAFT — Drawing-schedule usage checked; technical and Myanmar review pending  
+**Entry ID Prefix:** ARC-ABBR
+
+---
+
+## Reader Notice
+
+Architectural drawing abbreviations are context-dependent. Always check the project drawing legend, abbreviation schedule, general notes and specifications. The source records below demonstrate documented project usage; they are not claimed to be universal standards. Similar-looking or repeated abbreviations may have different meanings in other disciplines.
+
+---
+
+## T
+
+### ARC-ABBR-203 — T
+- **Full Form:** Tread
+- **Myanmar Technical Meaning:** လှေကားတစ်ဆင့်တွင် ခြေချနင်းရသော အလျားလိုက်မျက်နှာပြင်
+- **Discipline / Context:** Architecture; stair plans, sections and stair schedules.
+- **Technical Definition:** The approximately horizontal part of a stair on which a user places their foot when ascending or descending.
+- **Context Note:** T may have other meanings in other drawing contexts. Confirm from the stair detail and schedule.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-012; ARC-SRC-013.
+
+### ARC-ABBR-204 — T&G
+- **Full Form:** Tongue and Groove
+- **Myanmar Technical Meaning:** တစ်ချပ်၏ အဖုအထစ်ပိုင်းကို နောက်တစ်ချပ်၏ အချိုင့်ပိုင်းအတွင်း ထည့်ဆက်သည့် အစပ်ပုံစံ
+- **Discipline / Context:** Architecture; timber flooring, wall/ceiling lining and panel details.
+- **Technical Definition:** A joint in which a projecting tongue along one component fits into a corresponding groove in an adjacent component.
+- **Context Note:** The joint profile, material, fixing and movement allowance depend on the specified product and installation system.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014.
+
+### ARC-ABBR-205 — TBD
+- **Full Form:** To Be Determined
+- **Myanmar Technical Meaning:** ဆုံးဖြတ်သတ်မှတ်ရန် ကျန်ရှိနေသေးသော
+- **Discipline / Context:** Architecture; design development, schedules and project documentation.
+- **Technical Definition:** A notation indicating that a value, selection or requirement has not yet been finalised.
+- **Context Note:** TBD identifies an outstanding decision, not an approved final requirement. Confirm the responsible party and required resolution date.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-014.
+
+### ARC-ABBR-206 — TEL
+- **Full Form:** Telephone
+- **Myanmar Technical Meaning:** တယ်လီဖုန်းဆက်သွယ်ရေး
+- **Discipline / Context:** Architecture; room layouts, communications and low-voltage coordination drawings.
+- **Technical Definition:** A designation referring to telephone equipment, outlets, services or associated communications provisions.
+- **Context Note:** Modern projects may use integrated data/voice outlets. Confirm the actual communications requirement from the relevant services documents.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-013; ARC-SRC-014.
+
+### ARC-ABBR-207 — TEMP
+- **Full Form:** Temporary
+- **Myanmar Technical Meaning:** ယာယီအသုံးပြုရန် / အချိန်ကာလတစ်ခုအတွက်သာ သတ်မှတ်ထားသော
+- **Discipline / Context:** Architecture; construction phasing, temporary works and project notes.
+- **Technical Definition:** Describes a facility, component or arrangement intended for use for a limited period rather than as a permanent part of the completed works.
+- **Context Note:** TEMP may also mean Temperature in some technical documents. Use this expansion only where the drawing context confirms it.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-013; ARC-SRC-014.
+
+### ARC-ABBR-208 — THK
+- **Full Form:** Thickness / Thick
+- **Myanmar Technical Meaning:** အထူ / အထူရှိသော
+- **Discipline / Context:** Architecture; material, wall, floor, roof and component dimensions.
+- **Technical Definition:** A dimension or description indicating the distance between the opposing faces of a material or component.
+- **Context Note:** State the unit and identify whether the dimension is nominal, actual or finished thickness.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-012; ARC-SRC-013.
+
+### ARC-ABBR-209 — THRU
+- **Full Form:** Through
+- **Myanmar Technical Meaning:** တစ်ဖက်မှ တစ်ဖက်သို့ ဖြတ်သန်းသော / အပြည့်အဝ ဖြတ်ဖောက်ထားသော
+- **Discipline / Context:** Architecture; construction details, openings and penetration notes.
+- **Technical Definition:** A notation indicating that an opening, penetration or condition extends through the full thickness or extent of the referenced element.
+- **Context Note:** Confirm which element is penetrated and whether fire-stopping, sealing or structural provisions are required.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-012; ARC-SRC-013.
+
+### ARC-ABBR-210 — T/O
+- **Full Form:** Top Of
+- **Myanmar Technical Meaning:** သတ်မှတ်ထားသော အစိတ်အပိုင်း၏ အပေါ်ဆုံးမျက်နှာပြင် သို့မဟုတ် အမြင့်အဆင့်
+- **Discipline / Context:** Architecture; elevations, sections, setting-out and construction details.
+- **Technical Definition:** A positional notation identifying the upper surface or elevation of the element named after the abbreviation.
+- **Context Note:** Examples include T/O wall and T/O slab. The element and project datum must be clear.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-013; ARC-SRC-014.
+
+### ARC-ABBR-211 — TOS
+- **Full Form:** Top of Steel
+- **Myanmar Technical Meaning:** သံမဏိဖွဲ့စည်းပုံအစိတ်အပိုင်း၏ အပေါ်ဆုံးမျက်နှာပြင်အဆင့်
+- **Discipline / Context:** Architecture; Structural Engineering coordination; steelwork elevations and setting-out.
+- **Technical Definition:** A level reference identifying the upper surface or elevation of a specified steel member or steel assembly.
+- **Context Note:** Confirm the member and datum. TOS is not necessarily the same as the finished floor level or top of slab.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014.
+
+### ARC-ABBR-212 — TOW
+- **Full Form:** Top of Wall
+- **Myanmar Technical Meaning:** နံရံ၏ အပေါ်ဆုံးမျက်နှာပြင်အဆင့်
+- **Discipline / Context:** Architecture; wall sections, elevations, parapets and site retaining walls.
+- **Technical Definition:** A level reference identifying the uppermost surface or elevation of a wall.
+- **Context Note:** Confirm whether the reference is to the structural wall, coping or finished top surface.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-012; ARC-SRC-013.
+
+### ARC-ABBR-213 — TV
+- **Full Form:** Television
+- **Myanmar Technical Meaning:** ရုပ်မြင်သံကြားစက် / ရုပ်မြင်သံကြားစနစ်
+- **Discipline / Context:** Architecture; room layouts, audiovisual and low-voltage coordination drawings.
+- **Technical Definition:** A designation identifying television equipment, outlets or associated audiovisual service provisions.
+- **Context Note:** Confirm whether the drawing identifies the display location, signal outlet, mounting provision or complete audiovisual system.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-012; ARC-SRC-013.
+
+### ARC-ABBR-214 — TYP
+- **Full Form:** Typical
+- **Myanmar Technical Meaning:** အလားတူအခြေအနေများတွင် ထပ်တူအသုံးပြုရန် ရည်ညွှန်းထားသော ပုံမှန်အသေးစိတ်
+- **Discipline / Context:** Architecture; plans, sections, details and construction notes.
+- **Technical Definition:** A notation indicating that the illustrated detail or condition is representative and applies to other similar locations or elements as identified.
+- **Context Note:** Typical does not mean every condition is identical. Check for stated exceptions, dimensions and project-specific differences.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014.
+
+---
+
+## U
+
+### ARC-ABBR-215 — UON
+- **Full Form:** Unless Otherwise Noted
+- **Myanmar Technical Meaning:** အခြားသီးခြားဖော်ပြချက် မရှိပါက / အခြားသတ်မှတ်ချက် မပေးထားလျှင်
+- **Discipline / Context:** Architecture; general drawing notes, dimensions and specifications.
+- **Technical Definition:** A qualification indicating that a stated rule or condition applies except where a different requirement is specifically identified.
+- **Context Note:** Check the drawing set for explicit exceptions and project-specific notes.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-012; ARC-SRC-013.
+
+### ARC-ABBR-216 — UNO
+- **Full Form:** Unless Noted Otherwise
+- **Myanmar Technical Meaning:** အခြားမှတ်ချက်ဖြင့် မဖော်ပြထားပါက
+- **Discipline / Context:** Architecture; general drawing notes, dimensions and specifications.
+- **Technical Definition:** A qualification indicating that the stated requirement applies where no different note or instruction is provided.
+- **Context Note:** UNO and UON are commonly used with similar intent, but preserve the exact form used in the project documents.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-013; ARC-SRC-014.
+
+---
+
+## V
+
+### ARC-ABBR-217 — VCT
+- **Full Form:** Vinyl Composition Tile
+- **Myanmar Technical Meaning:** Vinyl အခြေခံပစ္စည်းဖြင့် ပြုလုပ်ထားသော ကြမ်းခင်းပြား
+- **Discipline / Context:** Architecture; floor finish schedules and interior specifications.
+- **Technical Definition:** A resilient flooring tile manufactured primarily from vinyl-based materials and other constituents, installed as a modular floor finish.
+- **Context Note:** Product composition, dimensions, adhesive, maintenance and performance depend on the specified product. Do not assume all vinyl flooring products are VCT.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014.
+
+### ARC-ABBR-218 — VERT
+- **Full Form:** Vertical
+- **Myanmar Technical Meaning:** ဒေါင်လိုက်
+- **Discipline / Context:** Architecture; dimensions, orientation, elevations and construction details.
+- **Technical Definition:** Describes a direction or orientation aligned with the vertical reference direction.
+- **Context Note:** The reference direction and datum should be clear from the drawing view and project coordinates.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014.
+
+### ARC-ABBR-219 — VIF
+- **Full Form:** Verify In Field
+- **Myanmar Technical Meaning:** လုပ်ငန်းခွင်ရှိ အမှန်တကယ်အခြေအနေကို သွားရောက်တိုင်းတာစစ်ဆေးအတည်ပြုရန်
+- **Discipline / Context:** Architecture; renovation, refurbishment, existing-building and construction drawings.
+- **Technical Definition:** An instruction requiring a dimension, condition or existing feature to be checked at the project site before proceeding with the related work.
+- **Context Note:** VIF is not permission to guess or omit a dimension. Record discrepancies and obtain design clarification where the verified condition affects the design or work.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-013; ARC-SRC-014.
+
+### ARC-ABBR-220 — VTR
+- **Full Form:** Vent Through Roof
+- **Myanmar Technical Meaning:** အမိုးကို ဖြတ်၍ အပြင်ဘက်သို့ လေထုတ်ပေးသော Vent ပိုက်
+- **Discipline / Context:** Architecture; roof plans and plumbing/mechanical coordination.
+- **Technical Definition:** A vent pipe or termination that extends through the roof to discharge or admit air as required by the connected building service.
+- **Context Note:** Confirm whether the vent is part of a sanitary plumbing system or another ventilation arrangement. Roof penetration, flashing and termination requirements must be coordinated.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014.
+
+### ARC-ABBR-221 — VWC
+- **Full Form:** Vinyl Wall Covering
+- **Myanmar Technical Meaning:** နံရံမျက်နှာပြင်တွင် ကပ်တပ်အသုံးပြုသော Vinyl အခြေခံ အလှဆင်အကာ
+- **Discipline / Context:** Architecture; interior finish schedules and wall finish details.
+- **Technical Definition:** A flexible wall-finish material with a vinyl surface or construction, applied to a wall as a decorative and/or protective covering.
+- **Context Note:** Confirm product type, backing, fire performance, cleanability, adhesive and substrate requirements.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014.
+
+---
+
+## W
+
+### ARC-ABBR-222 — W
+- **Full Form:** West
+- **Myanmar Technical Meaning:** အနောက်ဘက် / အနောက်အရပ်
+- **Discipline / Context:** Architecture; site plans, floor plans and orientation symbols.
+- **Technical Definition:** A directional designation identifying the west direction used to orient a drawing or site.
+- **Context Note:** W may also mean Width, Water or another term in other contexts. Interpret from the drawing and abbreviation schedule.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014.
+
+### ARC-ABBR-223 — W/
+- **Full Form:** With
+- **Myanmar Technical Meaning:** နှင့်အတူ / ပါဝင်လျက်
+- **Discipline / Context:** Architecture; drawing notes, specifications and schedules.
+- **Technical Definition:** A notation indicating that an item or condition is provided or described together with another stated item.
+- **Context Note:** Read the complete note to identify what is included. W/ is not a substitute for a precise scope description in contract documents.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014.
+
+### ARC-ABBR-224 — W/O
+- **Full Form:** Without
+- **Myanmar Technical Meaning:** မပါဘဲ / မပါဝင်သော
+- **Discipline / Context:** Architecture; drawing notes, specifications and schedules.
+- **Technical Definition:** A notation indicating that the stated item or condition is excluded or absent from the described arrangement.
+- **Context Note:** Confirm the exact item excluded and whether the exclusion affects another component or work package.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014.
+
+### ARC-ABBR-225 — WC
+- **Full Form:** Water Closet
+- **Myanmar Technical Meaning:** အိမ်သာအသုံးပြုရန် တပ်ဆင်ထားသော Toilet Fixture
+- **Discipline / Context:** Architecture; toilet layouts, sanitary fixture schedules and room plans.
+- **Technical Definition:** A plumbing fixture designed to receive and discharge human waste through a trapped outlet and sanitary drainage connection.
+- **Context Note:** WC may identify the fixture or, in some drawings, the toilet room. Confirm from the room label and fixture schedule.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-013; ARC-SRC-014.
+
+### ARC-ABBR-226 — WD
+- **Full Form:** Wood
+- **Myanmar Technical Meaning:** သစ်သား
+- **Discipline / Context:** Architecture; material, joinery, door, window and finish schedules.
+- **Technical Definition:** A general material designation referring to timber or wood-based material used in a building component.
+- **Context Note:** WD does not identify the species, grade, treatment, moisture content or finish. Refer to the material specification.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014.
+
+### ARC-ABBR-227 — WDW
+- **Full Form:** Window
+- **Myanmar Technical Meaning:** အလင်းရောင်နှင့် လေဝင်လေထွက် ရရှိစေရန် နံရံတွင် တပ်ဆင်ထားသော ပြတင်းပေါက်
+- **Discipline / Context:** Architecture; window schedules, elevations and façade drawings.
+- **Technical Definition:** An opening assembly, usually containing glazing and a frame, installed in a wall or roof to provide daylight, view and, where designed, ventilation.
+- **Context Note:** Window type, dimensions, opening operation, glazing, frame and performance must be taken from the window schedule and specification.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-013; ARC-SRC-014.
+
+### ARC-ABBR-228 — WF
+- **Full Form:** Wide Flange
+- **Myanmar Technical Meaning:** အနားပြားနှစ်ဖက် ကျယ်ဝန်းသော Flange ပါရှိသည့် သံမဏိ Section ပုံစံ
+- **Discipline / Context:** Architecture; Structural Engineering coordination; steel framing and member schedules.
+- **Technical Definition:** A structural steel section with relatively wide flanges connected by a web, commonly used as beams and columns.
+- **Context Note:** Member designation, dimensions, mass and steel grade must be taken from structural schedules and applicable section standards.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-013; ARC-SRC-014.
+
+### ARC-ABBR-229 — WH
+- **Full Form:** Water Heater
+- **Myanmar Technical Meaning:** အသုံးပြုရန် ရေကို အပူပေးသည့် စက်
+- **Discipline / Context:** Architecture; plant/equipment schedules and plumbing/mechanical coordination.
+- **Technical Definition:** Equipment that heats water for domestic, building-service or other specified uses.
+- **Context Note:** Capacity, energy source, recovery rate, temperature control and safety provisions must be defined in the equipment schedule and services design.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-013; ARC-SRC-014.
+
+### ARC-ABBR-230 — WP
+- **Full Form:** Waterproofing
+- **Myanmar Technical Meaning:** ရေစိမ့်ဝင်မှုကို တားဆီးရန် ပြုလုပ်ထားသော ရေစိုခံအလွှာ သို့မဟုတ် လုပ်ငန်းစဉ်
+- **Discipline / Context:** Architecture; roof, basement, wet-area and building-envelope details.
+- **Technical Definition:** A material system or treatment designed to prevent water penetration through or into a building element.
+- **Context Note:** WP may also mean Weatherproof or Working Point in other drawing contexts. Confirm the intended meaning and specified system.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014.
+
+### ARC-ABBR-231 — WT
+- **Full Form:** Weight
+- **Myanmar Technical Meaning:** အလေးချိန်
+- **Discipline / Context:** Architecture; material, equipment and component schedules.
+- **Technical Definition:** The force exerted on an object due to gravity, or, in common product schedules, the stated mass/weight value of an item.
+- **Context Note:** Confirm the unit and whether the value represents mass or force. WT may have other meanings in particular technical schedules.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014.
+
+### ARC-ABBR-232 — WWF
+- **Full Form:** Welded Wire Fabric
+- **Myanmar Technical Meaning:** သံဝါယာကြိုးများကို အကွက်ပုံစံ စီစဉ်၍ ဆုံရာနေရာများတွင် ဂဟေဆက်ထားသော အားဖြည့်ကွန်ယက်
+- **Discipline / Context:** Architecture; concrete slab, pavement and reinforcement details.
+- **Technical Definition:** A prefabricated reinforcement product made from intersecting steel wires welded together at their crossings to form a grid or mesh.
+- **Context Note:** Wire size, spacing, grade, sheet/roll dimensions and placement must follow the structural drawings and applicable standards.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014.
+
+---
+
+## X
+
+### ARC-ABBR-233 — XPS
+- **Full Form:** Extruded Polystyrene
+- **Myanmar Technical Meaning:** Polystyrene ပစ္စည်းကို Extrusion နည်းဖြင့် ထုတ်လုပ်ထားသော အပူကာပြား
+- **Discipline / Context:** Architecture; roof, wall, floor and below-grade thermal insulation details.
+- **Technical Definition:** A rigid closed-cell thermoplastic foam insulation manufactured by an extrusion process and used to reduce heat transfer in building assemblies.
+- **Context Note:** Thermal conductivity, compressive strength, water absorption, fire performance and suitability depend on the specified product and installation conditions.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-012; ARC-SRC-014.
+
+### ARC-ABBR-234 — XFMR
+- **Full Form:** Transformer
+- **Myanmar Technical Meaning:** လျှပ်စစ်ဗို့အားကို အဆင့်မြှင့်ခြင်း သို့မဟုတ် လျှော့ချခြင်း ပြုလုပ်ပေးသော Transformer
+- **Discipline / Context:** Architecture; Electrical Engineering coordination; electrical room and equipment layouts.
+- **Technical Definition:** An electrical device that transfers energy between circuits by electromagnetic induction, commonly changing voltage and current levels.
+- **Context Note:** This is an electrical-services term appearing on coordinated architectural drawings. Rating, location, clearances and installation requirements are defined by electrical design documents.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-013.
+
+---
+
+## Y
+
+### ARC-ABBR-235 — YD
+- **Full Form:** Yard
+- **Myanmar Technical Meaning:** ယာဒ် (အလျားတိုင်းတာမှု ယူနစ်)
+- **Discipline / Context:** Architecture; site dimensions, landscape and quantity schedules.
+- **Technical Definition:** A unit of length equal to three feet or 0.9144 metres.
+- **Context Note:** YD may also be used for Yard Drain in some site drawings. Confirm the unit or drainage context before interpretation.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-013; ARC-SRC-014.
+
+---
+
+## Z
+
+### ARC-ABBR-236 — ZN
+- **Full Form:** Zinc
+- **Myanmar Technical Meaning:** ဇင့် (သတ္တုဒြပ်စင်)
+- **Discipline / Context:** Architecture; metal finish and material schedules.
+- **Technical Definition:** A metallic chemical element used in building products and coatings, including galvanizing and selected roofing or façade materials.
+- **Context Note:** ZN is included only where the drawing or material schedule explicitly defines it as Zinc. Do not assume it is a universal abbreviation.
+- **Verification Status:** PARTIALLY VERIFIED
+- **Source Record:** ARC-SRC-014.
+
+---
+
+## Internal Research and Verification Register
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-012 | Central Weber Sewer Improvement District, *Roof Repair — Drawings, Abbreviations 1*, 2025 drawing set. [PDF](https://www.centralweberut.gov/files/13f3572a3/CWSID_Roof%2BRepair_2025_Drawings.pdf) | Public utility project drawing set | T–W abbreviations and expansions. | Supports recorded usage in a project drawing schedule; not a universal standard. |
+| ARC-SRC-013 | City of Tustin, *Architectural Abbreviations and Symbols*, architectural drawing set. [PDF](https://tustin.granicus.com/MetaViewer.php?clip_id=1672&meta_id=111600&view_id=2) | Municipal architectural drawing set | T–Y abbreviations and expansions. | Supports recorded usage in an architectural drawing set; project-specific context applies. |
+| ARC-SRC-014 | City of Berkeley, *Children's Story Time — Construction Document Set*, architectural abbreviations sheet (2023). [PDF](https://berkeleyca.gov/sites/default/files/documents/230302_BPL_Children%27s%20Story%20Time_Construction%20Document%20Set%20%281%29.pdf) | Municipal construction drawing set | T–Z abbreviations and expansions. | Supports recorded usage in a project drawing schedule; not a universal standard. |
+
+### Verification Status Summary
+
+- **VERIFIED:** Appropriate reliable technical sources have been checked and the content is approved for inclusion as verified information.
+- **PARTIALLY VERIFIED:** The abbreviated form and/or expansion is evidenced in drawing schedules, but the technical interpretation, product-specific meaning or contextual application requires further review.
+- **UNVERIFIED:** Evidence is insufficient. The information must not be presented as verified content.
+
+No entry in this batch is promoted to VERIFIED solely because its expansion appears in a drawing schedule. Technical definitions are explanatory editorial drafts and require final technical-source validation before publication.
+
+### Translation Review Status
+
+All Myanmar Technical Meanings and definitions in this batch are AI-prepared drafts. **Final Myanmar translation review and approval remain the responsibility of the Project Owner / designated Translation Reviewer.** No Myanmar translation in this file is marked as finally approved.
+
+---
+
+**End of Content Batch — Architectural Abbreviations T to Z**
