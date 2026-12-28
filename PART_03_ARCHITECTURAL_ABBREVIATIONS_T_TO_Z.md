@@ -202,10 +202,10 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Full Form:** Verify In Field
 - **Myanmar Technical Meaning:** လုပ်ငန်းခွင်ရှိ အမှန်တကယ်အခြေအနေကို သွားရောက်တိုင်းတာစစ်ဆေးအတည်ပြုရန်
 - **Discipline / Context:** Architecture; renovation, refurbishment, existing-building and construction drawings.
-- **Technical Definition:** An instruction requiring a dimension, condition or existing feature to be checked at the project site before proceeding with the related work.
-- **Context Note:** VIF is not permission to guess or omit a dimension. Record discrepancies and obtain design clarification where the verified condition affects the design or work.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-013; ARC-SRC-014; ARC-SRC-027.
+- **Technical Definition:** An instruction requiring a dimension, condition, existing feature or interface to be measured or inspected at the actual project site before the affected work is detailed, fabricated or installed. It is commonly applied to existing-building dimensions, site conditions, levels, openings and interfaces with existing work.
+- **Context Note:** VIF is not permission to guess, omit a dimension or make an unauthorised design change. Record the verified measurement/condition and promptly report discrepancies, conflicts or omissions to the responsible designer/contract administrator before affected work proceeds. VIF does not, by itself, transfer design responsibility or authorise a variation to the contract documents.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-013; ARC-SRC-014; ARC-SRC-027; ARC-SRC-196.
 
 ### ARC-ABBR-220 — VTR
 - **Full Form:** Vent Through Roof
@@ -519,6 +519,8 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 
 | ARC-SRC-194 | Wyoming Department of Transportation, *Survey Manual*, Section III, “Measurements and Errors”, Section 1, “Horizontal and Vertical Planes”. [Official WYDOT manual PDF](https://dot.state.wy.us/files/live/sites/wydot/files/shared/Highway_Development/Surveys/Survey%20Manual/Section%20III%20-%20Measurements%20and%20Errors.pdf) | Government surveying technical manual | VERT — Vertical (ARC-ABBR-218). | Defines the vertical axis (plumb line) as parallel to the direction of gravity and the vertical plane as perpendicular to the horizontal plane; directly supports the technical definition and surveying context.
 | ARC-SRC-195 | Cambridge University Press, *Cambridge Dictionary*, entry “Vertically”. [Cambridge dictionary](https://dictionary.cambridge.org/dictionary/english/vertically) | Authoritative English-language dictionary | VERT — Vertical (ARC-ABBR-218). | Defines vertically as straight up or at an angle of 90° to a horizontal surface or line; supports the general orientation meaning. |
+
+| ARC-SRC-196 | American Institute of Architects (AIA), *A201–2017: General Conditions of the Contract for Construction*, Sections 3.2.1–3.2.4, “Review of Contract Documents and Field Conditions by Contractor”. [AIA contract text](https://www.hocmc.org/wp-content/uploads/2024/12/Exhibit-F-AIA-A201-2017-General-Conditions.pdf) | Standard form construction contract | VIF — Verify In Field (ARC-ABBR-219). | Requires the contractor to take field measurements of existing conditions related to the work, observe site conditions, review dimensions and clearances, and promptly report discrepancies to the architect before affected work proceeds; directly supports the instruction and its limitations. |
 
 ### Verification Status Summary
 
