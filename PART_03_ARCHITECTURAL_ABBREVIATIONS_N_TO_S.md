@@ -428,10 +428,10 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Full Form:** Solid Core
 - **Myanmar Technical Meaning:** အတွင်းပိုင်းတွင် အခေါင်းမဟုတ်ဘဲ အပြည့်ဖြည့်ထားသော Core ပါရှိသည့် တံခါး
 - **Discipline / Context:** Architecture; door and joinery schedules.
-- **Technical Definition:** Describes a door leaf constructed with a solid or substantially filled core rather than a hollow-core construction.
-- **Context Note:** Core composition and performance vary. Confirm fire, acoustic, security and weight requirements from the door specification.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-008; ARC-SRC-009; ARC-SRC-036.
+- **Technical Definition:** Describes a door leaf whose core is substantially filled with solid material rather than formed mainly from open voids or a lightweight cellular/honeycomb structure. Solid cores may be made from particleboard, wood stave, structural composite lumber, other wood-based panels or a suitable non-cellulosic material; “solid core” describes the internal core construction, not necessarily a door made entirely from solid natural timber.
+- **Context Note:** Core composition, density, mass and performance vary substantially. Confirm the specified core material and construction, door thickness, edge blocking, hardware reinforcement, fire-resistance listing, acoustic rating, security requirements and manufacturer certification from the door schedule and specification. A solid-core door is not automatically fire-rated, acoustic-rated or security-rated.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-008; ARC-SRC-009; ARC-SRC-036; ARC-SRC-162; ARC-SRC-163.
 
 ### ARC-ABBR-188 — SCHED
 - **Full Form:** Schedule
@@ -739,6 +739,9 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 | ARC-SRC-160 | ASTM International, *ASTM C636/C636M-19(2025) — Standard Practice for Installation of Metal Ceiling Suspension Systems for Acoustical Tile and Lay-in Panels*, Scope. [Official ASTM standard page](https://store.astm.org/c0636_c0636m-19r25.html) | Consensus installation practice for suspended ceiling systems | SUSP — Suspended / Suspension (ARC-ABBR-201). | Establishes installation requirements for metal ceiling suspension systems, including suspension and support arrangements; supports the context note that ceiling suspension must be coordinated and installed to the applicable design and standard. |
 
 | ARC-SRC-161 | International Organization for Standardization (ISO), *ISO 9000:2026 — Quality Management Systems: Fundamentals and Vocabulary*, Clause 3.4.1, “System”. [Standard text](https://cdn.standards.iteh.ai/samples/iso/iso-9000-2026/df961175b7c849369d3c44caf4912781/iso-9000-2026.pdf) | International terminology standard | SYS — System (ARC-ABBR-202). | Defines a system as a set of interrelated or interacting elements; supports the technical definition of a system as an integrated group of components or elements performing a function. |
+
+| ARC-SRC-162 | Architectural Woodwork Institute (AWI), *AWI Glossary*, entries “Core, Solid”, “Core, Hollow” and related door-core definitions. [Official AWI glossary](https://awinet.org/glossary/) | Architectural woodwork industry terminology | SC — Solid Core (ARC-ABBR-187). | Defines solid door cores as the innermost layer of flush-door construction and lists particleboard, stave and lined wood-block cores as typical constructions; distinguishes these from hollow-core cellular assemblies.
+| ARC-SRC-163 | British Woodworking Federation (BWF), *Timber Door Core: Definitions — Types, Properties and Performance of Timber Door Core*. [Official BWF fact sheet PDF](https://www.bwf.org.uk/wp-content/uploads/timber-door-cores.pdf) | Timber door industry technical guidance | SC — Solid Core (ARC-ABBR-187). | Defines a solid core as a core filled with solid timber, wood-based panel or other non-cellulosic panel material without visible voids, and distinguishes it from hollow and semi-solid cores; supports the technical definition and context note. |
 
 ### Verification Status Summary
 
