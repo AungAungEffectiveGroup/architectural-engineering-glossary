@@ -251,11 +251,11 @@ The entries below are compiled from actual architectural/construction drawing sc
 
 - **Full Form:** Cabinet
 - **Myanmar Technical Meaning:** ပစ္စည်းသိုလှောင်ရန် သို့မဟုတ် ထည့်သွင်းထားရန် အသုံးပြုသော ဗီရို / Cabinet
-- **Discipline / Context:** Architecture; interior design; joinery and furniture schedules.
-- **Technical Definition:** A built-in or movable storage or enclosure unit, generally formed from panels, doors, shelves and associated hardware.
-- **Context Note:** Confirm whether the cabinet is fixed joinery, loose furniture, an equipment enclosure or another specified product.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001; ARC-SRC-002.
+- **Discipline / Context:** Architecture; interior design; joinery, casework, furniture and equipment schedules.
+- **Technical Definition:** A storage or enclosure unit formed as a manufactured case, typically with sides, top and bottom, and optionally a back, shelves, doors, drawers, dividers and hardware. Cabinets may be built-in, modular or movable, depending on the design and intended use.
+- **Context Note:** Confirm whether CAB refers to architectural casework, a fixed cabinet, loose furniture or an equipment enclosure. Material, dimensions, configuration, hardware, finish, fixing and performance requirements must be taken from the relevant schedule, detail and specification.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-002; ARC-SRC-101; ARC-SRC-102.
 
 ### ARC-ABBR-023 — CB
 
@@ -466,6 +466,8 @@ The following records support the entries in this batch. These are project-docum
 | ARC-SRC-098 | UGL Regional Linx, *Structures Assessment*, Version 3.0, 24 January 2022, Section C4-8, “Bearings”. [Technical reference](https://www.uglregionallinx.com.au/api/getdocument?document=%7B6F4FFCD6-BB9C-44DC-8234-B742E02FB2C1%7D) | Rail infrastructure structural assessment guidance | BRG — Bearing (ARC-ABBR-020). | Describes bearings as structural support devices that provide support for and resist applied loads, including vertical and lateral loads; corroborates the support and load-transfer function of a bearing. |
 | ARC-SRC-099 | Singapore Civil Defence Force (SCDF), *Fire Code 2023*, Clause 1.4.15, “Basement Storey”. [Official definition](https://www.scdf.gov.sg/fire-safety-services-listing/fire-code-2023/table-of-content/chapter-1-general/clause-1.4-definitions/) | Singapore fire-safety code | BSMT — Basement (ARC-ABBR-021). | Defines a basement storey by reference to at least half the storey height being below ground level and the perimeter walls adjoining ground for at least half their length; supports the jurisdiction-specific qualification in the context note. |
 | ARC-SRC-100 | Urban Redevelopment Authority (URA), Singapore, *Basements*, Development Control Handbook, last updated 6 June 2026. [Official planning guidance](https://www.ura.gov.sg/guidelines/development-control/development-control-handbooks/non-residential/b1/basements/) | Singapore planning and development-control guidance | BSMT — Basement (ARC-ABBR-021). | Describes a basement storey as potentially partially or wholly below existing ground level and applies additional protrusion controls; corroborates the general description while showing that planning classification depends on jurisdiction and purpose. |
+| ARC-SRC-101 | Architectural Woodwork Institute (AWI), *Architectural Woodwork Institute Glossary*, entry “Cabinet Unit”. [Glossary](https://awinet.org/glossary/) | Architectural woodwork industry glossary | CAB — Cabinet (ARC-ABBR-022). | Defines a cabinet unit as a manufactured case typically consisting of two ends, a top and a bottom, with optional back, shelves, doors, drawer fronts, drawers, dividers and hardware; supports the cabinet-unit description. |
+| ARC-SRC-102 | Architectural Woodwork Institute (AWI), *ANSI/AWI 0641-2019 — Architectural Wood Casework*, Foreword, Purpose and Scope. [Standard overview](https://awinet.org/standards/architectural-wood-casework/introduction-foreword-1-0-2-0-architectural-wood-casework/) | Industry consensus standard for architectural wood casework | CAB — Cabinet (ARC-ABBR-022). | Covers architectural cabinets and related casework products, including veneer-faced and plastic-laminate-clad cabinets and associated hardware; supports the architectural joinery context and need for project-specific material/performance requirements. |
 
 ### Verification Status Summary
 
