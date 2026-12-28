@@ -236,7 +236,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Technical Definition:** A designation referring to the provision of heat to a building space or to the heating function of a building services system.
 - **Context Note:** The abbreviation does not identify the heat source, system type or design capacity. Refer to the mechanical drawings and specifications.
 - **Verification Status:** VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-033; ARC-SRC-034; ARC-SRC-035.
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-033; ARC-SRC-035.
 
 ### ARC-ABBR-099 — HVAC
 - **Full Form:** Heating, Ventilation and Air Conditioning
@@ -334,7 +334,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Technical Definition:** An enclosure in which electrical conductors are joined, branched or terminated, with access and protection appropriate to the installation.
 - **Context Note:** This is an electrical-services term appearing on coordinated architectural drawings. Enclosure type, access and installation requirements are governed by electrical documents and applicable codes.
 - **Verification Status:** VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-033; ARC-SRC-034; ARC-SRC-035.
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-033; ARC-SRC-035.
 
 ### ARC-ABBR-109 — JST
 - **Full Form:** Joist
@@ -432,7 +432,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Technical Definition:** A unit-based quantity expressing length in feet, without implying area or volume.
 - **Context Note:** One linear foot is 304.8 millimetres. Do not confuse LF with square feet (SF) or cubic feet (CF).
 - **Verification Status:** VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-033; ARC-SRC-034; ARC-SRC-035.
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-034.
 
 ### ARC-ABBR-119 — LH
 - **Full Form:** Left Hand
@@ -495,7 +495,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Technical Definition:** The design and arrangement of luminaires, controls and associated components used to provide illumination within or around a building.
 - **Context Note:** Architectural lighting intent and electrical installation details may be documented on different coordinated drawing sets.
 - **Verification Status:** VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-033; ARC-SRC-034; ARC-SRC-035.
+- **Source Record:** ARC-SRC-004; ARC-SRC-033; ARC-SRC-035.
 
 ### ARC-ABBR-126 — LVR
 - **Full Form:** Louvre (American English: Louver)
