@@ -448,11 +448,11 @@ The entries below are compiled from architectural drawing schedules and recognis
 ### ARC-ABBR-115 — LAB
 - **Full Form:** Laboratory
 - **Myanmar Technical Meaning:** စမ်းသပ်ခန်း / ဓာတ်ခွဲခန်း
-- **Discipline / Context:** Architecture; room names, space planning and room schedules.
-- **Technical Definition:** A room or facility designed and equipped for testing, measurement, experimentation or technical research.
-- **Context Note:** Laboratory planning may require specific ventilation, safety, utility and containment provisions depending on its function.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-033; ARC-SRC-034; ARC-SRC-035.
+- **Discipline / Context:** Architecture; room names, space planning, room schedules and specialist laboratory facilities.
+- **Technical Definition:** A designated room, suite of rooms or facility equipped and arranged for testing, measurement, sampling, calibration, analysis, experimentation, research or other controlled technical activities. A laboratory's layout, equipment and environmental conditions are determined by the nature of the work carried out there.
+- **Context Note:** LAB is a general room or facility designation and does not identify a specific laboratory type or biosafety/containment level. Laboratory planning must be based on the user brief, activities, risk assessment, equipment, occupancy, utilities, environmental controls, access, storage, cleaning, waste handling and emergency requirements. Ventilation, pressure relationships, filtration, chemical exhaust, finishes and safety systems vary significantly between analytical, teaching, clinical, biological, chemical, physical and research laboratories. Do not assume that all laboratories require the same design or containment measures.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-033; ARC-SRC-034; ARC-SRC-035; ARC-SRC-297; ARC-SRC-298; ARC-SRC-299.
 
 ### ARC-ABBR-116 — LAM
 - **Full Form:** Laminate / Laminated
@@ -1045,6 +1045,14 @@ The entries below are compiled from architectural drawing schedules and recognis
 |---|---|---|---|---|
 | ARC-SRC-295 | International Organization for Standardization (ISO), *ISO 80000-3:2019 — Quantities and Units: Part 3, Space and Time*, Table 1, Item 3-1.1, “Length”. [Standard reference](https://www.iso.org/standard/64973.html) | International quantities and units standard | L — Length (ARC-ABBR-114). | Defines length as the linear extent in space between any two points and identifies the metre as its SI unit; directly supports the technical definition. |
 | ARC-SRC-296 | International Organization for Standardization (ISO), *ISO 129-1:2018 — Technical Product Documentation: Presentation of Dimensions and Tolerances: Part 1, General Principles*, Clauses 3.2.2 and 3.2.4. [Official ISO standard page](https://www.iso.org/standard/64007.html) | International technical drawing standard | L — Length (ARC-ABBR-114). | Defines a linear dimension as a linear size of a feature or a linear distance between two features and establishes drawing presentation rules; supports the dimensioning context. |
+
+### Additional Technical Reference Sources
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-297 | International Organization for Standardization (ISO) / International Electrotechnical Commission (IEC), *ISO/IEC 17025:2017 — General Requirements for the Competence of Testing and Calibration Laboratories*, Clauses 6.3 and 6.4. [Official ISO standard page](https://www.iso.org/standard/66912.html) | International laboratory competence standard | LAB — Laboratory (ARC-ABBR-115). | Establishes requirements for laboratory facilities, environmental conditions, equipment, monitoring, control and documentation to ensure that testing and calibration activities produce valid results; supports the laboratory function and facility context. |
+| ARC-SRC-298 | World Health Organization (WHO), *Laboratory Biosafety Manual*, 4th ed., 2020, Chapter 2, “Laboratory Design and Maintenance”, and Chapter 4, “Design Considerations”. [Official WHO publication](https://www.who.int/publications/i/item/9789240011311) | International public-health and laboratory biosafety guidance | LAB — Laboratory (ARC-ABBR-115). | Explains that laboratory design features, access, ventilation, containment and facility controls must be selected according to risk assessment and the activities undertaken; supports the context note that laboratory requirements vary by function and risk. |
+| ARC-SRC-299 | US National Institutes of Health (NIH), *Design Requirements Manual*, Revision 2.1, 2 August 2024, Section 2.2, “Research Laboratory Design”. [Official NIH design manual](https://orf.od.nih.gov/TechnicalResources/Documents/DRM/DRM2.108022024.pdf) | Federal research-facility design standard | LAB — Laboratory (ARC-ABBR-115). | Sets out research-laboratory planning requirements for utilities, equipment schedules, room data sheets, finishes, furnishings, piped services, ventilation and coordination of architectural and engineering systems; supports the architectural facility-planning context. |
 
 ### Verification Status Summary
 
