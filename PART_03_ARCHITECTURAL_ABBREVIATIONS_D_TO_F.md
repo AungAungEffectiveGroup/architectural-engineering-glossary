@@ -84,12 +84,12 @@
 
 ### ARC-ABBR-045 — DP
 - **Full Form:** Depth
-- **Myanmar Technical Meaning:** အနက် / အထူအမြင့်ဘက် အတိုင်းအတာ
-- **Discipline / Context:** Architecture; component, opening and construction dimensions.
-- **Technical Definition:** A dimension describing the distance from a specified front or reference face to a rear or opposite face.
-- **Context Note:** DP can have other meanings in building services and other disciplines. Confirm the intended meaning from the drawing context.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001; ARC-SRC-032.
+- **Myanmar Technical Meaning:** အနက် / အရှေ့မှအနောက်သို့ တိုင်းတာသော အတိုင်းအတာ
+- **Discipline / Context:** Architecture; component, opening, joinery, fixture and construction dimensions.
+- **Technical Definition:** A linear dimension describing the distance from a specified front or reference face to the rear or opposite face of an object, space or building component. In architectural use, depth commonly describes the front-to-back dimension of a cupboard, wardrobe, fixture, recess or site plot.
+- **Context Note:** The direction of depth depends on the element and the drawing view; identify the reference faces before interpreting the dimension. DP may have other meanings in building-services and other disciplines, including “Downpipe” on some roof or drainage drawings. Confirm the intended meaning from the drawing context and project legend.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-032; ARC-SRC-140; ARC-SRC-141.
 
 ### ARC-ABBR-046 — DR
 - **Full Form:** Door
@@ -407,6 +407,8 @@
 | ARC-SRC-137 | International Organization for Standardization (ISO), *ISO 129-1:2018 — Technical Product Documentation: Presentation of Dimensions and Tolerances*. [Standard reference](https://www.iteh.asia/catalog/standards/iso/064b1072-265a-4281-ad72-4cc0b8f9e3ce/iso-129-1-2018) | International technical drawing standard | DIM — Dimension (ARC-ABBR-042). | Establishes principles for presenting dimensions, dimension lines, graphical symbols and tolerances on technical drawings; supports the drawing-annotation and interpretation requirements. |
 | ARC-SRC-138 | US Department of Education, *Architectural Drafting: A Manual for Students*, Chapter 2, “Stairs”, Figure 2-20, “Plan View of Stair”. [ERIC full-text publication](https://files.eric.ed.gov/fulltext/ED258033.pdf) | Architectural drafting technical training publication | DN — Down (ARC-ABBR-044). | Explains that a stair plan uses an arrow labelled UP or DN to show the direction of the stair from the floor represented; supports the specific architectural drawing convention. |
 | ARC-SRC-139 | Bentley Systems, *OpenBuildings Designer Help — Stair Construction Settings, Annotation Tab*. [Official software documentation](https://docs.bentley.com/LiveContent/web/OpenBuildings%20Designer%20Help-v8/en/StairsPropertyAnnotations.html) | Architectural design software technical documentation | DN — Down (ARC-ABBR-044). | Identifies DN as the default down label and describes the display of the down arrow and down graphics in a 2D stair representation; corroborates the plan-annotation usage. |
+| ARC-SRC-140 | City of Mercer Island, Washington, *Permit Plan Set*, architectural abbreviations schedule. [Public permit drawing PDF](https://permitbulletin.mercerisland.gov/public/2022/2211-165/SUB5/plan%20set.pdf) | Municipal building permit drawing set | DP — Deep / Depth (ARC-ABBR-045). | The architectural abbreviations schedule explicitly lists DP as “Deep/Depth”; supports the project-drawing use of the abbreviation. |
+| ARC-SRC-141 | Western Australian Department of Training and Workforce Development, *Read and Interpret Plans and Specifications*, CPCCCM2001A, Section 3, “Representing Dimensions”. [Vocational training resource](https://managemyrto.org/wp-content/uploads/2021/01/Read-_-interpret-plans-Part-A-LG-1.pdf) | Construction-industry vocational training publication | DP — Depth (ARC-ABBR-045). | Explains that in building dimensions depth commonly means the distance from front to back, including cupboard and wardrobe depth; supports the technical definition in architectural use. |
 
 ### Verification Status Summary
 
