@@ -186,11 +186,11 @@ The entries below are compiled from actual architectural/construction drawing sc
 
 - **Full Form:** Blocking
 - **Myanmar Technical Meaning:** အခြားအစိတ်အပိုင်းများကို ခိုင်ခံ့စွာ တပ်ဆင်နိုင်ရန် ထည့်သွင်းပံ့ပိုးထားသော အထောက်အကူပိတ်ဆို့ပစ္စည်း
-- **Discipline / Context:** Architecture; timber and light-gauge framing; interior fit-out details.
-- **Technical Definition:** Additional pieces of timber, metal or other material installed within or between framing members to provide support, fixing points or restraint for attached components.
-- **Context Note:** Material, size, spacing and fixing method must follow the relevant detail and specification.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-002.
+- **Discipline / Context:** Architecture; timber and light-gauge framing; interior fit-out and structural details.
+- **Technical Definition:** Short pieces or panels of timber, engineered wood, metal or other specified material installed between, behind or adjacent to framing members. Blocking may provide lateral restraint, transfer loads, form fire-blocking barriers, create fixing support for finishes and fittings, or support the edges of sheathing and lining materials.
+- **Context Note:** Blocking is a functional description rather than a single standardised product. Its material, dimensions, location, spacing, connections and required structural or fire performance depend on its specific purpose and must follow the relevant drawings, code requirements and specification.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-002; ARC-SRC-091; ARC-SRC-092.
 
 ### ARC-ABBR-018 — BM
 
@@ -456,6 +456,8 @@ The following records support the entries in this batch. These are project-docum
 | ARC-SRC-088 | International Code Council (ICC), *2024 International Building Code*, Chapter 2, Definitions, “Building”. [ICC publication page](https://shop.iccsafe.org/2024-international-building-coder.html) | Model building code | BLDG — Building (ARC-ABBR-015). | Uses the definition “any structure used or intended for supporting or sheltering any use or occupancy”; supports the technical definition while remaining subject to adoption and local amendments. |
 | ARC-SRC-089 | Concrete Masonry & Hardscapes Association (CMHA), *Glossary of Concrete Masonry Terms (TEK 01-04)*, entry “Block”. [Technical glossary](https://www.cmha.org/resource/tek-01-04/) | Industry technical glossary | BLK — Block (ARC-ABBR-016). | Defines a block as a solid or hollow masonry unit larger than brick-sized units; also distinguishes concrete block and other masonry-unit types. |
 | ARC-SRC-090 | Concrete Masonry & Hardscapes Association (CMHA), *What Is the Difference Between a “Cinder Block” and a “Concrete Block”?* (CMU-FAQ-014-14), revised 2014. [Technical FAQ](https://www.cmha.org/resource/cmu-faq-014/) | Industry technical guidance | BLK — Block (ARC-ABBR-016). | Explains that “block” is commonly used colloquially for concrete masonry units, while noting the range of related products and terminology; supports the context note that BLK alone does not specify a precise product type. |
+| ARC-SRC-091 | WoodWorks — Wood Products Council, *Requirements for Blocking/Bracing in Light-Frame Walls*. [Technical guidance](https://www.woodworks.org/resources/requirements-for-blocking-bracing-in-light-frame-walls/) | Structural wood-frame technical guidance | BLKG — Blocking (ARC-ABBR-017). | Explains structural blocking for stud restraint and shear-panel edge support, and fire blocking intended to limit the spread of flame, smoke and gases in concealed spaces. |
+| ARC-SRC-092 | Interfor, *Builder Tips: Blocking for I-Joist Floor Systems*. [Technical guide](https://interfor.com/wp-content/uploads/2023/05/Builder_Tips_I-Joist_Blocking.pdf) | Engineered wood framing technical guide | BLKG — Blocking (ARC-ABBR-017). | Describes blocking panels between adjacent I-joists for lateral restraint and transfer of shear and vertical loads; supports the load-transfer and restraint functions of blocking. |
 
 ### Verification Status Summary
 
