@@ -410,10 +410,10 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Full Form:** South
 - **Myanmar Technical Meaning:** တောင်ဘက် / တောင်အရပ်
 - **Discipline / Context:** Architecture; site plans, floor plans and orientation symbols.
-- **Technical Definition:** A directional designation identifying the south direction used to orient a drawing or site.
-- **Context Note:** Read with the north arrow and project survey information.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-036.
+- **Technical Definition:** A cardinal directional designation identifying the southward reference used to orient a drawing, map or site. South is the compass direction opposite north and is normally shown as S on a north-oriented plan or map.
+- **Context Note:** Read with the north arrow and project survey information. The south direction on a drawing is determined by the stated orientation reference, not necessarily by the bottom edge of the sheet; distinguish true/geographic, grid and magnetic north references where relevant.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-036; ARC-SRC-068; ARC-SRC-135.
 
 ### ARC-ABBR-186 — SA
 - **Full Form:** Supply Air
@@ -697,6 +697,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 
 | ARC-SRC-133 | International Organization for Standardization (ISO), *ISO 6707-1:2020 — Buildings and Civil Engineering Works: Vocabulary, Part 1: General Terms*, Clause 3.2.1.3, “Room”. [Official ISO standard page](https://www.iso.org/standard/77077.html) | International construction vocabulary standard | RM — Room (ARC-ABBR-183). | Defines a room as an enclosed space within a storey, other than a circulation space; directly supports the general technical definition.
 | ARC-SRC-134 | UK Government, *Approved Document B: Fire Safety, Volume 2 — Buildings Other Than Dwellings*, 2019 edition incorporating 2020 amendments, Appendix E, “Definitions”, entry “Room”. [Official government guidance PDF](https://assets.publishing.service.gov.uk/media/677fa347d119b345376655ea/Approved_Document_B__fire_safety__volume_2_-_Buildings_other_than_dwellings__2019_edition_incorporating_2020_amendments.pdf) | Government building-regulation guidance | RM — Room (ARC-ABBR-183). | Defines a room as an enclosed space within a building that is not used solely as a circulation space, and includes cupboards, warehouses and auditoria while excluding service cavities; illustrates jurisdiction-specific scope and supports the context note. |
+
+| ARC-SRC-135 | Oxford University Press, *Oxford Advanced Learner’s Dictionary*, entry “South” (noun), sense 1. [Oxford dictionary](https://www.oxfordlearnersdictionaries.com/definition/english/south_1) | Authoritative English-language dictionary | S — South (ARC-ABBR-185). | Identifies south as one of the four main points of the compass and records S as its written abbreviation; supports the cardinal-direction meaning. |
 
 ### Verification Status Summary
 
