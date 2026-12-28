@@ -273,11 +273,11 @@
 ### ARC-ABBR-065 — FFE
 - **Full Form:** Finish Floor Elevation
 - **Myanmar Technical Meaning:** အချောသတ်ကြမ်းခင်း၏ အမြင့်အဆင့်
-- **Discipline / Context:** Architecture; level plans, sections and setting-out drawings.
-- **Technical Definition:** The specified elevation of the completed floor surface relative to the project's stated vertical datum.
-- **Context Note:** Do not confuse FFE with the structural slab level. The floor build-up and finish thickness may create a difference between them.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001; ARC-SRC-032.
+- **Discipline / Context:** Architecture; floor plans, sections, site coordination, setting-out and vertical-level schedules.
+- **Technical Definition:** The vertical elevation of the top surface of the finished floor, expressed relative to the project's defined local or survey datum. It establishes the intended height of the completed floor surface at the specified location.
+- **Context Note:** Do not confuse FFE with the structural slab level or top-of-concrete level. The floor build-up, screed, bedding and applied finish may create a difference between the structural level and the finished floor elevation. Where the floor surface varies in level, identify the relevant point or local level. The datum and units must be stated or clearly established in the project documents.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-032; ARC-SRC-182; ARC-SRC-183.
 
 ### ARC-ABBR-066 — FF&E
 - **Full Form:** Furniture, Fixtures and Equipment
@@ -449,6 +449,8 @@
 | ARC-SRC-179 | Louisiana State Plumbing Code, *Louisiana Administrative Code, Title 51, Part XIV*, Section 203, “Floor Drain”. [Official state regulation reference](https://www.law.cornell.edu/regulations/louisiana/La-Admin-Code-tit-51-SS-XIV-203) | State plumbing regulation | FD — Floor Drain (ARC-ABBR-062). | Defines a floor drain as a plumbing fixture recessed in the floor with a floor-level strainer for collecting and disposing of wastewater from floor cleaning and accidental spillage; supports the typical function and application. |
 | ARC-SRC-180 | National Fire Protection Association (NFPA), *NFPA 10: Standard for Portable Fire Extinguishers*, 2026 edition, Clause 3.4.3, “Portable Fire Extinguisher”. [Official NFPA standard page](https://www.nfpa.org/product/nfpa-10-standard/p0010code) | Consensus fire-protection standard | FE — Fire Extinguisher (ARC-ABBR-064). | Defines a portable fire extinguisher as a portable device, carried or on wheels and operated by hand, containing an extinguishing agent expelled under pressure to suppress or extinguish fire; supports the technical definition. |
 | ARC-SRC-181 | Singapore Civil Defence Force (SCDF), *Fire Code 2023*, Clause 6.1, “Portable Extinguishers”. [Official code reference](https://www.scdf.gov.sg/fire-safety-services-listing/fire-code-2023/table-of-content/chapter-6-firefighting-systems) | Singapore fire-safety code | FE — Fire Extinguisher (ARC-ABBR-064). | Requires portable extinguishers to be selected by hazard classification, type, size and siting, and installed, marked, tested and maintained in accordance with SS EN 3 and SS 578; supports the context note. |
+| ARC-SRC-182 | buildingSMART International, *Industry Foundation Classes (IFC) 4.3.2.0 — Property: ElevationOfFFLRelative*. [Official IFC schema documentation](https://standards.buildingsmart.org/IFC/RELEASE/IFC4_3/HTML/property/ElevationOfFFLRelative.htm) | Open international building-information modelling schema | FFE — Finish Floor Elevation (ARC-ABBR-065). | Defines the property as the elevation of the top surface of the finished floor level above the local zero height; directly supports the technical definition and datum relationship. |
+| ARC-SRC-183 | Building and Construction Authority (BCA), Singapore, *Singapore VDC Guide*, Version 1, Section “Control Elements — Levels”. [Official BCA/CORNET PDF](https://corenet.gov.sg/media/2157461/sgvdcguidev1final.pdf) | Singapore government BIM and project-coordination guidance | FFE — Finish Floor Elevation (ARC-ABBR-065). | Explains that project elevation levels are referenced to the Singapore Height Datum and distinguishes architectural finished-floor levels from structural floor levels; supports the datum and coordination context. |
 
 ### Verification Status Summary
 
