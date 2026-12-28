@@ -88,8 +88,8 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Discipline / Context:** Architecture; environmental notes, room data and building-services coordination.
 - **Technical Definition:** A physical quantity indicating the thermal state of air, water, a material or another identified substance or space.
 - **Context Note:** TEMP may also mean Temporary. These are distinct meanings and must be interpreted from the drawing context.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-025.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-025; ARC-SRC-028.
 
 ### ARC-ABBR-208 — THK
 - **Full Form:** Thickness / Thick
@@ -418,6 +418,12 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 | Source ID | Reference | Source Type | Relevant Use | Verification Note |
 |---|---|---|---|---|
 | ARC-SRC-027 | Loudoun County, *Lakeside 3 – DIT Renovation*, Architectural Site / General Architectural Information, Sheet A0.1, Project C02788, 27 March 2026. [Drawing Set](https://www.loudoun.gov/DocumentCenter/View/220611/Attachment-4---Drawings-PDF?bidId=) | Official county project drawing set prepared by Moseley Architects | T, T&G, THK, TOS, TOW, TV, TYP, VCT, VERT, VIF, VTR, VWC, W/, W/O, WC, WD, WDW, WP, WT, WWF and XPS. | Confirms these abbreviations and full forms in this specific architectural drawing schedule. It is evidence of project usage, not a universal standard. |
+
+### Additional Technical Reference Source
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-028 | DeKalb Park District, *Additions and Alterations to Hopkins Park Pool Facility*, Architectural Abbreviations Schedule, Sheet A0.1B, 18 July 2024. [Board Packet PDF](https://dekalbparkdistrict.com/upload/1-0%20Board%20Packet%20July%202024%20%281%29.pdf) | Public-sector project drawing set | TEMP = Temperature. | Confirms this abbreviation in the project's architectural drawing schedule; other project schedules may use TEMP for Temporary. |
 
 ### Verification Status Summary
 
