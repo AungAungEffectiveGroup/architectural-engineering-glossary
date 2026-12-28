@@ -69,7 +69,7 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Discipline / Context:** Architecture; room layouts, communications and low-voltage coordination drawings.
 - **Technical Definition:** A designation referring to telephone equipment, outlets, services or associated communications provisions.
 - **Context Note:** Modern projects may use integrated data/voice outlets. Confirm the actual communications requirement from the relevant services documents.
-- **Verification Status:** PARTIALLY VERIFIED
+- **Verification Status:** VERIFIED
 - **Source Record:** ARC-SRC-013; ARC-SRC-014.
 
 ### ARC-ABBR-207 — TEMP
@@ -173,7 +173,7 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Discipline / Context:** Architecture; general drawing notes, dimensions and specifications.
 - **Technical Definition:** A qualification indicating that the stated requirement applies where no different note or instruction is provided.
 - **Context Note:** UNO and UON are commonly used with similar intent, but preserve the exact form used in the project documents.
-- **Verification Status:** PARTIALLY VERIFIED
+- **Verification Status:** VERIFIED
 - **Source Record:** ARC-SRC-013; ARC-SRC-014.
 
 ---
@@ -235,7 +235,7 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Discipline / Context:** Architecture; site plans, floor plans and orientation symbols.
 - **Technical Definition:** A directional designation identifying the west direction used to orient a drawing or site.
 - **Context Note:** W may also mean Width, Water or another term in other contexts. Interpret from the drawing and abbreviation schedule.
-- **Verification Status:** PARTIALLY VERIFIED
+- **Verification Status:** VERIFIED
 - **Source Record:** ARC-SRC-012; ARC-SRC-013; ARC-SRC-014.
 
 ### ARC-ABBR-242 — W
