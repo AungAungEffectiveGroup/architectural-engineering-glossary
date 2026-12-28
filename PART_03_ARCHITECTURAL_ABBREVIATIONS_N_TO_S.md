@@ -474,10 +474,10 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Full Form:** Section
 - **Myanmar Technical Meaning:** အဆောက်အအုံ သို့မဟုတ် အစိတ်အပိုင်းကို ဖြတ်တောက်ကြည့်ရှုထားသော ပုံ
 - **Discipline / Context:** Architecture; drawing references, building sections and construction details.
-- **Technical Definition:** A drawing view showing the internal arrangement of an object or building as if it were cut through along a defined plane.
-- **Context Note:** Read the section marker, cutting-plane direction and reference drawing number to locate the corresponding view.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-036.
+- **Technical Definition:** A drawing view representing an object or building as if it were cut by one or more defined planes, to show the construction and arrangement at the cut and, where applicable, visible outlines beyond the cutting plane. A building section commonly uses a vertical cutting plane to reveal the relationships between floors, walls, roofs, structure, spaces and building components.
+- **Context Note:** Read the section marker, cutting-plane line, viewing-direction arrows and reference drawing number to locate the corresponding view. In construction documentation, “section” and “cut” may be used differently from mechanical-engineering terminology; confirm the drawing convention. A section is distinct from an elevation, which shows a vertical surface without representing the same cut-through condition.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-036; ARC-SRC-144; ARC-SRC-145.
 
 ### ARC-ABBR-192 — SHT
 - **Full Form:** Sheet
@@ -711,6 +711,9 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 | ARC-SRC-142 | Georgia Department of Transportation, *Drainage Design Policy Manual*, Chapter 5, Section 5.1.1, “Definition”. [Official GDOT technical manual PDF](https://www.dot.ga.gov/PartnerSmart/DesignManuals/Drainage/Drainage%20Design%20Policy%20Manual.pdf) | Government highway drainage design manual | SD — Storm Drain (ARC-ABBR-190). | Defines a storm drain as the portion of a roadway drainage system that receives runoff from inlets and conveys it through pipes to an outlet, noting that it may be a closed conduit, open channel or combination; directly supports the technical definition. |
 
 | ARC-SRC-143 | Builders Hardware Manufacturers Association (BHMA), *ANSI/BHMA A156.17-2019 — Self Closing Hinges and Pivots*, Clause 2.4, “Single Acting”, and Clause 2.5, “Double Acting”. [Standard preview PDF](https://webstore.ansi.org/preview-pages/BHMA/preview_ANSI%2BBHMA%2BA156.17-2019.pdf) | Architectural door-hardware standard | SD — Single Swing Door (ARC-ABBR-238). | Defines single acting as a door that swings in one direction only and double acting as a door arranged to swing in either direction; supports the one-direction operation described in the entry. |
+
+| ARC-SRC-144 | International Organization for Standardization (ISO), *ISO 128-3:2022 — Technical Product Documentation: General Principles of Representation, Part 3: Views, Sections and Cuts*, Clauses 3.1–3.2 and 6. [Official ISO standard page](https://www.iso.org/standard/83356.html) | International technical drawing standard | SECT — Section (ARC-ABBR-191). | Defines a section as a representation showing the outlines of an object lying in one or more cutting planes, and specifies how cutting planes and viewing directions are identified; directly supports the technical definition and drawing convention.
+| ARC-SRC-145 | *The Professional Practice of Architectural Working Drawings*, 3rd ed., Chapter 12, “Building Sections”. [Technical textbook PDF](https://www.uceb.eu/DATA/CivBook/13.%20The%20Professional%20Practice%20of%20Architectural%20Working%20Drawings.pdf) | Architectural working-drawing textbook | SECT — Section (ARC-ABBR-191). | Explains that a building section cuts a vertical slice through a structure or part of a structure and shows relevant architectural and structural information such as foundations, floors, walls, beams, columns and elevations; supports the architectural application. |
 
 ### Verification Status Summary
 
