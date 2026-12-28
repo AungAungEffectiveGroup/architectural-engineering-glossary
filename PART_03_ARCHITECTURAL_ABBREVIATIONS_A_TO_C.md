@@ -197,10 +197,10 @@ The entries below are compiled from actual architectural/construction drawing sc
 - **Full Form:** Beam
 - **Myanmar Technical Meaning:** တန်း / ဝန်အားခံ အလျားလိုက်ဖွဲ့စည်းပုံအစိတ်အပိုင်း
 - **Discipline / Context:** Architecture; Structural Engineering; architectural and structural drawings.
-- **Technical Definition:** A structural member that primarily transfers loads acting transverse to its longitudinal axis to supports or other structural elements.
-- **Context Note:** BM is used as a drawing abbreviation for beam in the cited schedule. Structural design properties and member identification must be taken from structural documents.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001; ARC-SRC-002.
+- **Technical Definition:** A structural member, commonly arranged horizontally, that carries loads acting transverse to its longitudinal axis and transfers them to supporting members or connections. Its primary structural action is generally bending, together with associated shear.
+- **Context Note:** BM is used as a drawing abbreviation for Beam in the cited architectural schedules. BM may also mean “Bench Mark” in surveying and site-level documentation; these meanings are recorded as separate entries and must be distinguished by context. Member size, material, support condition and design capacity must be taken from the structural documents.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-001; ARC-SRC-002; ARC-SRC-093; ARC-SRC-094.
 
 
 ### ARC-ABBR-244 — BM
@@ -458,6 +458,8 @@ The following records support the entries in this batch. These are project-docum
 | ARC-SRC-090 | Concrete Masonry & Hardscapes Association (CMHA), *What Is the Difference Between a “Cinder Block” and a “Concrete Block”?* (CMU-FAQ-014-14), revised 2014. [Technical FAQ](https://www.cmha.org/resource/cmu-faq-014/) | Industry technical guidance | BLK — Block (ARC-ABBR-016). | Explains that “block” is commonly used colloquially for concrete masonry units, while noting the range of related products and terminology; supports the context note that BLK alone does not specify a precise product type. |
 | ARC-SRC-091 | WoodWorks — Wood Products Council, *Requirements for Blocking/Bracing in Light-Frame Walls*. [Technical guidance](https://www.woodworks.org/resources/requirements-for-blocking-bracing-in-light-frame-walls/) | Structural wood-frame technical guidance | BLKG — Blocking (ARC-ABBR-017). | Explains structural blocking for stud restraint and shear-panel edge support, and fire blocking intended to limit the spread of flame, smoke and gases in concealed spaces. |
 | ARC-SRC-092 | Interfor, *Builder Tips: Blocking for I-Joist Floor Systems*. [Technical guide](https://interfor.com/wp-content/uploads/2023/05/Builder_Tips_I-Joist_Blocking.pdf) | Engineered wood framing technical guide | BLKG — Blocking (ARC-ABBR-017). | Describes blocking panels between adjacent I-joists for lateral restraint and transfer of shear and vertical loads; supports the load-transfer and restraint functions of blocking. |
+| ARC-SRC-093 | American Institute of Steel Construction (AISC), *ANSI/AISC 360-16: Specification for Structural Steel Buildings*, Glossary, entry “Beam”. [Official AISC PDF](https://www.aisc.org/globalassets/aisc/publications/standards/a360-16-spec-and-commentary_march-2021_linked.pdf) | Structural steel design specification and glossary | BM — Beam (ARC-ABBR-018). | Defines a beam as a nominally horizontal structural member whose primary function is resisting bending moments; supports the structural meaning of the term. |
+| ARC-SRC-094 | Ching, Francis D.K., *Building Construction Illustrated*, 4th ed., Section 2.14, “Beams”. [Reference PDF](https://www.egyptarch.gov.eg/sites/default/files/pdf/Books/Building_Construction_Illustrated_%28fourth_edition%29_by_D.K_Ching.pdf) | Recognised architectural construction reference | BM — Beam (ARC-ABBR-018). | Describes beams as rigid structural members that carry and transfer transverse loads to supporting elements and resist the resulting bending and deflection; supports the broader building-construction definition. |
 
 ### Verification Status Summary
 
