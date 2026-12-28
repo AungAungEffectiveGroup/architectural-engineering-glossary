@@ -457,11 +457,11 @@ The entries below are compiled from architectural drawing schedules and recognis
 ### ARC-ABBR-116 — LAM
 - **Full Form:** Laminate / Laminated
 - **Myanmar Technical Meaning:** အလွှာများကို ပေါင်းစပ်ဖိကပ်ထားသော ပစ္စည်း / Laminate အလွှာဖြင့် ဖုံးအုပ်ထားသော
-- **Discipline / Context:** Architecture; joinery, furniture, doors and finish schedules.
-- **Technical Definition:** Describes a material or finish formed by bonding layers together, or a surface finished with a laminated sheet or layer.
-- **Context Note:** Identify the laminate type, thickness, substrate, finish and performance from the product specification. The abbreviation alone does not define the product.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006; ARC-SRC-027.
+- **Discipline / Context:** Architecture; joinery, furniture, doors, wall and floor finishes, glazing and material schedules.
+- **Technical Definition:** Describes a composite product or finish made by bonding two or more layers of material together, or a surface finished with a laminated sheet or layer. Depending on the product, the layers may be bonded by heat and pressure, adhesives, resin or an interlayer.
+- **Context Note:** LAM is a general designation and does not identify a particular laminate type. In architectural finishes it may refer to high-pressure decorative laminate (HPL) bonded to a substrate, compact laminate, laminate flooring, laminated veneer or another layered product. In glazing, laminated glass consists of glass plies bonded with one or more interlayers. These products have different materials, manufacturing processes and performance criteria. Confirm the laminate type, layer composition, thickness, substrate, adhesive or interlayer, edge treatment, finish, durability, moisture resistance, fire performance and intended application from the product specification.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-004; ARC-SRC-005; ARC-SRC-006; ARC-SRC-027; ARC-SRC-300; ARC-SRC-301; ARC-SRC-302.
 
 ### ARC-ABBR-117 — LAV
 - **Full Form:** Lavatory
@@ -1053,6 +1053,14 @@ The entries below are compiled from architectural drawing schedules and recognis
 | ARC-SRC-297 | International Organization for Standardization (ISO) / International Electrotechnical Commission (IEC), *ISO/IEC 17025:2017 — General Requirements for the Competence of Testing and Calibration Laboratories*, Clauses 6.3 and 6.4. [Official ISO standard page](https://www.iso.org/standard/66912.html) | International laboratory competence standard | LAB — Laboratory (ARC-ABBR-115). | Establishes requirements for laboratory facilities, environmental conditions, equipment, monitoring, control and documentation to ensure that testing and calibration activities produce valid results; supports the laboratory function and facility context. |
 | ARC-SRC-298 | World Health Organization (WHO), *Laboratory Biosafety Manual*, 4th ed., 2020, Chapter 2, “Laboratory Design and Maintenance”, and Chapter 4, “Design Considerations”. [Official WHO publication](https://www.who.int/publications/i/item/9789240011311) | International public-health and laboratory biosafety guidance | LAB — Laboratory (ARC-ABBR-115). | Explains that laboratory design features, access, ventilation, containment and facility controls must be selected according to risk assessment and the activities undertaken; supports the context note that laboratory requirements vary by function and risk. |
 | ARC-SRC-299 | US National Institutes of Health (NIH), *Design Requirements Manual*, Revision 2.1, 2 August 2024, Section 2.2, “Research Laboratory Design”. [Official NIH design manual](https://orf.od.nih.gov/TechnicalResources/Documents/DRM/DRM2.108022024.pdf) | Federal research-facility design standard | LAB — Laboratory (ARC-ABBR-115). | Sets out research-laboratory planning requirements for utilities, equipment schedules, room data sheets, finishes, furnishings, piped services, ventilation and coordination of architectural and engineering systems; supports the architectural facility-planning context. |
+
+### Additional Technical Reference Sources
+
+| Source ID | Reference | Source Type | Relevant Use | Verification Note |
+|---|---|---|---|---|
+| ARC-SRC-300 | International Organization for Standardization (ISO), *ISO 4586-1:2018 — High-Pressure Decorative Laminates (HPL, HPDL): Sheets Based on Thermosetting Resins: Part 1, Introduction and General Information*, Clauses 3.1–3.2. [Official ISO Online Browsing Platform](https://www.iso.org/obp/ui?_escaped_fragment_=iso%3Astd%3Aiso%3A4586%3A-1%3Aed-7%3Av1%3Aen) | International decorative laminate product standard | LAM — Laminate / Laminated (ARC-ABBR-116). | Defines HPL as sheets of cellulosic fibrous material impregnated with thermosetting resins and bonded by a high-pressure process; supports the decorative-laminate example and product-specific process. |
+| ARC-SRC-301 | European Committee for Standardization (CEN), *EN 438-1:2016 — High-Pressure Decorative Laminates (HPL): Sheets Based on Thermosetting Resins: Part 1, Introduction and General Information*, Clauses 3.1–3.3. [Standard text](https://cdn.standards.iteh.ai/samples/39147/d2816ccba98c44a79ec2d1a0d0746cd3/SIST-EN-438-1-2016.pdf) | European decorative laminate product standard | LAM — Laminate / Laminated (ARC-ABBR-116). | Defines HPL sheets as decorative surface and core layers bonded by a high-pressure process and distinguishes the surface and core layers; supports the material-layer definition. |
+| ARC-SRC-302 | International Organization for Standardization (ISO), *ISO 12543-1:2021 — Glass in Building: Laminated Glass and Laminated Safety Glass: Part 1, Vocabulary and Description of Component Parts*, Clause 3.1.1. [Official ISO standard page](https://www.iso.org/standard/76072.html) | International glazing product terminology standard | LAM — Laminate / Laminated (ARC-ABBR-116). | Defines laminated glass as an assembly of glass sheets and/or plastic glazing sheet material joined together with one or more interlayers; supports the glazing-specific use and distinction. |
 
 ### Verification Status Summary
 
