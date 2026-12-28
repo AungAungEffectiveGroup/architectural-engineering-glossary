@@ -397,10 +397,10 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Full Form:** Rough Opening
 - **Myanmar Technical Meaning:** တံခါး၊ ပြတင်းပေါက် သို့မဟုတ် Frame မတပ်ဆင်မီ နံရံ သို့မဟုတ် ဖွဲ့စည်းပုံတွင် ချန်ထားသော အကြမ်းအပေါက်
 - **Discipline / Context:** Architecture; door, window, framing and installation details.
-- **Technical Definition:** The framed or formed opening provided to receive a door, window or other installed unit before the frame and finishing works are completed.
-- **Context Note:** Rough-opening dimensions are not necessarily equal to the frame or finished clear-opening dimensions. Follow the manufacturer's installation requirements.
-- **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-036.
+- **Technical Definition:** The framed or formed opening left in a wall or other construction to receive a door, window or similar installed unit. It is measured before the frame and associated finishing are installed and normally includes the installation clearance required around the frame or unit.
+- **Context Note:** Rough-opening dimensions are not necessarily equal to the nominal unit size, frame outside dimensions, masonry opening or finished clear-opening dimensions. Required clearances vary with the product, frame type, anchorage, packing, shimming and sealing details. Follow the approved schedule, manufacturer’s installation instructions and project details; do not use a universal allowance.
+- **Verification Status:** VERIFIED
+- **Source Record:** ARC-SRC-007; ARC-SRC-008; ARC-SRC-009; ARC-SRC-036; ARC-SRC-085; ARC-SRC-086.
 
 ---
 
