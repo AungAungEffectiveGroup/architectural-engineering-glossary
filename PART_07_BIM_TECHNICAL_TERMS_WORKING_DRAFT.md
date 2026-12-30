@@ -243,6 +243,77 @@
 
 ---
 
+## 2A. BIM Information Models, Containers and Exchange — Additional Production Drafts
+
+The following five candidates have passed an initial duplicate/scope screen against the 16 entries above. They are added as draft entries, not approved glossary records. Their definitions are editorial paraphrases informed by ISO 19650-1:2018 terminology and UK BIM Framework guidance. Clause references below identify the source locations reported by the guidance/glossary; they are not a claim that the complete licensed ISO text has been independently inspected.
+
+### BIM-TG-017 — Asset Information Model (AIM)
+
+- **English Technical Term:** Asset Information Model (AIM)
+- **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
+- **Technical Definition:** An information model relating to the operational phase of an asset.
+- **Detailed Explanation:** The AIM is the managed collection of structured and/or unstructured information containers used to support asset operation and management. It may relate to an individual asset or a portfolio and should be understood as an information model, not merely a 3D model or a software database. Its required content is determined by relevant information requirements, including AIR and applicable OIR.
+- **Context & Application:** Asset operation, maintenance, facilities and asset management, refurbishment and lifecycle decision-making.
+- **Discipline / Category:** BIM / Information Models.
+- **Related Terms:** AIR; OIR; PIM; Information Model; Information Container; Information Requirement.
+- **Research Basis:** ISO 19650-1:2018, definition 3.3.9 as reproduced in UK BIM Framework GIIG Glossary; UK BIM Framework Guidance Part 1, Section 6.2.
+- **Internal Verification Status:** PARTIALLY VERIFIED — the concise standard definition and lifecycle distinction are supported by accessible guidance reproducing the standard terminology; full standard and project-specific scope checks remain.
+- **Outstanding Checks:** Verify complete formal definition and relationship to AIR/OIR in licensed ISO text; avoid implying that AIM is only a handover model or necessarily a single database.
+
+### BIM-TG-018 — Project Information Model (PIM)
+
+- **English Technical Term:** Project Information Model (PIM)
+- **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
+- **Technical Definition:** An information model relating to the delivery phase of a project.
+- **Detailed Explanation:** The PIM is a managed collection of structured and/or unstructured information containers developed and used to support project delivery and associated decisions. It is not synonymous with a single federated 3D model. Relevant information may include geometrical models, schedules, databases and documentation, subject to the project's information requirements and agreed delivery arrangements. Relevant information may be transferred from the PIM to the AIM for operational use.
+- **Context & Application:** Project planning, design, construction, coordination, delivery and transition of required information for asset operation.
+- **Discipline / Category:** BIM / Information Models.
+- **Related Terms:** PIR; EIR; AIM; Information Model; Information Container; Information Exchange.
+- **Research Basis:** ISO 19650-1:2018, definition 3.3.10 and information-model principles; UK BIM Framework Guidance Part 1, Sections 6.2 and E.4.
+- **Internal Verification Status:** PARTIALLY VERIFIED — delivery-phase distinction and information-model composition are supported by accessible guidance and standard-derived material; full licensed text review remains.
+- **Outstanding Checks:** Confirm exact formal definition and PIM-to-AIM transition provisions against the applicable ISO parts and national annex. Do not describe PIM as a 3D model alone.
+
+### BIM-TG-019 — Common Data Environment (CDE)
+
+- **English Technical Term:** Common Data Environment (CDE)
+- **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
+- **Technical Definition:** An agreed source of information for a project or asset, used to collect, manage and disseminate information containers through a managed process.
+- **Detailed Explanation:** The CDE concept includes both the information-management workflow and the technological solution or solutions that support it. A CDE is therefore not necessarily one software product, one server or one vendor platform. The workflow governs how information containers are collected, managed, reviewed, authorised, shared, published and retained in accordance with agreed processes, permissions and metadata.
+- **Context & Application:** Collaborative information production and exchange across appointing parties, lead appointed parties, appointed parties and asset-management teams.
+- **Discipline / Category:** BIM / Information Management Environments and Processes.
+- **Related Terms:** Information Container; Information Exchange; Information Model; Information Protocol; Information Production Methods and Procedures; PIM; AIM.
+- **Research Basis:** ISO 19650-1:2018, definition 3.3.15; UK BIM Framework Guidance Part 1, Sections 6.1 and E.4; Guidance Part C, Edition 1.
+- **Internal Verification Status:** PARTIALLY VERIFIED — standard-derived definition and workflow/solution distinction are supported by accessible UK BIM Framework guidance; current national-annex implementation details require jurisdictional checking.
+- **Outstanding Checks:** Verify exact current terminology and process states against licensed ISO text and applicable national annex. Do not equate CDE with a particular software platform or assume one centralised technical system.
+
+### BIM-TG-020 — Information Container
+
+- **English Technical Term:** Information Container
+- **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
+- **Technical Definition:** A named, persistent set of information that can be retrieved from within a file, system or application storage hierarchy.
+- **Detailed Explanation:** An information container may be a directory, information file (such as a model, document, table, schedule or data file), a distinct subset of a file (such as a chapter, section or layer), or a data record or data point. Containers may hold structured or unstructured information. The concept extends information management beyond conventional documents and standalone files. Persistence and agreed naming are important characteristics; transient search results are not information containers in this sense.
+- **Context & Application:** Information identification, naming, classification, status management, exchange, federation and Common Data Environment workflows.
+- **Discipline / Category:** BIM / Information Structuring and Management.
+- **Related Terms:** Information Model; Structured Information Container; Unstructured Information Container; CDE; Information Exchange; Federation.
+- **Research Basis:** ISO 19650-1:2018, definition 3.3.12 and notes; UK BIM Framework GIIG Glossary; CEN/TR 17439:2020, Section 5.6.
+- **Internal Verification Status:** PARTIALLY VERIFIED — definition, examples and persistence/naming notes are reproduced in accessible standards-related guidance; full licensed standard review remains.
+- **Outstanding Checks:** Verify current definition, notes and any revised terminology against the published standard in force at publication. Distinguish an information container from an information model, which is a set of containers.
+
+### BIM-TG-021 — Information Exchange
+
+- **English Technical Term:** Information Exchange
+- **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
+- **Technical Definition:** The act of satisfying an information requirement, or part of an information requirement, by providing the relevant information.
+- **Detailed Explanation:** Information exchange is the process through which required information is provided between relevant parties at an agreed point or event and under applicable authorisation, format, quality, delivery and acceptance arrangements. It should not be confused with the information container being exchanged, the information model containing it, or the CDE workflow and solution used to manage it.
+- **Context & Application:** Appointment deliverables, project and asset information management, milestone-based delivery and operational information updates.
+- **Discipline / Category:** BIM / Information Delivery and Exchange.
+- **Related Terms:** Information Requirement; EIR; Information Container; Information Model; CDE; Information Delivery Milestone.
+- **Research Basis:** ISO 19650-1:2018, definition 3.3.7 (verb); UK BIM Framework GIIG Glossary; ISO 19650-4 information-exchange context.
+- **Internal Verification Status:** PARTIALLY VERIFIED — the standard-derived verb definition is reproduced in the accessible UK BIM Framework glossary; the broader editorial explanation requires contextual checking against ISO 19650-4 and relevant delivery guidance.
+- **Outstanding Checks:** Confirm whether the final glossary should use the verb form “to exchange information” as the primary headword or retain the noun phrase “Information Exchange”; distinguish the act/process from an exchange event or deliverable.
+
+---
+
 ## 3. Candidate Terms for Later BIM Expansion
 
 The specialist report suggested the following additional entries. They are retained as a research backlog only; they are not yet approved entries and have not been assigned production IDs.
@@ -279,6 +350,11 @@ Each candidate must undergo duplicate checking, scope review, source verificatio
 | BIM-SRC-009 | UK BIM Framework Guidance Part F — About information delivery planning | Responsibility matrix, TIDP and MIDP | Guidance source; verify edition and relevant sections. |
 | BIM-SRC-010 | UK BIM Framework Guidance Part 2 — Parties, teams and processes for the delivery phase of assets | BEP, appointments, parties and delivery process | Guidance source; distinguish explanatory guidance from standard requirements. |
 | BIM-SRC-011 | BSI catalogue record for PAS 1192-2:2013 | Legacy Employer's Information Requirements context | BSI record identifies PAS 1192-2:2013 as withdrawn on 18 January 2019 and replaced by BS EN ISO 19650-1 and -2. |
+| BIM-SRC-012 | UK BIM Framework Guidance Part 1: Concepts, Second Edition (July 2019) | AIM/PIM distinction; information models and containers; CDE workflow/solution distinction | Guidance explicitly states it is to be read alongside, not as a substitute for, ISO 19650. Use as explanatory guidance, not normative text. |
+| BIM-SRC-013 | UK BIM Framework GIIG Glossary, Version 3 (2023) | AIM definition; information container; information exchange; standard-derived terminology | Accessible glossary reproduces selected ISO 19650-1:2018 definitions and references. Secondary explanatory source; verify against the standard before final approval. |
+| BIM-SRC-014 | UK BIM Framework Guidance Part C: Facilitating the CDE workflow and technical solutions, Edition 1 (September 2020) | CDE workflow, solutions, roles, metadata and distributed technology arrangements | Guidance source; edition and applicable national-annex context must be checked for jurisdiction. |
+| BIM-SRC-015 | CEN/TR 17439:2020 — Guidance on how to implement EN ISO 19650-1 and -2 | Information container, CDE, information model and implementation context | Technical report reproduces standard-derived definitions and explanatory material; not a substitute for the normative standards. |
+
 
 ### ISO 19650 Series Catalogue Check (2026-12-31)\n\n| Part | Published edition shown by ISO | Current catalogue note |\n|---|---|---|\n| 1 | ISO 19650-1:2018 | ISO/DIS 19650-1 is listed as under development; draft is not a published replacement. |\n| 2 | ISO 19650-2:2018 | ISO/DIS 19650-2 is listed as under development; draft is not a published replacement. |\n| 3 | ISO 19650-3:2020 | ISO/DIS 19650-3 is listed as under development; draft is not a published replacement. |\n| 4 | ISO 19650-4:2022 | Published edition listed. |\n| 5 | ISO 19650-5:2020 | Published edition listed; ISO BIM sector page notes review in 2025. |\n| 6 | ISO 19650-6:2025 | Published Edition 1, January 2025. |\n\nThis is a dated catalogue snapshot, not a guarantee of future status. Recheck immediately before publication.\n\n### Official and guidance links
 
