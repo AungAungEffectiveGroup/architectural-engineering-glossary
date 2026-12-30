@@ -1,0 +1,314 @@
+# PART 7 — BIM TECHNICAL TERMS & GLOSSARY
+## Production Working Draft v0.1
+
+**Project:** ARCHITECTURE & ENGINEERING TERMS AND GLOSSARY  
+**Repository:** AungAungEffectiveGroup/architectural-engineering-glossary  
+**Part:** 7 — Building Information Modeling (BIM)  
+**Subsection:** BIM Standards & Information Requirements  
+**Status:** WORKING DRAFT — IN REVIEW — NOT APPROVED FOR PUBLICATION  
+**Source package:** BIM Standards & Information Requirements — Technical and Editorial Review Report, Rev 0.1 (received 2026-12-31)  
+**Editorial basis:** Approved Standard Technical Entry Structure; Core Fields & Optional Fields Classification; Definition Writing Standards; Editorial Review & Quality Control Standards.
+
+---
+
+## 1. Production Notes and Controls
+
+1. This file converts the 16 specialist candidate terms into a structured English-first production draft.
+2. Entry IDs are provisional working identifiers. They must be checked against the complete Part 7 register before final allocation.
+3. English definitions are original editorial drafts, not quotations from ISO standards.
+4. A source listed for an entry is a research basis, not proof that every sentence has been clause-verified.
+5. Exact ISO clause references are deliberately omitted where the licensed standard text has not been examined directly.
+6. Myanmar Technical Meaning is deferred until the English technical entries have substantially passed independent verification. AI may prepare later drafts, but the Project Owner remains the Translation Reviewer and Final Approver.
+7. No entry in this file is APPROVED or PUBLISHED. Do not treat the specialist report's “Supported” label as final project verification.
+8. This working file does not amend the approved content architecture, project scope, editorial standards or existing published content.
+
+### Status terminology used in this draft
+
+- **IN REVIEW** — Draft is being developed and checked.
+- **PARTIALLY VERIFIED** — The general concept is supported by accessible authoritative guidance, but material source, clause, scope or terminology checks remain.
+- **UNVERIFIED** — Adequate evidence has not yet been established.
+- **LEGACY — IN REVIEW** — Historical terminology retained separately from current terminology pending historical-source verification.
+
+---
+
+## 2. BIM Standards & Information Requirements — Entries
+
+### BIM-TG-001 — Information Requirement
+
+- **English Technical Term:** Information Requirement
+- **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
+- **Technical Definition:** A specification of the information that is required for a defined purpose, identifying the relevant information content and the conditions under which it is to be produced, exchanged or delivered.
+- **Detailed Explanation:** Information requirements should be linked to the decisions, activities or asset-management processes they support. Depending on context, they may address information content, quality, level of information need, delivery timing, format, responsibilities and acceptance arrangements. They are not limited to graphical models.
+- **Context & Application:** Information management across the life cycle of built assets; organisational, asset, project and appointment-related requirements.
+- **Discipline / Category:** BIM / Information Management Concepts.
+- **Related Terms:** OIR; AIR; PIR; EIR; Level of Information Need; Information Exchange.
+- **Research Basis:** ISO 19650-1; ISO 19650-2; UK BIM Framework Guidance Part D.
+- **Internal Verification Status:** PARTIALLY VERIFIED — definition requires closer alignment with the standard's terminology and relationship between information requirements.
+- **Outstanding Checks:** Verify exact terminology, requirement hierarchy and relevant clauses in accessible authoritative text.
+
+### BIM-TG-002 — Organisational Information Requirements (OIR)
+
+- **English Technical Term:** Organisational Information Requirements (OIR)
+- **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
+- **Technical Definition:** Information requirements that specify the information an organisation needs to support its objectives, decisions and management activities.
+- **Detailed Explanation:** OIR are established at organisational level and are not limited to a single project. They provide a high-level basis from which relevant asset and project information needs can be identified.
+- **Context & Application:** Organisational strategy, governance, investment decisions, asset portfolios and organisational operations.
+- **Discipline / Category:** BIM / Information Requirements.
+- **Related Terms:** AIR; PIR; EIR; Information Requirement.
+- **Research Basis:** ISO 19650-1; UK BIM Framework Guidance Part D.
+- **Internal Verification Status:** PARTIALLY VERIFIED — concept supported; exact standard wording and clause mapping remain to be checked.
+- **Outstanding Checks:** Confirm relationship to organisational objectives and the OIR–AIR–PIR information requirements framework.
+
+### BIM-TG-003 — Asset Information Requirements (AIR)
+
+- **English Technical Term:** Asset Information Requirements (AIR)
+- **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
+- **Technical Definition:** Information requirements specifying the information needed to support the operation and management of an asset.
+- **Detailed Explanation:** AIR identify information needs associated with the in-use phase and asset-management activities. They specify required information; they are not the information model or repository that contains the delivered asset information.
+- **Context & Application:** Asset operation, maintenance, facilities management, asset management and handover.
+- **Discipline / Category:** BIM / Information Requirements.
+- **Related Terms:** OIR; PIR; EIR; Asset Information Model (AIM); Information Requirement.
+- **Research Basis:** ISO 19650-1; ISO 19650-3; UK BIM Framework Guidance Part D.
+- **Internal Verification Status:** PARTIALLY VERIFIED — concept supported; exact terminology and lifecycle scope require clause-level confirmation.
+- **Outstanding Checks:** Confirm formal relationship to AIM and the relevant operational-phase provisions.
+
+### BIM-TG-004 — Project Information Requirements (PIR)
+
+- **English Technical Term:** Project Information Requirements (PIR)
+- **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
+- **Technical Definition:** Information requirements specifying the information needed to support decisions and activities associated with the delivery of a particular project.
+- **Detailed Explanation:** PIR identify project-level information needs and decision points. They are informed by relevant organisational requirements and asset information needs and should not be restricted to graphical model deliverables.
+- **Context & Application:** Project planning, design, construction, project decision points and delivery of built assets.
+- **Discipline / Category:** BIM / Information Requirements.
+- **Related Terms:** OIR; AIR; EIR; Information Requirement; Information Delivery Milestone.
+- **Research Basis:** ISO 19650-1; ISO 19650-2; UK BIM Framework Guidance Part D and Part 2.
+- **Internal Verification Status:** PARTIALLY VERIFIED — concept supported by UK BIM Framework guidance; exact clause and relationship checks remain.
+- **Outstanding Checks:** Confirm decision-point wording, relationship to OIR and AIR, and project-delivery scope.
+
+### BIM-TG-005 — Exchange Information Requirements (EIR)
+
+- **English Technical Term:** Exchange Information Requirements (EIR)
+- **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
+- **Technical Definition:** Appointment-related information requirements specifying the information to be provided for defined information exchanges, including the applicable delivery conditions and requirements.
+- **Detailed Explanation:** EIR define what information is required for an appointment and relevant information exchanges. In the ISO 19650 delivery process, requirements may be established by the appointing party for a lead appointed party and by a lead appointed party for appointed parties. The term must be distinguished from the historical UK use of “Employer's Information Requirements”.
+- **Context & Application:** Procurement, appointments, delivery-team information exchanges and project information delivery.
+- **Discipline / Category:** BIM / Information Requirements.
+- **Related Terms:** OIR; AIR; PIR; BEP; Information Protocol; Employer's Information Requirements (legacy).
+- **Research Basis:** ISO 19650-1; ISO 19650-2; ISO 19650-4; UK BIM Framework Guidance Part D and exchange guidance.
+- **Internal Verification Status:** PARTIALLY VERIFIED — current concept supported; scope across appointing-party and lead-appointed-party appointments needs precise clause-level verification.
+- **Outstanding Checks:** Verify current formal terminology, role-specific application and acceptance/delivery provisions. Keep legacy EIR separate.
+
+### BIM-TG-006 — Level of Information Need
+
+- **English Technical Term:** Level of Information Need
+- **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
+- **Technical Definition:** A method for specifying the extent and granularity of information required for a defined purpose and information delivery.
+- **Detailed Explanation:** Information need is described through geometrical information, alphanumerical information and documentation. Its specification should take account of the purpose, information delivery milestone, actors and objects concerned. It should not be reduced to a single numerical Level of Development (LOD) scale.
+- **Context & Application:** Information exchanges, appointments, model and document deliverables, and information planning throughout the life cycle of built assets.
+- **Discipline / Category:** BIM / Information Specification Concepts.
+- **Related Terms:** Information Requirement; Information Deliverable; Geometrical Information; Alphanumerical Information; Documentation; LOD (context-dependent legacy/industry usage).
+- **Research Basis:** ISO 7817-1:2024; ISO 19650-1.
+- **Internal Verification Status:** PARTIALLY VERIFIED — the three information dimensions and specification considerations are supported by the accessible ISO 7817-1:2024 preview; full-standard review remains outstanding.
+- **Outstanding Checks:** Verify the complete framework, terms, figures and any relevant definitions against the licensed standard. Avoid equating the term with a numerical LOD scale.
+
+### BIM-TG-007 — BIM Execution Plan (BEP)
+
+- **English Technical Term:** BIM Execution Plan (BEP)
+- **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
+- **Technical Definition:** A delivery-team plan describing the proposed or agreed arrangements for carrying out the information-management activities required for an appointment.
+- **Detailed Explanation:** The plan sets out how the delivery team intends to manage and deliver information, including relevant roles, responsibilities, methods, processes, coordination, information exchanges and delivery planning. It is not a software user manual and does not replace the information requirements.
+- **Context & Application:** Pre-appointment tender response and post-appointment information-management implementation during project delivery.
+- **Discipline / Category:** BIM / Information Management Documents.
+- **Related Terms:** Pre-appointment BEP; EIR; Responsibility Matrix; TIDP; MIDP; Information Production Methods and Procedures.
+- **Research Basis:** ISO 19650-2; UK BIM Framework Guidance Part 2.
+- **Internal Verification Status:** PARTIALLY VERIFIED — general role supported; precise responsibility, timing and required content need clause-level confirmation.
+- **Outstanding Checks:** Confirm distinctions between proposed pre-appointment and confirmed post-appointment arrangements.
+
+### BIM-TG-008 — Pre-appointment BIM Execution Plan
+
+- **English Technical Term:** Pre-appointment BIM Execution Plan
+- **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
+- **Technical Definition:** A prospective delivery team's proposed plan, prepared before appointment, describing how it intends to fulfil the information-management requirements associated with the proposed appointment.
+- **Detailed Explanation:** It forms part of the prospective delivery team's response and demonstrates its proposed capability and approach. It must be distinguished from the delivery team's arrangements confirmed and developed following appointment.
+- **Context & Application:** Tendering, procurement, assessment of prospective delivery teams and appointment.
+- **Discipline / Category:** BIM / Information Management Documents.
+- **Related Terms:** BIM Execution Plan; EIR; Lead Appointed Party; Delivery Team.
+- **Research Basis:** ISO 19650-2; UK BIM Framework Guidance Part 2.
+- **Internal Verification Status:** PARTIALLY VERIFIED — concept supported; exact procedural wording and role attribution require clause-level confirmation.
+- **Outstanding Checks:** Verify the distinction between pre-appointment proposal and post-appointment confirmation.
+
+### BIM-TG-009 — Task Information Delivery Plan (TIDP)
+
+- **English Technical Term:** Task Information Delivery Plan (TIDP)
+- **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
+- **Technical Definition:** A task-team plan identifying the information deliverables for which the task team is responsible and the planned timing of their delivery.
+- **Detailed Explanation:** A TIDP supports task-level information delivery planning. It should be coordinated with relevant responsibilities, dependencies, information delivery milestones and the wider delivery-team plan. It is distinct from the consolidated MIDP.
+- **Context & Application:** Task-team planning and coordination of information production and delivery.
+- **Discipline / Category:** BIM / Information Delivery Planning Documents.
+- **Related Terms:** MIDP; Responsibility Matrix; Information Container; Information Delivery Milestone.
+- **Research Basis:** ISO 19650-2; UK BIM Framework Guidance Part F.
+- **Internal Verification Status:** PARTIALLY VERIFIED — definition supported in principle; required content and formal relationships need further checking.
+- **Outstanding Checks:** Confirm whether the definition should refer specifically to information containers, planned delivery dates and dependencies, using authoritative guidance.
+
+### BIM-TG-010 — Master Information Delivery Plan (MIDP)
+
+- **English Technical Term:** Master Information Delivery Plan (MIDP)
+- **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
+- **Technical Definition:** A delivery-team plan that brings together the planned information deliverables and delivery dates identified by the relevant task teams.
+- **Detailed Explanation:** The MIDP provides a coordinated overview of information delivery across the delivery team. It is developed from relevant TIDPs and supports coordination of deliverables, dependencies and milestones. The role responsible for compiling and maintaining it must be stated in accordance with the applicable appointment and ISO 19650 process.
+- **Context & Application:** Delivery-team information planning, coordination and monitoring.
+- **Discipline / Category:** BIM / Information Delivery Planning Documents.
+- **Related Terms:** TIDP; Responsibility Matrix; Delivery Team; Information Delivery Milestone.
+- **Research Basis:** ISO 19650-2; UK BIM Framework Guidance Part F.
+- **Internal Verification Status:** PARTIALLY VERIFIED — consolidated-plan concept supported; responsibility wording and detailed content require confirmation.
+- **Outstanding Checks:** Verify the Lead Appointed Party's coordination role and the precise relationship between TIDPs and MIDP.
+
+### BIM-TG-011 — Responsibility Matrix
+
+- **English Technical Term:** Responsibility Matrix
+- **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
+- **Technical Definition:** A structured allocation of responsibility identifying which parties or teams are responsible for specified information-management activities and information deliverables.
+- **Detailed Explanation:** The term may refer to responsibility allocation at different levels, including a high-level responsibility matrix and a detailed responsibility matrix. The detailed allocation supports the identification of task-team responsibilities and information deliverables. A responsibility matrix is not necessarily a RACI matrix.
+- **Context & Application:** Appointment planning, responsibility allocation, task-team organisation and information delivery planning.
+- **Discipline / Category:** BIM / Information Management Planning Documents.
+- **Related Terms:** Appointing Party; Lead Appointed Party; Appointed Party; TIDP; MIDP; RACI Matrix.
+- **Research Basis:** ISO 19650-2; UK BIM Framework Guidance Part F and Part 2.
+- **Internal Verification Status:** PARTIALLY VERIFIED — two-level distinction is supported by guidance; preferred terminology and exact relationship to appointments need further verification.
+- **Outstanding Checks:** Confirm formal naming and distinguish responsibility allocation from a RACI method.
+
+### BIM-TG-012 — Project Information Standard
+
+- **English Technical Term:** Project Information Standard
+- **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
+- **Technical Definition:** A project-specific information-management standard establishing the conventions and requirements to be followed when producing, structuring, managing and exchanging project information.
+- **Detailed Explanation:** Depending on project requirements, it may address information structure, classification, naming conventions, metadata, information-container organisation and other agreed information-management conventions. It should be distinguished from the information protocol and from procedural descriptions of how information is produced.
+- **Context & Application:** Project information management and delivery-team information production and exchange.
+- **Discipline / Category:** BIM / Project Information Management Standards.
+- **Related Terms:** Information Protocol; Information Production Methods and Procedures; EIR; Common Data Environment.
+- **Research Basis:** ISO 19650-2; relevant UK BIM Framework guidance.
+- **Internal Verification Status:** PARTIALLY VERIFIED — general concept supported; exact prescribed scope and terminology require direct standard review.
+- **Outstanding Checks:** Verify the formal content and boundaries of the project information standard; do not turn illustrative content into mandatory requirements without evidence.
+
+### BIM-TG-013 — Information Protocol
+
+- **English Technical Term:** Information Protocol
+- **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
+- **Technical Definition:** A set of information-management provisions established for the relevant project or appointment and incorporated into the applicable contractual or appointment arrangements.
+- **Detailed Explanation:** The protocol establishes provisions governing information management within the relevant appointment framework. Its legal and contractual effect depends on the actual appointment documents, applicable law and jurisdiction. It is not interchangeable with a BIM Execution Plan.
+- **Context & Application:** Procurement, appointments, contractual information-management arrangements and project delivery.
+- **Discipline / Category:** BIM / Information Management Protocols.
+- **Related Terms:** Appointment; EIR; Project Information Standard; BIM Execution Plan.
+- **Research Basis:** ISO 19650-2; applicable national contractual guidance.
+- **Internal Verification Status:** PARTIALLY VERIFIED — general contractual role supported in principle; exact provisions and jurisdictional treatment remain open.
+- **Outstanding Checks:** Examine the relevant ISO clauses and national guidance. Avoid presenting a universal legal interpretation.
+
+### BIM-TG-014 — Information Production Methods and Procedures
+
+- **English Technical Term:** Information Production Methods and Procedures
+- **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
+- **Technical Definition:** Agreed methods and procedures governing how project information is produced, checked, reviewed, coordinated, managed and delivered.
+- **Detailed Explanation:** These methods and procedures describe processes for information production and management rather than defining the information deliverables themselves. Their scope should be described in accordance with the relevant information requirements and project arrangements.
+- **Context & Application:** Project information management, collaborative production, review, coordination and exchange.
+- **Discipline / Category:** BIM / Information Management Procedures.
+- **Related Terms:** EIR; Project Information Standard; Information Protocol; BIM Execution Plan; Information Exchange.
+- **Research Basis:** ISO 19650-2; UK BIM Framework Guidance Part D and Part 2.
+- **Internal Verification Status:** PARTIALLY VERIFIED — broad process role supported; exact formal terminology and scope require direct standard review.
+- **Outstanding Checks:** Confirm whether the entry should be presented as a named information-management component and verify the precise relationship with EIR.
+
+### BIM-TG-015 — ISO 19650 Series
+
+- **English Technical Term:** ISO 19650 Series
+- **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
+- **Technical Definition:** A series of international standards establishing concepts, principles and requirements for managing information using building information modelling across the life cycle of built assets.
+- **Detailed Explanation:** The series addresses information management in the built-asset context through multiple parts with distinct scopes. The series register must identify each published part, its title, edition and current status. Drafts and revisions under development must not be represented as published replacements.
+- **Context & Application:** Built-asset information management, project delivery, asset operation, information exchange, security-minded information management and health and safety information.
+- **Discipline / Category:** BIM / International Standards.
+- **Related Terms:** ISO 19650-1; ISO 19650-2; ISO 19650-3; ISO 19650-4; ISO 19650-5; ISO 19650-6; Information Management.
+- **Research Basis:** Official ISO catalogue; individual parts of ISO 19650.
+- **Internal Verification Status:** PARTIALLY VERIFIED — important omission of Part 6:2025 identified in the specialist report; full catalogue and edition/status audit remains required.
+- **Outstanding Checks:** Verify all published parts, titles, editions, amendments, corrigenda and revision projects against the live ISO catalogue at the time of publication. Do not assume that Parts 1–5 are the complete series.
+
+### BIM-TG-016 — Employer's Information Requirements (Legacy Terminology)
+
+- **English Technical Term:** Employer's Information Requirements (Legacy Terminology)
+- **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
+- **Technical Definition:** A historical term used in earlier UK BIM guidance and project-delivery practice for information requirements set by an employer for a project or appointment.
+- **Detailed Explanation:** The term is associated with the pre-ISO 19650 UK framework, including PAS 1192-2:2013. It should be retained as a historical entry where useful, with its original context clearly identified. It is not automatically interchangeable with the current ISO 19650 term “Exchange Information Requirements”.
+- **Context & Application:** Historical UK BIM Level 2 practice and projects or documents that continue to refer to legacy terminology.
+- **Discipline / Category:** BIM / Legacy Terminology.
+- **Related Terms:** Exchange Information Requirements (EIR); PAS 1192-2:2013; ISO 19650-2.
+- **Research Basis:** PAS 1192-2:2013; BSI catalogue record; UK BIM Framework transition guidance.
+- **Internal Verification Status:** LEGACY — IN REVIEW. BSI catalogue confirms PAS 1192-2:2013 was withdrawn and replaced by BS EN ISO 19650-1 and BS EN ISO 19650-2; historical definition and usage still require direct contextual checking.
+- **Outstanding Checks:** Verify original PAS terminology and representative historical use. Preserve the distinction from current EIR.
+
+---
+
+## 3. Candidate Terms for Later BIM Expansion
+
+The specialist report suggested the following additional entries. They are retained as a research backlog only; they are not yet approved entries and have not been assigned production IDs.
+
+- Asset Information Model (AIM)
+- Project Information Model (PIM)
+- Common Data Environment (CDE)
+- Information Container
+- Information Exchange
+- Appointing Party
+- Lead Appointed Party
+- Appointed Party
+- Delivery Team
+- Task Team
+- Information Delivery Milestone
+- Information Acceptance Criteria
+
+Each candidate must undergo duplicate checking, scope review, source verification and classification before admission to the production register.
+
+---
+
+## 4. Source Register — Initial Evidence Map
+
+| Source ID | Source | Intended support | Access / verification note |
+|---|---|---|---|
+| BIM-SRC-001 | ISO 19650-1 — Concepts and principles | OIR, AIR, PIR, EIR, information management concepts | Official ISO catalogue identifies the standard; full licensed text required for clause verification. |
+| BIM-SRC-002 | ISO 19650-2 — Delivery phase of the assets | EIR, BEP, pre-appointment BEP, TIDP, MIDP, responsibility matrix, project information standard, information protocol and production methods/procedures | Full licensed text required for exact clause verification. |
+| BIM-SRC-003 | ISO 19650-3 — Operational phase of the assets | AIR and operational-phase information management | Full licensed text required for exact clause verification. |
+| BIM-SRC-004 | ISO 19650-4 — Information exchange | Information exchange and delivery context | Full licensed text required for exact clause verification. |
+| BIM-SRC-005 | ISO 19650-5 — Security-minded approach | Series register and security-minded information management context | Confirm current edition/status in official ISO catalogue. |
+| BIM-SRC-006 | ISO 19650-6:2025 — Health and safety information | Complete ISO 19650 series register; health and safety information context | Official ISO catalogue confirms Edition 1, published January 2025. |
+| BIM-SRC-007 | ISO 7817-1:2024 — Level of information need, Part 1: Concepts and principles | Level of Information Need | Official ISO abstract and accessible preview support the three information dimensions and specification considerations; full licensed text still required for complete review. |
+| BIM-SRC-008 | UK BIM Framework Guidance Part D — Developing information requirements | OIR, AIR, PIR and EIR relationships | Guidance source; distinguish guidance from normative ISO requirements. |
+| BIM-SRC-009 | UK BIM Framework Guidance Part F — About information delivery planning | Responsibility matrix, TIDP and MIDP | Guidance source; verify edition and relevant sections. |
+| BIM-SRC-010 | UK BIM Framework Guidance Part 2 — Parties, teams and processes for the delivery phase of assets | BEP, appointments, parties and delivery process | Guidance source; distinguish explanatory guidance from standard requirements. |
+| BIM-SRC-011 | BSI catalogue record for PAS 1192-2:2013 | Legacy Employer's Information Requirements context | BSI record identifies PAS 1192-2:2013 as withdrawn on 18 January 2019 and replaced by BS EN ISO 19650-1 and -2. |
+
+### Official and guidance links
+
+- ISO 19650-6:2025: https://www.iso.org/standard/82705.html
+- ISO 7817-1:2024: https://www.iso.org/standard/82914.html
+- BSI PAS 1192-2:2013 catalogue record: https://knowledge.bsigroup.com/products/specification-for-information-management-for-the-capital-delivery-phase-of-construction-projects-using-building-information-modelling
+- UK BIM Framework Guidance Part D: https://www.ukbimframework.org/wp-content/uploads/2021/02/Guidance-Part-D_Developing-information-requirements_Edition-2.pdf
+- UK BIM Framework Guidance Part F: https://www.ukbimframework.org/wp-content/uploads/2020/09/Guidance-Part-F_About-information-delivery-planning_Edition-1.pdf
+- UK BIM Framework exchange guidance: https://ukbimframework.org/wp-content/uploads/2020/04/ISO19650GuidancePart4.pdf
+
+---
+
+## 5. Production Quality Gate
+
+Before any entry is promoted to APPROVED or PUBLISHED, complete the following:
+
+- [ ] Confirm unique Entry ID against the full Part 7 register.
+- [ ] Verify preferred English term and spelling.
+- [ ] Check definition against appropriate authoritative source(s).
+- [ ] Record exact clause, section or page where accessible.
+- [ ] Confirm source edition, publication status and applicability.
+- [ ] Distinguish normative requirements from guidance and editorial interpretation.
+- [ ] Verify discipline, category and context.
+- [ ] Check related terms and cross-references.
+- [ ] Check duplicates and alternative meanings.
+- [ ] Complete Myanmar technical meaning draft after the English verification gate.
+- [ ] Submit Myanmar wording to the Project Owner for translation review.
+- [ ] Complete editorial and structural review.
+- [ ] Obtain required final approval before publication.
+
+**Current release decision:** This file is an English-first production working draft. It is not approved for publication, and no entry is represented as fully verified solely on the basis of this draft.
+
+**End of Working Draft.**
