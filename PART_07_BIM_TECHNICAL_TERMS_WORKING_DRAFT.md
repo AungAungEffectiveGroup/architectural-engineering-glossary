@@ -220,13 +220,13 @@
 - **English Technical Term:** ISO 19650 Series
 - **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
 - **Technical Definition:** A series of international standards establishing concepts, principles and requirements for managing information using building information modelling across the life cycle of built assets.
-- **Detailed Explanation:** The series addresses information management in the built-asset context through multiple parts with distinct scopes. The series register must identify each published part, its title, edition and current status. Drafts and revisions under development must not be represented as published replacements.
+- **Detailed Explanation:** The series addresses information management in the built-asset context through multiple parts with distinct scopes. The live ISO catalogue currently lists published editions ISO 19650-1:2018, ISO 19650-2:2018, ISO 19650-3:2020, ISO 19650-4:2022, ISO 19650-5:2020 and ISO 19650-6:2025. The catalogue also lists DIS projects for Parts 1, 2 and 3 as under development. These draft projects are not published replacements; the published editions must remain clearly distinguished until the ISO catalogue records a new edition as published.
 - **Context & Application:** Built-asset information management, project delivery, asset operation, information exchange, security-minded information management and health and safety information.
 - **Discipline / Category:** BIM / International Standards.
 - **Related Terms:** ISO 19650-1; ISO 19650-2; ISO 19650-3; ISO 19650-4; ISO 19650-5; ISO 19650-6; Information Management.
 - **Research Basis:** Official ISO catalogue; individual parts of ISO 19650.
 - **Internal Verification Status:** PARTIALLY VERIFIED — important omission of Part 6:2025 identified in the specialist report; full catalogue and edition/status audit remains required.
-- **Outstanding Checks:** Verify all published parts, titles, editions, amendments, corrigenda and revision projects against the live ISO catalogue at the time of publication. Do not assume that Parts 1–5 are the complete series.
+- **Outstanding Checks:** Verify all published parts, titles, editions, amendments, corrigenda and revision projects against the live ISO catalogue at the time of publication. Current catalogue check (2026-12-31) identifies DIS projects under development for Parts 1–3. Recheck their stage and publication status before release. Do not assume that Parts 1–5 are the complete series.
 
 ### BIM-TG-016 — Employer's Information Requirements (Legacy Terminology)
 
@@ -280,9 +280,9 @@ Each candidate must undergo duplicate checking, scope review, source verificatio
 | BIM-SRC-010 | UK BIM Framework Guidance Part 2 — Parties, teams and processes for the delivery phase of assets | BEP, appointments, parties and delivery process | Guidance source; distinguish explanatory guidance from standard requirements. |
 | BIM-SRC-011 | BSI catalogue record for PAS 1192-2:2013 | Legacy Employer's Information Requirements context | BSI record identifies PAS 1192-2:2013 as withdrawn on 18 January 2019 and replaced by BS EN ISO 19650-1 and -2. |
 
-### Official and guidance links
+### ISO 19650 Series Catalogue Check (2026-12-31)\n\n| Part | Published edition shown by ISO | Current catalogue note |\n|---|---|---|\n| 1 | ISO 19650-1:2018 | ISO/DIS 19650-1 is listed as under development; draft is not a published replacement. |\n| 2 | ISO 19650-2:2018 | ISO/DIS 19650-2 is listed as under development; draft is not a published replacement. |\n| 3 | ISO 19650-3:2020 | ISO/DIS 19650-3 is listed as under development; draft is not a published replacement. |\n| 4 | ISO 19650-4:2022 | Published edition listed. |\n| 5 | ISO 19650-5:2020 | Published edition listed; ISO BIM sector page notes review in 2025. |\n| 6 | ISO 19650-6:2025 | Published Edition 1, January 2025. |\n\nThis is a dated catalogue snapshot, not a guarantee of future status. Recheck immediately before publication.\n\n### Official and guidance links
 
-- ISO 19650-6:2025: https://www.iso.org/standard/82705.html
+- ISO 19650-6:2025: https://www.iso.org/standard/82705.html\n- ISO BIM standards overview: https://www.iso.org/sectors/building-construction/building-information-modelling\n- ISO construction-industry catalogue: https://www.iso.org/ics/91.010.01/x/
 - ISO 7817-1:2024: https://www.iso.org/standard/82914.html
 - BSI PAS 1192-2:2013 catalogue record: https://knowledge.bsigroup.com/products/specification-for-information-management-for-the-capital-delivery-phase-of-construction-projects-using-building-information-modelling
 - UK BIM Framework Guidance Part D: https://www.ukbimframework.org/wp-content/uploads/2021/02/Guidance-Part-D_Developing-information-requirements_Edition-2.pdf
