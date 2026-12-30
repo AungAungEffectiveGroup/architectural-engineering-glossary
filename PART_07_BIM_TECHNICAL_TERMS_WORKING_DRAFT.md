@@ -193,14 +193,14 @@
 
 - **English Technical Term:** Information Protocol
 - **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
-- **Technical Definition:** A set of information-management provisions established for the relevant project or appointment and incorporated into the applicable contractual or appointment arrangements.
-- **Detailed Explanation:** The protocol establishes provisions governing information management within the relevant appointment framework. Its legal and contractual effect depends on the actual appointment documents, applicable law and jurisdiction. It is not interchangeable with a BIM Execution Plan.
-- **Context & Application:** Procurement, appointments, contractual information-management arrangements and project delivery.
+- **Technical Definition:** A document that sets out the rights and obligations of the parties in relation to the management or production of information under the relevant appointment(s).
+- **Detailed Explanation:** Under ISO 19650-2, the appointing party establishes the project's information protocol and includes it in tender information and appointment documentation; the lead appointed party then includes it in appointed-party appointment documents. ISO 19650-3 uses the term asset information protocol for the operational phase. The protocol is intended to make information-management obligations clear across the appointment chain. ISO 19650 does not prescribe a universal contract form, and the protocol's legal effect depends on executed appointment documents and applicable law. UK BIM Framework templates are explanatory resources for particular jurisdictions and phases, not universal legal forms. It is not interchangeable with a BIM Execution Plan.
+- **Context & Application:** Procurement, tendering, appointments, contractual information-management arrangements and project/asset information delivery.
 - **Discipline / Category:** BIM / Information Management Protocols.
-- **Related Terms:** Appointment; EIR; Project Information Standard; BIM Execution Plan.
-- **Research Basis:** ISO 19650-2; applicable national contractual guidance.
-- **Internal Verification Status:** PARTIALLY VERIFIED — general contractual role supported in principle; exact provisions and jurisdictional treatment remain open.
-- **Outstanding Checks:** Examine the relevant ISO clauses and national guidance. Avoid presenting a universal legal interpretation.
+- **Related Terms:** Project Information Protocol; Asset Information Protocol; Appointment; Appointing Party; Lead Appointed Party; EIR; Project Information Standard; BIM Execution Plan.
+- **Research Basis:** ISO 19650-2:2018, 5.1.8, 5.2.4, 5.4.6 and 5.4.7; ISO 19650-3:2020, 5.1.13, 5.2.5 and 5.4.6–5.4.7; UK BIM Framework Guidance Part E, Edition 2 (February 2021); UK BIM Framework Information Protocol Template, Edition 2.
+- **Internal Verification Status:** PARTIALLY VERIFIED — establishment and incorporation responsibilities are mapped to published ISO clauses in UK BIM Framework guidance; contractual interpretation remains jurisdiction-dependent.
+- **Outstanding Checks:** Verify exact wording and clause numbering in licensed standards and applicable national adoption. Confirm whether the glossary should include a separate Asset Information Protocol entry or retain it as a related term. Do not imply that the UK delivery-phase template is suitable for every jurisdiction or for ISO 19650-3 operational-phase appointments.
 
 ### BIM-TG-014 — Information Production Methods and Procedures
 
@@ -469,6 +469,49 @@ The following terms were screened against the 27 entry headings in this working 
 
 ---
 
+## 2D. Information Federation and Production Processes — Additional Production Drafts
+
+### BIM-TG-033 — Federation
+
+- **English Technical Term:** Federation
+- **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
+- **Technical Definition:** Process of combining information from separate sources for a specific purpose.
+- **Detailed Explanation:** Federation brings together information from separate sources for a defined purpose. In BIM practice this may combine discipline or task-team information models, including geometrical and non-geometrical information. It does not necessarily merge source models into one native file; source information may remain separately authored and managed. The purpose and coordination requirements determine what is brought together and how.
+- **Context & Application:** Multidisciplinary coordination, collaborative information production, CDE workflows, information model review, exchange and delivery.
+- **Discipline / Category:** BIM / Information Coordination and Models.
+- **Related Terms:** Information Model; PIM; AIM; Information Container; Delivery Team; Common Data Environment; Coordination.
+- **Research Basis:** ISO 19650-1:2018, 3.3.7; ISO/DIS 19650-1:2026, 3.2.13 (draft); UK BIM Framework Guidance Part 1 and Part 2.
+- **Internal Verification Status:** PARTIALLY VERIFIED — Concise definition supported by accessible ISO-derived text; implementation distinction supported by UK BIM Framework guidance.
+- **Outstanding Checks:** Confirm clause numbering against licensed standard and applicable national adoption. Do not equate federation exclusively with geometric aggregation or a particular software function.
+
+### BIM-TG-034 — Information Production
+
+- **English Technical Term:** Information Production
+- **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
+- **Technical Definition:** The activities of generating, coordinating, checking, reviewing, approving, authorizing, accepting and aggregating information containers.
+- **Detailed Explanation:** In the ISO 19650 context, information production is broader than authoring or modelling. It covers managed activities through which information containers are generated and progressed, coordinated, checked, reviewed and subjected to relevant approval, authorization, acceptance and aggregation steps. Published ISO 19650-2:2018 sets out these process activities; the consolidated definition is visible in the ISO/DIS 19650-1:2026 preview and is proposed wording only. Information production is not synonymous with creating a 3D model.
+- **Context & Application:** Multidisciplinary coordination, collaborative information production, CDE workflows, information model review, exchange and delivery.
+- **Discipline / Category:** BIM / Information Management Processes.
+- **Related Terms:** Information Production Workflow; TIDP; MIDP; Information Container; Information Model; CDE; Federation.
+- **Research Basis:** ISO 19650-2:2018, Clauses 5.6 and 5.7; ISO/DIS 19650-1:2026, 3.2.10 (draft); UK BIM Framework Guidance Part 1 and Part 2.
+- **Internal Verification Status:** PARTIALLY VERIFIED — Process activities supported by published ISO 19650-2:2018 requirements and UK guidance; consolidated definition is from the 2026 DIS draft only.
+- **Outstanding Checks:** Verify final published definition and clause number when revision is issued. Maintain distinction between 2018 process requirements and proposed 2026 definition.
+
+### BIM-TG-035 — Information Production Workflow
+
+- **English Technical Term:** Information Production Workflow
+- **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
+- **Technical Definition:** A set of conceptual states in which information containers exist.
+- **Detailed Explanation:** This separately defined concept appears in the ISO/DIS 19650-1:2026 preview. It describes states through which information containers progress within the CDE operational framework. It is not the entire information production process: workflow concerns conceptual states of containers, while production includes generation, coordination, checking, review, approval, authorization, acceptance and aggregation. The 2018 edition and UK guidance describe CDE workflow and states, but the separate headword definition is draft-era wording.
+- **Context & Application:** Multidisciplinary coordination, collaborative information production, CDE workflows, information model review, exchange and delivery.
+- **Discipline / Category:** BIM / CDE and Information Management Processes.
+- **Related Terms:** Common Data Environment; Information Container; Information Production; Work in Progress; Shared; Published; Archived.
+- **Research Basis:** ISO 19650-1:2018, 3.3.2 and Annex A; ISO/DIS 19650-1:2026, 3.2.20 (draft); UK BIM Framework Guidance Part C.
+- **Internal Verification Status:** PARTIALLY VERIFIED — CDE workflow concept supported by published 2018 material and UK guidance; standalone concise definition is draft-era wording only.
+- **Outstanding Checks:** Confirm whether proposed standalone term and definition survive in final revision. Do not state that 2026 DIS definition is normative.
+
+---
+
 ## 3. Candidate Terms for Later BIM Expansion
 
 The specialist report suggested the following additional entries. They are retained as a research backlog only; they are not yet approved entries and have not been assigned production IDs.
@@ -505,6 +548,11 @@ Each candidate must undergo duplicate checking, scope review, source verificatio
 | BIM-SRC-020 | ISO 19650-2:2018, 5.1.2; UK BIM Framework Guidance Part 2, Third/Fourth Editions | Key Decision Point and project information requirements planning | Guidance explains decision-led requirements; do not confuse a decision point with a delivery milestone. |
 | BIM-SRC-021 | ISO 19650-1:2018, 3.3.12 Note 1; ISO/DIS 19650-1:2026, 3.2.15–3.2.16 | Structured and unstructured information container concepts | 2018 edition provides examples in a note; separate formal definitions appear in the 2026 DIS preview only. DIS is not a published replacement. |
 | BIM-SRC-022 | UK BIM Framework Guidance Part 1, Section 6.5; Guidance Part 2, Fourth Edition, Sections 4.3–4.4 | Information Deliverable usage and relationship to Level of Information Need | Implementation guidance supports usage; not evidence of a standalone ISO 19650-1:2018 defined term. |
+| BIM-SRC-023 | ISO 19650-1:2018, 3.3.7; ISO/DIS 19650-1:2026, 3.2.13 | Federation definition and information model context | Published 2018 definition is the baseline; 2026 DIS is a draft and not a replacement. |
+| BIM-SRC-024 | ISO 19650-2:2018, Clauses 5.6–5.7; UK BIM Framework Guidance Part 2, Third/Fourth Editions | Information generation, coordination, QA, review, approval, authorization and acceptance processes | Published process requirements support the activities; consolidated definition appears in the 2026 DIS preview only. |
+| BIM-SRC-025 | ISO 19650-1:2018, 3.3.2 and Annex A; ISO/DIS 19650-1:2026, 3.2.20; UK BIM Framework Guidance Part C | CDE workflow and information container states | Published 2018 material and UK guidance explain CDE workflow; standalone 2026 definition remains draft wording. |
+| BIM-SRC-026 | ISO 19650-2:2018, 5.1.8, 5.2.4, 5.4.6–5.4.7; ISO 19650-3:2020, 5.1.13, 5.2.5, 5.4.6–5.4.7 | Establishment and incorporation of project/asset information protocols into appointments | Clause mapping drawn from UK BIM Framework Guidance Part E, Edition 2; legal application is jurisdiction-dependent. |
+| BIM-SRC-027 | UK BIM Framework Guidance Part E: Tendering and appointments, Edition 2 (February 2021); Information Protocol Template, Edition 2 | Practical protocol content, tender and appointment incorporation, legal limitations | UK-specific guidance and template; not legal advice or a universal contract form. |
 
 
 ### ISO 19650 Series Catalogue Check (2026-12-31)\n\n| Part | Published edition shown by ISO | Current catalogue note |\n|---|---|---|\n| 1 | ISO 19650-1:2018 | ISO/DIS 19650-1 is listed as under development; draft is not a published replacement. |\n| 2 | ISO 19650-2:2018 | ISO/DIS 19650-2 is listed as under development; draft is not a published replacement. |\n| 3 | ISO 19650-3:2020 | ISO/DIS 19650-3 is listed as under development; draft is not a published replacement. |\n| 4 | ISO 19650-4:2022 | Published edition listed. |\n| 5 | ISO 19650-5:2020 | Published edition listed; ISO BIM sector page notes review in 2025. |\n| 6 | ISO 19650-6:2025 | Published Edition 1, January 2025. |\n\nThis is a dated catalogue snapshot, not a guarantee of future status. Recheck immediately before publication.\n\n### Official and guidance links
