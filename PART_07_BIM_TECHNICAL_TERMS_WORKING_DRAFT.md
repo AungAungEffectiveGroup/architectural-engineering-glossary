@@ -398,11 +398,82 @@ The following candidates were screened against the 21 entry headings currently p
 
 ---
 
+## 2C. Information Models, Decision Points and Information Deliverables — Additional Production Drafts
+
+The following terms were screened against the 27 entry headings in this working file. The five entries below are distinct concepts or useful supporting headwords. Definitions based on ISO 19650-1:2018 are treated as the published-edition baseline. The publicly accessible ISO/DIS 19650-1:2026 preview shows proposed terminology changes; it is a draft under development and is not silently substituted for the published 2018 edition. The proposed structured/unstructured container terms are therefore marked as draft-era terminology requiring a fresh edition decision before publication.
+
+### BIM-TG-028 — Information Model
+
+- **English Technical Term:** Information Model
+- **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
+- **Technical Definition:** A set of structured and unstructured information containers.
+- **Detailed Explanation:** An information model is a collective information arrangement and is not necessarily a single 3D model or one software file. It may include geometrical models, structured datasets, schedules, documents and other information containers, assembled for a defined asset, project or delivery purpose. The model's content and structure should be understood in relation to the applicable information requirements and intended uses. ISO/DIS 19650-1:2026 proposes updated wording referring to interrelated structured and/or unstructured information containers; this draft does not treat that proposed wording as the current published definition.
+- **Context & Application:** Project and asset information management, information federation, delivery, exchange, handover and operation.
+- **Discipline / Category:** BIM / Information Models.
+- **Related Terms:** AIM; PIM; Information Container; Structured Information Container; Unstructured Information Container; Federation; CDE.
+- **Research Basis:** ISO 19650-1:2018, 3.3.8; UK BIM Framework Guidance Part 1, Section 6.2; ISO/DIS 19650-1:2026 preview (proposed revision only).
+- **Internal Verification Status:** PARTIALLY VERIFIED — the 2018 definition and explanatory scope are supported by accessible standard-derived text and UK BIM Framework guidance; the 2026 draft indicates a proposed revision.
+- **Outstanding Checks:** Recheck the final published edition and national adoption before approval. Confirm whether the glossary should retain the 2018 definition or update to a later published edition; do not use DIS text as if already normative.
+
+### BIM-TG-029 — Key Decision Point
+
+- **English Technical Term:** Key Decision Point
+- **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
+- **Technical Definition:** A point in time during the life cycle when a decision crucial to the direction or viability of an asset is made.
+- **Detailed Explanation:** Key decision points identify when an appointing party or other relevant decision-maker needs information to make a significant decision. During a project, they generally align with project stages, but the term is about the decision and its timing rather than simply the stage boundary. Information requirements and delivery milestones should be planned so that relevant information is available to support the decision.
+- **Context & Application:** Strategic planning, project definition, stage-gate decisions, procurement, design, construction, commissioning and asset management.
+- **Discipline / Category:** BIM / Information Management and Decision Planning.
+- **Related Terms:** Information Requirement; PIR; Appointing Party; Information Delivery Milestone; Information Exchange; Plan of Work.
+- **Research Basis:** ISO 19650-1:2018, 3.2.14; ISO 19650-2:2018, 5.1.2; UK BIM Framework Guidance Part 2, Third/Fourth Editions.
+- **Internal Verification Status:** PARTIALLY VERIFIED — the definition and relationship to project stages are supported by accessible standard-derived text; project planning implications are supported by ISO 19650-2-derived guidance.
+- **Outstanding Checks:** Confirm clause numbering against the applicable national adoption and distinguish key decision points from ordinary project milestones and information delivery milestones.
+
+### BIM-TG-030 — Structured Information Container
+
+- **English Technical Term:** Structured Information Container
+- **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
+- **Technical Definition:** A category of information container that can be interpreted by people or machines without using natural language processing or generative artificial intelligence.
+- **Detailed Explanation:** The ISO/DIS 19650-1:2026 preview uses this term and gives geometrical models, schedules and databases as examples. The published ISO 19650-1:2018 instead describes structured information containers in a note under the general Information Container definition, with similar examples. This entry is retained provisionally to make the distinction useful to readers, but the headword's formal status depends on the edition ultimately adopted for the glossary.
+- **Context & Application:** Information classification, model and data exchange, automated checking, information federation and CDE management.
+- **Discipline / Category:** BIM / Information Containers and Data.
+- **Related Terms:** Information Container; Unstructured Information Container; Information Model; Geometrical Information; Database; Schedule.
+- **Research Basis:** ISO 19650-1:2018, 3.3.12 Note 1; ISO/DIS 19650-1:2026, 3.2.15 (draft); UK BIM Framework Guidance Part 1.
+- **Internal Verification Status:** PARTIALLY VERIFIED — the concept and examples are supported by the published 2018 note; separate formal definition appears in the 2026 draft only.
+- **Outstanding Checks:** Do not present the separate headword as a published ISO 19650-1:2018 defined term. Reassess after the revision is published and confirm local adoption.
+
+### BIM-TG-031 — Unstructured Information Container
+
+- **English Technical Term:** Unstructured Information Container
+- **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
+- **Technical Definition:** A category of information container that can only be interpreted by people or machines using natural language processing or generative artificial intelligence.
+- **Detailed Explanation:** The ISO/DIS 19650-1:2026 preview uses this term and gives written reports, diagrams, video clips and sound recordings as examples. The published ISO 19650-1:2018 already identifies documentation, video clips and sound recordings as examples of unstructured information containers in a note under Information Container. The separate headword is therefore provisional and reflects proposed draft-era terminology, not a claim that the 2018 edition contains a standalone definition.
+- **Context & Application:** Document and media management, information exchange, asset records, project communications and CDE workflows.
+- **Discipline / Category:** BIM / Information Containers and Data.
+- **Related Terms:** Information Container; Structured Information Container; Information Model; Documentation; CDE.
+- **Research Basis:** ISO 19650-1:2018, 3.3.12 Note 1; ISO/DIS 19650-1:2026, 3.2.16 (draft).
+- **Internal Verification Status:** PARTIALLY VERIFIED — examples are supported by the published 2018 note; the separate formal definition and NLP/AI wording are available in the 2026 draft only.
+- **Outstanding Checks:** Confirm whether the 2026 wording survives into the final published edition. Keep the distinction between current published text and draft terminology explicit.
+
+### BIM-TG-032 — Information Deliverable
+
+- **English Technical Term:** Information Deliverable
+- **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
+- **Technical Definition:** An item or set of information required to be provided for a defined purpose under the applicable information requirements and delivery arrangements.
+- **Detailed Explanation:** The expression is used in ISO 19650 implementation guidance to describe information to be provided and assessed against the required level of information need. A deliverable may be provided through one or more information containers; it should not be assumed that one deliverable always equals one file, one model or one container. This is an editorial working definition for a widely used expression, not a claim that “Information Deliverable” is a separately defined term in ISO 19650-1:2018.
+- **Context & Application:** EIR and appointment planning, Level of Information Need, TIDP/MIDP, information exchange, checking and acceptance.
+- **Discipline / Category:** BIM / Information Delivery.
+- **Related Terms:** Information Requirement; Information Container; Information Model; Level of Information Need; TIDP; MIDP; Information Exchange.
+- **Research Basis:** UK BIM Framework Guidance Part 1, Section 6.5; UK BIM Framework Guidance Part 2, Fourth Edition, Sections 4.3–4.4; ISO 19650-2:2018 delivery-planning context.
+- **Internal Verification Status:** PARTIALLY VERIFIED — usage and practical relationship to Level of Information Need are supported by UK BIM Framework guidance; formal headword status is not established as an ISO 19650-1:2018 definition.
+- **Outstanding Checks:** Decide whether this should remain a glossary headword or be treated as a cross-reference/phrase under Information Requirement and Information Container. Verify the precise deliverable terminology in the applicable national adoption and project context.
+
+---
+
 ## 3. Candidate Terms for Later BIM Expansion
 
 The specialist report suggested the following additional entries. They are retained as a research backlog only; they are not yet approved entries and have not been assigned production IDs.
 
-- Information Acceptance Criteria
+- Information Acceptance Criteria (research backlog only — no sufficiently authoritative, directly applicable ISO 19650 definition established in this pass)
 
 Each candidate must undergo duplicate checking, scope review, source verification and classification before admission to the production register.
 
@@ -430,6 +501,10 @@ Each candidate must undergo duplicate checking, scope review, source verificatio
 | BIM-SRC-016 | ISO 19650-1:2018 — Concepts and principles | Definitions of appointed party, appointing party, delivery team and task team; role and team relationships | Accessible national-body preview used for initial terminology check; licensed ISO text required for final clause-level verification. |
 | BIM-SRC-017 | UK BIM Framework Guidance Part 2: Parties, teams and processes for the delivery phase of assets, Edition 6 (February 2021) | Practical explanation of appointing party, lead appointed party, appointed party and delivery-team coordination | Implementation guidance, not a substitute for normative ISO text; distinguish explanatory role descriptions from formal definitions. |
 | BIM-SRC-018 | ISO 19650-2:2018; UK BIM Framework Guidance Part 2; BIM Toolkit Part 0 and Project Information Requirements Guidance | Information delivery milestone terminology, planning and relationship to key decision points | ISO clause definition is reproduced in BIM Toolkit terminology mapping; verify against the applicable published national adoption before final approval. |
+| BIM-SRC-019 | ISO 19650-1:2018 — Concepts and principles, especially 3.2.14 and 3.3.8 | Key Decision Point and Information Model definitions | Accessible standard-derived text; licensed standard and applicable national adoption required for final clause-level verification. |
+| BIM-SRC-020 | ISO 19650-2:2018, 5.1.2; UK BIM Framework Guidance Part 2, Third/Fourth Editions | Key Decision Point and project information requirements planning | Guidance explains decision-led requirements; do not confuse a decision point with a delivery milestone. |
+| BIM-SRC-021 | ISO 19650-1:2018, 3.3.12 Note 1; ISO/DIS 19650-1:2026, 3.2.15–3.2.16 | Structured and unstructured information container concepts | 2018 edition provides examples in a note; separate formal definitions appear in the 2026 DIS preview only. DIS is not a published replacement. |
+| BIM-SRC-022 | UK BIM Framework Guidance Part 1, Section 6.5; Guidance Part 2, Fourth Edition, Sections 4.3–4.4 | Information Deliverable usage and relationship to Level of Information Need | Implementation guidance supports usage; not evidence of a standalone ISO 19650-1:2018 defined term. |
 
 
 ### ISO 19650 Series Catalogue Check (2026-12-31)\n\n| Part | Published edition shown by ISO | Current catalogue note |\n|---|---|---|\n| 1 | ISO 19650-1:2018 | ISO/DIS 19650-1 is listed as under development; draft is not a published replacement. |\n| 2 | ISO 19650-2:2018 | ISO/DIS 19650-2 is listed as under development; draft is not a published replacement. |\n| 3 | ISO 19650-3:2020 | ISO/DIS 19650-3 is listed as under development; draft is not a published replacement. |\n| 4 | ISO 19650-4:2022 | Published edition listed. |\n| 5 | ISO 19650-5:2020 | Published edition listed; ISO BIM sector page notes review in 2025. |\n| 6 | ISO 19650-6:2025 | Published Edition 1, January 2025. |\n\nThis is a dated catalogue snapshot, not a guarantee of future status. Recheck immediately before publication.\n\n### Official and guidance links
