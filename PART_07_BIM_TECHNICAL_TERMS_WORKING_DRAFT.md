@@ -314,21 +314,94 @@ The following five candidates have passed an initial duplicate/scope screen agai
 
 ---
 
+## 2B. BIM Parties, Teams and Information Delivery Milestones — Additional Production Drafts
+
+The following candidates were screened against the 21 entry headings currently present in this working file. No exact headword duplicates were found in that file. The repository code-search endpoint returned no indexed matches, so this is not represented as a complete repository-wide duplicate audit. The definitions below are editorial paraphrases; ISO-derived terms are distinguished from explanatory role descriptions in UK BIM Framework guidance.
+
+### BIM-TG-022 — Appointing Party
+
+- **English Technical Term:** Appointing Party
+- **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
+- **Technical Definition:** The party that receives information concerning works, goods or services from a lead appointed party.
+- **Detailed Explanation:** The appointing party establishes relevant information requirements and appoints a lead appointed party to provide information. Depending on the country and project context, it may be called the client, owner or employer, but the ISO term is not restricted to those labels. It should not automatically be equated with the client role, which ISO 19650-1 defines separately.
+- **Context & Application:** Project and asset information management; procurement, appointments, information requirements and receipt of deliverables.
+- **Discipline / Category:** BIM / Parties and Roles.
+- **Related Terms:** Lead Appointed Party; Appointed Party; Appointment; Client; EIR; PIR; Information Delivery Milestone.
+- **Research Basis:** ISO 19650-1:2018, 3.2.4; UK BIM Framework Guidance Part 2, Edition 6 (February 2021).
+- **Internal Verification Status:** PARTIALLY VERIFIED — the standard-derived definition and distinction from “client” are supported by accessible ISO preview text; process explanation is supported by UK BIM Framework guidance.
+- **Outstanding Checks:** Verify the full notes and appointment relationships against the licensed standard; check any jurisdiction-specific national terminology before publication.
+
+### BIM-TG-023 — Lead Appointed Party
+
+- **English Technical Term:** Lead Appointed Party
+- **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
+- **Technical Definition:** An appointed party identified to lead and coordinate information management and information delivery for a delivery team, including coordination of information with the appointing party.
+- **Detailed Explanation:** ISO 19650-1 identifies a lead appointed party for each delivery team and notes that it may be the same organisation as one of the task teams. UK BIM Framework Guidance Part 2 explains the role as coordinating information between the delivery team and the appointing party. The term “prospective lead appointed party” is used before the appointment is confirmed; it should not be confused with the confirmed role.
+- **Context & Application:** Tendering, appointment, delivery-team coordination, information requirements, BEP, TIDPs and MIDP.
+- **Discipline / Category:** BIM / Parties and Roles.
+- **Related Terms:** Appointing Party; Appointed Party; Delivery Team; Task Team; BEP; EIR; TIDP; MIDP.
+- **Research Basis:** ISO 19650-1:2018, 3.2.3 and 3.2.6 notes; ISO 19650-2:2018; UK BIM Framework Guidance Part 2, Edition 6 (February 2021), Sections 1.3–1.4.
+- **Internal Verification Status:** PARTIALLY VERIFIED — the role's place in the delivery team is supported by standard-derived text; detailed coordination responsibilities are supported by implementation guidance rather than a standalone definition in the accessible extract.
+- **Outstanding Checks:** Confirm exact role obligations and clause mapping in licensed ISO 19650-2 text. Avoid implying that the lead appointed party must always be a separate legal entity from every task team.
+
+### BIM-TG-024 — Appointed Party
+
+- **English Technical Term:** Appointed Party
+- **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
+- **Technical Definition:** A provider of information concerning works, goods or services.
+- **Detailed Explanation:** An appointed party provides information under an appointment, whether or not a formal written appointment is in place. A delivery team may contain multiple appointed parties. ISO 19650-1 notes that a lead appointed party should be identified for each delivery team, while allowing that organisation also to be one of the task teams. The term describes an information-providing role and should not be limited to a contractor or consultant category.
+- **Context & Application:** Design, engineering, construction, specialist supply, asset-management services and other appointed information-provision activities.
+- **Discipline / Category:** BIM / Parties and Roles.
+- **Related Terms:** Appointing Party; Lead Appointed Party; Appointment; Delivery Team; Task Team; EIR; TIDP.
+- **Research Basis:** ISO 19650-1:2018, 3.2.3; CEN/TR 17439:2020, Section 5.1.3; UK BIM Framework Guidance Part 2.
+- **Internal Verification Status:** PARTIALLY VERIFIED — the concise definition and notes are supported by accessible standard-derived text and implementation guidance.
+- **Outstanding Checks:** Verify exact wording and notes against the licensed standard; retain the distinction between appointed party (a party/organisation role) and task team (individuals assembled to perform a task).
+
+### BIM-TG-025 — Delivery Team
+
+- **English Technical Term:** Delivery Team
+- **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
+- **Technical Definition:** The lead appointed party and its appointed parties.
+- **Detailed Explanation:** A delivery team is the group of parties organised to fulfil the information requirements associated with its delivery activities. It may range from a single person undertaking all necessary functions to a complex arrangement of multiple task teams. More than one delivery team may be appointed simultaneously or sequentially for one asset or project. ISO 19650-1 also notes that a delivery team may be assembled by the appointing party rather than by the lead appointed party.
+- **Context & Application:** Project delivery, asset-management activities, appointment structures, information coordination and delivery planning.
+- **Discipline / Category:** BIM / Teams and Organisational Structure.
+- **Related Terms:** Lead Appointed Party; Appointed Party; Task Team; Project Team; Appointment; TIDP; MIDP.
+- **Research Basis:** ISO 19650-1:2018, 3.2.6 and notes; UK BIM Framework Guidance Part 2, Edition 6.
+- **Internal Verification Status:** PARTIALLY VERIFIED — definition and structural notes are supported by accessible ISO 19650-1 text; practical role descriptions are supported by implementation guidance.
+- **Outstanding Checks:** Verify all notes in the licensed standard. Keep “delivery team” distinct from “project team”; do not assume every project participant is part of the same delivery team.
+
+### BIM-TG-026 — Task Team
+
+- **English Technical Term:** Task Team
+- **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
+- **Technical Definition:** Individuals assembled to perform a specific task.
+- **Detailed Explanation:** A task team is formed around a defined task within the wider delivery-team structure. It may comprise individuals from one organisation or, depending on the delivery arrangement, participants working across organisations. Task teams undertake assigned information-production activities and contribute their planned deliverables through task-level information delivery planning. It is not synonymous with the appointed party: one is a group of individuals assembled for a task, while the other is a provider of information.
+- **Context & Application:** Design and engineering packages, specialist coordination, construction tasks, information production and TIDP preparation.
+- **Discipline / Category:** BIM / Teams and Organisational Structure.
+- **Related Terms:** Delivery Team; Appointed Party; Lead Appointed Party; TIDP; Responsibility Matrix; Information Deliverable.
+- **Research Basis:** ISO 19650-1:2018, 3.2.7; UK BIM Framework Guidance Part 2; ISO 19650-2:2018.
+- **Internal Verification Status:** PARTIALLY VERIFIED — concise definition is supported by accessible ISO 19650-1 text; the practical relationship to TIDPs is supported by UK BIM Framework guidance.
+- **Outstanding Checks:** Verify the complete clause context and confirm whether project-specific arrangements alter the task-team composition. Do not define it solely as a company or contractual entity.
+
+### BIM-TG-027 — Information Delivery Milestone
+
+- **English Technical Term:** Information Delivery Milestone
+- **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
+- **Technical Definition:** A scheduled event for a predefined information exchange.
+- **Detailed Explanation:** An information delivery milestone establishes a planned point at which specified information is to be exchanged to support project or asset-management decisions and activities. Milestones should be related to the project’s plan of work and relevant key decision points. A milestone is not necessarily identical to a specific calendar date or to a single information exchange: multiple exchanges may be associated with one milestone, and actual exchange dates may need to be set separately.
+- **Context & Application:** Project information requirements, appointment planning, delivery programmes, TIDPs, MIDPs and decision-making across project stages.
+- **Discipline / Category:** BIM / Information Delivery Planning.
+- **Related Terms:** Information Requirement; PIR; EIR; Information Exchange; TIDP; MIDP; Key Decision Point; Plan of Work.
+- **Research Basis:** ISO 19650-2:2018, 3.1.3.2 and 5.1.3; UK BIM Framework Guidance Part 2, Third Edition (January 2020) and Edition 6 (February 2021); BIM Toolkit Part 0 and PIR Guidance.
+- **Internal Verification Status:** PARTIALLY VERIFIED — the concise definition is reproduced in BIM Toolkit terminology mapping; practical scheduling and relationship to key decision points are supported by UK BIM Framework and BIM Toolkit guidance.
+- **Outstanding Checks:** Confirm the exact definition and clause numbering in the applicable published national adoption of ISO 19650-2. Distinguish the scheduled milestone from the actual information-exchange date and from a project-stage boundary.
+
+---
+
 ## 3. Candidate Terms for Later BIM Expansion
 
 The specialist report suggested the following additional entries. They are retained as a research backlog only; they are not yet approved entries and have not been assigned production IDs.
 
-- Asset Information Model (AIM)
-- Project Information Model (PIM)
-- Common Data Environment (CDE)
-- Information Container
-- Information Exchange
-- Appointing Party
-- Lead Appointed Party
-- Appointed Party
-- Delivery Team
-- Task Team
-- Information Delivery Milestone
 - Information Acceptance Criteria
 
 Each candidate must undergo duplicate checking, scope review, source verification and classification before admission to the production register.
@@ -354,6 +427,9 @@ Each candidate must undergo duplicate checking, scope review, source verificatio
 | BIM-SRC-013 | UK BIM Framework GIIG Glossary, Version 3 (2023) | AIM definition; information container; information exchange; standard-derived terminology | Accessible glossary reproduces selected ISO 19650-1:2018 definitions and references. Secondary explanatory source; verify against the standard before final approval. |
 | BIM-SRC-014 | UK BIM Framework Guidance Part C: Facilitating the CDE workflow and technical solutions, Edition 1 (September 2020) | CDE workflow, solutions, roles, metadata and distributed technology arrangements | Guidance source; edition and applicable national-annex context must be checked for jurisdiction. |
 | BIM-SRC-015 | CEN/TR 17439:2020 — Guidance on how to implement EN ISO 19650-1 and -2 | Information container, CDE, information model and implementation context | Technical report reproduces standard-derived definitions and explanatory material; not a substitute for the normative standards. |
+| BIM-SRC-016 | ISO 19650-1:2018 — Concepts and principles | Definitions of appointed party, appointing party, delivery team and task team; role and team relationships | Accessible national-body preview used for initial terminology check; licensed ISO text required for final clause-level verification. |
+| BIM-SRC-017 | UK BIM Framework Guidance Part 2: Parties, teams and processes for the delivery phase of assets, Edition 6 (February 2021) | Practical explanation of appointing party, lead appointed party, appointed party and delivery-team coordination | Implementation guidance, not a substitute for normative ISO text; distinguish explanatory role descriptions from formal definitions. |
+| BIM-SRC-018 | ISO 19650-2:2018; UK BIM Framework Guidance Part 2; BIM Toolkit Part 0 and Project Information Requirements Guidance | Information delivery milestone terminology, planning and relationship to key decision points | ISO clause definition is reproduced in BIM Toolkit terminology mapping; verify against the applicable published national adoption before final approval. |
 
 
 ### ISO 19650 Series Catalogue Check (2026-12-31)\n\n| Part | Published edition shown by ISO | Current catalogue note |\n|---|---|---|\n| 1 | ISO 19650-1:2018 | ISO/DIS 19650-1 is listed as under development; draft is not a published replacement. |\n| 2 | ISO 19650-2:2018 | ISO/DIS 19650-2 is listed as under development; draft is not a published replacement. |\n| 3 | ISO 19650-3:2020 | ISO/DIS 19650-3 is listed as under development; draft is not a published replacement. |\n| 4 | ISO 19650-4:2022 | Published edition listed. |\n| 5 | ISO 19650-5:2020 | Published edition listed; ISO BIM sector page notes review in 2025. |\n| 6 | ISO 19650-6:2025 | Published Edition 1, January 2025. |\n\nThis is a dated catalogue snapshot, not a guarantee of future status. Recheck immediately before publication.\n\n### Official and guidance links
