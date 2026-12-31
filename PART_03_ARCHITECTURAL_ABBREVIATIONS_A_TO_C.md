@@ -304,7 +304,7 @@ The entries below are compiled from actual architectural/construction drawing sc
 - **Technical Definition:** A chain-link fence is a fencing assembly that uses a continuous mesh fabric made from metal wire helically wound and interwoven to form a series of connected openings, commonly diamond-shaped. The fabric is supported by a framework that may include posts, rails and tension wires. Chain-link fabric is manufactured to specified mesh size, wire size, height, selvage and coating or material requirements.
 - **Context Note:** CL may also mean Centre Line. These meanings must remain separate and be interpreted from the drawing context.
 - **Verification Status:** VERIFIED
-- **Source Record:** ARC-SRC-001; ARC-SRC-003; ARC-SRC-006; ARC-SRC-007; ARC-SRC-073; ARC-SRC-074
+- **Source Record:** ARC-SRC-001; ARC-SRC-003; ARC-SRC-007; ARC-SRC-073; ARC-SRC-074
 
 ### ARC-ABBR-027 — CLG
 
