@@ -243,3 +243,18 @@ The report's obsolete reference to a separate ISO/DIS 19650-3 catalogue record a
 The audit used accessible standard previews and public guidance. It is a targeted clause-and-scope check, not a full licensed-standard review. National adoptions, amendments and jurisdiction-specific terminology remain to be checked where applicable. No entry in this batch was promoted to VERIFIED, APPROVED or PUBLISHED. BIM-TG-030 and BIM-TG-031 remain provisional headwords; BIM-TG-023 and BIM-TG-032 remain editorial working definitions. Myanmar Translation Review remains deferred to the Project Owner.
 
 **Working draft commit for this batch:** a4d38574582eac160ec1a9ece9366f59d9daf38a
+
+
+## 12. Fetch-back QA — BIM-TG-021 to BIM-TG-032 (2026-12-31)
+
+- Latest working draft fetched from GitHub after the audit commit.
+- Working draft blob SHA: `1b4371f8fe6167cf3106b2321d683de0d84a3009`.
+- Entry count: 48.
+- Unique Entry IDs: 48.
+- Missing required entry fields: 0 across all 48 entries.
+- BIM-TG-021 now uses the formal verb headword “Exchange Information (Verb)”.
+- BIM-TG-023 explicitly identifies its definition as editorial because ISO 19650-1:2018 does not separately define “lead appointed party” in Clause 3.2.
+- BIM-TG-030 and BIM-TG-031 are explicitly provisional editorial sub-concepts; draft-only definitions are not attributed to the published 2018 edition.
+- BIM-TG-025 and BIM-TG-026 clause references were confirmed as 3.2.6 and 3.2.7 respectively.
+- No entry was promoted to VERIFIED, APPROVED or PUBLISHED. Existing status distribution remains unchanged.
+- The progress report itself was fetched before this QA-note update; a final fetch-back is required after committing this section.
