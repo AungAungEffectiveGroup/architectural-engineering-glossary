@@ -126,3 +126,34 @@ Access to public catalogue pages and previews does not equal access to every ful
 10. Keep Myanmar Translation Review deferred until the English technical verification gate is substantially complete.
 
 **Current decision:** BIM remains an English-first technical working draft. It is not approved for publication. No Myanmar translation has been approved by this audit.
+
+
+## 8. Additional Verification Batch — BIM-TG-007 to BIM-TG-014
+
+**Date:** 2026-12-31
+
+The following entries were revised against accessible text of ISO 19650-2:2018 and UK BIM Framework guidance. They remain PARTIALLY VERIFIED; the full licensed standard and final revised edition have not been fully checked.
+
+- **BIM-TG-007 — BEP:** Definition aligned with ISO 19650-2:2018, 3.1.3.1. Clarified the pre-appointment note and distinguished the BEP resource from separate capability/capacity, mobilization, risk and information-delivery resources.
+- **BIM-TG-008 — Pre-appointment BEP:** Aligned with 3.1.3.1 Note 1 and 5.3.2; clarified tender-response purpose and distinction from post-appointment arrangements.
+- **BIM-TG-009 — TIDP:** Definition aligned with 3.1.3.4 (“schedule of information containers and delivery dates, for a specific task team”); relationship to task teams and MIDP clarified.
+- **BIM-TG-010 — MIDP:** Definition aligned with 3.1.3.3 (“plan incorporating all relevant task information delivery plans”); lead appointed party aggregation role and Clause 5.4.5 considerations clarified.
+- **BIM-TG-011 — Responsibility Matrix:** High-level and detailed stages mapped to 5.3.2 and 5.4.2; clarified WHAT/WHEN/WHO allocation and distinction from RACI.
+- **BIM-TG-012 — Project Information Standard:** Scope aligned with 5.1.4; clarified information exchange, structure/classification, Level of Information Need assignment and operational use considerations.
+- **BIM-TG-013 — Information Protocol:** Definition and explanation aligned with 5.1.8; licence agreements, obligations, CDE, IP, liability and reuse considerations clarified. Legal effect remains jurisdiction- and contract-dependent.
+- **BIM-TG-014 — Information Production Methods and Procedures:** Scope aligned with 5.1.5; clarified the four matters the appointing party is to consider and avoided implying a universal standalone document template.
+
+### Evidence used for this batch
+
+- ISO 19650-2:2018, accessible text of clauses 3.1.3.1–3.1.3.4, 5.1.4, 5.1.5, 5.1.8, 5.3.2, 5.4.2, 5.4.4 and 5.4.5.
+- UK BIM Framework Guidance Part 2, Edition 4 (April 2020), Section 5 (BEP).
+- UK BIM Framework Guidance Part F, Edition 1 (September 2020), Sections 3 and 4 (responsibility matrices, TIDP and MIDP).
+- CEN/TR 17439:2020, Section 5.4 (information delivery plans).
+
+The accessible ISO text is a secondary-hosted preview/copy and is not a substitute for the licensed official standard. Clause-level final verification remains outstanding.
+
+### Corrections and limitations
+
+- Earlier progress wording suggesting that a separate ISO/DIS 19650-3 was listed is corrected. The official ISO/DIS 19650-2, Edition 2 record states that it is intended to replace both ISO 19650-2:2018 and ISO 19650-3:2020. No separate current ISO/DIS 19650-3 record was established in this audit.
+- The revised Part 2 is still a DIS draft; it is not a published replacement. Current published Parts 2 and 3 remain the baseline until ISO publishes a replacement.
+- No entry in this batch has been promoted to VERIFIED or approved for publication.
