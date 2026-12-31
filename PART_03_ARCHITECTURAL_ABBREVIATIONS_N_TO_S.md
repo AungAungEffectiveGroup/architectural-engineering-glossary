@@ -413,7 +413,7 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Technical Definition:** A cardinal directional designation identifying the southward reference used to orient a drawing, map or site. South is the compass direction opposite north and is normally shown as S on a north-oriented plan or map.
 - **Context Note:** Read with the north arrow and project survey information. The south direction on a drawing is determined by the stated orientation reference, not necessarily by the bottom edge of the sheet; distinguish true/geographic, grid and magnetic north references where relevant.
 - **Verification Status:** VERIFIED
-- **Source Record:** ARC-SRC-320; ARC-SRC-321; ARC-SRC-322; ARC-SRC-331; ARC-SRC-337; ARC-SRC-402.
+- **Source Record:** ARC-SRC-320; ARC-SRC-321; ARC-SRC-322; ARC-SRC-331; ARC-SRC-402.
 
 ### ARC-ABBR-186 — SA
 - **Full Form:** Supply Air
