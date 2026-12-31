@@ -43,7 +43,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Technical Definition:** A fixed support bar designed to provide a secure gripping surface and assist users with balance, transfer, repositioning or movement, particularly when using toilets, baths, showers and other accessible facilities.
 - **Context Note:** A grab bar is a support fitting, not simply a decorative rail. Its position, orientation, diameter or gripping profile, wall clearance, fixing, supporting substrate and structural strength must comply with the applicable accessibility code and project specification. Distinguish a grab bar from a handrail, which is generally provided along stairs and ramps for continuous guidance and support. Confirm the relevant jurisdiction and use-specific requirements.
 - **Verification Status:** VERIFIED
-- **Source Record:** ARC-SRC-160; ARC-SRC-167; ARC-SRC-166; ARC-SRC-186; ARC-SRC-187.
+- **Source Record:** ARC-SRC-160; ARC-SRC-167; ARC-SRC-186; ARC-SRC-187.
 
 ### ARC-ABBR-078 — GC
 - **Full Form:** General Contractor
@@ -52,7 +52,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Technical Definition:** The individual or organisation that contracts directly with the owner or employer to carry out the construction project or the main construction works. The general contractor typically plans, manages and coordinates site operations, labour, materials, suppliers and subcontractors to deliver the contracted work.
 - **Context Note:** The term is commonly associated with traditional design–bid–build procurement, but project delivery arrangements vary. The general contractor's authority, design responsibility, scope, risk allocation, subcontracting obligations and responsibility for completion are determined by the owner–contractor agreement, general conditions and other contract documents. Do not assume that the abbreviation alone defines the contractual role.
 - **Verification Status:** VERIFIED
-- **Source Record:** ARC-SRC-160; ARC-SRC-161; ARC-SRC-167; ARC-SRC-166; ARC-SRC-188; ARC-SRC-189.
+- **Source Record:** ARC-SRC-160; ARC-SRC-161; ARC-SRC-167; ARC-SRC-188; ARC-SRC-189.
 
 ### ARC-ABBR-079 — GEN
 - **Full Form:** General
@@ -118,7 +118,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Technical Definition:** A factory-manufactured sheet panel consisting primarily of a gypsum core enclosed by paper or another facing material. Gypsum wallboard is fixed to framing or another suitable substrate to form interior wall and ceiling linings and may be used in partition and other building assemblies.
 - **Context Note:** GWB is commonly referred to as gypsum board, drywall or plasterboard, although product terminology varies by market. Board type, core formulation, facing, thickness, width, length, edge profile, fire-resistance classification, moisture resistance, impact resistance and acoustic performance vary by product. Specify the board type and installation system, including framing, fasteners, joint treatment and required assembly performance. Do not assume that ordinary gypsum wallboard provides a fire-rated or moisture-resistant assembly by itself.
 - **Verification Status:** VERIFIED
-- **Source Record:** ARC-SRC-160; ARC-SRC-161; ARC-SRC-162; ARC-SRC-167; ARC-SRC-166; ARC-SRC-204; ARC-SRC-205.
+- **Source Record:** ARC-SRC-160; ARC-SRC-161; ARC-SRC-162; ARC-SRC-167; ARC-SRC-204; ARC-SRC-205.
 
 ### ARC-ABBR-085 — GYP
 - **Full Form:** Gypsum
@@ -233,7 +233,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Technical Definition:** A unit of time equal to 60 minutes, used in architectural and construction documentation to express a duration or rating period.
 - **Context Note:** In a fire-resistance rating, the stated number of hours indicates a duration under the applicable test or classification criteria. Do not interpret HR as Handrail in this context.
 - **Verification Status:** VERIFIED
-- **Source Record:** ARC-SRC-166; ARC-SRC-179
+- **Source Record:** ARC-SRC-179
 
 ### ARC-ABBR-096 — HR
 - **Full Form:** Handrail
@@ -627,7 +627,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Technical Definition:** An intermediate floor level inserted within a storey, between that storey's main floor and ceiling, and commonly occupying only part of the room or floor area. It creates occupiable space above and below its floor and is generally treated as part of the storey in which it is located when it meets the applicable code criteria.
 - **Context Note:** A physical intermediate floor is not automatically a code-defined mezzanine. Area limits, openness, clear heights, means of egress, fire protection and treatment as a storey vary by jurisdiction and code edition. Distinguish a mezzanine from an equipment platform, attic, balcony or full additional storey by checking the applicable building regulations and approved plans.
 - **Verification Status:** VERIFIED
-- **Source Record:** ARC-SRC-160; ARC-SRC-161; ARC-SRC-162; ARC-SRC-167; ARC-SRC-166; ARC-SRC-301; ARC-SRC-302.
+- **Source Record:** ARC-SRC-160; ARC-SRC-161; ARC-SRC-162; ARC-SRC-167; ARC-SRC-301; ARC-SRC-302.
 
 ### ARC-ABBR-135 — MFR
 - **Full Form:** Manufacturer
@@ -645,7 +645,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Technical Definition:** A chamber with a removable cover constructed on a drain or sewer to permit access by personnel for inspection, cleaning, testing, maintenance or repair. It forms part of the underground drainage or sewerage system and may include a cover, access shaft, chamber base, benching and flow channel.
 - **Context Note:** In drainage and sewerage terminology, a manhole is intended to permit personnel entry; an inspection chamber generally permits cleaning or inspection equipment to be introduced from the surface but does not provide personnel access. Dimensions, access restrictions, cover loading, confined-space controls and safety requirements depend on the applicable standard, authority and location. Do not assume every access chamber is a manhole.
 - **Verification Status:** VERIFIED
-- **Source Record:** ARC-SRC-160; ARC-SRC-161; ARC-SRC-162; ARC-SRC-167; ARC-SRC-166; ARC-SRC-304; ARC-SRC-305.
+- **Source Record:** ARC-SRC-160; ARC-SRC-161; ARC-SRC-162; ARC-SRC-167; ARC-SRC-304; ARC-SRC-305.
 
 ### ARC-ABBR-137 — MIN
 - **Full Form:** Minimum
