@@ -631,11 +631,27 @@ The following terms were screened against the 27 entry headings in this working 
 
 ---
 
+### BIM-TG-045 — Information Container Identification Convention
+
+- **English Technical Term:** Information Container Identification Convention
+- **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
+- **Technical Definition:** An agreed and documented set of rules that determines how unique identifiers are constructed and assigned to information containers, including the data fields used, their sequence or delimitation, and the codification applied to each field.
+- **Detailed Explanation:** The convention enables information containers to be identified consistently and unambiguously within the applicable information-management environment. ISO 19650-2:2018 requires the project CDE to enable each information container to have a unique ID based on an agreed and documented convention comprising fields separated by a delimiter, with each field assigned a value from an agreed and documented codification standard. The standard does not prescribe one universal international field sequence or code list. National Annexes and project information standards may define different fields, ordering, delimiters and permitted values. The seven-field Project–Originator–Volume/System–Level/Location–Type–Role/Discipline–Number arrangement is an illustrative UK-oriented convention and must not be treated as mandatory for every country or project. The revised UK National Annex published in 2021 changed field descriptions and code recommendations and removed field-code length recommendations; therefore older examples must be checked against the applicable current national annex.
+- **Context & Application:** CDE configuration; information-container naming and identification; project information standards; information exchange; cross-party information coordination.
+- **Discipline / Category:** BIM / Information Container Identification and Naming.
+- **Related Terms:** Information Container; Information Container Metadata; Revision (Information Container); Status Code (Information Container); Classification Code (Information Container); Project Information Standard; Common Data Environment.
+- **Research Basis:** ISO 19650-2:2018, Clause 5.1.7; BS EN ISO 19650-2:2018 & Revised UK National Annex (BSI, 28 February 2021); BIM Toolkit National Annex Guidance, Sections 1–2; UK BIM Framework Guidance Part 1, Section 7.
+- **Internal Verification Status:** PARTIALLY VERIFIED — The unique-ID, agreed-field and codification principles are supported by accessible ISO 19650-2:2018 text and National Annex guidance. The specific field structure is jurisdictional and implementation-dependent.
+- **Outstanding Checks:** Verify the complete licensed ISO text and the current applicable national adoption; obtain the authoritative revised National Annex field table before documenting UK-specific field names or code values; check the project information standard for local field definitions. Do not publish a universal seven-field template.
+
+---
+
 ## 3. Candidate Terms for Later BIM Expansion
 
 The specialist report suggested the following additional entries. They are retained as a research backlog only; they are not yet approved entries and have not been assigned production IDs.
 
 - Information Acceptance Criteria (research backlog only — no sufficiently authoritative, directly applicable ISO 19650 definition established in this pass)
+- Individual UK naming fields (Project, Originator, Volume/System, Level/Location, Type, Role/Discipline and Number) are not currently separate headwords; treat them as sub-concepts under BIM-TG-045 unless later scope and source review justify independent entries.
 
 Each candidate must undergo duplicate checking, scope review, source verification and classification before admission to the production register.
 
@@ -678,6 +694,7 @@ Each candidate must undergo duplicate checking, scope review, source verificatio
 | BIM-SRC-031 | ISO 19650-1:2018, 12.1; ISO 19650-2:2018, 5.1.7; UK BIM Framework Guidance Part C, Sections 2.2–3.1 | Metadata assignment, including revision, status and classification metadata | Guidance Part C notes that ISO 19650 does not formally define metadata; its definition is explanatory and not an ISO glossary definition. |
 | BIM-SRC-032 | ISO 19650-1:2018, 12.1; ISO 19650-2:2018, UK National Annex NA.4.3; UK BIM Framework Guidance Part C, Section 5 | Revision and WIP version control; preliminary/contractual revision examples | P/C prefixes and P01.01-style syntax are UK National Annex examples, not universal ISO-wide numbering requirements. |
 | BIM-SRC-033 | ISO 19650-1:2018, 12.1; ISO 19650-2:2018, 5.1.7 and applicable National Annex; UK BIM Framework Guidance Part C, Sections 4 and 6 | Status code purpose, classification metadata and UK status-code examples | Status-code meanings and classification systems must be checked against the applicable national annex and project information standard.
+| BIM-SRC-034 | ISO 19650-2:2018, 5.1.7; BS EN ISO 19650-2:2018 & Revised UK National Annex (BSI, 28 February 2021); BIM Toolkit National Annex Guidance, Sections 1–2; UK BIM Framework Guidance Part 1, Section 7 | Unique information-container identifiers, agreed field conventions, field codification, national/project variation and revised UK Annex changes | ISO clause wording is supported by accessible standard-derived preview; BSI catalogue confirms revised UK Annex changes. Obtain licensed standard and authoritative current National Annex for final clause-level and field-code verification.
 
 
 ### Superseded Preliminary ISO 19650 Catalogue Snapshot (2026-12-31)
@@ -743,6 +760,18 @@ The official ISO catalogue was rechecked on 2026-12-31. The earlier catalogue sn
 - Recorded that ISO 19650 does not formally define metadata according to UK BIM Framework Guidance Part C; the glossary definition is therefore editorial, not attributed to ISO.
 - UK National Annex examples (P/C revision prefixes, S-series and A-series status codes, CR, and Uniclass) are not presented as universal ISO requirements.
 - All five entries remain PARTIALLY VERIFIED. No entry was promoted to APPROVED or PUBLISHED. Myanmar translation remains deferred.
+
+
+
+### Progress Record — 2026-12-31 (Information Container Identification Convention)
+
+- Re-fetched the current working draft and screened all 44 existing headwords before adding a new concept; no existing entry defines the overall identification convention.
+- Added BIM-TG-045 — Information Container Identification Convention, distinguishing the unique identifier convention from separately assigned revision, status and classification metadata.
+- Added BIM-SRC-034 for ISO 19650-2:2018 Clause 5.1.7, the BSI record for the revised UK National Annex, BIM Toolkit National Annex Guidance and UK BIM Framework Guidance Part 1.
+- Recorded that the ISO principle requires a unique ID based on an agreed documented field convention and codification, but does not prescribe one universal international field sequence.
+- Flagged that the revised UK National Annex changed field descriptions/codes and removed field-code length recommendations; older UK examples must not be copied as current universal rules.
+- Kept the seven UK-oriented field concepts as sub-concepts under BIM-TG-045 rather than creating seven potentially duplicative standalone entries.
+- BIM-TG-045 remains PARTIALLY VERIFIED. No approval, publication or Myanmar translation was performed.
 
 ### Official and guidance links
 - ISO/DIS 19650-1: https://www.iso.org/standard/89703.html
