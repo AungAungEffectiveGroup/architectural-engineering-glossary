@@ -133,7 +133,7 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Discipline / Context:** Architecture; wall sections, elevations, parapets and site retaining walls.
 - **Technical Definition:** A level reference identifying the upper surface or specified elevation of a wall, parapet, retaining wall or other wall-like construction element. It is commonly used to establish the vertical extent or termination level of the wall relative to the project datum.
 - **Context Note:** Confirm whether the reference is to the top of the structural wall, coping, parapet, cap, flashing or finished wall surface. These may be at different elevations. Identify the wall segment, local datum and any required falls or slopes; do not infer the coping or finished height from a TOW note unless explicitly stated.
-- **Verification Status:** VERIFIED
+- **Verification Status:** PARTIALLY VERIFIED
 - **Source Record:** ARC-SRC-431; ARC-SRC-432; ARC-SRC-436; ARC-SRC-472; ARC-SRC-473.
 
 ### ARC-ABBR-213 — TV
