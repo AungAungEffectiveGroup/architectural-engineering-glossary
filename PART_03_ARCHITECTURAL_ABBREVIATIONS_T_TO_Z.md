@@ -79,7 +79,7 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Technical Definition:** Describes a facility, component, structure, installation or arrangement intended for use for a limited period or for a defined phase of the project, rather than as a permanent part of the completed works. Temporary items may be removed after use, or may remain in place where the design and contract expressly allow.
 - **Context Note:** TEMP may also mean Temperature in some technical documents; these are separate meanings. Temporary does not mean unengineered or exempt from design, inspection, maintenance, approval or safety requirements. Confirm the intended service period, design loads, stability, responsible party, permits, installation/inspection requirements and removal or handover arrangements. Use this expansion only where the drawing context confirms it.
 - **Verification Status:** VERIFIED
-- **Source Record:** ARC-SRC-432; ARC-SRC-433; ARC-SRC-438.
+- **Source Record:** ARC-SRC-432; ARC-SRC-433; ARC-SRC-438; ARC-SRC-509.
 
 ### ARC-ABBR-241 — TEMP
 
@@ -107,7 +107,7 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Technical Definition:** A notation indicating that a hole, opening, penetration or other feature extends completely through the full thickness or extent of the referenced component or construction element, rather than terminating as a blind or partial-depth feature.
 - **Context Note:** Confirm the element penetrated, the full extent and the required opening size. THRU does not by itself define the method of forming the opening, sleeve, clearance, sealing, fire-stopping, waterproofing, acoustic treatment or structural reinforcement. Where the penetration crosses a fire-resistance-rated or weatherproof assembly, the required tested/approved penetration system and interface details must be specified.
 - **Verification Status:** VERIFIED
-- **Source Record:** ARC-SRC-431; ARC-SRC-432; ARC-SRC-438.
+- **Source Record:** ARC-SRC-431; ARC-SRC-432; ARC-SRC-438; ARC-SRC-510.
 
 ### ARC-ABBR-210 — T/O
 - **Full Form:** Top Of
@@ -220,10 +220,10 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Full Form:** Vinyl Wall Covering
 - **Myanmar Technical Meaning:** နံရံမျက်နှာပြင်တွင် ကပ်တပ်အသုံးပြုသော Vinyl အခြေခံ အလှဆင်အကာ
 - **Discipline / Context:** Architecture; interior finish schedules and wall finish details.
-- **Technical Definition:** A flexible wall-finish material with a vinyl surface or construction, applied to a wall as a decorative and/or protective covering.
-- **Context Note:** Confirm product type, backing, fire performance, cleanability, adhesive and substrate requirements.
+- **Technical Definition:** A flexible wall-finish material with a vinyl surface or construction, applied to a wall as a decorative and/or protective covering. Vinyl-coated wall coverings are classified by use characteristics in relevant product standards.
+- **Context Note:** Confirm product type, backing, fire performance, cleanability, adhesive and substrate requirements. ASTM F793/F793M specifically includes vinyl-coated wall-covering materials within its scope; confirm the applicable product classification and current product specification.
 - **Verification Status:** VERIFIED
-- **Source Record:** ARC-SRC-431; ARC-SRC-432; ARC-SRC-433; ARC-SRC-436.
+- **Source Record:** ARC-SRC-431; ARC-SRC-432; ARC-SRC-433; ARC-SRC-436; ARC-SRC-507; ARC-SRC-508.
 
 ---
 
@@ -554,6 +554,11 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 
 | ARC-SRC-504 | ASTM International, *ASTM A1064/A1064M-24 — Standard Specification for Carbon-Steel Wire and Welded Wire Reinforcement, Plain and Deformed, for Concrete*, Clause 1.1 and Note 1. [Official ASTM standard page](https://store.astm.org/a1064_a1064m-24.html) | Current consensus material and reinforcement standard | WWF — Welded Wire Fabric (ARC-ABBR-232); current preferred term WWR. | Defines welded wire reinforcement as plain and/or deformed steel wire welded into reinforcement products and explicitly states that “welded wire fabric” (WWF) is a historical term replaced by the preferred industry term “welded wire reinforcement” (WWR) in the specification and related standards. |
 | ARC-SRC-505 | Building and Construction Authority (BCA), Singapore, *Prefabricated Reinforcement Handbook*, Introduction, “Welded Wire Fabric (WWF)”, pp. 2–3. [BCA publication PDF](https://www.bca.gov.sg/publications/BuildabilitySeries/others/prh_intr.pdf) | Singapore government construction productivity and reinforcement guidance | WWF — Welded Wire Fabric (ARC-ABBR-232); Singapore usage context. | Describes WWF as parallel high-strength cold-drawn reinforcing wires resistance-welded at intersections into a square or rectangular grid, and records its manufacture and use in Singapore; retained as evidence of local terminology, not as a substitute for current product standards. |
+
+| ARC-SRC-507 | ASTM International, *ASTM F793/F793M-25 — Standard Classification of Wall Coverings and Ceiling Coverings by Use Characteristics*, Clause 1.1.1. [Official ASTM standard page](https://store.astm.org/f0793_f0793m-25.html) | Current consensus wall-covering classification standard | VWC — Vinyl Wall Covering (ARC-ABBR-221). | Applies to wall coverings by use characteristics and specifically includes vinyl-coated wall-covering materials within its scope; supports the product-classification context. |
+| ARC-SRC-508 | ASTM International, *ASTM F1141/F1141M-25 — Standard Specification for Wall Coverings and Ceiling Coverings*, Clause 1.1. [Official ASTM standard page](https://store.astm.org/f1141_f1141m-25.html) | Current consensus wall-covering product standard | VWC — Vinyl Wall Covering (ARC-ABBR-221). | Establishes performance, quality, packaging and marking requirements for flexible wall coverings as finished products; supports the need to specify product characteristics and installation requirements. |
+| ARC-SRC-509 | Oxford University Press, *Oxford Advanced Learner’s Dictionary*, entry “temporary”. [Oxford dictionary](https://www.oxfordlearnersdictionaries.com/definition/english/temporary) | Authoritative English-language dictionary | TEMP — Temporary (ARC-ABBR-207). | Defines “temporary” as lasting or intended to last for only a limited period of time; supports the ordinary-language meaning used in project phasing and temporary-works documentation. |
+| ARC-SRC-510 | Oxford University Press, *Oxford Advanced Learner’s Dictionary*, entry “through”. [Oxford dictionary](https://www.oxfordlearnersdictionaries.com/definition/english/through) | Authoritative English-language dictionary | THRU — Through (ARC-ABBR-209). | Defines “through” as from one side or end to the other; supports the full-depth or full-extent meaning used for holes, openings and penetrations in construction details. |
 
 ### Verification Status Summary
 
