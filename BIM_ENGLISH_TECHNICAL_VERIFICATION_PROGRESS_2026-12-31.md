@@ -55,7 +55,7 @@ The entry was corrected to identify all six published parts:
 - ISO 19650-5:2020
 - ISO 19650-6:2025
 
-The entry now distinguishes published editions from draft revision projects ISO/DIS 19650-1, ISO/DIS 19650-2 and ISO/DIS 19650-3. A catalogue inconsistency remains unresolved: the ISO/DIS 19650-2 record says it will replace both ISO 19650-2:2018 and ISO 19650-3:2020, while the separate ISO/DIS 19650-3 record says it will replace ISO 19650-3:2020. No interpretation has been assumed. The entry remains PARTIALLY VERIFIED.
+The entry distinguishes the six published editions from the revision projects. The official ISO/DIS 19650-2, Edition 2 record states that the draft will replace both ISO 19650-2:2018 and ISO 19650-3:2020, combining delivery- and operational-phase information management. The official record reviewed is a DIS draft, not a published replacement. No separate current official ISO/DIS 19650-3 catalogue record was established in this audit; earlier wording suggesting a separate DIS 19650-3 was incorrect and has been superseded. The entry remains PARTIALLY VERIFIED.
 
 ### 3.4 BIM-TG-033 — Federation
 
@@ -157,3 +157,6 @@ The accessible ISO text is a secondary-hosted preview/copy and is not a substitu
 - Earlier progress wording suggesting that a separate ISO/DIS 19650-3 was listed is corrected. The official ISO/DIS 19650-2, Edition 2 record states that it is intended to replace both ISO 19650-2:2018 and ISO 19650-3:2020. No separate current ISO/DIS 19650-3 record was established in this audit.
 - The revised Part 2 is still a DIS draft; it is not a published replacement. Current published Parts 2 and 3 remain the baseline until ISO publishes a replacement.
 - No entry in this batch has been promoted to VERIFIED or approved for publication.
+
+
+**ISO transition correction source:** Official ISO/DIS 19650-2, Edition 2 catalogue record: https://www.iso.org/obp/ui?_escaped_fragment_=iso%3Astd%3Aiso%3A19650%3A-2%3Adis%3Aed-2%3Av1%3Aen. This draft record states that it cancels and replaces ISO 19650-2:2018 and ISO 19650-3:2020; it does not establish publication of a replacement.
