@@ -251,7 +251,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Technical Definition:** A shortened notation identifying the vertical dimension of a feature or object measured between defined reference points or surfaces, or above a stated horizontal reference level.
 - **Context Note:** HT and HGT are both used in architectural drawing schedules for Height and are treated as equivalent abbreviations in this glossary; retain the exact form used in the project documents. Identify the upper and lower measurement references, datum and units, and confirm whether the value refers to structural, finished, clear or overall height. See also ARC-ABBR-091 — HGT.
 - **Verification Status:** VERIFIED
-- **Source Record:** ARC-SRC-161; ARC-SRC-162; ARC-SRC-167; ARC-SRC-166; ARC-SRC-220; ARC-SRC-221.
+- **Source Record:** ARC-SRC-161; ARC-SRC-162; ARC-SRC-167; ARC-SRC-166.
 
 ### ARC-ABBR-098 — HTG
 - **Full Form:** Heating
@@ -542,7 +542,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Technical Definition:** The design, specification and arrangement of light sources, luminaires, lighting controls and associated electrical and optical components used to provide illumination within or around a building. Lighting design addresses the intended visual task and environment, including appropriate illuminance, distribution, glare control, colour characteristics and energy performance.
 - **Context Note:** LTG generally identifies the lighting discipline, system or related design information; it does not identify a particular luminaire or guarantee a performance level. Architectural lighting intent, photometric design and electrical installation details may be documented on different coordinated drawing sets. Confirm the applicable lighting schedule, control strategy, circuiting and performance criteria.
 - **Verification Status:** VERIFIED
-- **Source Record:** ARC-SRC-160; ARC-SRC-168; ARC-SRC-170; ARC-SRC-286; ARC-SRC-288; ARC-SRC-289.
+- **Source Record:** ARC-SRC-160; ARC-SRC-168; ARC-SRC-170; ARC-SRC-288; ARC-SRC-289.
 
 ### ARC-ABBR-126 — LVR
 - **Full Form:** Louvre (American English: Louver)
