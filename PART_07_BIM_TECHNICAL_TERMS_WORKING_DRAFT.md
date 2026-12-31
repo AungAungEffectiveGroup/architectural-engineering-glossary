@@ -646,6 +646,45 @@ The following terms were screened against the 27 entry headings in this working 
 
 ---
 
+### BIM-TG-046 — Industry Foundation Classes (IFC)
+
+- **English Technical Term:** Industry Foundation Classes (IFC)
+- **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
+- **Technical Definition:** An open, international, vendor-neutral data standard for the structured representation and exchange of information about buildings and infrastructure assets across their life cycles.
+- **Detailed Explanation:** IFC is primarily a standardized data schema that defines entities, properties, relationships and other information structures for built assets. The IFC standard also includes documentation, property and quantity set definitions, and exchange or serialization mechanisms. It is therefore inaccurate to describe IFC only as a file extension or a 3D model format. IFC data may be serialized in STEP Physical File Format (.ifc), IFC-XML (.ifcXML) or IFC ZIP (.ifcZIP), subject to the relevant schema/version and implementation. ISO 16739-1:2024 publishes IFC 4.3; buildingSMART identifies release 4.3.2.0 (IFC4.3 ADD2) as the official release corresponding to that publication. IFC 4.4 and IFC 5 development material must not be represented as published ISO replacements.
+- **Context & Application:** OpenBIM data exchange; multidisciplinary coordination; asset information exchange; building and infrastructure information modelling; software interoperability.
+- **Discipline / Category:** BIM / OpenBIM Data Schema and Exchange Standard.
+- **Related Terms:** OpenBIM; Information Exchange; Information Container; Common Data Environment; Model View Definition (MVD); STEP Physical File Format; IFC-XML; IFC ZIP.
+- **Research Basis:** ISO 16739-1:2024; buildingSMART IFC 4.3.2.0 official documentation, Introduction and Scope; buildingSMART IFC Schema Specifications and IFC overview.
+- **Internal Verification Status:** PARTIALLY VERIFIED — The standard's scope, schema nature, exchange mechanisms and published 2024 edition are supported by ISO and buildingSMART public documentation. Detailed conformance requirements and schema-level claims require checking the licensed standard and exact implementation version.
+- **Outstanding Checks:** Confirm the applicable IFC schema version, exchange requirements and Model View Definition or other implementation constraints for each use case. Verify file serialization and validation requirements; do not treat every IFC export as automatically compliant or information-complete.
+
+### BIM-TG-047 — Construction Operations Building Information Exchange (COBie)
+
+- **English Technical Term:** Construction Operations Building Information Exchange (COBie)
+- **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
+- **Technical Definition:** A standardized information specification and delivery approach for organizing and exchanging structured facility-asset data needed to support operations and maintenance.
+- **Detailed Explanation:** COBie structures information about maintainable assets, spaces, products and equipment, together with relevant construction, commissioning and operation-and-maintenance information, so that an owner can transfer usable asset data into facility-management processes or systems. It is an information exchange specification/deliverable, not simply a synonym for IFC and not inherently limited to one spreadsheet file. A spreadsheet is a commonly used representation, but the required data structure, version, delivery method and acceptance rules must be defined by the applicable COBie specification and project information requirements. COBie is associated particularly with handover and operational asset information; it does not replace the wider project information model or all asset information requirements.
+- **Context & Application:** Asset information handover; facilities management; maintainable asset registers; commissioning and O&M data delivery; owner information requirements.
+- **Discipline / Category:** BIM / Asset Information Exchange.
+- **Related Terms:** Asset Information Model (AIM); Asset Information Requirements (AIR); Information Deliverable; Information Exchange; IFC; Facilities Management.
+- **Research Basis:** National Institute of Building Sciences (NIBS), NBIMS-US COBie v3, official overview and specification resources.
+- **Internal Verification Status:** PARTIALLY VERIFIED — The COBie purpose and asset-data scope are supported by the NIBS COBie v3 public specification portal. The exact data schema, required fields and implementation conformance have not yet been checked against the full versioned specification.
+- **Outstanding Checks:** Verify COBie version, schema, required worksheets/attributes and applicable NBIMS-US edition; distinguish mandatory specification content from project-specific extensions. Confirm whether the project requires COBie, IFC, both, or another structured handover deliverable.
+
+### BIM-TG-048 — BIM Collaboration Format (BCF)
+
+- **English Technical Term:** BIM Collaboration Format (BCF)
+- **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
+- **Technical Definition:** An openBIM standard for communicating and managing model-related issues and coordination information between project participants and software applications.
+- **Detailed Explanation:** BCF supports issue-based collaboration by conveying information such as issue descriptions, viewpoints, component references and related coordination context without requiring the full BIM model to be exchanged with every issue. buildingSMART describes two principal implementation approaches: file-based BCF-XML exchange and a web-service interface through the BCF API. BCF is not a replacement for IFC: IFC primarily structures and exchanges built-asset model data, whereas BCF communicates issues and coordination context associated with model elements or views. A BCF package or API payload is therefore an issue-coordination exchange, not a complete model-data deliverable.
+- **Context & Application:** Design coordination; clash and issue management; model review; multidisciplinary collaboration; issue tracking across BIM applications.
+- **Discipline / Category:** BIM / OpenBIM Issue and Coordination Exchange.
+- **Related Terms:** IFC; Information Exchange; Federation; Common Data Environment; Model Coordination; Issue Management.
+- **Research Basis:** buildingSMART International, BIM Collaboration Format (BCF) official standard overview; buildingSMART International Standards Server.
+- **Internal Verification Status:** PARTIALLY VERIFIED — The BCF purpose and file-based/API implementation distinction are supported by buildingSMART public documentation. Detailed schema, API version and conformance requirements remain to be checked against the selected BCF release.
+- **Outstanding Checks:** Identify the required BCF version and implementation (BCF-XML or API); verify supported viewpoint, component-reference and issue fields against the official versioned specification; do not imply universal interoperability merely because two applications claim BCF support.
+
 ## 3. Candidate Terms for Later BIM Expansion
 
 The specialist report suggested the following additional entries. They are retained as a research backlog only; they are not yet approved entries and have not been assigned production IDs.
@@ -695,6 +734,9 @@ Each candidate must undergo duplicate checking, scope review, source verificatio
 | BIM-SRC-032 | ISO 19650-1:2018, 12.1; ISO 19650-2:2018, UK National Annex NA.4.3; UK BIM Framework Guidance Part C, Section 5 | Revision and WIP version control; preliminary/contractual revision examples | P/C prefixes and P01.01-style syntax are UK National Annex examples, not universal ISO-wide numbering requirements. |
 | BIM-SRC-033 | ISO 19650-1:2018, 12.1; ISO 19650-2:2018, 5.1.7 and applicable National Annex; UK BIM Framework Guidance Part C, Sections 4 and 6 | Status code purpose, classification metadata and UK status-code examples | Status-code meanings and classification systems must be checked against the applicable national annex and project information standard.
 | BIM-SRC-034 | ISO 19650-2:2018, 5.1.7; BS EN ISO 19650-2:2018 & Revised UK National Annex (BSI, 28 February 2021); BIM Toolkit National Annex Guidance, Sections 1–2; UK BIM Framework Guidance Part 1, Section 7 | Unique information-container identifiers, agreed field conventions, field codification, national/project variation and revised UK Annex changes | ISO clause wording is supported by accessible standard-derived preview; BSI catalogue confirms revised UK Annex changes. Obtain licensed standard and authoritative current National Annex for final clause-level and field-code verification.
+| BIM-SRC-035 | ISO 16739-1:2024; buildingSMART IFC 4.3.2.0 official documentation (Introduction and Scope); buildingSMART IFC Schema Specifications and IFC overview | IFC scope as an international data schema and exchange standard; included schema/documentation/property sets/serialization mechanisms; official IFC 4.3 release and serialization options | ISO catalogue confirms ISO 16739-1:2024 is published; buildingSMART identifies IFC 4.3.2.0 as official. Detailed schema and conformance checks remain version-specific.
+| BIM-SRC-036 | National Institute of Building Sciences (NIBS), NBIMS-US COBie v3 official overview and specification portal | COBie purpose, maintainable asset/space/product/equipment information and operations handover | Public portal supports purpose and scope; full schema, field requirements and conformance rules still require version-specific specification review.
+| BIM-SRC-037 | buildingSMART International, BIM Collaboration Format (BCF) official overview; buildingSMART International Standards Server | BCF issue-management purpose and file-based BCF-XML / web-service API approaches | Public buildingSMART overview supports high-level definition and implementation modes; exact schema/API version and conformance remain to be checked.
 
 
 ### Superseded Preliminary ISO 19650 Catalogue Snapshot (2026-12-31)
@@ -773,6 +815,15 @@ The official ISO catalogue was rechecked on 2026-12-31. The earlier catalogue sn
 - Kept the seven UK-oriented field concepts as sub-concepts under BIM-TG-045 rather than creating seven potentially duplicative standalone entries.
 - BIM-TG-045 remains PARTIALLY VERIFIED. No approval, publication or Myanmar translation was performed.
 
+### Progress Record — 2026-12-31 (OpenBIM Exchange Standards)
+
+- Re-fetched the latest 45-entry BIM working draft and screened for existing IFC, COBie and BCF headwords before adding entries.
+- Added BIM-TG-046 — Industry Foundation Classes (IFC), distinguishing the IFC data schema/standard from serialized file encodings such as .ifc, .ifcXML and .ifcZIP. Recorded ISO 16739-1:2024 / IFC 4.3 as the published baseline; IFC 4.4 and IFC 5 development material are not presented as published ISO replacements.
+- Added BIM-TG-047 — Construction Operations Building Information Exchange (COBie), distinguishing the versioned asset-data specification/deliverable from a spreadsheet-only interpretation and from IFC.
+- Added BIM-TG-048 — BIM Collaboration Format (BCF), distinguishing issue/coordination exchange from IFC model-data exchange and recording BCF-XML and API implementation modes.
+- Added source records BIM-SRC-035–037 using ISO, buildingSMART and NIBS public documentation.
+- All three new entries remain PARTIALLY VERIFIED. No Myanmar translations, approvals or publication actions were performed.
+
 ### Official and guidance links
 - ISO/DIS 19650-1: https://www.iso.org/standard/89703.html
 - ISO/DIS 19650-2: https://www.iso.org/standard/89704.html
@@ -783,6 +834,11 @@ The official ISO catalogue was rechecked on 2026-12-31. The earlier catalogue sn
 - ISO 19650-5:2020: https://www.iso.org/standard/19650-5
 - ISO 19650-6:2025: https://www.iso.org/standard/82705.html
 
+- ISO 16739-1:2024 — IFC: https://www.iso.org/standard/84123.html
+- buildingSMART IFC 4.3.2.0 official documentation: https://standards.buildingsmart.org/IFC/RELEASE/IFC4_3/HTML/content/introduction.htm
+- buildingSMART IFC schema specifications: https://technical.buildingsmart.org/standards/ifc/ifc-schema-specifications/
+- NIBS NBIMS-US COBie v3: https://nbims.nibs-wbdg.org/nbims/v3/cobie/
+- buildingSMART BIM Collaboration Format (BCF): https://www.buildingsmart.org/standards/bsi-standards/bim-collaboration-format/
 - ISO BIM standards overview: https://www.iso.org/sectors/building-construction/building-information-modelling
 - ISO construction-industry catalogue: https://www.iso.org/ics/91.010.01/x/
 - ISO 7817-1:2024: https://www.iso.org/standard/82914.html
