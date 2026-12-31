@@ -99,7 +99,7 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Technical Definition:** A designation identifying a handed component or assembly in the reverse or mirrored configuration relative to the referenced standard arrangement. For a door or door-hardware application, it indicates the opposite hand of the corresponding left-hand or right-hand configuration, as determined by the specified viewing side, hinge position and swing arrangement.
 - **Context Note:** Confirm the project's handing convention, reference/viewing side, hinge position and swing direction. OH does not, by itself, identify whether a door is standard or reverse swing, nor does it state which hardware component is handed. The opposite hand of a door leaf, frame, closer or lock may be determined differently by the product system; follow the relevant manufacturer's handing diagram. OH may have other meanings in other contexts.
 - **Verification Status:** VERIFIED
-- **Source Record:** ARC-SRC-320; ARC-SRC-321; ARC-SRC-323; ARC-SRC-331; ARC-SRC-350; ARC-SRC-351.
+- **Source Record:** ARC-SRC-320; ARC-SRC-321; ARC-SRC-331; ARC-SRC-350; ARC-SRC-351.
 
 ### ARC-ABBR-237 — OH
 
@@ -382,7 +382,7 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Technical Definition:** A handing designation identifying a door or hardware assembly as right-hand according to the specified viewing side and the position of its hinges or handing mechanism. In common commercial door-hardware practice, the reference side is defined first; when viewed from that side, hinges on the right indicate RH, while swing direction is separately identified as standard or reverse where the system uses LH/RH/LHR/RHR.
 - **Context Note:** Door handing conventions are not universal: manufacturers and regional standards may define the reference side differently, and RH alone may not state whether the door swings toward or away from the observer. Confirm the reference side, hinge location, active leaf and swing direction from the door schedule, hardware set and manufacturer's handing diagram. Do not infer handing from the room side or handle position alone.
 - **Verification Status:** VERIFIED
-- **Source Record:** ARC-SRC-320; ARC-SRC-321; ARC-SRC-323; ARC-SRC-332; ARC-SRC-398; ARC-SRC-399.
+- **Source Record:** ARC-SRC-320; ARC-SRC-321; ARC-SRC-332; ARC-SRC-398; ARC-SRC-399.
 
 ### ARC-ABBR-183 — RM
 - **Full Form:** Room
