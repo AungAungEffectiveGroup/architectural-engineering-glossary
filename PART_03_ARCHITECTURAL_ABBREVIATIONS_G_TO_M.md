@@ -591,7 +591,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Technical Definition:** An engineered wood panel manufactured by bonding wood fibres with adhesive under heat and pressure to form a uniform medium-density board.
 - **Context Note:** MDF grades differ in moisture resistance, fire performance, emissions and intended use. Specify the required grade and finish.
 - **Verification Status:** VERIFIED
-- **Source Record:** ARC-SRC-160; ARC-SRC-161; ARC-SRC-162; ARC-SRC-164
+- **Source Record:** ARC-SRC-160; ARC-SRC-161; ARC-SRC-162; ARC-SRC-164; ARC-SRC-523
 
 ### ARC-ABBR-131 — MDO
 - **Full Form:** Medium Density Overlay
@@ -870,6 +870,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 | ARC-SRC-520 | US Army Engineer Research and Development Center (ERDC), *A/E/C Graphics Standard: Release 2.2*, ERDC/ITL SR-23-1, 2023, Section 5.2.1, “General Notes”. [Official ERDC/WBDG technical report](https://www.wbdg.org/FFC/AECCAD/ERDC_ITL_SR_23_1_2023.pdf) | Government architectural/engineering drawing standard | GEN — General (ARC-ABBR-079). | Current successor to Release 2.1; Section 5.2.1 states that general notes have universal application to contract work on all drawings, while Section 5.2.2 separately addresses discipline-specific general notes. Supports the definition and scope distinction. |
 | ARC-SRC-521 | National Institute of Building Sciences (NIBS), *United States National CAD Standard, Version 7*, released September 2025. [Official NCS V7 publication page](https://www.nationalcadstandard.org/resources/standards/ncs7/) | Current national construction-documentation standard — edition/lifecycle evidence | GEN — General (ARC-ABBR-079). | Confirms NCS Version 7 as the current edition and that its contents include the Uniform Drawing System, drawing-note classification and organization guidance. Full clause-level text is licensed and was not independently inspected; this record supports current-edition status, not a specific definition. |
 | ARC-SRC-522 | American Concrete Institute (ACI), *ACI PRC-549.3-22 — Glass Fiber-Reinforced Concrete Premix—Report*, 2022. [Official ACI publication record](https://www.concrete.org/store/productdetail.aspx?ItemID=549322&Format=PROTECTED_PDF&Language=English&Units=US_AND_METRIC) | ACI technical report on premix GFRC | GFRC — Glass Fibre Reinforced Concrete (ARC-ABBR-080). | Current ACI report on alkali-resistant GFRC premix; reviews material selection, mixture proportions and manufacturing methods. Complements PCI 128-24, which covers both premix and spray-up GFRC panel production. |
+| ARC-SRC-523 | Composite Panel Association (CPA), *ANSI A208.2-2022 — Medium Density Fiberboard (MDF) for Interior Applications*, 2022. [Official CPA publication notice](https://www.compositepanel.org/new-ansi-mdf-standard-available/) | ANSI consensus engineered-wood panel product standard | MDF — Medium Density Fibreboard (ARC-ABBR-130). | Current standard for MDF intended for interior applications; defines product requirements and includes updated referenced test methods and formaldehyde-related requirements. Supports the MDF product classification and the need to specify grade and emissions performance. |
 
 ### Additional Technical Reference Sources
 
