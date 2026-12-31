@@ -680,7 +680,22 @@ Each candidate must undergo duplicate checking, scope review, source verificatio
 | BIM-SRC-033 | ISO 19650-1:2018, 12.1; ISO 19650-2:2018, 5.1.7 and applicable National Annex; UK BIM Framework Guidance Part C, Sections 4 and 6 | Status code purpose, classification metadata and UK status-code examples | Status-code meanings and classification systems must be checked against the applicable national annex and project information standard.
 
 
-### ISO 19650 Series Catalogue Check (2026-12-31)\n\n| Part | Published edition shown by ISO | Current catalogue note |\n|---|---|---|\n| 1 | ISO 19650-1:2018 | ISO/DIS 19650-1 is listed as under development; draft is not a published replacement. |\n| 2 | ISO 19650-2:2018 | ISO/DIS 19650-2 is listed as under development; draft is not a published replacement. |\n| 3 | ISO 19650-3:2020 | ISO/DIS 19650-3 is listed as under development; draft is not a published replacement. |\n| 4 | ISO 19650-4:2022 | Published edition listed. |\n| 5 | ISO 19650-5:2020 | Published edition listed; ISO BIM sector page notes review in 2025. |\n| 6 | ISO 19650-6:2025 | Published Edition 1, January 2025. |\n\nThis is a dated catalogue snapshot, not a guarantee of future status. Recheck immediately before publication.\n\n### ISO Catalogue Recheck and Standards-Transition Watch (2026-12-31)
+### Superseded Preliminary ISO 19650 Catalogue Snapshot (2026-12-31)
+
+The preliminary snapshot below is retained only as an audit trail. Its Part 3 development note was inaccurate and is superseded by the verified transition note in the next section. In particular, do not infer a separate ISO/DIS 19650-3 from this historical record.
+
+| Part | Published edition shown by ISO | Corrected catalogue note |
+|---|---|---|
+| 1 | ISO 19650-1:2018 | ISO/DIS 19650-1 is under development; draft is not a published replacement. |
+| 2 | ISO 19650-2:2018 | ISO/DIS 19650-2 is under development; draft is not a published replacement. |
+| 3 | ISO 19650-3:2020 | Published edition remains the current baseline pending the unified replacement being developed as ISO/DIS 19650-2; do not list a separate ISO/DIS 19650-3 without an official catalogue record. |
+| 4 | ISO 19650-4:2022 | Published edition listed. |
+| 5 | ISO 19650-5:2020 | Published edition listed; reviewed and confirmed in 2025. |
+| 6 | ISO 19650-6:2025 | Published Edition 1, January 2025. |
+
+This dated record is subordinate to the current official catalogue recheck below; recheck again immediately before publication.
+
+### ISO Catalogue Recheck and Standards-Transition Watch (2026-12-31)
 
 The official ISO catalogue was rechecked on 2026-12-31. The earlier catalogue snapshot above is retained as historical context; the following is the current recheck and supersedes any ambiguous wording in that snapshot.
 
@@ -739,7 +754,8 @@ The official ISO catalogue was rechecked on 2026-12-31. The earlier catalogue sn
 - ISO 19650-5:2020: https://www.iso.org/standard/19650-5
 - ISO 19650-6:2025: https://www.iso.org/standard/82705.html
 
-- ISO 19650-6:2025: https://www.iso.org/standard/82705.html\n- ISO BIM standards overview: https://www.iso.org/sectors/building-construction/building-information-modelling\n- ISO construction-industry catalogue: https://www.iso.org/ics/91.010.01/x/
+- ISO BIM standards overview: https://www.iso.org/sectors/building-construction/building-information-modelling
+- ISO construction-industry catalogue: https://www.iso.org/ics/91.010.01/x/
 - ISO 7817-1:2024: https://www.iso.org/standard/82914.html
 - BSI PAS 1192-2:2013 catalogue record: https://knowledge.bsigroup.com/products/specification-for-information-management-for-the-capital-delivery-phase-of-construction-projects-using-building-information-modelling
 - UK BIM Framework Guidance Part D: https://www.ukbimframework.org/wp-content/uploads/2021/02/Guidance-Part-D_Developing-information-requirements_Edition-2.pdf
