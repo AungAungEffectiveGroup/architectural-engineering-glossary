@@ -343,10 +343,10 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Full Form:** Welded Wire Fabric
 - **Myanmar Technical Meaning:** သံဝါယာကြိုးများကို အကွက်ပုံစံ စီစဉ်၍ ဆုံရာနေရာများတွင် ဂဟေဆက်ထားသော အားဖြည့်ကွန်ယက်
 - **Discipline / Context:** Architecture; concrete slab, pavement and reinforcement details.
-- **Technical Definition:** A prefabricated reinforcement product made from intersecting steel wires welded together at their crossings to form a grid or mesh.
-- **Context Note:** Wire size, spacing, grade, sheet/roll dimensions and placement must follow the structural drawings and applicable standards.
+- **Technical Definition:** A prefabricated concrete-reinforcement product made from plain or deformed steel wires, or a combination of both, welded together at their intersections to form a grid or mesh. The product is commonly supplied in flat sheets or rolls and is used as distributed reinforcement in concrete elements.
+- **Context Note:** “Welded Wire Fabric” (WWF) is a long-established drawing and regional term. ASTM A1064/A1064M-24 records that the reinforcement industry has adopted “Welded Wire Reinforcement” (WWR) as the preferred term and that WWF has been replaced by WWR in that specification and related standards. Singapore construction guidance has also used WWF as a local term. Retain the expansion WWF where the project legend or applicable local specification uses it, but use WWR in formal technical specifications where required by the governing current standard. Wire size, spacing, grade, sheet/roll dimensions and placement must follow the structural drawings and applicable standards.
 - **Verification Status:** VERIFIED
-- **Source Record:** ARC-SRC-431; ARC-SRC-432; ARC-SRC-433; ARC-SRC-436; ARC-SRC-446
+- **Source Record:** ARC-SRC-431; ARC-SRC-432; ARC-SRC-433; ARC-SRC-436; ARC-SRC-446; ARC-SRC-504; ARC-SRC-505
 
 ---
 
@@ -551,6 +551,9 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 
 | ARC-SRC-502 | Royal Society of Chemistry (RSC), *Periodic Table: Zinc*, Element 30, “Properties and Uses”. [Official RSC periodic table entry](https://periodic-table.rsc.org/element/30/zinc) | Professional chemical society reference | ZN — Zinc (ARC-ABBR-236). | Identifies zinc as a metallic element with atomic number 30 and chemical symbol Zn, and describes its use in galvanizing other metals to prevent corrosion; directly supports the material definition and building-use context. |
 | ARC-SRC-503 | ASTM International, *ASTM A123/A123M-24 — Standard Specification for Zinc (Hot-Dip Galvanized) Coatings on Iron and Steel Products*, Scope. [Official ASTM standard page](https://store.astm.org/a0123_a0123m-24.html) | Consensus metallic-coating standard | ZN — Zinc (ARC-ABBR-236). | Specifies hot-dip zinc coatings on iron and steel products, including fabricated structural steel; supports the context note that a zinc designation may refer to a protective coating and that coating requirements must be specified by the applicable standard. |
+
+| ARC-SRC-504 | ASTM International, *ASTM A1064/A1064M-24 — Standard Specification for Carbon-Steel Wire and Welded Wire Reinforcement, Plain and Deformed, for Concrete*, Clause 1.1 and Note 1. [Official ASTM standard page](https://store.astm.org/a1064_a1064m-24.html) | Current consensus material and reinforcement standard | WWF — Welded Wire Fabric (ARC-ABBR-232); current preferred term WWR. | Defines welded wire reinforcement as plain and/or deformed steel wire welded into reinforcement products and explicitly states that “welded wire fabric” (WWF) is a historical term replaced by the preferred industry term “welded wire reinforcement” (WWR) in the specification and related standards. |
+| ARC-SRC-505 | Building and Construction Authority (BCA), Singapore, *Prefabricated Reinforcement Handbook*, Introduction, “Welded Wire Fabric (WWF)”, pp. 2–3. [BCA publication PDF](https://www.bca.gov.sg/publications/BuildabilitySeries/others/prh_intr.pdf) | Singapore government construction productivity and reinforcement guidance | WWF — Welded Wire Fabric (ARC-ABBR-232); Singapore usage context. | Describes WWF as parallel high-strength cold-drawn reinforcing wires resistance-welded at intersections into a square or rectangular grid, and records its manufacture and use in Singapore; retained as evidence of local terminology, not as a substitute for current product standards. |
 
 ### Verification Status Summary
 
