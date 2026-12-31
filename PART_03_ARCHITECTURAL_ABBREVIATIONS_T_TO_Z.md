@@ -3,7 +3,7 @@
 **Project:** ARCHITECTURE & ENGINEERING TERMS AND GLOSSARY  
 **Content Batch:** Architectural Abbreviations — T to Z  
 **Batch Version:** 0.1  
-**Editorial Status:** DRAFT — Drawing-schedule usage checked; technical and Myanmar review pending  
+**Editorial Status:** DRAFT — Entry-level technical verification recorded; batch-level editorial review and Myanmar Translation Review pending  
 **Entry ID Prefix:** ARC-ABBR
 
 ---
