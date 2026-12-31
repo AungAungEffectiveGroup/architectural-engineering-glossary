@@ -115,12 +115,12 @@
 
 - **English Technical Term:** BIM Execution Plan (BEP)
 - **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
-- **Technical Definition:** A delivery-team plan describing the proposed or agreed arrangements for carrying out the information-management activities required for an appointment.
-- **Detailed Explanation:** The plan sets out how the delivery team intends to manage and deliver information, including relevant roles, responsibilities, methods, processes, coordination, information exchanges and delivery planning. It is not a software user manual and does not replace the information requirements.
+- **Technical Definition:** A plan that explains how the information management aspects of an appointment will be carried out by the delivery team.
+- **Detailed Explanation:** This is the term definition in ISO 19650-2:2018, 3.1.3.1. Note 1 distinguishes the pre-appointment BEP, which focuses on the delivery team's proposed approach and its capability and capacity to manage information. In practice, the BEP is a resource describing the delivery team's information-management approach. UK BIM Framework Guidance Part 2 treats capability/capacity assessment, mobilization planning, risk assessment and information delivery planning as distinct supporting resources; the BEP should not automatically be treated as one document containing all of them. It does not replace the appointing party's information requirements.
 - **Context & Application:** Pre-appointment tender response and post-appointment information-management implementation during project delivery.
 - **Discipline / Category:** BIM / Information Management Documents.
 - **Related Terms:** Pre-appointment BEP; EIR; Responsibility Matrix; TIDP; MIDP; Information Production Methods and Procedures.
-- **Research Basis:** ISO 19650-2; UK BIM Framework Guidance Part 2.
+- **Research Basis:** ISO 19650-2:2018, 3.1.3.1 and 5.3.2; UK BIM Framework Guidance Part 2, Edition 4 (April 2020), Section 5.
 - **Internal Verification Status:** PARTIALLY VERIFIED — general role supported; precise responsibility, timing and required content need clause-level confirmation.
 - **Outstanding Checks:** Confirm distinctions between proposed pre-appointment and confirmed post-appointment arrangements.
 
@@ -128,12 +128,12 @@
 
 - **English Technical Term:** Pre-appointment BIM Execution Plan
 - **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
-- **Technical Definition:** A prospective delivery team's proposed plan, prepared before appointment, describing how it intends to fulfil the information-management requirements associated with the proposed appointment.
-- **Detailed Explanation:** It forms part of the prospective delivery team's response and demonstrates its proposed capability and approach. It must be distinguished from the delivery team's arrangements confirmed and developed following appointment.
+- **Technical Definition:** The prospective delivery team's proposed approach to information management and its capability and capacity to manage information, presented in a BIM execution plan before appointment.
+- **Detailed Explanation:** ISO 19650-2:2018, 3.1.3.1 Note 1 states that the pre-appointment BEP focuses on the delivery team's proposed approach and its capability and capacity to manage information. Clause 5.3.2 requires the prospective lead appointed party to provide a BEP as part of its tender response. It is a proposal/evidence resource used before appointment, not the same as the arrangements subsequently developed for carrying out the appointment.
 - **Context & Application:** Tendering, procurement, assessment of prospective delivery teams and appointment.
 - **Discipline / Category:** BIM / Information Management Documents.
 - **Related Terms:** BIM Execution Plan; EIR; Lead Appointed Party; Delivery Team.
-- **Research Basis:** ISO 19650-2; UK BIM Framework Guidance Part 2.
+- **Research Basis:** ISO 19650-2:2018, 3.1.3.1 Note 1 and 5.3.2; UK BIM Framework Guidance Part 2, Edition 4 (April 2020), Sections 5.1–5.2.
 - **Internal Verification Status:** PARTIALLY VERIFIED — concept supported; exact procedural wording and role attribution require clause-level confirmation.
 - **Outstanding Checks:** Verify the distinction between pre-appointment proposal and post-appointment confirmation.
 
@@ -141,12 +141,12 @@
 
 - **English Technical Term:** Task Information Delivery Plan (TIDP)
 - **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
-- **Technical Definition:** A task-team plan identifying the information deliverables for which the task team is responsible and the planned timing of their delivery.
-- **Detailed Explanation:** A TIDP supports task-level information delivery planning. It should be coordinated with relevant responsibilities, dependencies, information delivery milestones and the wider delivery-team plan. It is distinct from the consolidated MIDP.
+- **Technical Definition:** A schedule of information containers and delivery dates for a specific task team.
+- **Detailed Explanation:** This is the term definition in ISO 19650-2:2018, 3.1.3.4. Each task team prepares a TIDP for the information containers it is responsible for delivering. The plan identifies the relevant deliverables and their planned delivery dates and supports coordination through the detailed responsibility matrix and the delivery team's MIDP. It is not simply a general task programme or a model-element checklist.
 - **Context & Application:** Task-team planning and coordination of information production and delivery.
 - **Discipline / Category:** BIM / Information Delivery Planning Documents.
 - **Related Terms:** MIDP; Responsibility Matrix; Information Container; Information Delivery Milestone.
-- **Research Basis:** ISO 19650-2; UK BIM Framework Guidance Part F.
+- **Research Basis:** ISO 19650-2:2018, 3.1.3.4 and 5.4.4; UK BIM Framework Guidance Part F, Edition 1 (September 2020), Sections 4 and 5; CEN/TR 17439:2020, Section 5.4.
 - **Internal Verification Status:** PARTIALLY VERIFIED — definition supported in principle; required content and formal relationships need further checking.
 - **Outstanding Checks:** Confirm whether the definition should refer specifically to information containers, planned delivery dates and dependencies, using authoritative guidance.
 
@@ -154,12 +154,12 @@
 
 - **English Technical Term:** Master Information Delivery Plan (MIDP)
 - **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
-- **Technical Definition:** A delivery-team plan that brings together the planned information deliverables and delivery dates identified by the relevant task teams.
-- **Detailed Explanation:** The MIDP provides a coordinated overview of information delivery across the delivery team. It is developed from relevant TIDPs and supports coordination of deliverables, dependencies and milestones. The role responsible for compiling and maintaining it must be stated in accordance with the applicable appointment and ISO 19650 process.
+- **Technical Definition:** A plan incorporating all relevant task information delivery plans.
+- **Detailed Explanation:** This is the term definition in ISO 19650-2:2018, 3.1.3.3. Under Clause 5.4.5, the lead appointed party aggregates the appointed parties' TIDPs to form the delivery team's MIDP. The lead appointed party considers assigned responsibilities, predecessor/dependency relationships between task teams and review durations. The resulting plan is baselined and coordinated for the delivery team. ISO 19650-2 does not prescribe a universal MIDP template or require a particular file type.
 - **Context & Application:** Delivery-team information planning, coordination and monitoring.
 - **Discipline / Category:** BIM / Information Delivery Planning Documents.
 - **Related Terms:** TIDP; Responsibility Matrix; Delivery Team; Information Delivery Milestone.
-- **Research Basis:** ISO 19650-2; UK BIM Framework Guidance Part F.
+- **Research Basis:** ISO 19650-2:2018, 3.1.3.3 and 5.4.5; UK BIM Framework Guidance Part F, Edition 1 (September 2020), Section 4.5; CEN/TR 17439:2020, Section 5.4.
 - **Internal Verification Status:** PARTIALLY VERIFIED — consolidated-plan concept supported; responsibility wording and detailed content require confirmation.
 - **Outstanding Checks:** Verify the Lead Appointed Party's coordination role and the precise relationship between TIDPs and MIDP.
 
@@ -180,12 +180,12 @@
 
 - **English Technical Term:** Project Information Standard
 - **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
-- **Technical Definition:** A project-specific information-management standard establishing the conventions and requirements to be followed when producing, structuring, managing and exchanging project information.
-- **Detailed Explanation:** Depending on project requirements, it may address information structure, classification, naming conventions, metadata, information-container organisation and other agreed information-management conventions. It should be distinguished from the information protocol and from procedural descriptions of how information is produced.
+- **Technical Definition:** The project-level information standard established by the appointing party to set the specific information standards required for the project.
+- **Detailed Explanation:** ISO 19650-2:2018, 5.1.4 requires the appointing party to establish any specific information standards required by its organisation within the project's information standard. Matters to consider include information exchange between relevant parties, means of structuring and classifying information, the method of assigning level of information need, and use of information during the operational phase of the asset. It is a project resource, not a universal fixed template or a synonym for the information protocol.
 - **Context & Application:** Project information management and delivery-team information production and exchange.
 - **Discipline / Category:** BIM / Project Information Management Standards.
 - **Related Terms:** Information Protocol; Information Production Methods and Procedures; EIR; Common Data Environment.
-- **Research Basis:** ISO 19650-2; relevant UK BIM Framework guidance.
+- **Research Basis:** ISO 19650-2:2018, 5.1.4; UK BIM Framework Guidance Part 2, Edition 4 (April 2020).
 - **Internal Verification Status:** PARTIALLY VERIFIED — general concept supported; exact prescribed scope and terminology require direct standard review.
 - **Outstanding Checks:** Verify the formal content and boundaries of the project information standard; do not turn illustrative content into mandatory requirements without evidence.
 
@@ -206,12 +206,12 @@
 
 - **English Technical Term:** Information Production Methods and Procedures
 - **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
-- **Technical Definition:** Agreed methods and procedures governing how project information is produced, checked, reviewed, coordinated, managed and delivered.
-- **Detailed Explanation:** These methods and procedures describe processes for information production and management rather than defining the information deliverables themselves. Their scope should be described in accordance with the relevant information requirements and project arrangements.
+- **Technical Definition:** Project information-management methods and procedures established by the appointing party to govern relevant information-production and delivery activities.
+- **Detailed Explanation:** ISO 19650-2:2018, 5.1.5 requires the appointing party to establish any specific information production methods and procedures required by its organisation within the project's methods and procedures. The clause says to consider capture of existing asset information; generation, review or approval of new information; security or distribution of information; and delivery of information to the appointing party. These are considerations, not a universal prescribed document template. Distinguish these procedures from the project information standard and the information protocol.
 - **Context & Application:** Project information management, collaborative production, review, coordination and exchange.
 - **Discipline / Category:** BIM / Information Management Procedures.
 - **Related Terms:** EIR; Project Information Standard; Information Protocol; BIM Execution Plan; Information Exchange.
-- **Research Basis:** ISO 19650-2; UK BIM Framework Guidance Part D and Part 2.
+- **Research Basis:** ISO 19650-2:2018, 5.1.5; UK BIM Framework Guidance Part 2, Edition 4 (April 2020).
 - **Internal Verification Status:** PARTIALLY VERIFIED — broad process role supported; exact formal terminology and scope require direct standard review.
 - **Outstanding Checks:** Confirm whether the entry should be presented as a named information-management component and verify the precise relationship with EIR.
 
