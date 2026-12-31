@@ -116,7 +116,7 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Technical Definition:** A positional notation identifying the uppermost specified surface or elevation of the element named after it. It is commonly used in level references and construction setting-out notes, such as T/O slab, T/O footing, T/O wall or T/O steel.
 - **Context Note:** The element and project datum must be clear. Confirm whether the reference is to the structural material, the top of a supporting member, a finished surface or another defined interface; T/O concrete, T/O steel and finished floor level may be different elevations. Read the level together with its stated datum and drawing reference.
 - **Verification Status:** VERIFIED
-- **Source Record:** ARC-SRC-432; ARC-SRC-433; ARC-SRC-439; ARC-SRC-453; ARC-SRC-468; ARC-SRC-469.
+- **Source Record:** ARC-SRC-432; ARC-SRC-433; ARC-SRC-439; ARC-SRC-468; ARC-SRC-469.
 
 ### ARC-ABBR-211 — TOS
 - **Full Form:** Top of Steel
@@ -134,7 +134,7 @@ Architectural drawing abbreviations are context-dependent. Always check the proj
 - **Technical Definition:** A level reference identifying the upper surface or specified elevation of a wall, parapet, retaining wall or other wall-like construction element. It is commonly used to establish the vertical extent or termination level of the wall relative to the project datum.
 - **Context Note:** Confirm whether the reference is to the top of the structural wall, coping, parapet, cap, flashing or finished wall surface. These may be at different elevations. Identify the wall segment, local datum and any required falls or slopes; do not infer the coping or finished height from a TOW note unless explicitly stated.
 - **Verification Status:** VERIFIED
-- **Source Record:** ARC-SRC-431; ARC-SRC-432; ARC-SRC-436; ARC-SRC-453; ARC-SRC-468; ARC-SRC-472; ARC-SRC-473.
+- **Source Record:** ARC-SRC-431; ARC-SRC-432; ARC-SRC-436; ARC-SRC-468; ARC-SRC-472; ARC-SRC-473.
 
 ### ARC-ABBR-213 — TV
 - **Full Form:** Television
