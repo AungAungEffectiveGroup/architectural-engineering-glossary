@@ -555,7 +555,42 @@ Each candidate must undergo duplicate checking, scope review, source verificatio
 | BIM-SRC-027 | UK BIM Framework Guidance Part E: Tendering and appointments, Edition 2 (February 2021); Information Protocol Template, Edition 2 | Practical protocol content, tender and appointment incorporation, legal limitations | UK-specific guidance and template; not legal advice or a universal contract form. |
 
 
-### ISO 19650 Series Catalogue Check (2026-12-31)\n\n| Part | Published edition shown by ISO | Current catalogue note |\n|---|---|---|\n| 1 | ISO 19650-1:2018 | ISO/DIS 19650-1 is listed as under development; draft is not a published replacement. |\n| 2 | ISO 19650-2:2018 | ISO/DIS 19650-2 is listed as under development; draft is not a published replacement. |\n| 3 | ISO 19650-3:2020 | ISO/DIS 19650-3 is listed as under development; draft is not a published replacement. |\n| 4 | ISO 19650-4:2022 | Published edition listed. |\n| 5 | ISO 19650-5:2020 | Published edition listed; ISO BIM sector page notes review in 2025. |\n| 6 | ISO 19650-6:2025 | Published Edition 1, January 2025. |\n\nThis is a dated catalogue snapshot, not a guarantee of future status. Recheck immediately before publication.\n\n### Official and guidance links
+### ISO 19650 Series Catalogue Check (2026-12-31)\n\n| Part | Published edition shown by ISO | Current catalogue note |\n|---|---|---|\n| 1 | ISO 19650-1:2018 | ISO/DIS 19650-1 is listed as under development; draft is not a published replacement. |\n| 2 | ISO 19650-2:2018 | ISO/DIS 19650-2 is listed as under development; draft is not a published replacement. |\n| 3 | ISO 19650-3:2020 | ISO/DIS 19650-3 is listed as under development; draft is not a published replacement. |\n| 4 | ISO 19650-4:2022 | Published edition listed. |\n| 5 | ISO 19650-5:2020 | Published edition listed; ISO BIM sector page notes review in 2025. |\n| 6 | ISO 19650-6:2025 | Published Edition 1, January 2025. |\n\nThis is a dated catalogue snapshot, not a guarantee of future status. Recheck immediately before publication.\n\n### ISO Catalogue Recheck and Standards-Transition Watch (2026-12-31)
+
+The official ISO catalogue was rechecked on 2026-12-31. The earlier catalogue snapshot above is retained as historical context; the following is the current recheck and supersedes any ambiguous wording in that snapshot.
+
+| Part | Published edition currently shown | Current official ISO development/review status |
+|---|---|---|
+| 1 | ISO 19650-1:2018 | Still published/current pending replacement; ISO/DIS 19650-1, Edition 2, is under development at stage 40.93 (new DIS ballot decision). ISO says it will replace the 2018 edition. |
+| 2 | ISO 19650-2:2018 | Still published/current pending replacement; ISO/DIS 19650-2, Edition 2, is under development at stage 40.93. |
+| 3 | ISO 19650-3:2020 | Still published/current pending replacement; ISO/DIS 19650-2 is explicitly stated by ISO to replace both ISO 19650-2:2018 and ISO 19650-3:2020. Do not describe the replacement as a separate ISO/DIS 19650-3 unless a separate current catalogue record confirms it. |
+| 4 | ISO 19650-4:2022 | Published Edition 1. |
+| 5 | ISO 19650-5:2020 | Published Edition 1; ISO catalogue says reviewed and confirmed in 2025, therefore remains current. |
+| 6 | ISO 19650-6:2025 | Published Edition 1, published 2025-01-13; health and safety information is explicitly within the series. |
+
+**Important transition finding:** the forthcoming second-edition Part 2 is being developed as a unified information-management process and is explicitly intended to replace both current Parts 2 and 3. This is a material transition for delivery-phase and operational-phase entries. Do not merge or rewrite the existing Part 2 / Part 3 based definitions now; retain the published 2018/2020 baseline and add a clearly dated transition comparison when sufficient authoritative evidence is available.
+
+**Potentially affected existing headwords for future impact assessment (not automatic replacements):** EIR; TIDP; MIDP; Responsibility Matrix; Delivery Team; Information Protocol; Information Production Methods and Procedures; Appointing Party; Lead Appointed Party; Appointed Party; Task Team; Information Delivery Milestone; AIM; PIM; CDE; Information Production; Information Production Workflow. Check each against the eventual published editions before revising. The DIS status does not itself change current normative terminology.
+
+**Official catalogue evidence checked:** ISO/DIS 19650-1 (Edition 2, stage 40.93); ISO/DIS 19650-2 (Edition 2, stage 40.93); ISO 19650-1:2018; ISO 19650-2:2018; ISO 19650-3:2020; ISO 19650-4:2022; ISO 19650-5:2020; ISO 19650-6:2025. URLs are recorded below. This catalogue recheck verifies publication and development status only; it does not constitute clause-level verification of glossary definitions.
+
+### Progress Record — 2026-12-31
+
+- Rechecked the official ISO catalogue for all six numbered parts of ISO 19650.
+- Corrected the transition understanding: ISO/DIS 19650-2:2026 is intended to replace both ISO 19650-2:2018 and ISO 19650-3:2020; its current catalogue stage is 40.93, not published.
+- Confirmed ISO 19650-5:2020 remains current after review/confirmation in 2025 and ISO 19650-6:2025 was published on 2025-01-13.
+- Added a standards-transition watchlist for existing entries potentially affected by the forthcoming revisions. No existing headword was renamed, deleted, merged or promoted.
+- English-first workflow and deferred Myanmar review remain unchanged.
+
+### Official and guidance links
+- ISO/DIS 19650-1: https://www.iso.org/standard/89703.html
+- ISO/DIS 19650-2: https://www.iso.org/standard/89704.html
+- ISO 19650-1:2018: https://www.iso.org/standard/19650-1
+- ISO 19650-2:2018: https://www.iso.org/standard/19650-2
+- ISO 19650-3:2020: https://www.iso.org/standard/19650-3
+- ISO 19650-4:2022: https://www.iso.org/standard/19650-4
+- ISO 19650-5:2020: https://www.iso.org/standard/19650-5
+- ISO 19650-6:2025: https://www.iso.org/standard/82705.html
 
 - ISO 19650-6:2025: https://www.iso.org/standard/82705.html\n- ISO BIM standards overview: https://www.iso.org/sectors/building-construction/building-information-modelling\n- ISO construction-industry catalogue: https://www.iso.org/ics/91.010.01/x/
 - ISO 7817-1:2024: https://www.iso.org/standard/82914.html
