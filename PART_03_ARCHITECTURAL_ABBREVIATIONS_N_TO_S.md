@@ -50,7 +50,7 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Technical Definition:** A designated or conventional size used to identify a product, component or dimensional category. Depending on the product standard, a nominal dimension may be a rounded designation, a modular coordination dimension that includes joint allowances, or a reference value related to but not identical to the actual measured dimension.
 - **Context Note:** Nominal, specified and actual dimensions are distinct concepts and must not be treated as interchangeable. The relationship depends on the product standard and construction system; for example, masonry nominal dimensions may include mortar-joint allowances, while pipe nominal sizes may be approximate designations related to outside diameter. Confirm the applicable standard, manufacturer data and dimensional tolerances before setting out, ordering or accepting work.
 - **Verification Status:** VERIFIED
-- **Source Record:** ARC-SRC-321; ARC-SRC-322; ARC-SRC-323; ARC-SRC-331; ARC-SRC-332; ARC-SRC-341; ARC-SRC-342.
+- **Source Record:** ARC-SRC-321; ARC-SRC-322; ARC-SRC-323; ARC-SRC-332; ARC-SRC-341; ARC-SRC-342.
 
 ### ARC-ABBR-149 — NTS
 - **Full Form:** Not To Scale
@@ -558,7 +558,7 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Technical Definition:** A designation identifying the structural engineering discipline, structural design information or the load-resisting system of a building or other constructed facility. The structural system is an interconnected arrangement of members, joints and connections that carries and transfers gravity and lateral actions through a continuous load path to the foundations and supporting ground.
 - **Context Note:** STRUCT may refer to the structural discipline, the structural system or a structural drawing set. Interpret it from the drawing title, discipline code or note. Structural elements, connections, diaphragms, foundations and supporting ground form part of the load path; do not assume that the architectural or building-services components shown on a structural drawing are all designed as primary load-resisting elements.
 - **Verification Status:** VERIFIED
-- **Source Record:** ARC-SRC-320; ARC-SRC-321; ARC-SRC-322; ARC-SRC-330; ARC-SRC-331; ARC-SRC-424; ARC-SRC-425.
+- **Source Record:** ARC-SRC-320; ARC-SRC-321; ARC-SRC-322; ARC-SRC-330; ARC-SRC-424; ARC-SRC-425.
 
 ### ARC-ABBR-201 — SUSP
 - **Full Form:** Suspended / Suspension
