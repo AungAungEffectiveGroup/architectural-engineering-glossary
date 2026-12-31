@@ -299,18 +299,18 @@ The following five candidates have passed an initial duplicate/scope screen agai
 - **Internal Verification Status:** PARTIALLY VERIFIED — definition, examples and persistence/naming notes are reproduced in accessible standards-related guidance; full licensed standard review remains.
 - **Outstanding Checks:** Recheck the final published ISO 19650-1 revision before publication. Maintain a strict distinction between the 2018 published definition and any later DIS wording; distinguish an information container from an information model, which is a set of containers.
 
-### BIM-TG-021 — Information Exchange
+### BIM-TG-021 — Exchange Information (Verb)
 
-- **English Technical Term:** Information Exchange
+- **English Technical Term:** Exchange Information (Verb)
 - **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
 - **Technical Definition:** The act of satisfying an information requirement, or part of an information requirement, by providing the relevant information.
-- **Detailed Explanation:** Information exchange is the process through which required information is provided between relevant parties at an agreed point or event and under applicable authorisation, format, quality, delivery and acceptance arrangements. It should not be confused with the information container being exchanged, the information model containing it, or the CDE workflow and solution used to manage it.
+- **Detailed Explanation:** ISO 19650-1:2018, 3.3.7 identifies the formal term as the verb phrase “to exchange information”. This entry therefore uses the verb form as its headword. “Information exchange” is commonly used as a noun phrase for the activity or event, but it should not be mistaken for the exact ISO-defined term. In practice, the activity is carried out between relevant parties at an agreed point or event and under applicable authorisation, format, quality, delivery and acceptance arrangements. It should not be confused with the information container being exchanged, the information model containing it, or the CDE workflow and solution used to manage it.
 - **Context & Application:** Appointment deliverables, project and asset information management, milestone-based delivery and operational information updates.
 - **Discipline / Category:** BIM / Information Delivery and Exchange.
-- **Related Terms:** Information Requirement; EIR; Information Container; Information Model; CDE; Information Delivery Milestone.
-- **Research Basis:** ISO 19650-1:2018, definition 3.3.7 (verb); UK BIM Framework GIIG Glossary; ISO 19650-4 information-exchange context.
-- **Internal Verification Status:** PARTIALLY VERIFIED — the standard-derived verb definition is reproduced in the accessible UK BIM Framework glossary; the broader editorial explanation requires contextual checking against ISO 19650-4 and relevant delivery guidance.
-- **Outstanding Checks:** Confirm whether the final glossary should use the verb form “to exchange information” as the primary headword or retain the noun phrase “Information Exchange”; distinguish the act/process from an exchange event or deliverable.
+- **Related Terms:** Information Exchange (noun phrase); Information Requirement; EIR; Information Container; Information Model; CDE; Information Delivery Milestone.
+- **Research Basis:** ISO 19650-1:2018, 3.3.7 (formal verb term); ISO 19650-4:2022 (information-exchange process and quality criteria); UK BIM Framework GIIG Glossary.
+- **Internal Verification Status:** PARTIALLY VERIFIED — the formal term and concise definition are supported by accessible standard-derived text; the practical explanation is supported by ISO 19650-4 and UK BIM Framework guidance.
+- **Outstanding Checks:** Confirm the exact preferred headword and grammatical form against the licensed standard and applicable national adoption before final publication; retain “information exchange” only as a related noun phrase, not as a quotation of the formal ISO headword.
 
 ---
 
@@ -335,14 +335,14 @@ The following candidates were screened against the 21 entry headings currently p
 
 - **English Technical Term:** Lead Appointed Party
 - **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
-- **Technical Definition:** An appointed party identified to lead and coordinate information management and information delivery for a delivery team, including coordination of information with the appointing party.
-- **Detailed Explanation:** ISO 19650-1 identifies a lead appointed party for each delivery team and notes that it may be the same organisation as one of the task teams. UK BIM Framework Guidance Part 2 explains the role as coordinating information between the delivery team and the appointing party. The term “prospective lead appointed party” is used before the appointment is confirmed; it should not be confused with the confirmed role.
+- **Technical Definition:** An appointed party designated to lead and coordinate information management and information delivery for a delivery team.
+- **Detailed Explanation:** In ISO 19650-1:2018, “lead appointed party” is used throughout the concepts and role relationships, but it is not presented as a separate standalone defined term in Clause 3.2. The standard states that a lead appointed party should be identified for each delivery team (3.2.3 Note 1) and defines the delivery team as the lead appointed party and its appointed parties (3.2.6). The definition in this entry is therefore an editorial working definition, not a verbatim ISO definition. UK BIM Framework Guidance Part 2 explains the coordination role in relation to the delivery team and appointing party. “Prospective lead appointed party” describes the candidate before appointment is confirmed and should not be confused with the confirmed role.
 - **Context & Application:** Tendering, appointment, delivery-team coordination, information requirements, BEP, TIDPs and MIDP.
 - **Discipline / Category:** BIM / Parties and Roles.
 - **Related Terms:** Appointing Party; Appointed Party; Delivery Team; Task Team; BEP; EIR; TIDP; MIDP.
-- **Research Basis:** ISO 19650-1:2018, 3.2.3 and 3.2.6 notes; ISO 19650-2:2018; UK BIM Framework Guidance Part 2, Edition 6 (February 2021), Sections 1.3–1.4.
-- **Internal Verification Status:** PARTIALLY VERIFIED — the role's place in the delivery team is supported by standard-derived text; detailed coordination responsibilities are supported by implementation guidance rather than a standalone definition in the accessible extract.
-- **Outstanding Checks:** Confirm exact role obligations and clause mapping in licensed ISO 19650-2 text. Avoid implying that the lead appointed party must always be a separate legal entity from every task team.
+- **Research Basis:** ISO 19650-1:2018, 3.2.3 Note 1 and 3.2.6 (delivery-team definition and notes); ISO 19650-2:2018; UK BIM Framework Guidance Part 2, Edition 6 (February 2021), Sections 1.3–1.4.
+- **Internal Verification Status:** PARTIALLY VERIFIED — the role's place in the delivery-team structure is supported by standard-derived text; the functional definition is editorial and coordination responsibilities are supported by implementation guidance, not by a standalone 2018 Clause 3.2 definition.
+- **Outstanding Checks:** Confirm role obligations and procedural clause mapping in the licensed ISO 19650-2 text and current national adoption. Keep the editorial nature of this headword explicit unless a later published edition formally defines it.
 
 ### BIM-TG-024 — Appointed Party
 
@@ -438,8 +438,8 @@ The following terms were screened against the 27 entry headings in this working 
 - **Discipline / Category:** BIM / Information Containers and Data.
 - **Related Terms:** Information Container; Unstructured Information Container; Information Model; Geometrical Information; Database; Schedule.
 - **Research Basis:** ISO 19650-1:2018, 3.3.12 Note 1; ISO/DIS 19650-1:2026, 3.2.15 (draft); UK BIM Framework Guidance Part 1.
-- **Internal Verification Status:** PARTIALLY VERIFIED — the concept and examples are supported by the published 2018 note; separate formal definition appears in the 2026 draft only.
-- **Outstanding Checks:** Do not present the separate headword as a published ISO 19650-1:2018 defined term. Reassess after the revision is published and confirm local adoption.
+- **Internal Verification Status:** PARTIALLY VERIFIED — examples and the general distinction are supported by the published 2018 information-container note; the separate formal definition and interpretive criterion appear in the 2026 DIS draft only.
+- **Outstanding Checks:** Treat this as a provisional editorial sub-concept, not a standalone ISO 19650-1:2018 defined term. Reassess after the revision is published and confirm the applicable national adoption.
 
 ### BIM-TG-031 — Unstructured Information Container
 
@@ -451,8 +451,8 @@ The following terms were screened against the 27 entry headings in this working 
 - **Discipline / Category:** BIM / Information Containers and Data.
 - **Related Terms:** Information Container; Structured Information Container; Information Model; Documentation; CDE.
 - **Research Basis:** ISO 19650-1:2018, 3.3.12 Note 1; ISO/DIS 19650-1:2026, 3.2.16 (draft).
-- **Internal Verification Status:** PARTIALLY VERIFIED — examples are supported by the published 2018 note; the separate formal definition and NLP/AI wording are available in the 2026 draft only.
-- **Outstanding Checks:** Confirm whether the 2026 wording survives into the final published edition. Keep the distinction between current published text and draft terminology explicit.
+- **Internal Verification Status:** PARTIALLY VERIFIED — examples are supported by the published 2018 note; the separate formal definition and NLP/AI interpretation criterion are available in the 2026 DIS draft only.
+- **Outstanding Checks:** Treat this as a provisional editorial sub-concept, not a standalone ISO 19650-1:2018 defined term. Confirm whether the DIS wording survives into the final published edition.
 
 ### BIM-TG-032 — Information Deliverable
 
@@ -870,3 +870,19 @@ Before any entry is promoted to APPROVED or PUBLISHED, complete the following:
 **Current release decision:** This file is an English-first production working draft. It is not approved for publication, and no entry is represented as fully verified solely on the basis of this draft.
 
 **End of Working Draft.**
+
+
+### Progress Record — 2026-12-31 (BIM-TG-021 to BIM-TG-032 Targeted Audit)
+
+- Rechecked all 12 entries against accessible published ISO 19650-1:2018 / ISO 19650-2:2018 text, the ISO catalogue and UK BIM Framework guidance.
+- BIM-TG-021 headword was changed from the noun phrase “Information Exchange” to the formal verb phrase “Exchange Information (Verb)”. ISO 19650-1:2018, 3.3.7 identifies the defined term as “to exchange information”; the noun phrase is retained as a related expression.
+- BIM-TG-022 Appointing Party was checked against ISO 19650-1:2018, 3.2.4.
+- BIM-TG-023 Lead Appointed Party is explicitly identified as an editorial working definition: ISO 19650-1:2018 uses the role term and describes its relationship in 3.2.3 Note 1 and 3.2.6, but does not provide a separate standalone definition for it in Clause 3.2.
+- BIM-TG-024 Appointed Party was checked against 3.2.3.
+- BIM-TG-025 Delivery Team was checked against 3.2.6 and its notes; BIM-TG-026 Task Team was checked against 3.2.7. Their existing clause references are correct.
+- BIM-TG-027 Information Delivery Milestone was checked against ISO 19650-2:2018, 3.1.3.2.
+- BIM-TG-028 Information Model was checked against ISO 19650-1:2018, 3.3.8.
+- BIM-TG-029 Key Decision Point was checked against ISO 19650-1:2018, 3.2.14; its distinction from an information delivery milestone is retained.
+- BIM-TG-030 and BIM-TG-031 are retained only as provisional editorial sub-concepts. Their separate formal definitions and NLP/AI interpretive criteria appear in ISO/DIS 19650-1:2026 draft material; the published 2018 edition provides examples under the general Information Container note, not separate standalone definitions.
+- BIM-TG-032 Information Deliverable remains an editorial working headword supported by UK BIM Framework usage; it is not represented as a standalone defined term in ISO 19650-1:2018.
+- No entry in this batch was promoted to VERIFIED, APPROVED or PUBLISHED. Myanmar translation remains deferred.
