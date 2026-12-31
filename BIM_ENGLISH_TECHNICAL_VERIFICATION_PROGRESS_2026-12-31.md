@@ -100,7 +100,6 @@ Fetch-back QA confirmed the current file blob and the presence of the corrected 
 - ISO 19650-2:2018: https://www.iso.org/standard/19650-2
 - ISO/DIS 19650-2: https://www.iso.org/standard/89704.html
 - ISO 19650-3:2020: https://www.iso.org/standard/19650-3
-- ISO/DIS 19650-3: https://www.iso.org/standard/90358.html
 - ISO 19650-4:2022: https://www.iso.org/standard/19650-4
 - ISO 19650-5:2020: https://www.iso.org/standard/74206.html
 - ISO 19650-6:2025: https://www.iso.org/standard/82705.html
