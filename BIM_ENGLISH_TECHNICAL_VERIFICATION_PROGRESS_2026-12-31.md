@@ -258,3 +258,36 @@ The audit used accessible standard previews and public guidance. It is a targete
 - BIM-TG-025 and BIM-TG-026 clause references were confirmed as 3.2.6 and 3.2.7 respectively.
 - No entry was promoted to VERIFIED, APPROVED or PUBLISHED. Existing status distribution remains unchanged.
 - The progress report itself was fetched before this QA-note update; a final fetch-back is required after committing this section.
+
+
+## 13. Retry Audit — BIM-TG-033 to BIM-TG-048 (2026-12-31)
+
+### Findings and corrections
+
+- Re-read BIM-TG-033 to BIM-TG-048 and cross-checked the source-register mappings.
+- Corrected **BIM-SRC-023**: Federation maps to ISO 19650-1:2018, **3.3.11 and Note 1**, not 3.3.7. Clause 3.3.7 is the information-exchange term. This corrects an inconsistency that remained in the source register after the BIM-TG-033 entry itself had been corrected.
+- Corrected **BIM-SRC-025**: the published CDE workflow source is ISO 19650-1:2018, **3.3.15 Note 1 and Annex A**, not 3.3.2 (Information Requirement).
+- Corrected **BIM-TG-047** English headword to **Construction to Operations Building Information Exchange (COBie)**. The earlier title omitted the word “to”.
+- Revised the COBie definition to align with NIBS NBIMS-US COBie v3: COBie is a data format and process standard; a non-graphic data subset/MVD of IFC; spreadsheet representation is possible; COBie v3 also supports JSON for machine-to-machine exchange. The entry distinguishes COBie from the complete IFC schema and from a spreadsheet-only template.
+- Checked BIM-TG-046 against ISO 16739-1:2024 and buildingSMART's official IFC 4.3 documentation. Retained the distinction between the data schema, MVD implementation constraints and serialized file forms.
+- Checked BIM-TG-048 against buildingSMART's official BCF overview. BCF communicates issue/topic context referencing shared IFC models and supports file-based XML exchange or RESTful API services. Exact version-specific schema/API conformance remains open.
+- Rechecked BIM-TG-034 and BIM-TG-035: the published 2018/2020 process and CDE workflow context is distinguished from consolidated/standalone definitions appearing only in ISO/DIS 19650-1:2026 draft material.
+- Rechecked BIM-TG-036 to BIM-TG-039: WIP, Shared, Published and Archive are distinguished as information-container states. UK metadata and code examples remain jurisdiction-specific and are not stated as universal ISO requirements.
+
+### Sources checked
+
+- ISO 16739-1:2024 official catalogue and abstract: https://www.iso.org/standard/84123.html
+- buildingSMART IFC 4.3 official documentation: https://standards.buildingsmart.org/IFC/RELEASE/IFC4_3/
+- NIBS NBIMS-US COBie v3 overview and specification portal: https://nbims.nibs-wbdg.org/nbims/v3/cobie/
+- NIBS COBie v3 overview and purpose: https://nbims.nibs-wbdg.org/nbims/v3/cobie/1-1/
+- NIBS COBie v3 structure and format: https://nbims.nibs-wbdg.org/nbims/v3/cobie/1-4/
+- buildingSMART BCF official overview: https://technical.buildingsmart.org/standards/bcf/
+- ISO/DIS 19650-1 Edition 2 official catalogue (stage 40.93, under development): https://www.iso.org/standard/89703.html
+- ISO 19650-1:2018 official catalogue (published edition): https://www.iso.org/standard/19650-1
+- UK BIM Framework Guidance Part C, revision metadata explanation: https://www.ukbimframework.org/wp-content/uploads/2021/02/Guidance-Part-C_Facilitating-the-common-data-environment-workflow-and-technical-solutions_Edition-2.pdf
+
+### Verification limitations and status
+
+Public official catalogues, public previews and organization guidance were used. This targeted audit does not replace a full licensed-standard review, a full COBie schema validation, or version-specific BCF/IFC software conformance testing. No entry was promoted to VERIFIED, APPROVED or PUBLISHED. All 48 entries retain the existing status distribution: 47 PARTIALLY VERIFIED and 1 LEGACY. Myanmar Translation Review remains deferred to the Project Owner.
+
+**Working draft commit:** 4a4bfd55519461b49265d3f12c6c4d66baa48d3e
