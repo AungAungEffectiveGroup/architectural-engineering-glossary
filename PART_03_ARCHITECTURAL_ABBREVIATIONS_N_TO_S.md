@@ -288,7 +288,7 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 - **Technical Definition:** A ceramic tile made by the extrusion process from natural clay or shale. Quarry tiles are commonly through-body products and may be glazed or unglazed. ISO 13006 identifies quarry tiles as a traditional term for extruded tiles, commonly single-extruded, with a water-absorption coefficient not exceeding 6 % by mass.
 - **Context Note:** Quarry tile does not automatically mean unglazed, non-slip or suitable for every wet or external environment. Confirm the tile classification, water absorption, surface finish, slip resistance, abrasion resistance, breaking strength, thickness, frost resistance and installation system from the applicable product standard and manufacturer data.
 - **Verification Status:** VERIFIED
-- **Source Record:** ARC-SRC-320; ARC-SRC-321; ARC-SRC-331.
+- **Source Record:** ARC-SRC-320; ARC-SRC-321; ARC-SRC-331; ARC-SRC-506.
 
 ### ARC-ABBR-173 — QTY
 - **Full Form:** Quantity
@@ -742,6 +742,8 @@ Architectural drawing abbreviations are project- and context-dependent. Always c
 
 | ARC-SRC-429 | Architectural Woodwork Institute (AWI), *AWI Glossary*, entries “Core, Solid”, “Core, Hollow” and related door-core definitions. [Official AWI glossary](https://awinet.org/glossary/) | Architectural woodwork industry terminology | SC — Solid Core (ARC-ABBR-187). | Defines solid door cores as the innermost layer of flush-door construction and lists particleboard, stave and lined wood-block cores as typical constructions; distinguishes these from hollow-core cellular assemblies. |
 | ARC-SRC-430 | British Woodworking Federation (BWF), *Timber Door Core: Definitions — Types, Properties and Performance of Timber Door Core*. [Official BWF fact sheet PDF](https://www.bwf.org.uk/wp-content/uploads/timber-door-cores.pdf) | Timber door industry technical guidance | SC — Solid Core (ARC-ABBR-187). | Defines a solid core as a core filled with solid timber, wood-based panel or other non-cellulosic panel material without visible voids, and distinguishes it from hollow and semi-solid cores; supports the technical definition and context note. |
+
+| ARC-SRC-506 | International Organization for Standardization (ISO), *ISO 13006:2018 — Ceramic Tiles: Definitions, Classification, Characteristics and Marking*, Clause 3.6, Note 2 to entry, “Extruded tile”. [Official ISO standard page](https://www.iso.org/standard/63406.html); [accessible clause extract](https://cdn.standards.iteh.ai/samples/63406/15e46e89b1ca44098a24ce182c51bcc0/ISO-13006-2018.pdf) | International ceramic tile product standard | QT — Quarry Tile (ARC-ABBR-172). | Identifies “quarry tiles” as a traditional term for extruded ceramic products, commonly single-extruded, and limits the term to extruded tiles with water absorption not exceeding 6 % by mass; directly supports the technical definition. |
 
 ### Verification Status Summary
 
