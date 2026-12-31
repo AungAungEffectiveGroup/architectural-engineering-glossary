@@ -563,6 +563,72 @@ The following terms were screened against the 27 entry headings in this working 
 - **Internal Verification Status:** PARTIALLY VERIFIED — Archive-state purpose as a transaction journal and development audit trail is supported by accessible ISO-derived text and UK guidance.
 - **Outstanding Checks:** Verify retention, access and record-content requirements against the full applicable standard, project information requirements and jurisdiction-specific legal obligations. Do not assume one universal retention period.
 
+
+### BIM-TG-040 — Information Container Metadata
+
+- **English Technical Term:** Information Container Metadata
+- **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
+- **Technical Definition:** Data assigned to describe an information container and communicate attributes needed to identify, classify, control, manage or use that container.
+- **Detailed Explanation:** Metadata may include a container's unique identifier, revision, status and classification, together with additional project- or asset-specific attributes. UK BIM Framework Guidance Part C notes that the ISO 19650 series does not provide a formal definition of metadata; its explanation is therefore an implementation-level description, not an ISO-defined glossary definition. The unique ID and separately assigned metadata should not be conflated: the National Annex naming convention forms the identifier, while additional metadata communicates control and use information.
+- **Context & Application:** CDE information-container management; identification; revision and status control; classification; information exchange.
+- **Discipline / Category:** BIM / Information Management Metadata.
+- **Related Terms:** Information Container; Revision; Version; Status Code; Classification Code; CDE.
+- **Research Basis:** ISO 19650-1:2018, 12.1; ISO 19650-2:2018, 5.1.7; UK BIM Framework Guidance Part C, Sections 2.2–3.1.
+- **Internal Verification Status:** PARTIALLY VERIFIED — Metadata assignment requirements are supported by published ISO references as explained in UK BIM Framework guidance; the broad definition is editorial because ISO 19650 does not formally define metadata.
+- **Outstanding Checks:** Verify the exact requirements against the applicable national adoption and project information standard. Do not imply that the UK example metadata fields are exhaustive or universally prescribed.
+
+### BIM-TG-041 — Revision (Information Container)
+
+- **English Technical Term:** Revision (Information Container)
+- **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
+- **Technical Definition:** An identifier used to distinguish a controlled issue or iteration of an information container as it progresses through information development, sharing and publication.
+- **Detailed Explanation:** Revision control enables recipients and information managers to identify which controlled issue of a container has been shared or published and to trace changes between issues. In the UK National Annex implementation described by Guidance Part C, a revision identifier may distinguish preliminary from contractual information and identify the primary revision shared beyond the originating task team. The letter prefixes and numeric format shown in that guidance are UK-specific implementation conventions, not a universal ISO 19650 numbering rule.
+- **Context & Application:** CDE metadata; information exchange; issue control; change traceability; project and asset information management.
+- **Discipline / Category:** BIM / Information Revision and Configuration Control.
+- **Related Terms:** Version (Information Container); Information Container Metadata; Status Code; Shared State; Published State.
+- **Research Basis:** ISO 19650-1:2018, 12.1; ISO 19650-2:2018, 5.1.7 and UK National Annex NA.4.3; UK BIM Framework Guidance Part C, Section 5.
+- **Internal Verification Status:** PARTIALLY VERIFIED — Revision metadata and the need for an agreed revision system are supported; the detailed P/C convention is UK National Annex-specific.
+- **Outstanding Checks:** Verify the applicable national annex and project-agreed revision system before giving examples as normative. Keep revision distinct from WIP version and status.
+
+### BIM-TG-042 — Version (Information Container)
+
+- **English Technical Term:** Version (Information Container)
+- **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
+- **Technical Definition:** An identifier for a saved iteration of an information container during its development, used to retain and trace changes before or between controlled revisions.
+- **Detailed Explanation:** In the UK BIM Framework's explanation of the UK National Annex revision approach, WIP versions track successive authoring iterations within a primary preliminary revision. Version control supports recovery of earlier work and traceability of development before a container is shared. The distinction between version and revision is presented here as an implementation convention explained by the guidance; it should not be generalized into a universal numbering syntax for every ISO 19650 implementation.
+- **Context & Application:** WIP authoring; CDE version history; information development and change traceability.
+- **Discipline / Category:** BIM / Information Revision and Configuration Control.
+- **Related Terms:** Revision (Information Container); Work in Progress (WIP) State; Information Container Metadata; CDE.
+- **Research Basis:** ISO 19650-1:2018, 12.1; UK BIM Framework Guidance Part C, Sections 5.0–5.2 and Figures 5–7.
+- **Internal Verification Status:** PARTIALLY VERIFIED — The WIP version-control concept and illustrative UK approach are supported by Guidance Part C; a universal ISO-wide version syntax is not claimed.
+- **Outstanding Checks:** Verify the relevant national annex, CDE implementation and project information standard. Avoid describing a version as necessarily a separately issued or shared revision.
+
+### BIM-TG-043 — Status Code (Information Container)
+
+- **English Technical Term:** Status Code (Information Container)
+- **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
+- **Technical Definition:** A metadata value assigned to an information container to communicate its permitted use and, within the applicable CDE implementation, indicate its position or purpose in the information-management workflow.
+- **Detailed Explanation:** A status code helps recipients understand what an information container may and may not be used for. It is distinct from a purpose-of-issue description, although defined relationships may exist between them. For example, information marked as suitable for review and comment must not be relied upon for a contractual purpose such as construction. The code set and meanings depend on the applicable national annex and agreed project information standard; UK examples such as S1–S7, A-series and CR must not be presented as universal international codes.
+- **Context & Application:** CDE metadata assignment; information sharing; authorization; acceptance; control of permitted use.
+- **Discipline / Category:** BIM / Information Management Metadata.
+- **Related Terms:** Information Container Metadata; Shared State; Published State; Revision; Information Exchange.
+- **Research Basis:** ISO 19650-1:2018, 12.1; ISO 19650-2:2018 and applicable National Annex; UK BIM Framework Guidance Part C, Sections 6.1–6.4.
+- **Internal Verification Status:** PARTIALLY VERIFIED — The function of status metadata is supported by ISO 19650-1 as explained in UK BIM Framework guidance; example code values are jurisdiction-specific.
+- **Outstanding Checks:** Confirm the current national annex and project-specific status code register. Do not equate a status code with a suitability code as a universal separate metadata field.
+
+### BIM-TG-044 — Classification Code (Information Container)
+
+- **English Technical Term:** Classification Code (Information Container)
+- **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
+- **Technical Definition:** A code assigned as metadata to classify the subject content of an information container according to an agreed classification system.
+- **Detailed Explanation:** Classification metadata supports consistent identification and retrieval of the subject matter contained in an information container. UK BIM Framework Guidance Part C explains that classification should indicate the contents of the container, not the container's file or information type, which is addressed separately in the UK National Annex naming convention. The classification system and level of detail should be appropriate to the project and agreed information standard; Uniclass 2015 is a UK example, not a universal requirement.
+- **Context & Application:** CDE metadata; information organization and retrieval; information production and exchange; project information standards.
+- **Discipline / Category:** BIM / Information Classification.
+- **Related Terms:** Information Container; Information Container Metadata; Project Information Standard; Uniclass; CDE.
+- **Research Basis:** ISO 19650-2:2018, 5.1.7; UK BIM Framework Guidance Part C, Sections 2.2 and 4.1–4.2.
+- **Internal Verification Status:** PARTIALLY VERIFIED — Classification metadata assignment is supported by ISO 19650-2 as explained in Guidance Part C; the distinction between content classification and container type is explained in UK implementation guidance.
+- **Outstanding Checks:** Confirm the applicable classification system, edition and project rules. Do not assume Uniclass 2015 or any single classification table is mandatory for every project.
+
 ---
 
 ## 3. Candidate Terms for Later BIM Expansion
@@ -609,6 +675,9 @@ Each candidate must undergo duplicate checking, scope review, source verificatio
 | BIM-SRC-028 | ISO 19650-1:2018, Clauses 12.2–12.7 and Figure 10 | Work in Progress, Shared, Published and Archive information-container states and their workflow transitions | Accessible standard-derived text used for preliminary verification; licensed standard and applicable national adoption required for final clause-level approval. |
 | BIM-SRC-029 | UK BIM Framework Guidance Part 2: Processes for Project Delivery, Second Edition (October 2019), Section 2.2.1 | Explanation of information-container states and CDE workflow | Implementation guidance; describes the ISO 19650-1 Figure 10 concept and notes that actual workflows may vary. Not a substitute for the normative standard. |
 | BIM-SRC-030 | UK BIM Framework Guidance Part C: Facilitating the CDE workflow and technical solutions, Edition 1 (September 2020) | CDE workflow, technical solutions, metadata assignment and distributed CDE arrangements | UK implementation guidance reflecting the relevant National Annex at its publication date; check current national adoption and project-specific requirements. |
+| BIM-SRC-031 | ISO 19650-1:2018, 12.1; ISO 19650-2:2018, 5.1.7; UK BIM Framework Guidance Part C, Sections 2.2–3.1 | Metadata assignment, including revision, status and classification metadata | Guidance Part C notes that ISO 19650 does not formally define metadata; its definition is explanatory and not an ISO glossary definition. |
+| BIM-SRC-032 | ISO 19650-1:2018, 12.1; ISO 19650-2:2018, UK National Annex NA.4.3; UK BIM Framework Guidance Part C, Section 5 | Revision and WIP version control; preliminary/contractual revision examples | P/C prefixes and P01.01-style syntax are UK National Annex examples, not universal ISO-wide numbering requirements. |
+| BIM-SRC-033 | ISO 19650-1:2018, 12.1; ISO 19650-2:2018, 5.1.7 and applicable National Annex; UK BIM Framework Guidance Part C, Sections 4 and 6 | Status code purpose, classification metadata and UK status-code examples | Status-code meanings and classification systems must be checked against the applicable national annex and project information standard.
 
 
 ### ISO 19650 Series Catalogue Check (2026-12-31)\n\n| Part | Published edition shown by ISO | Current catalogue note |\n|---|---|---|\n| 1 | ISO 19650-1:2018 | ISO/DIS 19650-1 is listed as under development; draft is not a published replacement. |\n| 2 | ISO 19650-2:2018 | ISO/DIS 19650-2 is listed as under development; draft is not a published replacement. |\n| 3 | ISO 19650-3:2020 | ISO/DIS 19650-3 is listed as under development; draft is not a published replacement. |\n| 4 | ISO 19650-4:2022 | Published edition listed. |\n| 5 | ISO 19650-5:2020 | Published edition listed; ISO BIM sector page notes review in 2025. |\n| 6 | ISO 19650-6:2025 | Published Edition 1, January 2025. |\n\nThis is a dated catalogue snapshot, not a guarantee of future status. Recheck immediately before publication.\n\n### ISO Catalogue Recheck and Standards-Transition Watch (2026-12-31)
@@ -648,6 +717,17 @@ The official ISO catalogue was rechecked on 2026-12-31. The earlier catalogue sn
 - Recorded that Shared does not itself authorize construction use, Published requires authorization for a defined use, and Archive is an audit journal rather than merely an obsolete-file folder.
 - All four entries remain PARTIALLY VERIFIED; no entry was promoted to APPROVED or PUBLISHED. National Annex status codes are not presented as universally mandatory.
 - Myanmar translation remains deferred to the Project Owner's later review.
+
+
+### Progress Record — 2026-12-31 (Information Container Metadata)
+
+- Rechecked the existing 39 headwords before expansion; no exact duplicate headwords were found for the five metadata/control concepts added.
+- Added BIM-TG-040 to BIM-TG-044: Information Container Metadata; Revision (Information Container); Version (Information Container); Status Code (Information Container); Classification Code (Information Container).
+- Added BIM-SRC-031 to BIM-SRC-033, documenting the ISO 19650 clauses cited by UK BIM Framework Guidance Part C and the guidance's national-annex limitations.
+- Explicitly separated revision from WIP version, status from purpose of issue, and classification of container content from the container's file/type designation.
+- Recorded that ISO 19650 does not formally define metadata according to UK BIM Framework Guidance Part C; the glossary definition is therefore editorial, not attributed to ISO.
+- UK National Annex examples (P/C revision prefixes, S-series and A-series status codes, CR, and Uniclass) are not presented as universal ISO requirements.
+- All five entries remain PARTIALLY VERIFIED. No entry was promoted to APPROVED or PUBLISHED. Myanmar translation remains deferred.
 
 ### Official and guidance links
 - ISO/DIS 19650-1: https://www.iso.org/standard/89703.html
