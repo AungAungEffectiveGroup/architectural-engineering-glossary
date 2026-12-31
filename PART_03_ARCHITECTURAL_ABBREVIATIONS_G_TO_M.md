@@ -139,7 +139,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Discipline / Context:** Architecture; building elevations, site levels, setting-out and drawing annotations.
 - **Technical Definition:** A shorthand modifier indicating a high or higher position or level relative to the reference established by the drawing or note. It may be used in labels such as high point or high-level position, where the precise location or elevation is defined by the accompanying notation.
 - **Context Note:** H does not provide a numerical height or level by itself. Interpret it with the associated point, level, dimension, arrow or note. Do not confuse H = High with HT or HGT = Height; the cited drawing schedules list these as separate abbreviations. H may have other meanings in specialist schedules, so the project legend governs.
-- **Verification Status:** VERIFIED
+- **Verification Status:** PARTIALLY VERIFIED
 - **Source Record:** ARC-SRC-160; ARC-SRC-161; ARC-SRC-170; ARC-SRC-171.
 
 
