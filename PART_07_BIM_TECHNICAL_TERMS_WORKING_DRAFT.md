@@ -475,13 +475,13 @@ The following terms were screened against the 27 entry headings in this working 
 
 - **English Technical Term:** Federation
 - **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
-- **Technical Definition:** Process of combining information from separate sources for a specific purpose.
-- **Detailed Explanation:** Federation brings together information from separate sources for a defined purpose. In BIM practice this may combine discipline or task-team information models, including geometrical and non-geometrical information. It does not necessarily merge source models into one native file; source information may remain separately authored and managed. The purpose and coordination requirements determine what is brought together and how.
+- **Technical Definition:** The creation of a composite information model from separate information containers.
+- **Detailed Explanation:** This is the published ISO 19650-1:2018 definition (3.3.11). Its note explains that the separate information containers used during federation can come from different task teams. Federation therefore creates a composite information model from separately managed containers; it does not necessarily merge the source models into one native file. ISO/DIS 19650-1:2026 proposes revised wording describing federation as a process of combining information from separate sources for a specific purpose. That wording is draft-only and must not replace the published definition until a revised International Standard is issued.
 - **Context & Application:** Multidisciplinary coordination, collaborative information production, CDE workflows, information model review, exchange and delivery.
 - **Discipline / Category:** BIM / Information Coordination and Models.
 - **Related Terms:** Information Model; PIM; AIM; Information Container; Delivery Team; Common Data Environment; Coordination.
-- **Research Basis:** ISO 19650-1:2018, 3.3.7; ISO/DIS 19650-1:2026, 3.2.13 (draft); UK BIM Framework Guidance Part 1 and Part 2.
-- **Internal Verification Status:** PARTIALLY VERIFIED — Concise definition supported by accessible ISO-derived text; implementation distinction supported by UK BIM Framework guidance.
+- **Research Basis:** ISO 19650-1:2018, 3.3.11 and Note 1; ISO/DIS 19650-1:2026, 3.2.13 (draft); CEN/TR 17439:2020, Section 5.7; UK BIM Framework Guidance Part 1 and Part 2.
+- **Internal Verification Status:** PARTIALLY VERIFIED — the published 2018 definition and its note are supported by accessible standard text; the 2026 DIS proposes revised wording that must be checked against the final published revision.
 - **Outstanding Checks:** Confirm clause numbering against licensed standard and applicable national adoption. Do not equate federation exclusively with geometric aggregation or a particular software function.
 
 ### BIM-TG-034 — Information Production
@@ -506,7 +506,7 @@ The following terms were screened against the 27 entry headings in this working 
 - **Context & Application:** Multidisciplinary coordination, collaborative information production, CDE workflows, information model review, exchange and delivery.
 - **Discipline / Category:** BIM / CDE and Information Management Processes.
 - **Related Terms:** Common Data Environment; Information Container; Information Production; Work in Progress; Shared; Published; Archived.
-- **Research Basis:** ISO 19650-1:2018, 3.3.2 and Annex A; ISO/DIS 19650-1:2026, 3.2.20 (draft); UK BIM Framework Guidance Part C.
+- **Research Basis:** ISO 19650-1:2018, 3.3.15 Note 1 and Annex A (CDE workflow and information-container states); ISO/DIS 19650-1:2026, 3.2.20 (draft); UK BIM Framework Guidance Part C.
 - **Internal Verification Status:** PARTIALLY VERIFIED — CDE workflow concept supported by published 2018 material and UK guidance; standalone concise definition is draft-era wording only.
 - **Outstanding Checks:** Confirm whether proposed standalone term and definition survive in final revision. Do not state that 2026 DIS definition is normative.
 
