@@ -160,3 +160,31 @@ The accessible ISO text is a secondary-hosted preview/copy and is not a substitu
 
 
 **ISO transition correction source:** Official ISO/DIS 19650-2, Edition 2 catalogue record: https://www.iso.org/obp/ui?_escaped_fragment_=iso%3Astd%3Aiso%3A19650%3A-2%3Adis%3Aed-2%3Av1%3Aen. This draft record states that it cancels and replaces ISO 19650-2:2018 and ISO 19650-3:2020; it does not establish publication of a replacement.
+
+
+## 9. Additional Verification Batch — BIM-TG-016 to BIM-TG-020
+
+**Date:** 2026-12-31
+
+The following five entries were reviewed against accessible published-standard text, official catalogue records and standards guidance. The working draft was updated; statuses were not promoted to VERIFIED.
+
+- **BIM-TG-016 — Employer's Information Requirements (Legacy Terminology):** The historical definition is tied to PAS 1192-2:2013, 3.21, which defines EIR as a pre-tender document specifying information to be delivered and standards/processes to be adopted by the supplier. Clauses 5.1.4, 5.2 and 5.3 support its tender/procurement role. BSI records PAS 1192-2:2013 as withdrawn on 2019-01-18 and replaced by BS EN ISO 19650-1 and -2. The entry distinguishes legacy Employer's Information Requirements from current ISO 19650-1:2018 Exchange Information Requirements (3.3.6). Status remains LEGACY, with historical definition verified but editorial scope check pending.
+- **BIM-TG-017 — Asset Information Model (AIM):** Definition aligned with ISO 19650-1:2018, 3.3.9: information model relating to the operational phase. Clarified that an information model is a set of structured and unstructured information containers (3.3.8), not merely a 3D model or database. Draft DIS wording is not substituted for the published definition.
+- **BIM-TG-018 — Project Information Model (PIM):** Definition aligned with ISO 19650-1:2018, 3.3.10: information model relating to the delivery phase. Added Note 1 context about conveying design intent or the virtual representation of the asset to be constructed.
+- **BIM-TG-019 — Common Data Environment (CDE):** Definition aligned with ISO 19650-1:2018, 3.3.15. Clarified the distinction between CDE workflow (processes) and CDE solution (technology), with CEN/TR 17439:2020, 5.8 supporting multiple distributed technological solutions.
+- **BIM-TG-020 — Information Container:** Definition aligned with ISO 19650-1:2018, 3.3.12. Restored the published 2018 examples and Notes 1–3. Removed "data record" and "data point" as examples because those appear in the later DIS draft wording, not the published 2018 definition.
+
+### Evidence used for this batch
+
+- ISO 19650-1:2018, accessible text of 3.3.8–3.3.12 and 3.3.15; official ISO catalogue record confirms the 2018 edition remains published/current while the revision is under development.
+- PAS 1192-2:2013, accessible text of 3.21, 5.1.4, 5.2 and 5.3.
+- BSI catalogue record for PAS 1192-2:2013 (withdrawn 2019-01-18; replaced by BS EN ISO 19650-1 and -2).
+- PD 19650-0:2019, transition guidance explaining withdrawal of the UK predecessor standards and transition to ISO 19650.
+- CEN/TR 17439:2020, Sections 5.6 and 5.8.
+- UK BIM Framework GIIG Glossary.
+
+### Evidence limitations
+
+Accessible standard text and public previews were used for targeted clause checking. This does not substitute for a full licensed-standard review, including applicable national annexes, amendments and the final revised edition. Definitions in ISO/DIS 19650-1 are draft-only and have not been treated as normative published wording.
+
+No new entry in this batch has been promoted to VERIFIED. The legacy entry remains explicitly LEGACY.
