@@ -205,3 +205,41 @@ After the BIM-TG-016–020 revision and the progress-report update, both files w
 - BIM-TG-020 retains published 2018 wording and explicitly excludes later DIS-only examples from its normative definition.
 
 The report's obsolete reference to a separate ISO/DIS 19650-3 catalogue record and its old unresolved-overlap action have been corrected. No status has been upgraded to VERIFIED. The BIM section remains a working draft, not publication-approved.
+
+
+## 11. Targeted Verification Batch — BIM-TG-021 to BIM-TG-032
+
+**Audit date:** 2026-12-31  
+**Scope:** Information exchange; parties and teams; information delivery milestone; information model; key decision point; structured/unstructured information containers; information deliverable.
+
+### 11.1 Entry-by-entry findings
+
+| Entry | Finding | Audit disposition |
+|---|---|---|
+| BIM-TG-021 — Exchange Information | ISO 19650-1:2018, 3.3.7 uses the formal verb term “to exchange information”. The previous noun headword “Information Exchange” could be mistaken for the exact defined term. | Headword changed to **Exchange Information (Verb)**; “Information Exchange” retained as a related noun phrase. |
+| BIM-TG-022 — Appointing Party | Definition and clause reference align with ISO 19650-1:2018, 3.2.4. The notes distinguish the term from client/owner/employer labels and do not limit it to those functions. | No technical change; clause mapping checked. |
+| BIM-TG-023 — Lead Appointed Party | The role is used in ISO 19650-1:2018, but Clause 3.2 does not give it a separate standalone definition. Its relationship is described in 3.2.3 Note 1 and in the delivery-team definition/notes at 3.2.6. | Definition explicitly labelled an editorial working definition; no standalone ISO definition is claimed. |
+| BIM-TG-024 — Appointed Party | Definition aligns with ISO 19650-1:2018, 3.2.3. | No technical change; clause mapping checked. |
+| BIM-TG-025 — Delivery Team | Definition aligns with ISO 19650-1:2018, 3.2.6; its notes cover scale, multiple teams, task-team composition and possible assembly by the appointing party. | No technical change; clause mapping checked. |
+| BIM-TG-026 — Task Team | Definition aligns with ISO 19650-1:2018, 3.2.7. | No technical change; clause mapping checked. |
+| BIM-TG-027 — Information Delivery Milestone | Definition aligns with ISO 19650-2:2018, 3.1.3.2 (“scheduled event for a predefined information exchange”). | No technical change; clause mapping checked. |
+| BIM-TG-028 — Information Model | Definition aligns with ISO 19650-1:2018, 3.3.8 (“set of structured and unstructured information containers”). | No technical change; clause mapping checked. |
+| BIM-TG-029 — Key Decision Point | Definition aligns with ISO 19650-1:2018, 3.2.14. Its decision-based meaning is distinct from a scheduled information delivery milestone. | No technical change; clause mapping checked. |
+| BIM-TG-030 — Structured Information Container | Published 2018 text gives structured-container examples in a note under Information Container; the separate formal definition and machine/human interpretive criterion appear in ISO/DIS 19650-1:2026 draft text. | Retained as a provisional editorial sub-concept only; not a standalone 2018 ISO-defined term. |
+| BIM-TG-031 — Unstructured Information Container | Published 2018 text gives unstructured-container examples in a note under Information Container; the separate formal definition and NLP/AI criterion appear in the 2026 DIS draft. | Retained as a provisional editorial sub-concept only; not a standalone 2018 ISO-defined term. |
+| BIM-TG-032 — Information Deliverable | Widely used in UK BIM Framework guidance, including the relationship to Level of Information Need; not established as a standalone defined term in ISO 19650-1:2018. | Retained as an editorial working headword pending final editorial scope decision. |
+
+### 11.2 Source and evidence checks
+
+- ISO 19650-1:2018 official catalogue record confirms the 2018 edition remains published/current at the audit date, while revision work is in progress: https://www.iso.org/standard/19650-1
+- Accessible ISO 19650-1:2018 preview text confirms the definitions and notes for appointed party (3.2.3), appointing party (3.2.4), delivery team (3.2.6), task team (3.2.7), key decision point (3.2.14), information exchange (3.3.7) and information model (3.3.8): https://preview.sist.si/sist-preview/68078/c4ead8e9b10a495d8082e034a1f370d9/ISO-19650-1-2018.pdf
+- Accessible ISO 19650-2:2018 preview text confirms information delivery milestone (3.1.3.2): https://cdn.standards.iteh.ai/samples/68080/4b821896812e4aba8c5239e5c38292fe/ISO-19650-2-2018.pdf
+- ISO 19650-4:2022 official catalogue abstract describes the detailed process and criteria for executing an information exchange and ensuring the quality of the resulting PIM/AIM: https://www.iso.org/standard/78246.html
+- UK BIM Framework Guidance Part 1, Section 6.5 explains Level of Information Need and information deliverables: https://ukbimframework.org/wp-content/uploads/2019/10/Information-Management-according-to-BS-EN-ISO-19650_-Guidance-Part-1_Concepts_2ndEdition.pdf
+- ISO/DIS 19650-1:2026 draft preview provides separate proposed definitions for structured and unstructured information containers; these remain draft-only and are not used as published 2018 definitions: https://www.iso.org/obp/ui?_escaped_fragment_=iso%3Astd%3Aiso%3A19650%3A-1%3Adis%3Aed-2%3Av1%3Aen
+
+### 11.3 Verification limitations and release decision
+
+The audit used accessible standard previews and public guidance. It is a targeted clause-and-scope check, not a full licensed-standard review. National adoptions, amendments and jurisdiction-specific terminology remain to be checked where applicable. No entry in this batch was promoted to VERIFIED, APPROVED or PUBLISHED. BIM-TG-030 and BIM-TG-031 remain provisional headwords; BIM-TG-023 and BIM-TG-032 remain editorial working definitions. Myanmar Translation Review remains deferred to the Project Owner.
+
+**Working draft commit for this batch:** a4d38574582eac160ec1a9ece9366f59d9daf38a
