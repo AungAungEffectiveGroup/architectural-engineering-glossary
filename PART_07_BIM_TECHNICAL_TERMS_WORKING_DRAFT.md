@@ -232,14 +232,14 @@
 
 - **English Technical Term:** Employer's Information Requirements (Legacy Terminology)
 - **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
-- **Technical Definition:** A historical term used in earlier UK BIM guidance and project-delivery practice for information requirements set by an employer for a project or appointment.
-- **Detailed Explanation:** The term is associated with the pre-ISO 19650 UK framework, including PAS 1192-2:2013. It should be retained as a historical entry where useful, with its original context clearly identified. It is not automatically interchangeable with the current ISO 19650 term “Exchange Information Requirements”.
+- **Technical Definition:** A pre-tender document setting out the information to be delivered and the standards and processes to be adopted by the supplier as part of the project delivery process (PAS 1192-2:2013, 3.21).
+- **Detailed Explanation:** PAS 1192-2:2013, 3.21 defined Employer's Information Requirements (EIR) as a pre-tender document specifying information to be delivered and the standards and processes the supplier was to adopt during project delivery. Clauses 5.1.4, 5.2 and 5.3 set out its role in tender documentation, procurement and required content. BSI records PAS 1192-2:2013 as withdrawn on 18 January 2019 and replaced by BS EN ISO 19650-1 and BS EN ISO 19650-2. In ISO 19650-1:2018, EIR means Exchange Information Requirements (3.3.6), defined in relation to an appointment. The shared abbreviation does not make the two expanded terms or their definitions interchangeable. Retain this headword only to explain legacy documents and terminology.
 - **Context & Application:** Historical UK BIM Level 2 practice and projects or documents that continue to refer to legacy terminology.
 - **Discipline / Category:** BIM / Legacy Terminology.
 - **Related Terms:** Exchange Information Requirements (EIR); PAS 1192-2:2013; ISO 19650-2.
-- **Research Basis:** PAS 1192-2:2013; BSI catalogue record; UK BIM Framework transition guidance.
-- **Internal Verification Status:** LEGACY — IN REVIEW. BSI catalogue confirms PAS 1192-2:2013 was withdrawn and replaced by BS EN ISO 19650-1 and BS EN ISO 19650-2; historical definition and usage still require direct contextual checking.
-- **Outstanding Checks:** Verify original PAS terminology and representative historical use. Preserve the distinction from current EIR.
+- **Research Basis:** PAS 1192-2:2013, 3.21, 5.1.4, 5.2 and 5.3; BSI catalogue record for PAS 1192-2:2013 (withdrawn 2019-01-18; replaced by BS EN ISO 19650-1 and -2); ISO 19650-1:2018, 3.3.6; PD 19650-0:2019.
+- **Internal Verification Status:** LEGACY — HISTORICAL DEFINITION VERIFIED; EDITORIAL SCOPE CHECK PENDING. PAS 1192-2:2013, 3.21 directly supports the historical definition; BSI confirms withdrawal and replacement. The entry must remain explicitly legacy and must not be confused with the current ISO 19650 expansion of EIR.
+- **Outstanding Checks:** Check representative legacy project documents if examples are added. Confirm the glossary cross-reference to current Exchange Information Requirements (BIM-TG-005). Do not use legacy EIR as the default term for new ISO 19650 work.
 
 ---
 
@@ -251,8 +251,8 @@ The following five candidates have passed an initial duplicate/scope screen agai
 
 - **English Technical Term:** Asset Information Model (AIM)
 - **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
-- **Technical Definition:** An information model relating to the operational phase of an asset.
-- **Detailed Explanation:** The AIM is the managed collection of structured and/or unstructured information containers used to support asset operation and management. It may relate to an individual asset or a portfolio and should be understood as an information model, not merely a 3D model or a software database. Its required content is determined by relevant information requirements, including AIR and applicable OIR.
+- **Technical Definition:** An information model relating to the operational phase of an asset (ISO 19650-1:2018, 3.3.9).
+- **Detailed Explanation:** Under ISO 19650-1:2018, an AIM is an information model relating to the operational phase (3.2.12). An information model is a set of structured and unstructured information containers (3.3.8), so the AIM is not merely a 3D model or a single software database. Its required information is determined by relevant information requirements, particularly AIR and OIR. Do not confuse the 2018 definition with the broader proposed wording in ISO/DIS 19650-1, which is draft-only.
 - **Context & Application:** Asset operation, maintenance, facilities and asset management, refurbishment and lifecycle decision-making.
 - **Discipline / Category:** BIM / Information Models.
 - **Related Terms:** AIR; OIR; PIM; Information Model; Information Container; Information Requirement.
@@ -264,8 +264,8 @@ The following five candidates have passed an initial duplicate/scope screen agai
 
 - **English Technical Term:** Project Information Model (PIM)
 - **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
-- **Technical Definition:** An information model relating to the delivery phase of a project.
-- **Detailed Explanation:** The PIM is a managed collection of structured and/or unstructured information containers developed and used to support project delivery and associated decisions. It is not synonymous with a single federated 3D model. Relevant information may include geometrical models, schedules, databases and documentation, subject to the project's information requirements and agreed delivery arrangements. Relevant information may be transferred from the PIM to the AIM for operational use.
+- **Technical Definition:** An information model relating to the delivery phase of an asset (ISO 19650-1:2018, 3.3.10).
+- **Detailed Explanation:** Under ISO 19650-1:2018, a PIM is an information model relating to the delivery phase (3.2.11). The information model comprises a set of structured and unstructured information containers (3.3.8). During a project, the PIM may convey design intent or the virtual representation of the asset to be constructed (Note 1 to 3.3.10). It is not synonymous with a single federated 3D model. Relevant information may be transferred or used to develop the AIM for operational purposes, subject to the applicable information requirements and appointment arrangements.
 - **Context & Application:** Project planning, design, construction, coordination, delivery and transition of required information for asset operation.
 - **Discipline / Category:** BIM / Information Models.
 - **Related Terms:** PIR; EIR; AIM; Information Model; Information Container; Information Exchange.
@@ -277,8 +277,8 @@ The following five candidates have passed an initial duplicate/scope screen agai
 
 - **English Technical Term:** Common Data Environment (CDE)
 - **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
-- **Technical Definition:** An agreed source of information for a project or asset, used to collect, manage and disseminate information containers through a managed process.
-- **Detailed Explanation:** The CDE concept includes both the information-management workflow and the technological solution or solutions that support it. A CDE is therefore not necessarily one software product, one server or one vendor platform. The workflow governs how information containers are collected, managed, reviewed, authorised, shared, published and retained in accordance with agreed processes, permissions and metadata.
+- **Technical Definition:** An agreed source of information for a given project or asset, for collecting, managing and disseminating each information container through a managed process (ISO 19650-1:2018, 3.3.15).
+- **Detailed Explanation:** ISO 19650-1:2018, 3.3.15 Note 1 distinguishes a CDE workflow, which describes the processes to be used, from a CDE solution, which can provide the technology to support those processes. CEN/TR 17439:2020, 5.8 explains that multiple technological solutions, potentially distributed across organisations, may collectively support a consistent managed information process. Accordingly, CDE should not be equated with one software product, server or vendor platform. The exact workflow states and implementation details must follow the applicable standard, national annex and project arrangements.
 - **Context & Application:** Collaborative information production and exchange across appointing parties, lead appointed parties, appointed parties and asset-management teams.
 - **Discipline / Category:** BIM / Information Management Environments and Processes.
 - **Related Terms:** Information Container; Information Exchange; Information Model; Information Protocol; Information Production Methods and Procedures; PIM; AIM.
@@ -290,14 +290,14 @@ The following five candidates have passed an initial duplicate/scope screen agai
 
 - **English Technical Term:** Information Container
 - **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
-- **Technical Definition:** A named, persistent set of information that can be retrieved from within a file, system or application storage hierarchy.
-- **Detailed Explanation:** An information container may be a directory, information file (such as a model, document, table, schedule or data file), a distinct subset of a file (such as a chapter, section or layer), or a data record or data point. Containers may hold structured or unstructured information. The concept extends information management beyond conventional documents and standalone files. Persistence and agreed naming are important characteristics; transient search results are not information containers in this sense.
+- **Technical Definition:** A named persistent set of information retrievable from within a file, system or application storage hierarchy (ISO 19650-1:2018, 3.3.12).
+- **Detailed Explanation:** ISO 19650-1:2018, 3.3.12 gives examples including a sub-directory, an information file (such as a model, document, table or schedule), or a distinct subset of an information file (such as a chapter, section, layer or symbol). Note 1 distinguishes structured containers (including geometrical models, schedules and databases) from unstructured containers (including documentation, video clips and sound recordings). Note 2 excludes transient information such as internet search results; Note 3 says naming should follow an agreed naming convention. The 2018 published definition does not list a data record or data point as an example; those examples appear in the later DIS draft and must not be imported into this published-edition entry.
 - **Context & Application:** Information identification, naming, classification, status management, exchange, federation and Common Data Environment workflows.
 - **Discipline / Category:** BIM / Information Structuring and Management.
 - **Related Terms:** Information Model; Structured Information Container; Unstructured Information Container; CDE; Information Exchange; Federation.
-- **Research Basis:** ISO 19650-1:2018, definition 3.3.12 and notes; UK BIM Framework GIIG Glossary; CEN/TR 17439:2020, Section 5.6.
+- **Research Basis:** ISO 19650-1:2018, 3.3.12 and Notes 1–3; UK BIM Framework GIIG Glossary; CEN/TR 17439:2020, Section 5.6.
 - **Internal Verification Status:** PARTIALLY VERIFIED — definition, examples and persistence/naming notes are reproduced in accessible standards-related guidance; full licensed standard review remains.
-- **Outstanding Checks:** Verify current definition, notes and any revised terminology against the published standard in force at publication. Distinguish an information container from an information model, which is a set of containers.
+- **Outstanding Checks:** Recheck the final published ISO 19650-1 revision before publication. Maintain a strict distinction between the 2018 published definition and any later DIS wording; distinguish an information container from an information model, which is a set of containers.
 
 ### BIM-TG-021 — Information Exchange
 
