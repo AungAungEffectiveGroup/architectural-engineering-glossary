@@ -510,6 +510,59 @@ The following terms were screened against the 27 entry headings in this working 
 - **Internal Verification Status:** PARTIALLY VERIFIED — CDE workflow concept supported by published 2018 material and UK guidance; standalone concise definition is draft-era wording only.
 - **Outstanding Checks:** Confirm whether proposed standalone term and definition survive in final revision. Do not state that 2026 DIS definition is normative.
 
+
+### BIM-TG-036 — Work in Progress (WIP) State
+
+- **English Technical Term:** Work in Progress (WIP) State
+- **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
+- **Technical Definition:** The state of an information container while it is being developed by its originating task team and before it is made available for sharing with other task teams.
+- **Detailed Explanation:** Under ISO 19650-1:2018, information in the WIP state is developed within the originating task team and should not be visible or accessible to other task teams. The originating task team checks, reviews and approves the information container before it moves to the shared state. WIP is a state of an information container, not a synonym for every informal draft or an indication that the information is necessarily stored outside the CDE solution.
+- **Context & Application:** CDE workflow; task-team information production; controlled development and checking of information containers.
+- **Discipline / Category:** BIM / CDE Information Container States.
+- **Related Terms:** Common Data Environment; Information Container; Information Production Workflow; Shared State; Check/Review/Approve.
+- **Research Basis:** ISO 19650-1:2018, Clause 12.2 and Figure 10; UK BIM Framework Guidance Part 2, Section 2.2.1.
+- **Internal Verification Status:** PARTIALLY VERIFIED — The state and its access principle are supported by accessible ISO 19650-1:2018 text and UK BIM Framework guidance.
+- **Outstanding Checks:** Confirm detailed wording against the licensed standard and applicable national adoption. Do not infer that every CDE implementation must use a single software platform or identical permissions configuration.
+
+### BIM-TG-037 — Shared State
+
+- **English Technical Term:** Shared State
+- **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
+- **Technical Definition:** The state of an information container after the originating task team has checked, reviewed and approved it for sharing with appropriate parties for defined collaborative purposes.
+- **Detailed Explanation:** The shared state enables coordination and collaborative development of the information model. Information containers in this state are made available to appropriate appointed parties for permitted purposes, such as coordination, review or comment. Sharing does not itself authorize the information for construction or another downstream use that requires publication. The permitted purpose should be communicated through applicable metadata and status/suitability conventions.
+- **Context & Application:** CDE workflow; multidisciplinary coordination; information exchange and review.
+- **Discipline / Category:** BIM / CDE Information Container States.
+- **Related Terms:** Work in Progress (WIP) State; Published State; Information Container; Suitability; Review/Authorize.
+- **Research Basis:** ISO 19650-1:2018, Clauses 12.3–12.5 and Figure 10; UK BIM Framework Guidance Part 2, Section 2.2.1; Guidance Part C.
+- **Internal Verification Status:** PARTIALLY VERIFIED — Core purpose and transition are supported by accessible standard text and UK BIM Framework guidance.
+- **Outstanding Checks:** Verify detailed wording and the distinction between shared-for-coordination, shared-for-information and client-shared arrangements against the applicable national annex and project protocol. Do not treat UK status codes as universally mandatory.
+
+### BIM-TG-038 — Published State
+
+- **English Technical Term:** Published State
+- **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
+- **Technical Definition:** The state of an information container after it has been reviewed and authorized for a defined use, such as more detailed design, construction or asset management.
+- **Detailed Explanation:** Publication follows the applicable review/authorize process at an information exchange. The published state distinguishes information authorized for reliance in the relevant downstream activity from information that remains in WIP or shared states and may still be subject to change. Publication is not simply the act of uploading a file or making it visible to users; authorization and the permitted purpose are essential.
+- **Context & Application:** Formal information exchanges; design development; construction; asset operation and management.
+- **Discipline / Category:** BIM / CDE Information Container States.
+- **Related Terms:** Shared State; Archive State; Information Exchange; Information Requirement; Information Container.
+- **Research Basis:** ISO 19650-1:2018, Clauses 12.5–12.6 and Figure 10; UK BIM Framework Guidance Part 2, Section 2.2.1.
+- **Internal Verification Status:** PARTIALLY VERIFIED — Published-state purpose and authorization distinction are supported by accessible ISO-derived text and UK guidance.
+- **Outstanding Checks:** Confirm the precise authorization and acceptance roles for each applicable exchange under ISO 19650-2, ISO 19650-3 and the relevant appointment. Avoid implying that all published information is automatically accepted by the appointing party.
+
+### BIM-TG-039 — Archive State
+
+- **English Technical Term:** Archive State
+- **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
+- **Technical Definition:** The state used to retain a journal of information-container transactions and an audit trail of information-container development during the information-management process.
+- **Detailed Explanation:** The archive state preserves records of information containers that have been shared or published and their development history. It supports traceability of information exchanges and may preserve evidence of information that was previously authorized and relied upon. It should not be reduced to a general folder for obsolete files, nor confused with a backup system. Retention, access and disposition arrangements should follow the applicable information requirements, appointments and legal obligations.
+- **Context & Application:** CDE information governance; audit trail; project close-out; information retention and asset lifecycle records.
+- **Discipline / Category:** BIM / CDE Information Container States.
+- **Related Terms:** Work in Progress (WIP) State; Shared State; Published State; Information Container; Project Information Model; Asset Information Model.
+- **Research Basis:** ISO 19650-1:2018, Clauses 12.7 and Figure 10; UK BIM Framework Guidance Part 2, Section 2.2.1.
+- **Internal Verification Status:** PARTIALLY VERIFIED — Archive-state purpose as a transaction journal and development audit trail is supported by accessible ISO-derived text and UK guidance.
+- **Outstanding Checks:** Verify retention, access and record-content requirements against the full applicable standard, project information requirements and jurisdiction-specific legal obligations. Do not assume one universal retention period.
+
 ---
 
 ## 3. Candidate Terms for Later BIM Expansion
@@ -553,6 +606,9 @@ Each candidate must undergo duplicate checking, scope review, source verificatio
 | BIM-SRC-025 | ISO 19650-1:2018, 3.3.2 and Annex A; ISO/DIS 19650-1:2026, 3.2.20; UK BIM Framework Guidance Part C | CDE workflow and information container states | Published 2018 material and UK guidance explain CDE workflow; standalone 2026 definition remains draft wording. |
 | BIM-SRC-026 | ISO 19650-2:2018, 5.1.8, 5.2.4, 5.4.6–5.4.7; ISO 19650-3:2020, 5.1.13, 5.2.5, 5.4.6–5.4.7 | Establishment and incorporation of project/asset information protocols into appointments | Clause mapping drawn from UK BIM Framework Guidance Part E, Edition 2; legal application is jurisdiction-dependent. |
 | BIM-SRC-027 | UK BIM Framework Guidance Part E: Tendering and appointments, Edition 2 (February 2021); Information Protocol Template, Edition 2 | Practical protocol content, tender and appointment incorporation, legal limitations | UK-specific guidance and template; not legal advice or a universal contract form. |
+| BIM-SRC-028 | ISO 19650-1:2018, Clauses 12.2–12.7 and Figure 10 | Work in Progress, Shared, Published and Archive information-container states and their workflow transitions | Accessible standard-derived text used for preliminary verification; licensed standard and applicable national adoption required for final clause-level approval. |
+| BIM-SRC-029 | UK BIM Framework Guidance Part 2: Processes for Project Delivery, Second Edition (October 2019), Section 2.2.1 | Explanation of information-container states and CDE workflow | Implementation guidance; describes the ISO 19650-1 Figure 10 concept and notes that actual workflows may vary. Not a substitute for the normative standard. |
+| BIM-SRC-030 | UK BIM Framework Guidance Part C: Facilitating the CDE workflow and technical solutions, Edition 1 (September 2020) | CDE workflow, technical solutions, metadata assignment and distributed CDE arrangements | UK implementation guidance reflecting the relevant National Annex at its publication date; check current national adoption and project-specific requirements. |
 
 
 ### ISO 19650 Series Catalogue Check (2026-12-31)\n\n| Part | Published edition shown by ISO | Current catalogue note |\n|---|---|---|\n| 1 | ISO 19650-1:2018 | ISO/DIS 19650-1 is listed as under development; draft is not a published replacement. |\n| 2 | ISO 19650-2:2018 | ISO/DIS 19650-2 is listed as under development; draft is not a published replacement. |\n| 3 | ISO 19650-3:2020 | ISO/DIS 19650-3 is listed as under development; draft is not a published replacement. |\n| 4 | ISO 19650-4:2022 | Published edition listed. |\n| 5 | ISO 19650-5:2020 | Published edition listed; ISO BIM sector page notes review in 2025. |\n| 6 | ISO 19650-6:2025 | Published Edition 1, January 2025. |\n\nThis is a dated catalogue snapshot, not a guarantee of future status. Recheck immediately before publication.\n\n### ISO Catalogue Recheck and Standards-Transition Watch (2026-12-31)
@@ -581,6 +637,17 @@ The official ISO catalogue was rechecked on 2026-12-31. The earlier catalogue sn
 - Confirmed ISO 19650-5:2020 remains current after review/confirmation in 2025 and ISO 19650-6:2025 was published on 2025-01-13.
 - Added a standards-transition watchlist for existing entries potentially affected by the forthcoming revisions. No existing headword was renamed, deleted, merged or promoted.
 - English-first workflow and deferred Myanmar review remain unchanged.
+
+
+### Progress Record — 2026-12-31 (CDE State Terms)
+
+- Screened all 35 existing BIM headwords before expansion; no exact headword duplicates were found for the four CDE information-container states added in this batch.
+- Added BIM-TG-036 to BIM-TG-039: Work in Progress (WIP) State; Shared State; Published State; Archive State.
+- Added BIM-SRC-028 to BIM-SRC-030 for the published ISO 19650-1:2018 baseline and UK BIM Framework explanatory guidance.
+- Distinguished the WIP-to-Shared check/review/approve transition from the Shared-to-Published review/authorize transition.
+- Recorded that Shared does not itself authorize construction use, Published requires authorization for a defined use, and Archive is an audit journal rather than merely an obsolete-file folder.
+- All four entries remain PARTIALLY VERIFIED; no entry was promoted to APPROVED or PUBLISHED. National Annex status codes are not presented as universally mandatory.
+- Myanmar translation remains deferred to the Project Owner's later review.
 
 ### Official and guidance links
 - ISO/DIS 19650-1: https://www.iso.org/standard/89703.html
