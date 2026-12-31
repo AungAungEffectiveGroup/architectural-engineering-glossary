@@ -159,7 +159,7 @@ The entries below are compiled from actual architectural/construction drawing sc
 - **Discipline / Context:** Architecture; material, partition, lining, sheathing and finish schedules.
 - **Technical Definition:** A general material designation for a manufactured sheet or panel product used in building construction. Board products are available in different compositions and forms, including gypsum-based boards and wood-based panels, and are selected for specific lining, partition, sheathing or finish applications.
 - **Context Note:** BD alone does not identify the board material, product type, thickness, grade, edge profile, moisture or fire performance, or intended application. Confirm these properties from the drawing callout and project specification; do not assume that BD means gypsum board or plywood.
-- **Verification Status:** VERIFIED
+- **Verification Status:** PARTIALLY VERIFIED
 - **Source Record:** ARC-SRC-002; ARC-SRC-025; ARC-SRC-026.
 
 ### ARC-ABBR-015 — BLDG
@@ -403,7 +403,7 @@ The entries below are compiled from actual architectural/construction drawing sc
 - **Discipline / Context:** Architecture; specifications, schedules, construction notes and component descriptions.
 - **Technical Definition:** A drawing or specification notation indicating that the stated item is to be provided as a complete assembly together with the components, accessories or associated items identified after the notation.
 - **Context Note:** CW describes the required inclusions but does not, by itself, establish which party is responsible for supply, installation or coordination; those responsibilities must be determined from the contract documents and scope-of-work provisions. This is a separate meaning from CW = Curtain Wall. Interpret it only where the drawing's abbreviation schedule or sentence structure confirms this usage. Some project documents use C/W for the same phrase.
-- **Verification Status:** VERIFIED
+- **Verification Status:** PARTIALLY VERIFIED
 - **Source Record:** ARC-SRC-001; ARC-SRC-066; ARC-SRC-067.
 
 ---
