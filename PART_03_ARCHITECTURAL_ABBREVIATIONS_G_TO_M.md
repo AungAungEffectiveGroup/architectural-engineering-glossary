@@ -278,7 +278,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Technical Definition:** Water that has been heated above its cold-water supply temperature for use in sanitary fittings, cleaning, food preparation, equipment or other building services, or as a heat-transfer medium in a hydronic heating system.
 - **Context Note:** HW may refer to domestic/service hot water supplied to taps, showers and equipment, or to hot water circulating as the heat-transfer medium in a space-heating system. These are different services with different water-quality, temperature, pressure, circulation, control and safety requirements. Distinguish domestic hot water (DHW) from heating hot water (HHW/HW) using the pipe labels, system diagrams, equipment schedules and project legend; do not assume that a heating-water circuit is potable.
 - **Verification Status:** VERIFIED
-- **Source Record:** ARC-SRC-160; ARC-SRC-167; ARC-SRC-166; ARC-SRC-234; ARC-SRC-235; ARC-SRC-236.
+- **Source Record:** ARC-SRC-160; ARC-SRC-167; ARC-SRC-234; ARC-SRC-235; ARC-SRC-236.
 
 ---
 
