@@ -37,66 +37,66 @@
 
 - **English Technical Term:** Information Requirement
 - **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
-- **Technical Definition:** A specification of the information that is required for a defined purpose, identifying the relevant information content and the conditions under which it is to be produced, exchanged or delivered.
-- **Detailed Explanation:** Information requirements should be linked to the decisions, activities or asset-management processes they support. Depending on context, they may address information content, quality, level of information need, delivery timing, format, responsibilities and acceptance arrangements. They are not limited to graphical models.
+- **Technical Definition:** A specification of what, when, how and for whom information is to be produced.
+- **Detailed Explanation:** The definition follows ISO 19650-1:2018, 3.3.2. An information requirement is not merely a list of model objects or graphical content; it specifies the information needed and the circumstances of its production for an identified purpose and recipient. The information-requirements hierarchy includes organisational, asset, project and exchange information requirements. Requirements should be traceable to the objectives, decisions or activities they support.
 - **Context & Application:** Information management across the life cycle of built assets; organisational, asset, project and appointment-related requirements.
 - **Discipline / Category:** BIM / Information Management Concepts.
 - **Related Terms:** OIR; AIR; PIR; EIR; Level of Information Need; Information Exchange.
-- **Research Basis:** ISO 19650-1; ISO 19650-2; UK BIM Framework Guidance Part D.
-- **Internal Verification Status:** PARTIALLY VERIFIED — definition requires closer alignment with the standard's terminology and relationship between information requirements.
-- **Outstanding Checks:** Verify exact terminology, requirement hierarchy and relevant clauses in accessible authoritative text.
+- **Research Basis:** ISO 19650-1:2018, 3.3.2; UK BIM Framework Guidance Part D, Edition 2 (2021); ISO/DIS 19650-1 (revision draft, not normative).
+- **Internal Verification Status:** PARTIALLY VERIFIED — the 2018 definition is corroborated by an accessible national-standards-body preview and specialist implementation guidance; the full licensed standard and revised DIS text require clause-level comparison before final verification.
+- **Outstanding Checks:** Compare the final published revision of ISO 19650-1 with the 2018 definition when issued. Confirm whether the definition or requirement hierarchy changes; do not treat draft wording as normative.
 
 ### BIM-TG-002 — Organisational Information Requirements (OIR)
 
 - **English Technical Term:** Organisational Information Requirements (OIR)
 - **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
-- **Technical Definition:** Information requirements that specify the information an organisation needs to support its objectives, decisions and management activities.
-- **Detailed Explanation:** OIR are established at organisational level and are not limited to a single project. They provide a high-level basis from which relevant asset and project information needs can be identified.
+- **Technical Definition:** Information requirements in relation to organisational objectives.
+- **Detailed Explanation:** OIR express the information needs associated with an organisation's objectives. They operate at organisational level rather than being limited to one project. In the information-requirements hierarchy, OIR inform the development of relevant AIR and PIR; the exact cascade and documentation arrangements depend on the organisation's context and appointments.
 - **Context & Application:** Organisational strategy, governance, investment decisions, asset portfolios and organisational operations.
 - **Discipline / Category:** BIM / Information Requirements.
 - **Related Terms:** AIR; PIR; EIR; Information Requirement.
-- **Research Basis:** ISO 19650-1; UK BIM Framework Guidance Part D.
-- **Internal Verification Status:** PARTIALLY VERIFIED — concept supported; exact standard wording and clause mapping remain to be checked.
-- **Outstanding Checks:** Confirm relationship to organisational objectives and the OIR–AIR–PIR information requirements framework.
+- **Research Basis:** ISO 19650-1:2018, 3.3.3; UK BIM Framework Guidance Part D, Edition 2 (2021).
+- **Internal Verification Status:** PARTIALLY VERIFIED — the concise definition is supported by an accessible national-standards-body preview; the hierarchy is supported by UK BIM Framework guidance. Full licensed-standard and revised-edition checks remain.
+- **Outstanding Checks:** Compare the definition and hierarchy against the final published revision of ISO 19650-1 when issued. Avoid presenting one organisation's document structure as universally mandatory.
 
 ### BIM-TG-003 — Asset Information Requirements (AIR)
 
 - **English Technical Term:** Asset Information Requirements (AIR)
 - **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
-- **Technical Definition:** Information requirements specifying the information needed to support the operation and management of an asset.
-- **Detailed Explanation:** AIR identify information needs associated with the in-use phase and asset-management activities. They specify required information; they are not the information model or repository that contains the delivered asset information.
-- **Context & Application:** Asset operation, maintenance, facilities management, asset management and handover.
+- **Technical Definition:** Information requirements in relation to the operation of an asset.
+- **Detailed Explanation:** AIR specify the information needed in relation to an asset's operation and management. They inform the content of the Asset Information Model (AIM) and are developed in relation to relevant organisational objectives and asset-management needs. AIR are requirements; they are not the AIM or the repository containing delivered asset information. AIR can also inform appointment-related EIR for operational activities and trigger events.
+- **Context & Application:** Asset operation, maintenance, facilities management, asset management and operational appointments.
 - **Discipline / Category:** BIM / Information Requirements.
 - **Related Terms:** OIR; PIR; EIR; Asset Information Model (AIM); Information Requirement.
-- **Research Basis:** ISO 19650-1; ISO 19650-3; UK BIM Framework Guidance Part D.
-- **Internal Verification Status:** PARTIALLY VERIFIED — concept supported; exact terminology and lifecycle scope require clause-level confirmation.
-- **Outstanding Checks:** Confirm formal relationship to AIM and the relevant operational-phase provisions.
+- **Research Basis:** ISO 19650-1:2018, 3.3.4; ISO 19650-3:2020; UK BIM Framework Guidance Part D, Edition 2 (2021).
+- **Internal Verification Status:** PARTIALLY VERIFIED — the concise definition is supported by an accessible national-standards-body preview and lifecycle guidance; the operational-phase standard is under revision.
+- **Outstanding Checks:** Compare AIR terminology and its relationship to AIM/EIR against the final published revision of ISO 19650-1 and the replacement operational-process standard when issued. Do not equate AIR with a handover data file.
 
 ### BIM-TG-004 — Project Information Requirements (PIR)
 
 - **English Technical Term:** Project Information Requirements (PIR)
 - **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
-- **Technical Definition:** Information requirements specifying the information needed to support decisions and activities associated with the delivery of a particular project.
-- **Detailed Explanation:** PIR identify project-level information needs and decision points. They are informed by relevant organisational requirements and asset information needs and should not be restricted to graphical model deliverables.
-- **Context & Application:** Project planning, design, construction, project decision points and delivery of built assets.
+- **Technical Definition:** Information requirements in relation to the delivery of an asset.
+- **Detailed Explanation:** PIR express the information needs associated with delivering a particular asset or project, including information needed by the appointing party for relevant project decisions. They are informed by organisational objectives and relevant asset requirements, and they contribute to the development of appointment-related EIR. PIR are not limited to graphical model deliverables; they may include non-graphical information and project-management information where required.
+- **Context & Application:** Project planning, design, construction, commissioning and project decision points during asset delivery.
 - **Discipline / Category:** BIM / Information Requirements.
-- **Related Terms:** OIR; AIR; EIR; Information Requirement; Information Delivery Milestone.
-- **Research Basis:** ISO 19650-1; ISO 19650-2; UK BIM Framework Guidance Part D and Part 2.
-- **Internal Verification Status:** PARTIALLY VERIFIED — concept supported by UK BIM Framework guidance; exact clause and relationship checks remain.
-- **Outstanding Checks:** Confirm decision-point wording, relationship to OIR and AIR, and project-delivery scope.
+- **Related Terms:** OIR; AIR; EIR; Information Requirement; Information Delivery Milestone; Project Information Model (PIM).
+- **Research Basis:** ISO 19650-1:2018, 3.3.5; ISO 19650-2:2018; UK BIM Framework Guidance Part D, Edition 2 (2021).
+- **Internal Verification Status:** PARTIALLY VERIFIED — the concise definition is supported by an accessible national-standards-body preview; project decision and requirement-cascade explanation is supported by specialist guidance. The delivery-process standard is under revision.
+- **Outstanding Checks:** Compare the definition, project-decision relationship and requirement cascade against the final published revisions. Distinguish requirements for asset delivery from requirements for a specific appointment.
 
 ### BIM-TG-005 — Exchange Information Requirements (EIR)
 
 - **English Technical Term:** Exchange Information Requirements (EIR)
 - **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
-- **Technical Definition:** Appointment-related information requirements specifying the information to be provided for defined information exchanges, including the applicable delivery conditions and requirements.
-- **Detailed Explanation:** EIR define what information is required for an appointment and relevant information exchanges. In the ISO 19650 delivery process, requirements may be established by the appointing party for a lead appointed party and by a lead appointed party for appointed parties. The term must be distinguished from the historical UK use of “Employer's Information Requirements”.
-- **Context & Application:** Procurement, appointments, delivery-team information exchanges and project information delivery.
+- **Technical Definition:** Information requirements in relation to an appointment.
+- **Detailed Explanation:** EIR express the information requirements relevant to a particular appointment and the associated information exchanges. They translate relevant AIR and/or PIR into requirements that can be allocated to the appointed party or parties. In delivery arrangements, an appointing party may establish EIR for a lead appointed party, which may then establish relevant requirements for its appointed parties. EIR are not limited to one document format and should not be confused with the historical UK term “Employer's Information Requirements”. Operational-phase appointments may also use EIR; the applicable phase and appointment context should therefore be stated.
+- **Context & Application:** Procurement, appointments, delivery-team information exchanges and operational-phase appointments.
 - **Discipline / Category:** BIM / Information Requirements.
 - **Related Terms:** OIR; AIR; PIR; BEP; Information Protocol; Employer's Information Requirements (legacy).
-- **Research Basis:** ISO 19650-1; ISO 19650-2; ISO 19650-4; UK BIM Framework Guidance Part D and exchange guidance.
-- **Internal Verification Status:** PARTIALLY VERIFIED — current concept supported; scope across appointing-party and lead-appointed-party appointments needs precise clause-level verification.
-- **Outstanding Checks:** Verify current formal terminology, role-specific application and acceptance/delivery provisions. Keep legacy EIR separate.
+- **Research Basis:** ISO 19650-1:2018, 3.3.6; ISO 19650-2:2018; ISO 19650-3:2020; ISO 19650-4:2022; UK BIM Framework Guidance Part D, Edition 2 (2021).
+- **Internal Verification Status:** PARTIALLY VERIFIED — the concise definition is supported by an accessible national-standards-body preview; appointment-chain and operational-phase explanations are supported by specialist guidance. The relevant ISO parts are under revision.
+- **Outstanding Checks:** Compare the definition and role-specific application against the final published revisions of ISO 19650-1, -2 and -3. Keep current EIR distinct from the historical “Employer's Information Requirements” usage and identify the applicable lifecycle phase.
 
 ### BIM-TG-006 — Level of Information Need
 
