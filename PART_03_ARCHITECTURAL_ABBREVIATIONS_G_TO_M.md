@@ -358,7 +358,7 @@ The entries below are compiled from architectural drawing schedules and recognis
 - **Technical Definition:** An electrical box or enclosure that provides a protected space in which electrical conductors can be connected, spliced, branched or tapped. It forms part of the wiring system and protects the conductor connections against applicable external influences.
 - **Context Note:** Junction boxes may be metal or non-metallic and may be surface-mounted, recessed or concealed within a building element. Where required by the electrical code, the box and its connections must remain accessible for inspection and maintenance. Confirm box type, size, material, ingress protection, fire performance, conductor capacity, cover, location and access requirements from the electrical drawings and specifications. Distinguish a junction box from a pull box, which is primarily provided to facilitate conductor pulling and routing.
 - **Verification Status:** VERIFIED
-- **Source Record:** ARC-SRC-160; ARC-SRC-161; ARC-SRC-168; ARC-SRC-170; ARC-SRC-250; ARC-SRC-251; ARC-SRC-252.
+- **Source Record:** ARC-SRC-160; ARC-SRC-161; ARC-SRC-170; ARC-SRC-250; ARC-SRC-251; ARC-SRC-252.
 
 ### ARC-ABBR-109 — JST
 - **Full Form:** Joist
