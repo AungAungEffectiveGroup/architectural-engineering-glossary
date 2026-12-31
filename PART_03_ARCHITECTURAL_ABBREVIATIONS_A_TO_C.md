@@ -96,7 +96,7 @@ The entries below are compiled from actual architectural/construction drawing sc
 - **Technical Definition:** A vertical dimension or position measured upward from the finished ground surface at the specified location. Finished grade is the ground surface after the approved grading and site works have been completed; its elevation may vary across a sloping site.
 - **Context Note:** Identify the exact measurement location and the finished-grade level shown on the approved site or grading drawings. Distinguish finished grade from existing or natural grade, and do not confuse it with finished floor level. The governing project datum and jurisdictional definition of grade must be followed.
 - **Verification Status:** VERIFIED
-- **Source Record:** ARC-SRC-003; ARC-SRC-015; ARC-SRC-017.
+- **Source Record:** ARC-SRC-003; ARC-SRC-017.
 
 ### ARC-ABBR-009 — AHU
 
@@ -136,7 +136,7 @@ The entries below are compiled from actual architectural/construction drawing sc
 - **Technical Definition:** A designation identifying the architecture discipline or architectural scope of project information, such as building design, spatial planning, architectural drawings, specifications and related construction documentation.
 - **Context Note:** ARCH may be used as a discipline code or as an adjective meaning “Architectural”. In some drawing schedules or notes it may instead mean “Architect”. Interpret it from the document title, discipline-code convention, label or sentence; do not assume the same expansion in every context.
 - **Verification Status:** VERIFIED
-- **Source Record:** ARC-SRC-001; ARC-SRC-002; ARC-SRC-015; ARC-SRC-022; ARC-SRC-023.
+- **Source Record:** ARC-SRC-001; ARC-SRC-002; ARC-SRC-022; ARC-SRC-023.
 
 ---
 
