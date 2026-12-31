@@ -819,7 +819,7 @@ The official ISO catalogue was rechecked on 2026-12-31. The earlier catalogue sn
 
 - Re-fetched the latest 45-entry BIM working draft and screened for existing IFC, COBie and BCF headwords before adding entries.
 - Added BIM-TG-046 — Industry Foundation Classes (IFC), distinguishing the IFC data schema/standard from serialized file encodings such as .ifc, .ifcXML and .ifcZIP. Recorded ISO 16739-1:2024 / IFC 4.3 as the published baseline; IFC 4.4 and IFC 5 development material are not presented as published ISO replacements.
-- Added BIM-TG-047 — Construction Operations Building Information Exchange (COBie), distinguishing the versioned asset-data specification/deliverable from a spreadsheet-only interpretation and from IFC.
+- Added BIM-TG-047 — Construction to Operations Building Information Exchange (COBie), distinguishing the versioned asset-data specification/deliverable from a spreadsheet-only interpretation and from IFC.
 - Added BIM-TG-048 — BIM Collaboration Format (BCF), distinguishing issue/coordination exchange from IFC model-data exchange and recording BCF-XML and API implementation modes.
 - Added source records BIM-SRC-035–037 using ISO, buildingSMART and NIBS public documentation.
 - All three new entries remain PARTIALLY VERIFIED. No Myanmar translations, approvals or publication actions were performed.
