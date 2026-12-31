@@ -17,14 +17,14 @@ The existing BIM working draft is not publication-approved. Existing status labe
 
 File: `PART_07_BIM_TECHNICAL_TERMS_WORKING_DRAFT.md`
 
-- Current audited file contains 48 entries, BIM-TG-001 through BIM-TG-048.
+- Current audited file contains 48 entries, BIM-TG-001 through BIM-TG-048. The latest fetch-back QA after the 2026-12-31 batches confirms all IDs remain unique and all ten expected fields remain present.
 - Entry IDs are unique in the current file.
 - All 48 entries contain the ten expected fields used by the working draft.
 - Current internal status distribution: 47 PARTIALLY VERIFIED; 1 LEGACY (BIM-TG-016).
 - No BIM entry is currently represented as fully VERIFIED.
 - Structural completeness does not establish technical correctness or source sufficiency.
 
-Current file blob after the latest audit changes: `4f58fbbc727b6b85f6f6268b22f22563a55387de`.
+Current file blob after the latest audit changes: `a43b723c11102a945397cce37b4a931304b438c0`.
 
 ## 3. Completed Corrections in This Audit Session
 
@@ -116,7 +116,7 @@ Access to public catalogue pages and previews does not equal access to every ful
 
 1. Complete entry-by-entry technical and source verification for BIM-TG-001 to BIM-TG-048.
 2. Check all formal definitions against the currently applicable published standard and distinguish published wording from draft DIS proposals.
-3. Resolve the apparent ISO/DIS 19650-2 and ISO/DIS 19650-3 replacement-scope overlap using an authoritative ISO/TC 59/SC 13 clarification.
+3. Monitor the unified ISO/DIS 19650-2 revision project, ballot outcome and eventual publication. Do not cite a separate ISO/DIS 19650-3 without a current official ISO catalogue record.
 4. Verify role, responsibility and process statements against relevant clauses in the applicable ISO 19650 parts.
 5. Verify COBie v3 schema fields and conformance requirements against the full versioned specification.
 6. Verify BCF 3.0 XML/API schemas, required fields and compatibility boundaries.
@@ -188,3 +188,21 @@ The following five entries were reviewed against accessible published-standard t
 Accessible standard text and public previews were used for targeted clause checking. This does not substitute for a full licensed-standard review, including applicable national annexes, amendments and the final revised edition. Definitions in ISO/DIS 19650-1 are draft-only and have not been treated as normative published wording.
 
 No new entry in this batch has been promoted to VERIFIED. The legacy entry remains explicitly LEGACY.
+
+
+## 10. Latest Fetch-back QA — 2026-12-31
+
+After the BIM-TG-016–020 revision and the progress-report update, both files were fetched again from the repository.
+
+- Working draft blob: `a43b723c11102a945397cce37b4a931304b438c0`.
+- Progress report blob: `4bf2d1f62bd04d9a4f55263bf26f19f4f2be8f66` (before this QA-note update).
+- Entry count: 48.
+- Unique IDs: 48.
+- Missing expected fields: 0.
+- Status distribution: 47 PARTIALLY VERIFIED; 1 LEGACY.
+- BIM-TG-016 historical PAS definition and current ISO EIR distinction present.
+- BIM-TG-017 and BIM-TG-018 mapped to ISO 19650-1:2018, 3.3.9 and 3.3.10.
+- BIM-TG-019 CDE workflow/solution distinction present.
+- BIM-TG-020 retains published 2018 wording and explicitly excludes later DIS-only examples from its normative definition.
+
+The report's obsolete reference to a separate ISO/DIS 19650-3 catalogue record and its old unresolved-overlap action have been corrected. No status has been upgraded to VERIFIED. The BIM section remains a working draft, not publication-approved.
