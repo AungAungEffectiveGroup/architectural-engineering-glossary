@@ -341,7 +341,7 @@
 - **Discipline / Context:** Architecture; construction drawings; setting-out and dimensioning.
 - **Technical Definition:** A drawing reference identifying the face or alignment associated with a designated grid line or grid-related building element, used as the point to which a dimension or setting-out reference is taken. It distinguishes a face-based reference from a centre-line reference; the exact physical face represented must be identified by the drawing geometry, detail and project convention.
 - **Context Note:** FOG may also mean Face of Glazing in other drawing schedules. These meanings must remain separate and be interpreted from the relevant drawing legend and context.
-- **Verification Status:** VERIFIED
+- **Verification Status:** PARTIALLY VERIFIED
 - **Source Record:** ARC-SRC-079; ARC-SRC-158; ARC-SRC-159.
 
 ### ARC-ABBR-072 — FOS
