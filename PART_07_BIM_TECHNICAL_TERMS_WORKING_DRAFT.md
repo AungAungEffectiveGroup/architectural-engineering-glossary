@@ -102,13 +102,13 @@
 
 - **English Technical Term:** Level of Information Need
 - **Myanmar Technical Meaning:** Deferred — English technical verification first; later draft subject to Project Owner review.
-- **Technical Definition:** A method for specifying the extent and granularity of information required for a defined purpose and information delivery.
+- **Technical Definition:** A framework that defines the extent and granularity of information.
 - **Detailed Explanation:** Information need is described through geometrical information, alphanumerical information and documentation. Its specification should take account of the purpose, information delivery milestone, actors and objects concerned. It should not be reduced to a single numerical Level of Development (LOD) scale.
 - **Context & Application:** Information exchanges, appointments, model and document deliverables, and information planning throughout the life cycle of built assets.
 - **Discipline / Category:** BIM / Information Specification Concepts.
 - **Related Terms:** Information Requirement; Information Deliverable; Geometrical Information; Alphanumerical Information; Documentation; LOD (context-dependent legacy/industry usage).
-- **Research Basis:** ISO 7817-1:2024; ISO 19650-1.
-- **Internal Verification Status:** PARTIALLY VERIFIED — the three information dimensions and specification considerations are supported by the accessible ISO 7817-1:2024 preview; full-standard review remains outstanding.
+- **Research Basis:** ISO 7817-1:2024, Clauses 3–5; ISO 19650-1:2018, 3.3.16 (published definition).
+- **Internal Verification Status:** PARTIALLY VERIFIED — the concise framework definition is supported by the published ISO-derived definition; ISO 7817-1:2024 supports the three information dimensions and specification considerations. Full licensed-standard review remains outstanding.
 - **Outstanding Checks:** Verify the complete framework, terms, figures and any relevant definitions against the licensed standard. Avoid equating the term with a numerical LOD scale.
 
 ### BIM-TG-007 — BIM Execution Plan (BEP)
