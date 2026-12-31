@@ -160,7 +160,7 @@ The entries below are compiled from actual architectural/construction drawing sc
 - **Technical Definition:** A general material designation for a manufactured sheet or panel product used in building construction. Board products are available in different compositions and forms, including gypsum-based boards and wood-based panels, and are selected for specific lining, partition, sheathing or finish applications.
 - **Context Note:** BD alone does not identify the board material, product type, thickness, grade, edge profile, moisture or fire performance, or intended application. Confirm these properties from the drawing callout and project specification; do not assume that BD means gypsum board or plywood.
 - **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-002; ARC-SRC-025; ARC-SRC-026.
+- **Source Record:** ARC-SRC-002; ARC-SRC-025; ARC-SRC-026; ARC-SRC-525.
 
 ### ARC-ABBR-015 — BLDG
 
@@ -404,7 +404,7 @@ The entries below are compiled from actual architectural/construction drawing sc
 - **Technical Definition:** A drawing or specification notation indicating that the stated item is to be provided as a complete assembly together with the components, accessories or associated items identified after the notation.
 - **Context Note:** CW describes the required inclusions but does not, by itself, establish which party is responsible for supply, installation or coordination; those responsibilities must be determined from the contract documents and scope-of-work provisions. This is a separate meaning from CW = Curtain Wall. Interpret it only where the drawing's abbreviation schedule or sentence structure confirms this usage. Some project documents use C/W for the same phrase.
 - **Verification Status:** PARTIALLY VERIFIED
-- **Source Record:** ARC-SRC-001; ARC-SRC-066; ARC-SRC-067.
+- **Source Record:** ARC-SRC-001; ARC-SRC-066; ARC-SRC-067; ARC-SRC-524.
 
 ---
 
@@ -498,6 +498,9 @@ The following records support the entries in this batch. These are project-docum
 | ARC-SRC-072 | Princeton University, *Capital Project User Guide*, Glossary, entry “Architect-Engineer (A/E)”. [University guide PDF](https://facilities.princeton.edu/sites/g/files/toruqf5436/files/Capital%20Project%20User%20Guide%202022update.pdf) | University capital-project glossary and contract terminology | A/E — Architect / Engineer (ARC-ABBR-002). | Describes A/E as an aggregate term covering architects and engineers employed by the appointed A/E and basic and specialised subconsultants engaged under the contract; supports the project-team usage and need to check the appointment scope. |
 | ARC-SRC-073 | ASTM International, *ASTM F552-14(2023) — Standard Terminology Relating to Chain Link Fencing*, entry “fabric (chain link fence)” and “framework”. [Terminology reference](https://www.iteh.eu/catalog/standards/astm/4c9202a2-47fd-4e6b-9714-988084650a08/astm-f552-14-2023) | Consensus terminology standard for chain-link fencing | CL — Chain Link (ARC-ABBR-245). | Defines chain-link fabric as wire helically wound and interwoven to form a continuous mesh and identifies the supporting framework as posts, rails and tension wire; directly supports the construction description. |
 | ARC-SRC-074 | ASTM International, *ASTM A392-11a(2026) — Standard Specification for Zinc-Coated Steel Chain-Link Fence Fabric*. [Official ASTM standard page](https://store.astm.org/a0392-11ar26.html) | Consensus material and product specification | CL — Chain Link (ARC-ABBR-245). | Specifies zinc-coated steel chain-link fence fabric and establishes requirements including mesh size, wire size, fabric height, selvage, zinc-coating weight and breaking strength; supports the product specification context. |
+
+| ARC-SRC-524 | The Ventin Group Ltd. / +VG Architects, *Addition to St. Brigid Catholic Elementary School — Architectural Drawings*, issued for tender and building permit, 16 September 2024, including architectural construction notes on Sheets A0.2 and A4.1–A4.7. [Architectural drawing set](https://ggcontracting.ca/wp-content/uploads/2024/09/2-RFT-2024-18-St-Brigid-CES-Addition-Architectural-Drawings.pdf) | Publicly issued architectural construction-document set | CW — Complete With (ARC-ABBR-036). | Repeatedly uses “C/W” in construction callouts, including flashing C/W mounting brackets, door frames C/W insulated glazing, and concrete slabs C/W vapour barriers; corroborates the project-document usage of the notation. It does not establish universal usage or allocate supply/installation responsibility. |
+| ARC-SRC-525 | City of Dublin, Ohio, *Architectural Standards Drawing — MediZen Bridge Park*, Sheet C1, “General Abbreviations”, 2020. [Official municipal architectural drawing PDF](https://dublinohiousa.gov/dev/dev/wp-content/uploads/2020/12/C1_Drawings.pdf) | Municipal architectural standard drawing and abbreviation schedule | BD — Board (ARC-ABBR-014). | Explicitly lists BD as “BOARD” in the general architectural abbreviation schedule; confirms the drawing-document expansion, but does not identify a specific board material or product specification. |
 
 ### Verification Status Summary
 
